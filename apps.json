@@ -92,7 +92,7 @@
     "status": "출시 예정",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/ec/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17"
+    "policy_status": "개인정보처리방침 · 2026-11-28"
   },
   {
     "slug": "tax",

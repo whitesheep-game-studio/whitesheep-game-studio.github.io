@@ -185,7 +185,15 @@ test('unreleased study apps show a coming-soon status, translated policies and n
       expect(await icon.evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
       await page.goto(`/apps/${app[0]}/privacy/`);
       await expect(page.locator('article.doc h1')).toHaveText(`${app[index]} ${privacy}`);
-      await expect(page.locator('article.doc .note')).toHaveText(draft);
+      if (app[0] === 'ec') {
+        // The economics policy is final: no draft wording, with the reminder and widget disclosed.
+        await expect(page.locator('article.doc .note')).toHaveCount(0);
+        const policy = await page.locator('article.doc').innerText();
+        expect(policy).not.toMatch(/초안|ドラフト|draft/iu);
+        expect(policy).toMatch({ ko: /학습 알림[^]*홈 화면 위젯/u, ja: /学習リマインダー[^]*ウィジェット/u, en: /study reminder[^]*widget/u }[locale]);
+      } else {
+        await expect(page.locator('article.doc .note')).toHaveText(draft);
+      }
       if (locale !== 'ko') expect((await page.locator('article.doc').innerText()).replaceAll('초록지붕이층집', '')).not.toMatch(/[가-힣]/u);
     }
   }
