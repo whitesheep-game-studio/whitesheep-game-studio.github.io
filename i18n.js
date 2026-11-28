@@ -813,14 +813,14 @@ window.WHITESHEEP_TRANSLATIONS = {
       'このアプリは、韓国CPA 1次・2次の財務管理とCFA Level 1〜3の概念と用語の学習を支援する非公式の教育用アプリです。この規約は、このアプリと関連するサポートにのみ適用されます。',
     '경제학·재정학·경영학,': '経済学・財政学・経営学を、',
     '개념 카드로 매일.': '概念カードで毎日。',
-    '경제학·재정학·경영학 핵심 개념 37개를 카드, 용어집, 퀴즈, 오답노트로 공부하는 오프라인 학습 앱.':
-      '経済学・財政学・経営学の重要概念37項目を、カード・用語集・クイズ・誤答ノートで学べるオフライン学習アプリ。',
-    '경제학, 재정학, 일반경영학의 핵심 개념을 3개 과목, 17개 출제 영역으로 나누어 공부합니다. 공인회계사(CPA) 1차 시험의 경제학·일반경영학과 세무사(CTA) 1차 시험의 재정학 범위를 참고해 구성했으며, 개념 카드 37개와 용어 25개를 담았습니다.':
-      '経済学・財政学・経営学の重要な概念を、3科目・17の出題分野に分けて学びます。韓国の公認会計士（CPA）1次試験の経済学・経営学と、韓国の税理士（CTA）1次試験の財政学の範囲を参考に構成し、概念カード37枚と用語25語を収録しています。',
+    '경제학·재정학·일반경영학을 개념 카드 213장, 용어집, 연습문제와 퀴즈로 공부하는 오프라인 학습 앱.':
+      '経済学・財政学・経営学を概念カード213枚、用語集、練習問題、クイズで学べるオフライン学習アプリ。',
+    '경제학·재정학·일반경영학 3개 과목의 91개 학습 영역을 다룹니다. 개념 카드 213장과 용어 60개를 담았으며, 풀이 예제 170개와 자체 제작 연습문제 510문항으로 이해를 확인할 수 있습니다.':
+      '経済学・財政学・経営学の3科目、91の学習分野を扱います。概念カード213枚と用語60語を収録し、解説付き例題170題とオリジナルの練習問題510問で理解を確認できます。',
     '이 앱은 어떤 시험 주관·시행 기관과도 무관한 비공식 학습 앱이며 합격을 보장하지 않습니다.':
       '本アプリは、いかなる試験の主管・実施機関とも関係のない非公式の学習アプリで、合格を保証するものではありません。',
-    '개념 카드와 용어집은 표준 미시·거시경제학, 재정학 및 일반경영학(조직·전략·경영과학) 교육과정을 참고해 운영자가 자체 편집한 내용입니다. 기출문제의 본문은 앱에 담지 않고 연도와 문항 번호로만 안내합니다.':
-      '概念カードと用語集は、標準的なミクロ・マクロ経済学、財政学および経営学（組織・戦略・経営科学）のカリキュラムを参考に、運営者が独自に編集したものです。過去問題の本文はアプリに含めず、年度と問番号のみで案内します。',
+    '개념 카드, 용어집, 풀이 예제와 연습문제는 표준 경제학·재정학·일반경영학 교육과정을 참고해 운영자가 자체 작성했습니다. 앱에 기출문제 본문이나 연도·문항 번호 참조는 포함되지 않습니다. 참고 자료는 앱의 앱 정보에서 확인할 수 있습니다.':
+      '概念カード、用語集、解説付き例題、練習問題は、経済学・財政学・経営学の標準的なカリキュラムを参考に運営者が独自に作成しました。過去問題の本文や年度・問番号の参照は収録していません。参考資料はアプリ内の「アプリ情報」で確認できます。',
     '매일매일 경제학': '毎日経済学',
     '매일매일 경제학 · WhiteSheep Game Studio': '毎日経済学 · WhiteSheep Game Studio',
     '매일매일 경제학 · 지원 · WhiteSheep Game Studio': '毎日経済学 · サポート · WhiteSheep Game Studio',
@@ -1776,14 +1776,14 @@ window.WHITESHEEP_TRANSLATIONS = {
       'This is an unofficial educational app that helps you learn the concepts and terms of Financial Management for the Korean CPA exam (1st and 2nd stages) and of CFA Levels I–III. These terms apply only to this app and its related support.',
     '경제학·재정학·경영학,': 'Economics, public finance and business,',
     '개념 카드로 매일.': 'one concept card at a time.',
-    '경제학·재정학·경영학 핵심 개념 37개를 카드, 용어집, 퀴즈, 오답노트로 공부하는 오프라인 학습 앱.':
-      'Study 37 key concepts in economics, public finance and business, fully offline.',
-    '경제학, 재정학, 일반경영학의 핵심 개념을 3개 과목, 17개 출제 영역으로 나누어 공부합니다. 공인회계사(CPA) 1차 시험의 경제학·일반경영학과 세무사(CTA) 1차 시험의 재정학 범위를 참고해 구성했으며, 개념 카드 37개와 용어 25개를 담았습니다.':
-      'Study the key concepts of economics, public finance and business administration in three subjects and 17 exam areas. The content follows the scope of the economics and business administration subjects of the Korean CPA first-stage exam and the public finance subject of the Korean Certified Tax Accountant (CTA) first-stage exam, with 37 concept cards and 25 glossary terms.',
+    '경제학·재정학·일반경영학을 개념 카드 213장, 용어집, 연습문제와 퀴즈로 공부하는 오프라인 학습 앱.':
+      'Study economics, public finance, and business administration offline with 213 concept cards, a glossary, practice questions, and quizzes.',
+    '경제학·재정학·일반경영학 3개 과목의 91개 학습 영역을 다룹니다. 개념 카드 213장과 용어 60개를 담았으며, 풀이 예제 170개와 자체 제작 연습문제 510문항으로 이해를 확인할 수 있습니다.':
+      'Explore 91 study areas across economics, public finance, and business administration. The app includes 213 concept cards and 60 glossary terms, plus 170 worked examples and 510 original practice questions.',
     '이 앱은 어떤 시험 주관·시행 기관과도 무관한 비공식 학습 앱이며 합격을 보장하지 않습니다.':
       'This is an unofficial study app. It is not affiliated with any exam body, and it does not guarantee a pass.',
-    '개념 카드와 용어집은 표준 미시·거시경제학, 재정학 및 일반경영학(조직·전략·경영과학) 교육과정을 참고해 운영자가 자체 편집한 내용입니다. 기출문제의 본문은 앱에 담지 않고 연도와 문항 번호로만 안내합니다.':
-      'Concept cards and glossary entries are original editorial summaries by the operator, based on standard microeconomics, macroeconomics, public finance and business administration (organization, strategy and management science) curricula. The app does not include the text of past questions and refers to them only by year and number.',
+    '개념 카드, 용어집, 풀이 예제와 연습문제는 표준 경제학·재정학·일반경영학 교육과정을 참고해 운영자가 자체 작성했습니다. 앱에 기출문제 본문이나 연도·문항 번호 참조는 포함되지 않습니다. 참고 자료는 앱의 앱 정보에서 확인할 수 있습니다.':
+      'The operator wrote the concept cards, glossary, worked examples, and practice questions using standard curricula in economics, public finance, and business administration. The app includes neither past exam questions nor references by year and question number. See About in the app for source materials.',
     '매일매일 경제학': 'Daily Economics',
     '매일매일 경제학 · WhiteSheep Game Studio': 'Daily Economics · WhiteSheep Game Studio',
     '매일매일 경제학 · 지원 · WhiteSheep Game Studio': 'Daily Economics · Support · WhiteSheep Game Studio',
