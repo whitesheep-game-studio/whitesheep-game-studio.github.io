@@ -2,6 +2,11 @@ window.WHITESHEEP_TRANSLATIONS = {
   ja: {
     '2026년 11월 27일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': '2026年11月27日更新・iOS広告の変更はアプリ1.1.0から適用',
     '뜻과 독음, 사용단어와 암기 팁을 함께 읽는 일본어 한자 학습 앱.': '意味と読み、使用単語と暗記のヒントを一緒に学ぶ日本語漢字学習アプリ。',
+    '칸지결 Instagram': '漢字結 Instagram',
+    '칸지결 Facebook': '漢字結 Facebook',
+    '칸지결 Threads': '漢字結 Threads',
+    '칸지결 X': '漢字結 X',
+    '칸지결 YouTube': '漢字結 YouTube',
     '일상을 채우는 작은 배움': '日々を満たす、小さな学び',
     '매일 한 장씩, 일본어에 가까워지는 시간.': '毎日一枚ずつ、日本語に近づく時間。',
     '칸지결·문법결 다운로드': '漢字結・日本文法結をダウンロード',
@@ -963,6 +968,11 @@ window.WHITESHEEP_TRANSLATIONS = {
   en: {
     '2026년 11월 27일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': 'Updated November 27, 2026 · iOS ad changes apply from app version 1.1.0',
     '뜻과 독음, 사용단어와 암기 팁을 함께 읽는 일본어 한자 학습 앱.': 'Learn Japanese kanji with meanings, readings, vocabulary and memory tips.',
+    '칸지결 Instagram': 'KanjiGyeol Instagram',
+    '칸지결 Facebook': 'KanjiGyeol Facebook',
+    '칸지결 Threads': 'KanjiGyeol Threads',
+    '칸지결 X': 'KanjiGyeol X',
+    '칸지결 YouTube': 'KanjiGyeol YouTube',
     '일상을 채우는 작은 배움': 'Small lessons for everyday life',
     '매일 한 장씩, 일본어에 가까워지는 시간.': 'One card a day, a little closer to Japanese.',
     '칸지결·문법결 다운로드': 'Download KanjiGyeol & Japanese Grammar Grain',
@@ -2022,6 +2032,16 @@ window.WHITESHEEP_TRANSLATIONS = {
       }
     }
   }
+  function localizeStoreLinks() {
+    document.querySelectorAll('a[data-href-ko]').forEach((link) => {
+      link.setAttribute('href', link.getAttribute('data-href-' + lang) || link.getAttribute('data-href-ko'));
+    });
+    document.querySelectorAll('img[data-src-ko]').forEach((code) => {
+      const source = code.getAttribute('data-src-' + lang);
+      code.hidden = !source;
+      if (source) code.setAttribute('src', source);
+    });
+  }
   function apply() {
     document.documentElement.lang = lang;
     document.title = lookup(originalTitle, lang);
@@ -2038,6 +2058,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       b.querySelector('.language-check').textContent = active ? '✓' : '';
     });
     translateText();
+    localizeStoreLinks();
     document.dispatchEvent(new CustomEvent('whitesheep:languagechange'));
   }
   function close() {

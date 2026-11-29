@@ -41,6 +41,24 @@ class JapaneseLandingTests(unittest.TestCase):
                 if app.get(key):
                     self.assertEqual(build.public_store_url(app[key], store), app[key])
 
+    def test_ios_links_only_use_listed_storefronts(self):
+        apps = {a['slug']: a for a in json.loads((ROOT / 'apps.json').read_text(encoding='utf-8'))}
+        grammar = apps['jgrammar']
+        urls = build.localized_store_urls(grammar, 'ios', 'app_store_url', grammar['app_store_url'])
+        self.assertIn('/jp/', urls['ja'])
+        self.assertIn('/us/', urls['en'])
+        # KanjiGyeol is not on sale in the US storefront (2026-11-29): English keeps the default listing.
+        kanji = apps['kanjigyeol']
+        urls = build.localized_store_urls(kanji, 'ios', 'app_store_url', kanji['app_store_url'])
+        self.assertIn('/jp/', urls['ja'])
+        self.assertEqual(urls['en'], kanji['app_store_url'])
+
+    def test_localized_store_urls_fail_closed(self):
+        base = 'https://apps.apple.com/kr/app/id123'
+        for listed in ({'en': 'https://testflight.apple.com/join/private'}, {'fr': base}):
+            with self.subTest(listed=listed), self.assertRaises(ValueError):
+                build.localized_store_urls({'localized_store_urls': {'app_store_url': listed}}, 'ios', 'app_store_url', base)
+
 
 if __name__ == '__main__':
     unittest.main()

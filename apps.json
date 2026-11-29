@@ -11,6 +11,7 @@
     "policy_status": "개인정보처리방침 v1.1 · 2026-11-24",
     "status_label": "iOS · Android 출시",
     "app_store_url": "https://apps.apple.com/kr/app/%EC%B9%B8%EC%A7%80%EA%B2%B0/id6832132208",
+    "localized_store_urls": { "app_store_url": { "ja": "https://apps.apple.com/jp/app/id6832132208" } },
     "play_store_url": "https://play.google.com/store/apps/details?id=com.whitesheep0601.kanji"
   },
   {
@@ -24,7 +25,8 @@
     "icon": "/assets/jgrammar/icon.svg",
     "policy_status": "개인정보처리방침 · 2026-11-08",
     "status_label": "iOS 출시 · Android 출시 예정",
-    "app_store_url": "https://apps.apple.com/kr/app/%EC%9D%BC%EB%B3%B8%EB%AC%B8%EB%B2%95%EA%B2%B0/id6833926694"
+    "app_store_url": "https://apps.apple.com/kr/app/%EC%9D%BC%EB%B3%B8%EB%AC%B8%EB%B2%95%EA%B2%B0/id6833926694",
+    "localized_store_urls": { "app_store_url": { "ja": "https://apps.apple.com/jp/app/id6833926694", "en": "https://apps.apple.com/us/app/id6833926694" } }
   },
   {
     "slug": "itcert",

@@ -24,6 +24,26 @@ def asset_metadata(name):
     return '/'+name+'?v='+digest.hex()[:16], 'sha384-'+base64.b64encode(digest).decode('ascii')
 
 
+# Public accounts of the Japanese learning channels. Icons are inline so no external asset is requested.
+SOCIAL_LINKS=(
+    ('Instagram','https://www.instagram.com/kanjigyeol/',
+     '<g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.3" cy="6.7" r="1.35"/>'),
+    ('Facebook','https://www.facebook.com/profile.php?id=61597261311621',
+     '<path d="M12 2C6.48 2 2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.45 2.89h-2.33v6.99C18.34 21.13 22 16.99 22 12c0-5.52-4.48-10-10-10z"/>'),
+    ('Threads','https://www.threads.com/@kanjigyeol',
+     '<path transform="scale(.125)" d="M141.537 88.988a66.667 66.667 0 0 0-2.518-1.143c-1.482-27.307-16.403-42.94-41.457-43.1h-.34c-14.986 0-27.449 6.396-35.12 18.036l13.779 9.452c5.73-8.695 14.724-10.548 21.348-10.548h.229c8.249.053 14.474 2.451 18.503 7.129 2.932 3.405 4.893 8.111 5.864 14.05-7.314-1.243-15.224-1.626-23.68-1.14-23.82 1.371-39.134 15.264-38.105 34.568.522 9.792 5.4 18.216 13.735 23.719 7.047 4.652 16.124 6.927 25.557 6.412 12.458-.683 22.231-5.436 29.049-14.127 5.178-6.6 8.453-15.153 9.899-25.93 5.937 3.583 10.337 8.298 12.767 13.966 4.132 9.635 4.373 25.468-8.546 38.376-11.319 11.308-24.925 16.2-45.488 16.351-22.809-.169-40.06-7.484-51.275-21.742C35.236 139.966 29.808 120.682 29.605 96c.203-24.682 5.63-43.966 16.133-57.317C56.954 24.425 74.204 17.11 97.013 16.94c22.975.17 40.526 7.52 52.171 21.847 5.71 7.026 10.015 15.86 12.853 26.162l16.147-4.308c-3.44-12.68-8.853-23.606-16.219-32.668C147.036 9.607 125.202.195 97.07 0h-.113C68.882.194 47.292 9.642 32.788 28.08 19.882 44.485 13.224 67.315 13.001 95.932L13 96v.067c.224 28.617 6.881 51.447 19.788 67.854C47.292 182.358 68.882 191.806 96.957 192h.113c24.96-.173 42.554-6.708 57.048-21.189 18.963-18.945 18.392-42.692 12.142-57.27-4.484-10.454-13.033-18.945-24.723-24.553ZM98.44 129.507c-10.44.588-21.286-4.098-21.82-14.135-.397-7.442 5.296-15.746 22.461-16.735 1.966-.114 3.895-.169 5.79-.169 6.235 0 12.068.606 17.371 1.765-1.978 24.702-13.58 28.713-23.802 29.274Z"/>'),
+    ('X','https://x.com/kanjigyeol',
+     '<path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>'),
+    ('YouTube','https://www.youtube.com/@kanjigyeol',
+     '<path fill-rule="evenodd" d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12z"/>'),
+)
+
+
+def social_links():
+    items=''.join(f'<li><a href="{escape(url)}" rel="me noopener" aria-label="칸지결 {name}"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" focusable="false">{icon}</svg></a></li>' for name,url,icon in SOCIAL_LINKS)
+    return f'<ul class="social-links">{items}</ul>'
+
+
 def nav_links(route):
     """Main navigation with the current section marked for assistive technology and sighted users."""
     items=[('apps','게임과 앱'),('about','스튜디오'),('support','문의')]
@@ -38,7 +58,7 @@ def write_page(route,title,body,landing=False):
     css_url,css_integrity=asset_metadata('style.css')
     directory_url,directory_integrity=asset_metadata('directory.js')
     i18n_url,i18n_integrity=asset_metadata('i18n.js')
-    doc=f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>{escape(title)} · WhiteSheep Game Studio</title><meta name="description" content="WhiteSheep Game Studio의 게임과 앱, 업데이트와 지원 안내를 한곳에서 확인하세요."><meta property="og:title" content="{escape(title)} · WhiteSheep Game Studio"><meta property="og:type" content="website"><meta property="og:url" content="{canonical}"><link rel="canonical" href="{canonical}"><link rel="icon" href="/assets/studio.svg"><link rel="stylesheet" href="{css_url}" integrity="{css_integrity}"></head><body><a class="skip" href="#main">본문 바로가기</a><header><a class="brand" href="/"><img src="/assets/studio.svg" alt="" width="38" height="38"><span>WhiteSheep<br><small>Game Studio</small></span></a><nav aria-label="주 메뉴">{nav_links(route)}</nav><div class="language-picker"><button class="language-trigger" id="language-trigger" type="button" disabled aria-haspopup="true" aria-expanded="false" aria-controls="language-menu"><svg class="language-globe" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><ellipse cx="12" cy="12" rx="4" ry="9"></ellipse><path d="M3 12h18"></path></svg><span data-i18n="lang.label">언어 변경</span><span class="current-language">한국어</span><span class="language-chevron" aria-hidden="true"></span></button><div class="language-menu" id="language-menu" role="menu" hidden><button type="button" role="menuitemradio" aria-checked="true" data-language="ko">한국어 <small data-i18n="lang.name.ko">· 한국어</small><span class="language-check">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-language="ja">日本語 <small data-i18n="lang.name.ja">· 일본어</small><span class="language-check"></span></button><button type="button" role="menuitemradio" aria-checked="false" data-language="en">English <small data-i18n="lang.name.en">· 영어</small><span class="language-check"></span></button></div></div></header><main id="main">{body}</main><footer><div>WhiteSheep Game Studio<br>운영자 초록지붕이층집 · © 2026</div><div class="links"><a href="/apps/">게임과 앱</a><a href="/support/">문의</a><a href="/privacy/">웹사이트 개인정보 안내</a></div></footer><script src="{directory_url}" integrity="{directory_integrity}" defer></script><script src="{i18n_url}" integrity="{i18n_integrity}" defer></script></body></html>'''
+    doc=f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>{escape(title)} · WhiteSheep Game Studio</title><meta name="description" content="WhiteSheep Game Studio의 게임과 앱, 업데이트와 지원 안내를 한곳에서 확인하세요."><meta property="og:title" content="{escape(title)} · WhiteSheep Game Studio"><meta property="og:type" content="website"><meta property="og:url" content="{canonical}"><link rel="canonical" href="{canonical}"><link rel="icon" href="/assets/studio.svg"><link rel="stylesheet" href="{css_url}" integrity="{css_integrity}"></head><body><a class="skip" href="#main">본문 바로가기</a><header><a class="brand" href="/"><img src="/assets/studio.svg" alt="" width="38" height="38"><span>WhiteSheep<br><small>Game Studio</small></span></a><nav aria-label="주 메뉴">{nav_links(route)}</nav><div class="language-picker"><button class="language-trigger" id="language-trigger" type="button" disabled aria-haspopup="true" aria-expanded="false" aria-controls="language-menu"><svg class="language-globe" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><ellipse cx="12" cy="12" rx="4" ry="9"></ellipse><path d="M3 12h18"></path></svg><span data-i18n="lang.label">언어 변경</span><span class="current-language">한국어</span><span class="language-chevron" aria-hidden="true"></span></button><div class="language-menu" id="language-menu" role="menu" hidden><button type="button" role="menuitemradio" aria-checked="true" data-language="ko">한국어 <small data-i18n="lang.name.ko">· 한국어</small><span class="language-check">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-language="ja">日本語 <small data-i18n="lang.name.ja">· 일본어</small><span class="language-check"></span></button><button type="button" role="menuitemradio" aria-checked="false" data-language="en">English <small data-i18n="lang.name.en">· 영어</small><span class="language-check"></span></button></div></div></header><main id="main">{body}</main><footer><div>WhiteSheep Game Studio<br>운영자 초록지붕이층집 · © 2026{social_links()}</div><div class="links"><a href="/apps/">게임과 앱</a><a href="/support/">문의</a><a href="/privacy/">웹사이트 개인정보 안내</a></div></footer><script src="{directory_url}" integrity="{directory_integrity}" defer></script><script src="{i18n_url}" integrity="{i18n_integrity}" defer></script></body></html>'''
     if landing:
         description='매일 한 장씩, 일본어에 가까워지는 시간.'
         doc=doc.replace('<body>', '<body class="japanese-landing">')
@@ -50,6 +70,8 @@ def write_page(route,title,body,landing=False):
 
 
 JAPANESE_APPS=('kanjigyeol','jgrammar')
+# Korean is the authored default (app_store_url / play_store_url in apps.json).
+LOCALIZED_LANGUAGES=('ja','en')
 
 
 def public_store_url(url,store):
@@ -67,6 +89,27 @@ def public_store_url(url,store):
     return url
 
 
+def localized_store_urls(app,store,key,url):
+    """Store destination per selected language.
+
+    App Store: only storefronts listed in apps.json, so a language never points at a
+    country where the app is not on sale; the others keep the default listing.
+    Google Play: one listing for every country, so only the page language changes.
+    """
+    if store=='android':
+        return {language:f'{url}&hl={language}' for language in LOCALIZED_LANGUAGES}
+    listed=app.get('localized_store_urls',{}).get(key,{})
+    if set(listed)-set(LOCALIZED_LANGUAGES):
+        raise ValueError('Unsupported store link language')
+    return {language:public_store_url(listed.get(language,url),store) for language in LOCALIZED_LANGUAGES}
+
+
+def qr_asset(url):
+    """QR filenames bind the artwork to its exact destination."""
+    name=f'assets/japanese/{hashlib.sha256(url.encode()).hexdigest()[:16]}.svg'
+    return '/'+name if (OUT/name).is_file() else ''
+
+
 def japanese_page(apps):
     registry={app['slug']:app for app in apps}
     cards=[]
@@ -77,11 +120,15 @@ def japanese_page(apps):
             url=app.get(key)
             if url:
                 public_store_url(url,store)
-                # QR filenames bind the artwork to its exact destination; a changed URL
-                # can never display an old QR. The direct badge always uses the registry.
-                qr=f'assets/japanese/{hashlib.sha256(url.encode()).hexdigest()[:16]}.svg'
-                qr_html=f'<img class="download-qr" src="/{qr}" alt="" width="160" height="160">' if (OUT/qr).is_file() else ''
-                downloads.append(f'<a class="download-option" href="{escape(url)}">{qr_html}<img class="download-badge" src="/assets/badges/{badge}" alt="{label}" width="150" height="50"></a>')
+                localized=localized_store_urls(app,store,key,url)
+                hrefs=''.join(f' data-href-{language}="{escape(target)}"' for language,target in {'ko':url,**localized}.items())
+                # A Play QR is opened on the phone, which picks its own language, so one code serves all.
+                # An App Store QR must match its storefront: without matching artwork it is hidden.
+                targets={'ko':url,**(localized if store=='ios' else dict.fromkeys(LOCALIZED_LANGUAGES,url))}
+                codes={language:qr_asset(target) for language,target in targets.items()}
+                sources=''.join(f' data-src-{language}="{path}"' for language,path in codes.items())
+                qr_html=f'<img class="download-qr" src="{codes["ko"]}"{sources} alt="" width="160" height="160">' if codes['ko'] else ''
+                downloads.append(f'<a class="download-option" href="{escape(url)}"{hrefs}>{qr_html}<img class="download-badge" src="/assets/badges/{badge}" alt="{label}" width="150" height="50"></a>')
             else:
                 pending='다운로드 준비 중' if slug=='jgrammar' else '출시 예정'
                 downloads.append(f'<div class="download-option download-pending" aria-disabled="true"><div class="pending-platform">{"iOS" if store=="ios" else "Android"}<span>{pending}</span></div></div>')
