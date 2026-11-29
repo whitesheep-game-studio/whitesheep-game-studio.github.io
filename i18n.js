@@ -609,7 +609,10 @@ window.WHITESHEEP_TRANSLATIONS = {
     '개인정보 관련 문의는 위 이메일로 보내주세요.': '個人情報に関するお問い合わせは上記のメールアドレスまでお送りください。',
     'Solitaire Duo 개인정보처리방침': 'Solitaire Duo プライバシーポリシー',
     '출시 전 초안 · 개인정보처리방침': '公開前ドラフト・プライバシーポリシー',
+    '개인정보처리방침 · 최종 갱신 2026년 11월 29일': 'プライバシーポリシー・最終更新：2026年11月29日',
+    '개인정보처리방침 · 2026-11-29': 'プライバシーポリシー・2026-11-29',
     '시행일: 2026년 11월 15일': '発効日: 2026年11月15日',
+    '시행일: 2026년 11월 29일': '発効日: 2026年11月29日',
     '앱 명칭: WhiteSheep Solitaire Duo (표시명: Solitaire Duo / 패키지 ID: com.whitesheep0601.game001solitaireduo)':
       'アプリ名: WhiteSheep Solitaire Duo（表示名: Solitaire Duo / パッケージID: com.whitesheep0601.game001solitaireduo）',
     '개발자/게시자: WhiteSheep Game Studio': '開発者・提供者: WhiteSheep Game Studio',
@@ -635,9 +638,13 @@ window.WHITESHEEP_TRANSLATIONS = {
     '이벤트 기간(기기 현지 날짜 기준) 또는 베타 참여로 획득한 카드 뒷면 목록 및 장착 상태': 'イベント期間（端末の現地日付基準）またはベータ参加により獲得したカード裏面と装着状態',
     '이용자가 선택한 앱 표시 언어(ko, ja, en)': 'ユーザーが選択した表示言語（ko、ja、en）',
     '환경 설정 데이터 (user://preferences.cfg, user://music.cfg):': '環境設定データ（user://preferences.cfg、user://music.cfg）:',
+    '화면 테마(시스템 설정 따르기·라이트·다크), 효과음 켜기/끄기 및 음량, 약한 진동(햅틱) 사용 여부, 모션 줄이기(Reduced motion) 설정':
+      '画面テーマ（システム設定に従う・ライト・ダーク）、効果音のオン/オフと音量、弱い振動（ハプティクス）の設定、動きを減らす（視差・モーション軽減）設定',
     '효과음 켜기/끄기 및 음량, 약한 진동(햅틱) 사용 여부, 모션 줄이기(Reduced motion) 설정':
       '効果音のオン/オフと音量、弱い振動（ハプティクス）の設定、動きを減らす（視差・モーション軽減）設定',
     '배경 음악 켜기/끄기 및 음량 설정': 'BGMのオン/オフと音量設定',
+    '이용자는 기기의 운영체제 설정에서 앱 데이터 삭제를 실행하거나 앱을 삭제(제거)함으로써 언제든지 기기에 저장된 모든 로컬 데이터를 직접 삭제할 수 있습니다. Android 빌드는 시스템 자동 백업을 사용하지 않도록 설정되어 있습니다. iOS 빌드는 앱 내부 Documents 디렉터리에 로컬 데이터를 저장하며 별도의 iCloud 동기화 기능을 사용하지 않으나, 이용자의 기기 백업 설정에 따라 Apple iOS의 기기 백업(iCloud 백업 또는 로컬 백업)에 포함될 수 있으며 이는 Apple의 정책과 이용자의 기기 설정을 따릅니다.':
+      'ユーザーは、端末のOS設定からアプリのデータを消去するか、本アプリをアンインストール（削除）することで、いつでも端末内のローカルデータをすべて削除できます。Androidビルドはシステムの自動バックアップを使用しない設定です。iOSビルドはアプリ内のDocumentsディレクトリにローカルデータを保存し、独自のiCloud同期機能は使用しませんが、ユーザーの端末バックアップ設定によってはApple iOSの端末バックアップ（iCloudバックアップまたはローカルバックアップ）に含まれる場合があり、その取り扱いはAppleのポリシーおよびユーザーの端末設定に従います。',
     '이용자는 기기의 운영체제 설정에서 앱 데이터 삭제를 실행하거나 앱을 삭제(제거)함으로써 언제든지 기기에 저장된 모든 로컬 데이터를 직접 삭제할 수 있습니다. (단, 기기 운영체제의 시스템 자동 백업 설정에 따라 OS 제공자 클라우드에 앱 데이터가 백업될 수 있으며, 이는 각 OS 제공자의 정책과 이용자의 기기 설정에 따릅니다. Android 빌드는 시스템 자동 백업을 사용하지 않도록 설정되어 있습니다. iOS의 백업 동작은 iOS 출시 시점에 확인하여 이 방침을 갱신합니다.)':
       'ユーザーは、端末のOS設定からアプリのデータを消去するか、本アプリをアンインストール（削除）することで、いつでも端末内のローカルデータをすべて削除できます。（なお、OSの自動バックアップ機能の設定によっては、OS提供者のクラウドにアプリデータがバックアップされる場合がありますが、これは各OS提供者のポリシーおよびユーザーの端末設定に従います。Androidビルドはシステムの自動バックアップを使用しない設定です。iOSでのバックアップの扱いはiOS版の公開時に確認し、本方針を更新します。）',
     '3. 기기 권한 사용 안내': '3. 端末の権限（パーミッション）について',
@@ -1570,7 +1577,10 @@ window.WHITESHEEP_TRANSLATIONS = {
     '개인정보 관련 문의는 위 이메일로 보내주세요.': 'Send privacy-related requests to the email address above.',
     'Solitaire Duo 개인정보처리방침': 'Solitaire Duo Privacy Policy',
     '출시 전 초안 · 개인정보처리방침': 'Pre-release draft · Privacy policy',
+    '개인정보처리방침 · 최종 갱신 2026년 11월 29일': 'Privacy policy · Last updated November 29, 2026',
+    '개인정보처리방침 · 2026-11-29': 'Privacy policy · 2026-11-29',
     '시행일: 2026년 11월 15일': 'Effective Date: November 15, 2026',
+    '시행일: 2026년 11월 29일': 'Effective Date: November 29, 2026',
     '앱 명칭: WhiteSheep Solitaire Duo (표시명: Solitaire Duo / 패키지 ID: com.whitesheep0601.game001solitaireduo)':
       'Application Name: WhiteSheep Solitaire Duo (Display Name: Solitaire Duo / Package ID: com.whitesheep0601.game001solitaireduo)',
     '개발자/게시자: WhiteSheep Game Studio': 'Developer / Publisher: WhiteSheep Game Studio',
@@ -1598,9 +1608,13 @@ window.WHITESHEEP_TRANSLATIONS = {
       "Unlocked and equipped card-back designs earned via local calendar event windows (evaluated against your device's local date) or beta participation",
     '이용자가 선택한 앱 표시 언어(ko, ja, en)': 'Your selected in-app display language (ko, ja, en)',
     '환경 설정 데이터 (user://preferences.cfg, user://music.cfg):': 'User Preferences (user://preferences.cfg, user://music.cfg):',
+    '화면 테마(시스템 설정 따르기·라이트·다크), 효과음 켜기/끄기 및 음량, 약한 진동(햅틱) 사용 여부, 모션 줄이기(Reduced motion) 설정':
+      'Display theme (Follow system setting, Light, Dark), sound effects toggle and volume, subtle vibration (haptics) toggle, and Reduce motion setting',
     '효과음 켜기/끄기 및 음량, 약한 진동(햅틱) 사용 여부, 모션 줄이기(Reduced motion) 설정':
       'Sound effects toggle and volume, subtle vibration (haptics) toggle, and Reduce motion setting',
     '배경 음악 켜기/끄기 및 음량 설정': 'Background music toggle and volume setting',
+    '이용자는 기기의 운영체제 설정에서 앱 데이터 삭제를 실행하거나 앱을 삭제(제거)함으로써 언제든지 기기에 저장된 모든 로컬 데이터를 직접 삭제할 수 있습니다. Android 빌드는 시스템 자동 백업을 사용하지 않도록 설정되어 있습니다. iOS 빌드는 앱 내부 Documents 디렉터리에 로컬 데이터를 저장하며 별도의 iCloud 동기화 기능을 사용하지 않으나, 이용자의 기기 백업 설정에 따라 Apple iOS의 기기 백업(iCloud 백업 또는 로컬 백업)에 포함될 수 있으며 이는 Apple의 정책과 이용자의 기기 설정을 따릅니다.':
+      "You can delete all locally stored data at any time by clearing the App's storage in your device's operating system settings or by uninstalling the App. Android builds are configured with Android Auto Backup disabled. iOS builds store local data inside the App's Documents directory without custom iCloud sync, so depending on your device backup settings, it may be included in Apple iOS device backups (iCloud Backup or local backups) under Apple's policies and your device settings.",
     '이용자는 기기의 운영체제 설정에서 앱 데이터 삭제를 실행하거나 앱을 삭제(제거)함으로써 언제든지 기기에 저장된 모든 로컬 데이터를 직접 삭제할 수 있습니다. (단, 기기 운영체제의 시스템 자동 백업 설정에 따라 OS 제공자 클라우드에 앱 데이터가 백업될 수 있으며, 이는 각 OS 제공자의 정책과 이용자의 기기 설정에 따릅니다. Android 빌드는 시스템 자동 백업을 사용하지 않도록 설정되어 있습니다. iOS의 백업 동작은 iOS 출시 시점에 확인하여 이 방침을 갱신합니다.)':
       "You can delete all locally stored data at any time by clearing the App's storage in your device's operating system settings or by uninstalling the App. (Depending on your device's OS settings, operating system backup features such as Android Auto Backup or iOS iCloud Backup may back up local app data under your OS provider's terms and settings. WhiteSheep Game Studio)",
     '3. 기기 권한 사용 안내': '3. Device Permissions',

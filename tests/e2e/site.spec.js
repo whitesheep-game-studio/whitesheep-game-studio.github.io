@@ -198,3 +198,22 @@ test('unreleased study apps show a coming-soon status, translated policies and n
     }
   }
 });
+
+test('Solitaire Duo privacy policy is finalized with display theme and iOS backup disclosure in ko/ja/en', async ({ page }) => {
+  await page.goto('/apps/solitaire-duo/privacy/');
+  for (const [locale, heading, expected] of [
+    ['ko', 'Solitaire Duo 개인정보처리방침', /화면 테마[^]*Documents[^]*iCloud/u],
+    ['ja', 'Solitaire Duo プライバシーポリシー', /画面テーマ[^]*Documents[^]*iCloud/u],
+    ['en', 'Solitaire Duo Privacy Policy', /Display theme[^]*Documents[^]*iCloud/u]
+  ]) {
+    await page.locator('#language-trigger').click();
+    await page.locator(`[data-language="${locale}"]`).click();
+    await expect(page.locator('html')).toHaveAttribute('lang', locale);
+    await expect(page.locator('article.doc h1')).toHaveText(heading);
+    await expect(page.locator('article.doc .note')).toHaveCount(0);
+    const policy = await page.locator('article.doc').innerText();
+    expect(policy).not.toMatch(/초안|ドラフト|draft|출시 시점에 확인|公開時に確認/iu);
+    expect(policy).toMatch(expected);
+    if (locale !== 'ko') expect(policy).not.toMatch(/[가-힣]/u);
+  }
+});
