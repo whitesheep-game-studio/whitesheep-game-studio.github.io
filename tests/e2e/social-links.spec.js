@@ -8,18 +8,21 @@ const accounts = [
   ['YouTube', 'https://www.youtube.com/@kanjigyeol']
 ];
 
-test('every page template shows the five SNS links in the footer', async ({ page }) => {
-  for (const route of ['/japanese/', '/', '/apps/', '/about/', '/support/', '/privacy/', '/apps/kanjigyeol/', '/404.html']) {
+test('only the Japanese landing page shows the five SNS links in the footer', async ({ page }) => {
+  await page.goto('/japanese/');
+  const links = page.locator('footer .social-links a');
+  await expect(links).toHaveCount(accounts.length);
+  expect(await links.evaluateAll((items) => items.map((a) => a.getAttribute('href')))).toEqual(accounts.map(([, url]) => url));
+  for (const link of await links.all()) {
+    await expect(link.locator('svg')).toBeVisible();
+    const box = await link.boundingBox();
+    expect(Math.min(box.width, box.height)).toBeGreaterThanOrEqual(44);
+  }
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+
+  for (const route of ['/', '/apps/', '/about/', '/support/', '/privacy/', '/apps/kanjigyeol/', '/apps/jgrammar/', '/404.html']) {
     await page.goto(route);
-    const links = page.locator('footer .social-links a');
-    await expect(links).toHaveCount(accounts.length);
-    expect(await links.evaluateAll((items) => items.map((a) => a.getAttribute('href')))).toEqual(accounts.map(([, url]) => url));
-    for (const link of await links.all()) {
-      await expect(link.locator('svg')).toBeVisible();
-      const box = await link.boundingBox();
-      expect(Math.min(box.width, box.height)).toBeGreaterThanOrEqual(44);
-    }
-    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await expect(page.locator('footer .social-links')).toHaveCount(0);
   }
 });
 
