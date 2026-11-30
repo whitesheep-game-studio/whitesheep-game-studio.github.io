@@ -67,7 +67,7 @@ def write_page(route,title,body,landing=False):
         doc=doc.replace('<a href="/apps/">게임과 앱</a><a href="/support/">문의</a>', '')
         doc=doc.replace('WhiteSheep Game Studio의 게임과 앱, 업데이트와 지원 안내를 한곳에서 확인하세요.', description)
         doc=doc.replace('</head>', f'<meta name="robots" content="noindex, follow"><meta property="og:description" content="{description}"><meta property="og:image" content="{ORIGIN}/assets/japanese/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"></head>')
-    (dest/'index.html').write_text(doc,encoding='utf-8')
+    (dest/'index.html').write_text(doc,encoding='utf-8',newline='\n')
 
 
 JAPANESE_APPS=('kanjigyeol','jgrammar')
@@ -166,9 +166,9 @@ def main():
     shutil.copyfile(ROOT/'app-ads.txt',OUT/'app-ads.txt')
     shutil.copytree(ROOT/'assets',OUT/'assets',dirs_exist_ok=True)
     css=(ROOT/'style.css').read_text(encoding='utf-8')
-    (OUT/'style.css').write_text(css,encoding='utf-8')
-    (OUT/'directory.js').write_text((ROOT/'directory.js').read_text(encoding='utf-8'),encoding='utf-8')
-    (OUT/'i18n.js').write_text((ROOT/'i18n.js').read_text(encoding='utf-8'),encoding='utf-8')
+    (OUT/'style.css').write_text(css,encoding='utf-8',newline='\n')
+    (OUT/'directory.js').write_text((ROOT/'directory.js').read_text(encoding='utf-8'),encoding='utf-8',newline='\n')
+    (OUT/'i18n.js').write_text((ROOT/'i18n.js').read_text(encoding='utf-8'),encoding='utf-8',newline='\n')
     cards=''.join(app_card(a) for a in apps)
     filters='''<div class="filters"><label>이름·종류로 찾기<input id="app-search" type="search" placeholder="게임 또는 앱 이름" autocomplete="off"></label><label>플랫폼<select id="app-platform"><option value="">전체 플랫폼</option><option>Android</option><option>iOS</option></select></label><label>상태<select id="app-status"><option value="">전체 상태</option><option value="출시 예정">출시 예정</option><option value="출시">출시</option></select></label></div><p class="meta" id="app-count" aria-live="polite">전체 '''+str(len(apps))+'''개</p>'''
     home='''<section class="studio-hero"><div><p class="eyebrow">Independent games &amp; apps</p><h1>작은 즐거움이,<br>오래 남도록.</h1><p class="lead">WhiteSheep Game Studio가 만드는 게임과 앱.<br>새로운 만남부터 필요한 도움까지, 여기서 이어집니다.</p><a class="button" href="/apps/">게임과 앱 살펴보기 ↗</a></div><div class="studio-art" aria-hidden="true"><div class="sun"></div><div class="tile one">W</div><div class="tile two">遊</div><div class="tile three"><img src="/assets/kanjigyeol/icon.svg" alt=""></div><span>PLAY. LEARN. RETURN.</span></div></section><section class="section"><div class="section-title"><div><p class="eyebrow">From the studio</p><h2>지금 만들고 있어요.</h2></div><a href="/apps/">모든 게임과 앱 →</a></div>'''+cards+'''</section><section class="section split"><div><p class="eyebrow">One studio, many little worlds</p><h2>발견하는 곳도,<br>도움받는 곳도 하나로.</h2></div><div><p>각 게임과 앱의 소개, 이용할 수 있는 플랫폼, 지원 방법과 개인정보 안내를 한곳에 모았습니다. 새로운 작품도 이 목록에서 만나실 수 있습니다.</p><a href="/support/">스튜디오에 문의하기 →</a></div></section>'''
@@ -194,10 +194,10 @@ def main():
             trail=f'<div class="app-nav"><a href="/apps/">게임과 앱</a><span>/</span><a href="/apps/{slug}/">{escape(app["name"])}</a><a href="/apps/{slug}/support/">지원</a><a href="/apps/{slug}/privacy/">개인정보</a><a href="/apps/{slug}/terms/">이용약관</a></div>'
             write_page(route,title,trail+content.read_text(encoding='utf-8').replace('<!-- app-store -->',app_store_badge(app)))
             routes.append(route)
-    (OUT/'404.html').write_text((OUT/'apps/index.html').read_text(encoding='utf-8').replace('게임과 앱</h1>','페이지를 찾을 수 없습니다</h1>'),encoding='utf-8')
-    (OUT/'.nojekyll').write_text('')
-    (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n')
-    (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+ORIGIN+'/'+(r+'/' if r else '')+'</loc></url>' for r in routes)+'</urlset>')
+    (OUT/'404.html').write_text((OUT/'apps/index.html').read_text(encoding='utf-8').replace('게임과 앱</h1>','페이지를 찾을 수 없습니다</h1>'),encoding='utf-8',newline='\n')
+    (OUT/'.nojekyll').write_text('',encoding='utf-8',newline='\n')
+    (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n',encoding='utf-8',newline='\n')
+    (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+ORIGIN+'/'+(r+'/' if r else '')+'</loc></url>' for r in routes)+'</urlset>',encoding='utf-8',newline='\n')
     print(json.dumps({'apps':len(apps),'pages':len(routes)+1,'output':str(OUT)}))
 
 
