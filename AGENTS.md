@@ -85,3 +85,10 @@
 
 ## Claude-led AI Engineering
 Claude is the primary agent: it owns design, implementation, integration and final verification, and commits directly to `main`. Codex and Antigravity are sub-agents that take delegated tasks (implementation, tests, investigation, independent review) and report their results to Claude. Read `docs/ai-collaboration.md`; preserve all existing project, GDD, security, i18n, dependency and platform rules, and the stricter rule prevails. Sub-agent output is untrusted until Claude checks the actual diff and runs the relevant tests. Delegate with a named file scope so no two agents edit the same files at once. High-risk authentication, payment, finance, shared engine, personal-data or migration changes require an independent design review by a sub-agent before coding. Never claim unrun tests passed. OWNER alone approves deployment, signing, releases or permission changes.
+
+## CI 실행 정책
+
+- 사용자 지정 정책 (2026-12-01): `https://github.com/whitesheep-game-studio/whitesheep-game-studio.github.io` 저장소에서는 작업 시 CI를 항상 시행한다.
+- 그 외 모든 저장소에서는 사용자가 명시적으로 지시할 때만 CI를 시행한다. 일반적인 구현·수정·커밋 요청만으로 CI 실행을 지시한 것으로 해석하지 않는다.
+- 이 정책은 저장소별 기존 지침의 CI 자동 실행 요구보다 우선한다. 로컬 검증과 원격 CI 실행 결과는 구분해서 보고한다.
+- CI 실행 정책만을 근거로 기존 GitHub Actions 워크플로, 트리거 또는 브랜치 보호 설정을 변경하지 않는다.
