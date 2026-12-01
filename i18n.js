@@ -1,6 +1,6 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
-    '2026년 11월 27일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': '2026年11月27日更新・iOS広告の変更はアプリ1.1.0から適用',
+    '2026년 12월 1일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': '2026年12月1日更新・iOS広告の変更はアプリ1.1.0から適用',
     '뜻과 독음, 사용단어와 암기 팁을 함께 읽는 일본어 한자 학습 앱.': '意味と読み、使用単語と暗記のヒントを一緒に学ぶ日本語漢字学習アプリ。',
     '칸지결 Instagram': '漢字結 Instagram',
     '칸지결 Facebook': '漢字結 Facebook',
@@ -343,8 +343,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       '最後に見た単語・文型、学習の印（わかる・あやふや）、ブックマーク、表示言語・テーマ・読み補助の設定は端末に保存されます。運営者がサーバーで記録を閲覧したり復元したりすることはできません。アプリの削除・OSのデータ削除・バックアップ設定により、記録が消えたり復元されたりすることがあります。',
     '1.1.0부터 iOS에서 Google 동의 도구가 광고 요청을 허용하면 비개인 맞춤 배너 광고를 요청합니다. 앱은 iOS 추적 허용 권한을 요청하지 않습니다. 개발 구성에서는 Google 샘플 광고를 사용합니다.':
       'バージョン1.1.0以降のiOSでは、Googleの同意ツールが広告リクエストを許可した場合に、パーソナライズされていないバナー広告をリクエストします。アプリはiOSのトラッキング許可を要求しません。開発用ビルドではGoogleのサンプル広告を使用します。',
-    '앱에는 회원가입, 자체 서버, 별도 분석 SDK 및 결제 기능이 없습니다. 학습 기록은 기기에 저장됩니다. 광고, 동의, 이메일 서비스와 웹 호스팅에 관한 정보 처리는 아래에서 설명합니다.':
-      'アプリにはアカウント登録、独自サーバー、独立した分析SDK、決済機能はありません。学習履歴は端末に保存されます。広告、同意、メールサービス、ウェブホスティングでの情報処理については以下で説明します。',
+    '앱에는 회원가입, 자체 서버 및 별도 분석 SDK가 없습니다. 학습 기록은 기기에 저장됩니다. 선택적 인앱 결제(개발자 응원), 광고, 동의, 이메일 서비스와 웹 호스팅에 관한 정보 처리는 아래에서 설명합니다.':
+      'アプリにはアカウント登録、独自サーバー、独立した分析SDKはありません。学習履歴は端末に保存されます。任意のアプリ内課金（開発者の応援）、広告、同意、メールサービス、ウェブホスティングでの情報処理については以下で説明します。',
     '2026년 11월 26일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': '2026年11月26日更新 · iOSの広告変更はアプリ1.1.0から適用',
     '1.1.0부터 iOS와 Android에서 Google 동의 도구가 광고 요청을 허용하면 비개인화 배너 광고를 요청합니다. 앱은 iOS 추적 허용 권한을 요청하지 않습니다. 개발 구성에서는 Google 샘플 광고를 사용합니다.':
       'バージョン1.1.0以降のiOSとAndroidでは、Googleの同意ツールが広告リクエストを許可した場合に、パーソナライズされていないバナー広告をリクエストします。アプリはiOSのトラッキング許可を要求しません。開発用ビルドではGoogleのサンプル広告を使用します。',
@@ -466,8 +466,10 @@ window.WHITESHEEP_TRANSLATIONS = {
     '최종 갱신 2026년 11월 14일': '最終更新：2026年11月14日',
     '초록지붕이층집은 일본 IT 국가자격증 공부 — 일본 IT 자격시험 학습 앱의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
       '초록지붕이층집は、日本のIT資格試験学習アプリ「IT国家資格 勉強」の個人情報の取扱いを説明します。開発者ブランドはWhiteSheep Game Studioです。本方針はアプリ、お問い合わせ対応、本方針の掲載ページに適用されます。',
-    '앱에는 회원가입, 자체 서버, 분석 SDK, 광고 SDK 및 결제 기능이 없습니다. 학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다.':
-      'アプリにはアカウント登録、独自サーバー、分析SDK、広告SDK、決済機能はありません。学習履歴は端末に保存され、アプリが外部へ送信することはありません。',
+    '앱에는 회원가입, 자체 서버, 분석 SDK 및 광고 SDK가 없습니다. 학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다. 선택적 인앱 결제(개발자 응원)의 처리는 아래에서 설명합니다.':
+      'アプリにはアカウント登録、独自サーバー、分析SDK、広告SDKはありません。学習履歴は端末に保存され、アプリが外部へ送信することはありません。任意のアプリ内課金（開発者の応援）の取り扱いは以下で説明します。',
+    '앱 설정의 ‘개발자 응원하기’에서 개발자 응원을 선택해 구매하는 기능이 있습니다. 이 기능이 없는 이전 버전도 있습니다. 구매하지 않아도 모든 학습 기능을 이용할 수 있으며, 응원을 구매해도 추가 기능이 열리거나 광고가 제거되지 않습니다. 결제는 Apple App Store 또는 Google Play가 처리하며, 결제 수단과 스토어 계정 정보는 해당 스토어가 자체 방침에 따라 처리합니다. 앱은 스토어의 결제 기능에서 상품 정보·가격·구매 상태와 거래 식별 정보를 받아 결제를 처리하며 카드번호 등 결제 수단 정보는 받지 않습니다. 완료하지 못한 구매를 마저 처리하기 위해, 응원 화면을 열지 않아도 앱을 시작하거나 다시 열 때 스토어의 구매 상태를 확인합니다. 응원 횟수는 기기에 저장합니다. 앱은 구매 정보를 운영자의 서버로 전송하지 않습니다. 운영자는 스토어가 판매자에게 제공하는 주문·판매 내역을 확인할 수 있습니다. 환불은 각 스토어의 절차와 관련 법령을 따릅니다.':
+      'アプリの設定の「開発者を応援する」から、開発者の応援を任意で購入できる機能があります。この機能がない以前のバージョンもあります。購入しなくてもすべての学習機能を利用でき、応援を購入しても追加機能が使えるようになったり広告が削除されたりすることはありません。決済はApple App StoreまたはGoogle Playが処理し、決済手段とストアアカウントの情報は各ストアが自社の方針に従って取り扱います。アプリはストアの決済機能から商品情報・価格・購入状態と取引の識別情報を受け取って決済を処理し、カード番号などの決済手段の情報は受け取りません。完了していない購入の処理を終えるため、応援の画面を開かなくても、アプリの起動時や再び開いたときにストアの購入状態を確認します。応援の回数は端末に保存します。アプリは購入情報を運営者のサーバーに送信しません。運営者はストアが販売者に提供する注文・販売の記録を確認できます。返金は各ストアの手続きと関連法令に従います。',
     '풀이 기록과 시각, 오답 기록, 북마크, 모의시험의 문항·선택·종료 시각, 일본어 이해도, 표시 언어, 보조 언어, 번역·후리가나 표시 설정을 저장하여 학습 위치와 설정을 복원합니다. 운영자는 기기에만 있는 기록을 원격으로 조회할 수 없습니다.':
       '解答履歴と時刻、間違えた問題の記録、ブックマーク、模擬試験の問題・選択・終了時刻、日本語の理解度、表示言語、補助言語、翻訳・ふりがなの表示設定を保存し、学習位置と設定を復元します。運営者は端末内だけにある記録を遠隔で閲覧できません。',
     '이 정보는 앱 데이터를 삭제할 때까지 기기에 남습니다. 앱 삭제와 운영체제의 백업·복원 설정에 따라 재설치 후 기록이 복원될 수 있습니다.':
@@ -721,7 +723,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     'Solitaire Duo · 개인정보 안내 · WhiteSheep Game Studio': 'Solitaire Duo · プライバシーポリシー · WhiteSheep Game Studio',
     'Solitaire Duo · 출처·이용 조건 · WhiteSheep Game Studio': 'Solitaire Duo · 出典・利用条件 · WhiteSheep Game Studio',
     'Solitaire Duo · 서비스 이용약관 · WhiteSheep Game Studio': 'Solitaire Duo · 利用規約 · WhiteSheep Game Studio',
-    '출시 전 초안 · 최종 갱신 2026년 11월 17일': '公開前ドラフト・最終更新：2026年11月17日',
+    '출시 전 초안 · 최종 갱신 2026년 12월 1일': '公開前ドラフト・最終更新：2026年12月1日',
     '이해함으로 표시한 개념, 북마크한 개념과 용어, 오답노트에 담긴 개념, 마지막으로 본 개념, 표시 언어, 번역 표시, 화면 테마 설정을 저장하여 학습 위치와 설정을 복원합니다. 운영자는 기기에만 있는 기록을 원격으로 조회할 수 없습니다.':
       '理解済みとしてマークした概念、ブックマークした概念と用語、誤答ノートに入った概念、最後に見た概念、表示言語、翻訳の表示、画面テーマの設定を保存し、学習位置と設定を復元します。運営者は端末内だけにある記録をリモートで閲覧できません。',
     '이해함 표시, 북마크, 오답노트, 마지막으로 본 개념, 표시 언어와 번역 표시·화면 테마 설정은 기기에 저장됩니다. 운영자가 서버에서 기록을 조회하거나 복구할 수 없습니다. 앱 삭제·데이터 삭제·백업 설정에 따라 기록이 사라지거나 복원될 수 있습니다.':
@@ -843,6 +845,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '매일매일 경제학 앱 아이콘': '毎日経済学のアプリアイコン',
     '매일매일 경제학 개인정보처리방침': '毎日経済学 プライバシーポリシー',
     '2026년 11월 28일 갱신': '2026年11月28日更新',
+    '2026년 12월 1일 갱신': '2026年12月1日更新',
     '학습 알림은 처음에는 꺼져 있습니다. 켜면 기기의 알림 권한을 요청하고, 알림 사용 여부와 시각을 기기에 저장해 하루 한 번 알림을 기기에서 예약합니다. 푸시 서버를 사용하지 않으며 알림 정보를 외부로 보내지 않습니다. 알림은 앱 설정이나 기기의 알림 설정에서 끌 수 있습니다.':
       '学習リマインダーは初期設定ではオフです。オンにすると端末の通知の許可を求め、リマインダーの有効・無効と時刻を端末に保存して、1日1回の通知を端末上で予約します。プッシュサーバーは使用せず、リマインダーの情報を外部に送信しません。通知はアプリの設定または端末の通知設定でオフにできます。',
     '홈 화면 위젯에 표시할 30일치 개념(과목명, 개념 제목, 설명 일부, 시험 핵심 포인트)을 앱과 위젯이 읽을 수 있는 기기 안 저장 공간에 저장합니다. 이 자료는 앱에 담긴 학습 내용이며 위젯은 네트워크를 사용하지 않습니다. 홈 화면에 놓은 위젯의 내용은 그 화면을 보는 사람에게 보일 수 있습니다.':
@@ -966,7 +969,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       'このアプリは、韓国・日本の労働安全・労働衛生分野の資格の主要な概念と用語の学習を支援する非公式の教育用アプリです。この規約は、このアプリと関連するサポートにのみ適用されます。'
   },
   en: {
-    '2026년 11월 27일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': 'Updated November 27, 2026 · iOS ad changes apply from app version 1.1.0',
+    '2026년 12월 1일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': 'Updated December 1, 2026 · iOS ad changes apply from app version 1.1.0',
     '뜻과 독음, 사용단어와 암기 팁을 함께 읽는 일본어 한자 학습 앱.': 'Learn Japanese kanji with meanings, readings, vocabulary and memory tips.',
     '칸지결 Instagram': 'KanjiGyeol Instagram',
     '칸지결 Facebook': 'KanjiGyeol Facebook',
@@ -1316,8 +1319,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       'Your last viewed word or pattern, study marks (known/unsure), bookmarks, and language, theme, and reading-aid settings are stored on your device. The operator cannot view or restore these records from a server. Depending on app deletion, OS data deletion, and backup settings, records may be lost or restored.',
     '1.1.0부터 iOS에서 Google 동의 도구가 광고 요청을 허용하면 비개인 맞춤 배너 광고를 요청합니다. 앱은 iOS 추적 허용 권한을 요청하지 않습니다. 개발 구성에서는 Google 샘플 광고를 사용합니다.':
       'Starting with version 1.1.0 on iOS, the app requests non-personalized banner ads when Google’s consent tool allows the request. The app does not request iOS tracking permission. Development builds use Google sample ads.',
-    '앱에는 회원가입, 자체 서버, 별도 분석 SDK 및 결제 기능이 없습니다. 학습 기록은 기기에 저장됩니다. 광고, 동의, 이메일 서비스와 웹 호스팅에 관한 정보 처리는 아래에서 설명합니다.':
-      'The app has no account registration, proprietary server, separate analytics SDK, or payments. Learning history stays on the device. The sections below explain how advertising, consent, email and web hosting services process information.',
+    '앱에는 회원가입, 자체 서버 및 별도 분석 SDK가 없습니다. 학습 기록은 기기에 저장됩니다. 선택적 인앱 결제(개발자 응원), 광고, 동의, 이메일 서비스와 웹 호스팅에 관한 정보 처리는 아래에서 설명합니다.':
+      'The app has no account registration, proprietary server, or separate analytics SDK. Learning history stays on the device. The sections below explain how optional in-app purchases (developer tips), advertising, consent, email and web hosting services process information.',
     '2026년 11월 26일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': 'Updated November 26, 2026 · iOS advertising changes apply starting with app version 1.1.0',
     '1.1.0부터 iOS와 Android에서 Google 동의 도구가 광고 요청을 허용하면 비개인화 배너 광고를 요청합니다. 앱은 iOS 추적 허용 권한을 요청하지 않습니다. 개발 구성에서는 Google 샘플 광고를 사용합니다.':
       'Starting with version 1.1.0 on iOS and Android, the app requests non-personalized banner ads when Google’s consent tool allows the request. The app does not request iOS tracking permission. Development builds use Google sample ads.',
@@ -1439,8 +1442,10 @@ window.WHITESHEEP_TRANSLATIONS = {
     '최종 갱신 2026년 11월 14일': 'Last updated November 14, 2026',
     '초록지붕이층집은 일본 IT 국가자격증 공부 — 일본 IT 자격시험 학습 앱의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
       '초록지붕이층집 explains how personal information is handled in Japanese IT Cert Study, a study app for Japanese IT exams. The developer brand is WhiteSheep Game Studio. This policy applies to the app, support correspondence and the web page that hosts this policy.',
-    '앱에는 회원가입, 자체 서버, 분석 SDK, 광고 SDK 및 결제 기능이 없습니다. 학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다.':
-      'The app has no account sign-up, no server of its own, and no analytics SDK, advertising SDK or payment feature. Study records are stored on your device and are not sent anywhere by the app.',
+    '앱에는 회원가입, 자체 서버, 분석 SDK 및 광고 SDK가 없습니다. 학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다. 선택적 인앱 결제(개발자 응원)의 처리는 아래에서 설명합니다.':
+      'The app has no account sign-up, no server of its own, and no analytics SDK or advertising SDK. Study records are stored on your device and are not sent anywhere by the app. The sections below explain how optional in-app purchases (developer tips) are handled.',
+    '앱 설정의 ‘개발자 응원하기’에서 개발자 응원을 선택해 구매하는 기능이 있습니다. 이 기능이 없는 이전 버전도 있습니다. 구매하지 않아도 모든 학습 기능을 이용할 수 있으며, 응원을 구매해도 추가 기능이 열리거나 광고가 제거되지 않습니다. 결제는 Apple App Store 또는 Google Play가 처리하며, 결제 수단과 스토어 계정 정보는 해당 스토어가 자체 방침에 따라 처리합니다. 앱은 스토어의 결제 기능에서 상품 정보·가격·구매 상태와 거래 식별 정보를 받아 결제를 처리하며 카드번호 등 결제 수단 정보는 받지 않습니다. 완료하지 못한 구매를 마저 처리하기 위해, 응원 화면을 열지 않아도 앱을 시작하거나 다시 열 때 스토어의 구매 상태를 확인합니다. 응원 횟수는 기기에 저장합니다. 앱은 구매 정보를 운영자의 서버로 전송하지 않습니다. 운영자는 스토어가 판매자에게 제공하는 주문·판매 내역을 확인할 수 있습니다. 환불은 각 스토어의 절차와 관련 법령을 따릅니다.':
+      'The app has an option in Settings, under “Support the Developer”, to buy a developer tip if you choose. Some earlier versions do not have it. All study features are available without buying anything, and buying a tip does not unlock any other feature or remove ads. Payments are processed by the Apple App Store or Google Play, and each store handles payment methods and store account information under its own policy. The app receives product details, prices, purchase status and transaction identifiers from the store’s billing function to handle the payment; it does not receive payment method details such as card numbers. To finish any purchase that was not completed, the app checks purchase status with the store when it starts or when you return to it, even if you do not open the tip screen. The number of tips is saved on your device. The app does not send purchase information to an operator server. The operator can view the order and sales records that the stores provide to sellers. Refunds follow each store’s process and applicable law.',
     '풀이 기록과 시각, 오답 기록, 북마크, 모의시험의 문항·선택·종료 시각, 일본어 이해도, 표시 언어, 보조 언어, 번역·후리가나 표시 설정을 저장하여 학습 위치와 설정을 복원합니다. 운영자는 기기에만 있는 기록을 원격으로 조회할 수 없습니다.':
       'We store answer history and timestamps, records of missed questions, bookmarks, the questions, choices and end time of a mock exam, Japanese level, display language, support language and translation/furigana display settings to restore your place and settings. The operator cannot remotely view records that exist only on your device.',
     '이 정보는 앱 데이터를 삭제할 때까지 기기에 남습니다. 앱 삭제와 운영체제의 백업·복원 설정에 따라 재설치 후 기록이 복원될 수 있습니다.':
@@ -1696,7 +1701,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     'Solitaire Duo · 개인정보 안내 · WhiteSheep Game Studio': 'Solitaire Duo · Privacy · WhiteSheep Game Studio',
     'Solitaire Duo · 출처·이용 조건 · WhiteSheep Game Studio': 'Solitaire Duo · Sources and credits · WhiteSheep Game Studio',
     'Solitaire Duo · 서비스 이용약관 · WhiteSheep Game Studio': 'Solitaire Duo · Terms of Service · WhiteSheep Game Studio',
-    '출시 전 초안 · 최종 갱신 2026년 11월 17일': 'Pre-release draft · Last updated November 17, 2026',
+    '출시 전 초안 · 최종 갱신 2026년 12월 1일': 'Pre-release draft · Last updated December 1, 2026',
     '이해함으로 표시한 개념, 북마크한 개념과 용어, 오답노트에 담긴 개념, 마지막으로 본 개념, 표시 언어, 번역 표시, 화면 테마 설정을 저장하여 학습 위치와 설정을 복원합니다. 운영자는 기기에만 있는 기록을 원격으로 조회할 수 없습니다.':
       'The app saves concepts marked as understood, bookmarked concepts and terms, concepts in your wrong-answer notes, the last concept viewed, and your display language, translation display and theme settings to restore your place and settings. The operator cannot remotely view records that exist only on your device.',
     '이해함 표시, 북마크, 오답노트, 마지막으로 본 개념, 표시 언어와 번역 표시·화면 테마 설정은 기기에 저장됩니다. 운영자가 서버에서 기록을 조회하거나 복구할 수 없습니다. 앱 삭제·데이터 삭제·백업 설정에 따라 기록이 사라지거나 복원될 수 있습니다.':
@@ -1818,6 +1823,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '매일매일 경제학 앱 아이콘': 'Daily Economics app icon',
     '매일매일 경제학 개인정보처리방침': 'Daily Economics Privacy Policy',
     '2026년 11월 28일 갱신': 'Updated November 28, 2026',
+    '2026년 12월 1일 갱신': 'Updated December 1, 2026',
     '학습 알림은 처음에는 꺼져 있습니다. 켜면 기기의 알림 권한을 요청하고, 알림 사용 여부와 시각을 기기에 저장해 하루 한 번 알림을 기기에서 예약합니다. 푸시 서버를 사용하지 않으며 알림 정보를 외부로 보내지 않습니다. 알림은 앱 설정이나 기기의 알림 설정에서 끌 수 있습니다.':
       'The study reminder is off at first. If you turn it on, the app asks for your device’s notification permission, saves whether the reminder is on and its time on your device, and schedules one notification a day on the device. No push server is used, and reminder information is not sent anywhere. You can turn notifications off in the app settings or in your device’s notification settings.',
     '홈 화면 위젯에 표시할 30일치 개념(과목명, 개념 제목, 설명 일부, 시험 핵심 포인트)을 앱과 위젯이 읽을 수 있는 기기 안 저장 공간에 저장합니다. 이 자료는 앱에 담긴 학습 내용이며 위젯은 네트워크를 사용하지 않습니다. 홈 화면에 놓은 위젯의 내용은 그 화면을 보는 사람에게 보일 수 있습니다.':
