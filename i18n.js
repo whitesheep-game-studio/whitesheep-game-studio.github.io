@@ -463,7 +463,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '문제 번호와 앱 버전을 함께 보내 주시면 확인에 도움이 됩니다.': '問題番号とアプリのバージョンを一緒に送っていただけると、確認の助けになります。',
     '일본 IT 국가자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'IT国家資格 勉強 · プライバシーポリシー · WhiteSheep Game Studio',
     '일본 IT 국가자격증 공부 개인정보처리방침': 'IT国家資格 勉強 プライバシーポリシー',
-    '최종 갱신 2026년 11월 14일': '最終更新：2026年11月14日',
+    '최종 갱신 2026년 12월 1일': '最終更新：2026年12月1日',
     '초록지붕이층집은 일본 IT 국가자격증 공부 — 일본 IT 자격시험 학습 앱의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
       '초록지붕이층집は、日本のIT資格試験学習アプリ「IT国家資格 勉強」の個人情報の取扱いを説明します。開発者ブランドはWhiteSheep Game Studioです。本方針はアプリ、お問い合わせ対応、本方針の掲載ページに適用されます。',
     '앱에는 회원가입, 자체 서버, 분석 SDK 및 광고 SDK가 없습니다. 학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다. 선택적 인앱 결제(개발자 응원)의 처리는 아래에서 설명합니다.':
@@ -533,8 +533,10 @@ window.WHITESHEEP_TRANSLATIONS = {
       '学習履歴は端末に保存され、アプリの削除や端末の変更により消えたり復元されたりすることがあります。詳しくは',
     개인정보처리방침: 'プライバシーポリシー',
     '5. 광고와 결제': '5. 広告と決済',
-    '현재 앱에는 광고와 앱 내 결제가 없습니다. 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
-      '現在アプリには広告もアプリ内決済もありません。導入する場合は、アプリ内の案内と関連ポリシーを先に更新します。',
+    '현재 앱에는 광고가 없습니다. 앱 설정의 ‘개발자 응원하기’에서 개발자 응원을 선택해 구매하는 기능이 있습니다. 이 기능이 없는 이전 버전도 있습니다. 모든 학습 기능은 구매 없이 이용할 수 있습니다. 개발자 응원은 여러 번 구매할 수 있으며, 추가 기능을 열거나 광고를 제거하지 않습니다. 결제와 환불에는 해당 스토어의 규정과 관련 법령이 적용됩니다. 광고나 다른 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
+      '現在アプリに広告はありません。アプリの設定の「開発者を応援する」から、開発者の応援を任意で購入できる機能があります。この機能がない以前のバージョンもあります。すべての学習機能は購入せずに利用できます。開発者の応援は何度でも購入でき、追加機能が使えるようになったり広告が削除されたりすることはありません。決済と返金には各ストアの規定と関連法令が適用されます。広告やその他の有料機能を導入する場合は、アプリ内の案内と関連ポリシーを先に更新します。',
+    'iOS 앱 1.1.0부터 화면 하단에 Google AdMob 배너 광고가 표시될 수 있습니다. 현재 Android 앱은 광고를 표시하지 않습니다. 광고에 따른 정보 처리는 개인정보처리방침에서 설명합니다. 앱 설정의 ‘개발자 응원하기’에서 개발자 응원을 선택해 구매하는 기능이 있습니다. 이 기능이 없는 이전 버전도 있습니다. 모든 학습 기능은 구매 없이 이용할 수 있습니다. 개발자 응원은 여러 번 구매할 수 있으며, 추가 기능을 열거나 광고를 제거하지 않습니다. 결제와 환불에는 해당 스토어의 규정과 관련 법령이 적용됩니다. Android 광고, 새로운 광고 방식이나 다른 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
+      'iOSアプリは1.1.0から、画面の下部にGoogle AdMobのバナー広告が表示されることがあります。現在、Androidアプリは広告を表示しません。広告に伴う情報の処理はプライバシーポリシーで説明します。アプリの設定の「開発者を応援する」から、開発者の応援を任意で購入できる機能があります。この機能がない以前のバージョンもあります。すべての学習機能は購入せずに利用できます。開発者の応援は何度でも購入でき、追加機能が使えるようになったり広告が削除されたりすることはありません。決済と返金には各ストアの規定と関連法令が適用されます。Android版の広告、新しい広告の方式、またはその他の有料機能を導入する場合は、アプリ内の案内と関連ポリシーを先に更新します。',
     '기출문제의 저작권은 IPA에 있습니다. 앱의 디자인, 자체 작성 설명과 소프트웨어에 관한 권리는 운영자 또는 정당한 권리자에게 있습니다.':
       '過去問題の著作権はIPAに帰属します。アプリのデザイン、自作の説明、ソフトウェアに関する権利は、運営者または正当な権利者に帰属します。',
     '7. 변경과 문의': '7. 変更とお問い合わせ',
@@ -728,7 +730,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       '理解済みとしてマークした概念、ブックマークした概念と用語、誤答ノートに入った概念、最後に見た概念、表示言語、翻訳の表示、画面テーマの設定を保存し、学習位置と設定を復元します。運営者は端末内だけにある記録をリモートで閲覧できません。',
     '이해함 표시, 북마크, 오답노트, 마지막으로 본 개념, 표시 언어와 번역 표시·화면 테마 설정은 기기에 저장됩니다. 운영자가 서버에서 기록을 조회하거나 복구할 수 없습니다. 앱 삭제·데이터 삭제·백업 설정에 따라 기록이 사라지거나 복원될 수 있습니다.':
       '「理解した」の表示、ブックマーク、誤答ノート、最後に見た概念、表示言語、翻訳の表示・画面テーマの設定は端末に保存されます。運営者がサーバーから記録を閲覧・復旧することはできません。アプリの削除・データ削除・バックアップ設定により、記録が消えたり復元されたりすることがあります。',
-    '최종 갱신 2026년 11월 17일 · 출시 전 초안': '最終更新 2026年11月17日・公開前ドラフト',
+    '최종 갱신 2026년 12월 1일 · 출시 전 초안': '最終更新 2026年12月1日・公開前ドラフト',
     '수록 내용에는 오류나 누락이 있을 수 있으며 합격이나 점수를 보장하지 않습니다. 시험 일정과 최신 출제 범위, 법령과 기준의 최신 내용은 공식 안내와 원문을 확인해 주세요. 출처와 이용 조건은':
       '収録内容には誤りや漏れがある場合があり、合格や得点を保証するものではありません。試験日程と最新の出題範囲、法令や基準の最新の内容は、公式の案内と原文をご確認ください。出典と利用条件は',
     '앱의 디자인, 자체 작성 설명과 소프트웨어에 관한 권리는 운영자 또는 정당한 권리자에게 있습니다. 법령·기준서와 각 기관의 명칭·상표에 관한 권리는 해당 권리자에게 있습니다.':
@@ -844,7 +846,6 @@ window.WHITESHEEP_TRANSLATIONS = {
     '경제학·재정학·경영학, 개념 카드로 매일.': '経済学・財政学・経営学を、概念カードで毎日。',
     '매일매일 경제학 앱 아이콘': '毎日経済学のアプリアイコン',
     '매일매일 경제학 개인정보처리방침': '毎日経済学 プライバシーポリシー',
-    '2026년 11월 28일 갱신': '2026年11月28日更新',
     '2026년 12월 1일 갱신': '2026年12月1日更新',
     '학습 알림은 처음에는 꺼져 있습니다. 켜면 기기의 알림 권한을 요청하고, 알림 사용 여부와 시각을 기기에 저장해 하루 한 번 알림을 기기에서 예약합니다. 푸시 서버를 사용하지 않으며 알림 정보를 외부로 보내지 않습니다. 알림은 앱 설정이나 기기의 알림 설정에서 끌 수 있습니다.':
       '学習リマインダーは初期設定ではオフです。オンにすると端末の通知の許可を求め、リマインダーの有効・無効と時刻を端末に保存して、1日1回の通知を端末上で予約します。プッシュサーバーは使用せず、リマインダーの情報を外部に送信しません。通知はアプリの設定または端末の通知設定でオフにできます。',
@@ -1439,7 +1440,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '문제 번호와 앱 버전을 함께 보내 주시면 확인에 도움이 됩니다.': 'Sending the question number together with the app version helps us check.',
     '일본 IT 국가자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Japanese IT Cert Study · Privacy Policy · WhiteSheep Game Studio',
     '일본 IT 국가자격증 공부 개인정보처리방침': 'Japanese IT Cert Study Privacy Policy',
-    '최종 갱신 2026년 11월 14일': 'Last updated November 14, 2026',
+    '최종 갱신 2026년 12월 1일': 'Last updated December 1, 2026',
     '초록지붕이층집은 일본 IT 국가자격증 공부 — 일본 IT 자격시험 학습 앱의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
       '초록지붕이층집 explains how personal information is handled in Japanese IT Cert Study, a study app for Japanese IT exams. The developer brand is WhiteSheep Game Studio. This policy applies to the app, support correspondence and the web page that hosts this policy.',
     '앱에는 회원가입, 자체 서버, 분석 SDK 및 광고 SDK가 없습니다. 학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다. 선택적 인앱 결제(개발자 응원)의 처리는 아래에서 설명합니다.':
@@ -1509,8 +1510,10 @@ window.WHITESHEEP_TRANSLATIONS = {
       'Study records are stored on your device and may disappear or be restored when you remove the app or change devices. For details, see',
     개인정보처리방침: 'Privacy Policy',
     '5. 광고와 결제': '5. Ads and payments',
-    '현재 앱에는 광고와 앱 내 결제가 없습니다. 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
-      'The app currently has no ads or in-app payments. If they are introduced, we will update in-app notices and related policies first.',
+    '현재 앱에는 광고가 없습니다. 앱 설정의 ‘개발자 응원하기’에서 개발자 응원을 선택해 구매하는 기능이 있습니다. 이 기능이 없는 이전 버전도 있습니다. 모든 학습 기능은 구매 없이 이용할 수 있습니다. 개발자 응원은 여러 번 구매할 수 있으며, 추가 기능을 열거나 광고를 제거하지 않습니다. 결제와 환불에는 해당 스토어의 규정과 관련 법령이 적용됩니다. 광고나 다른 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
+      'The app currently has no ads. The app has an option in Settings, under “Support the Developer”, to buy a developer tip if you choose. Some earlier versions do not have it. All study features are available without buying anything. Developer tips can be bought more than once and do not remove ads or unlock any other feature. Payments and refunds are subject to each store’s rules and applicable law. If ads or other paid features are introduced, we will update in-app notices and related policies first.',
+    'iOS 앱 1.1.0부터 화면 하단에 Google AdMob 배너 광고가 표시될 수 있습니다. 현재 Android 앱은 광고를 표시하지 않습니다. 광고에 따른 정보 처리는 개인정보처리방침에서 설명합니다. 앱 설정의 ‘개발자 응원하기’에서 개발자 응원을 선택해 구매하는 기능이 있습니다. 이 기능이 없는 이전 버전도 있습니다. 모든 학습 기능은 구매 없이 이용할 수 있습니다. 개발자 응원은 여러 번 구매할 수 있으며, 추가 기능을 열거나 광고를 제거하지 않습니다. 결제와 환불에는 해당 스토어의 규정과 관련 법령이 적용됩니다. Android 광고, 새로운 광고 방식이나 다른 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
+      'From version 1.1.0, the iOS app may show a Google AdMob banner ad at the bottom of the screen. The Android app currently shows no ads. The privacy policy explains how information is processed for advertising. The app has an option in Settings, under “Support the Developer”, to buy a developer tip if you choose. Some earlier versions do not have it. All study features are available without buying anything. Developer tips can be bought more than once and do not remove ads or unlock any other feature. Payments and refunds are subject to each store’s rules and applicable law. If we introduce ads in the Android app, a new type of advertising or other paid features, we will update in-app notices and related policies first.',
     '기출문제의 저작권은 IPA에 있습니다. 앱의 디자인, 자체 작성 설명과 소프트웨어에 관한 권리는 운영자 또는 정당한 권리자에게 있습니다.':
       'Copyright in the past questions belongs to IPA. Rights in the app’s design, original explanations and software belong to the operator or rightful holders.',
     '7. 변경과 문의': '7. Changes and contact',
@@ -1706,7 +1709,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       'The app saves concepts marked as understood, bookmarked concepts and terms, concepts in your wrong-answer notes, the last concept viewed, and your display language, translation display and theme settings to restore your place and settings. The operator cannot remotely view records that exist only on your device.',
     '이해함 표시, 북마크, 오답노트, 마지막으로 본 개념, 표시 언어와 번역 표시·화면 테마 설정은 기기에 저장됩니다. 운영자가 서버에서 기록을 조회하거나 복구할 수 없습니다. 앱 삭제·데이터 삭제·백업 설정에 따라 기록이 사라지거나 복원될 수 있습니다.':
       'Understood marks, bookmarks, wrong-answer notes, the last concept viewed, and your display language, translation display and theme settings are saved on your device. The operator cannot view or recover them from a server. Records may be lost or restored depending on app deletion, data deletion and backup settings.',
-    '최종 갱신 2026년 11월 17일 · 출시 전 초안': 'Last updated November 17, 2026 · Pre-release draft',
+    '최종 갱신 2026년 12월 1일 · 출시 전 초안': 'Last updated December 1, 2026 · Pre-release draft',
     '수록 내용에는 오류나 누락이 있을 수 있으며 합격이나 점수를 보장하지 않습니다. 시험 일정과 최신 출제 범위, 법령과 기준의 최신 내용은 공식 안내와 원문을 확인해 주세요. 출처와 이용 조건은':
       'Content may contain errors or omissions and does not guarantee a pass or a score. For exam schedules, the latest exam scope and the current text of laws and standards, check official guidance and the original texts. Sources and terms of use can be found in',
     '앱의 디자인, 자체 작성 설명과 소프트웨어에 관한 권리는 운영자 또는 정당한 권리자에게 있습니다. 법령·기준서와 각 기관의 명칭·상표에 관한 권리는 해당 권리자에게 있습니다.':
@@ -1822,7 +1825,6 @@ window.WHITESHEEP_TRANSLATIONS = {
     '경제학·재정학·경영학, 개념 카드로 매일.': 'Economics, public finance and business, one concept card at a time.',
     '매일매일 경제학 앱 아이콘': 'Daily Economics app icon',
     '매일매일 경제학 개인정보처리방침': 'Daily Economics Privacy Policy',
-    '2026년 11월 28일 갱신': 'Updated November 28, 2026',
     '2026년 12월 1일 갱신': 'Updated December 1, 2026',
     '학습 알림은 처음에는 꺼져 있습니다. 켜면 기기의 알림 권한을 요청하고, 알림 사용 여부와 시각을 기기에 저장해 하루 한 번 알림을 기기에서 예약합니다. 푸시 서버를 사용하지 않으며 알림 정보를 외부로 보내지 않습니다. 알림은 앱 설정이나 기기의 알림 설정에서 끌 수 있습니다.':
       'The study reminder is off at first. If you turn it on, the app asks for your device’s notification permission, saves whether the reminder is on and its time on your device, and schedules one notification a day on the device. No push server is used, and reminder information is not sent anywhere. You can turn notifications off in the app settings or in your device’s notification settings.',
