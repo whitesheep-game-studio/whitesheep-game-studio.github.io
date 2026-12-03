@@ -1036,14 +1036,14 @@ window.WHITESHEEP_TRANSLATIONS = {
       'アカウント：Googleアカウントでログインすると、Googleが確認したメールアドレス、名前、プロフィール写真のURLなどの基本プロフィール情報とアカウント識別子を受け取ります。メールアドレスで登録すると、メールアドレスとパスワード（復元できない形式で保存）を取り扱います。家族グループに表示される表示名も保存します。ログイン情報は端末の安全な保存領域に保管します。',
     '공유 기록: 동의한 항목만 서버로 보냅니다. 반려견 기본 프로필(이름, 종, 견종, 성별, 생일, 중성화 여부)과 일상 체크 기록(식사·간식·물·배변·양치·목욕의 시각과 양 등 세부 값)입니다. 사진, 위치, 마이크로칩 번호, 체중, 알레르기·질환, 메모, 투약·예방접종·진료 기록은 보내지 않습니다. 보낸 기록은 같은 가족 그룹의 구성원이 볼 수 있습니다.':
       '共有記録：同意した項目だけをサーバーに送ります。愛犬の基本プロフィール（名前、種、犬種、性別、誕生日、避妊・去勢の有無）と日常チェックの記録（食事・おやつ・水・トイレ・歯みがき・お風呂の時刻と量などの詳細）です。写真、位置情報、マイクロチップ番号、体重、アレルギー・疾患、メモ、投薬・ワクチン・受診の記録は送りません。送った記録は同じ家族グループのメンバーが見ることができます。',
-    '처리 제공자: 계정과 공유 기록은 Supabase(Supabase, Inc.)가 운영자를 대신해 저장·처리하며, 서버는 인도(뭄바이)에 있습니다.':
-      '委託先：アカウントと共有記録は、運営者に代わって Supabase（Supabase, Inc.）が保存・処理し、サーバーはインド（ムンバイ）にあります。',
+    '처리 제공자: 계정과 공유 기록은 Supabase(Supabase, Inc.)가 운영자를 대신해 저장·처리하며, 서버는 일본(도쿄)에 있습니다.':
+      '委託先：アカウントと共有記録は、運営者に代わって Supabase（Supabase, Inc.）が保存・処理し、サーバーは日本（東京）にあります。',
     '보유와 삭제: 공유 동의를 끄면 아직 보내지 않은 항목은 보내지 않습니다. 서버에 저장된 계정과 공유 기록은 이메일로 삭제를 요청하면 확인 후 삭제합니다. 가족 그룹의 소유자가 구성원을 제외하면 그 구성원은 이후 그룹의 기록을 받을 수 없습니다.':
       '保存と削除：共有の同意をオフにすると、まだ送信していない項目は送信しません。サーバーに保存されたアカウントと共有記録は、メールで削除を依頼いただければ確認のうえ削除します。家族グループのオーナーがメンバーを外すと、そのメンバーはそれ以降グループの記録を受け取れなくなります。',
     '7. 문의와 오류 제보': '7. お問い合わせと不具合報告',
     '8. 외부 서비스': '8. 外部サービス',
-    '문의 이메일은 Google의 Gmail, 이 웹페이지는 GitHub Pages, 지도 이미지는 OpenStreetMap 재단, 가족 공유는 Supabase가 처리합니다. 이들 제공자는 미국과 인도를 포함한 여러 국가에서 정보를 처리할 수 있습니다.':
-      'お問い合わせメールはGoogleのGmail、このウェブページはGitHub Pages、地図画像はOpenStreetMap財団、家族共有はSupabaseが取り扱います。これらの提供者は、米国やインドを含む複数の国で情報を処理することがあります。',
+    '문의 이메일은 Google의 Gmail, 이 웹페이지는 GitHub Pages, 지도 이미지는 OpenStreetMap 재단, 가족 공유는 Supabase가 처리합니다. 이들 제공자는 미국과 일본을 포함한 여러 국가에서 정보를 처리할 수 있습니다.':
+      'お問い合わせメールはGoogleのGmail、このウェブページはGitHub Pages、地図画像はOpenStreetMap財団、家族共有はSupabaseが取り扱います。これらの提供者は、米国や日本を含む複数の国で情報を処理することがあります。',
     'OpenStreetMap 재단 개인정보처리방침': 'OpenStreetMap財団 プライバシーポリシー',
     'Supabase 개인정보처리방침': 'Supabase プライバシーポリシー',
     '9. 이 웹페이지와 언어 설정': '9. このウェブページと言語設定',
@@ -2126,14 +2126,14 @@ window.WHITESHEEP_TRANSLATIONS = {
       "Account: if you sign in with Google, we receive your Google-verified email address, basic profile information such as your name and profile picture URL, and an account identifier. If you register with email, we process your email address and password (stored in a form that cannot be reversed). We also store the display name shown in your family group. Sign-in data is kept in your device's secure storage.",
     '공유 기록: 동의한 항목만 서버로 보냅니다. 반려견 기본 프로필(이름, 종, 견종, 성별, 생일, 중성화 여부)과 일상 체크 기록(식사·간식·물·배변·양치·목욕의 시각과 양 등 세부 값)입니다. 사진, 위치, 마이크로칩 번호, 체중, 알레르기·질환, 메모, 투약·예방접종·진료 기록은 보내지 않습니다. 보낸 기록은 같은 가족 그룹의 구성원이 볼 수 있습니다.':
       'Shared records: only the items you agree to are sent to the server, namely basic dog profiles (name, species, breed, sex, birthday, neutered status) and daily check records (time and amounts for meals, snacks, water, potty, tooth brushing and baths). Photos, location, microchip numbers, weight, allergies and conditions, notes, and medication, vaccination and vet records are not sent. Records you send can be seen by members of the same family group.',
-    '처리 제공자: 계정과 공유 기록은 Supabase(Supabase, Inc.)가 운영자를 대신해 저장·처리하며, 서버는 인도(뭄바이)에 있습니다.':
-      'Service provider: accounts and shared records are stored and processed by Supabase (Supabase, Inc.) on behalf of the operator, on servers in India (Mumbai).',
+    '처리 제공자: 계정과 공유 기록은 Supabase(Supabase, Inc.)가 운영자를 대신해 저장·처리하며, 서버는 일본(도쿄)에 있습니다.':
+      'Service provider: accounts and shared records are stored and processed by Supabase (Supabase, Inc.) on behalf of the operator, on servers in Japan (Tokyo).',
     '보유와 삭제: 공유 동의를 끄면 아직 보내지 않은 항목은 보내지 않습니다. 서버에 저장된 계정과 공유 기록은 이메일로 삭제를 요청하면 확인 후 삭제합니다. 가족 그룹의 소유자가 구성원을 제외하면 그 구성원은 이후 그룹의 기록을 받을 수 없습니다.':
       "Retention and deletion: if you turn sharing consent off, items not yet sent are not sent. Accounts and shared records stored on the server are deleted after verification when you request deletion by email. When a family group owner removes a member, that member can no longer receive the group's records.",
     '7. 문의와 오류 제보': '7. Inquiries and bug reports',
     '8. 외부 서비스': '8. Third-party services',
-    '문의 이메일은 Google의 Gmail, 이 웹페이지는 GitHub Pages, 지도 이미지는 OpenStreetMap 재단, 가족 공유는 Supabase가 처리합니다. 이들 제공자는 미국과 인도를 포함한 여러 국가에서 정보를 처리할 수 있습니다.':
-      'Inquiry emails are handled by Google Gmail, this web page by GitHub Pages, map images by the OpenStreetMap Foundation and family sharing by Supabase. These providers may process information in several countries, including the United States and India.',
+    '문의 이메일은 Google의 Gmail, 이 웹페이지는 GitHub Pages, 지도 이미지는 OpenStreetMap 재단, 가족 공유는 Supabase가 처리합니다. 이들 제공자는 미국과 일본을 포함한 여러 국가에서 정보를 처리할 수 있습니다.':
+      'Inquiry emails are handled by Google Gmail, this web page by GitHub Pages, map images by the OpenStreetMap Foundation and family sharing by Supabase. These providers may process information in several countries, including the United States and Japan.',
     'OpenStreetMap 재단 개인정보처리방침': 'OpenStreetMap Foundation Privacy Policy',
     'Supabase 개인정보처리방침': 'Supabase Privacy Policy',
     '9. 이 웹페이지와 언어 설정': '9. This web page and language setting',
