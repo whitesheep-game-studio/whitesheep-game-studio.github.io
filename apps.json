@@ -158,7 +158,7 @@
     "status": "출시 예정",
     "status_label": "Android 출시 준비 중",
     "platforms": ["Android"],
-    "icon": "/assets/studio.svg",
+    "icon": "/assets/pawcradle/icon.svg",
     "policy_status": "개인정보처리방침 · 2026-12-03"
   }
 ]
