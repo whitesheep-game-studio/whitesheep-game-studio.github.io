@@ -1,5 +1,141 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    'CPU Marine · 개인정보 안내 · WhiteSheep Game Studio': 'CPU Marine · プライバシーポリシー · WhiteSheep Game Studio',
+    'CPU Marine · 서비스 이용약관 · WhiteSheep Game Studio': 'CPU Marine · サービス利用規約 · WhiteSheep Game Studio',
+    'CPU Marine · 지원 · WhiteSheep Game Studio': 'CPU Marine · サポート · WhiteSheep Game Studio',
+    'CPU Marine · 출처·이용 조건 · WhiteSheep Game Studio': 'CPU Marine · 出典・利用条件 · WhiteSheep Game Studio',
+    'CPU Marine 개인정보처리방침': 'CPU Marine プライバシーポリシー',
+    'CPU Marine 서비스 이용약관': 'CPU Marine サービス利用規約',
+    'CPU Marine 지원': 'CPU Marine サポート',
+    'CPU Marine 출처·이용 조건': 'CPU Marine 出典・利用条件',
+    'KGQ 게임자격 정보': 'KGQゲーム資格情報',
+    '가상의 분단국가에서 복무와 전쟁을 겪는 오프라인 선택형 군인 인생 시뮬레이션입니다. 이야기 본문은 현재 한국어로만 제공합니다.':
+      '架空の分断国家で兵役と戦争を体験する、オフラインの選択型兵士人生シミュレーションです。物語の本文は現在韓国語のみです。',
+    강호삼협전: '江湖三侠伝',
+    '강호삼협전 · WhiteSheep Game Studio': '江湖三侠伝 · WhiteSheep Game Studio',
+    '강호삼협전 · 개인정보 안내 · WhiteSheep Game Studio': '江湖三侠伝 · プライバシーポリシー · WhiteSheep Game Studio',
+    '강호삼협전 · 서비스 이용약관 · WhiteSheep Game Studio': '江湖三侠伝 · サービス利用規約 · WhiteSheep Game Studio',
+    '강호삼협전 · 지원 · WhiteSheep Game Studio': '江湖三侠伝 · サポート · WhiteSheep Game Studio',
+    '강호삼협전 · 출처·이용 조건 · WhiteSheep Game Studio': '江湖三侠伝 · 出典・利用条件 · WhiteSheep Game Studio',
+    '강호삼협전 개인정보처리방침': '江湖三侠伝 プライバシーポリシー',
+    '강호삼협전 서비스 이용약관': '江湖三侠伝 サービス利用規約',
+    '강호삼협전 지원': '江湖三侠伝 サポート',
+    '강호삼협전 출처·이용 조건': '江湖三侠伝 出典・利用条件',
+    '개념 카드와 연습문제는 모두 직접 쓴 검수 전 초안이며 공식 기출문제와 정답은 들어 있지 않습니다.':
+      '概念カードと練習問題はすべて独自に書いた検収前の草案で、公式の過去問と正答は含まれていません。',
+    '개념 카드와 연습문제는 이 앱을 위해 직접 쓴 검수 전 초안입니다. 기출문제, 이론서와 디자인사전의 문장은 싣지 않았습니다.':
+      '概念カードと練習問題は、このアプリのために独自に書いた検収前の草案です。過去問、理論書、デザイン辞典の文章は載せていません。',
+    '개발 중': '開発中',
+    '게임 · Windows': 'ゲーム · Windows',
+    '게임 규칙과 스테이지는 스튜디오에서 제작했습니다.': 'ゲームのルールとステージはスタジオが制作しました。',
+    '게임 규칙은 스튜디오에서 제작했습니다.': 'ゲームのルールはスタジオが制作しました。',
+    '게임 기록과 설정은 이 컴퓨터의 앱 데이터 폴더에 저장되며 운영자는 원격으로 볼 수 없습니다. 출시 전에 배포 방식에 맞는 삭제 방법을 이 문서에 적습니다.':
+      'ゲームの記録と設定はこのパソコンのアプリデータフォルダーに保存され、運営者が遠隔で見ることはできません。配布方法に合わせた削除方法は、公開前にこの文書に記載します。',
+    '게임개발 지식과 게임국가기술자격(게임기획·게임그래픽·게임프로그래밍전문가) 학습을 돕는 오프라인 학습 앱입니다.':
+      'ゲーム開発の知識と韓国のゲーム国家技術資格(ゲーム企画・ゲームグラフィック・ゲームプログラミング専門家)の学習を助けるオフライン学習アプリです。',
+    '게임은 Godot 엔진으로 만들었으며 제3자 구성 요소에는 각 라이선스가 적용됩니다.':
+      'ゲームはGodotエンジンで制作しており、第三者のコンポーネントにはそれぞれのライセンスが適用されます。',
+    '계정, 자체 학습 서버, 광고, 분석 도구와 인앱 결제를 사용하지 않습니다. 학습 기록은 운영자에게 전송하지 않습니다.':
+      'アカウント、独自の学習サーバー、広告、分析ツール、アプリ内課金は使用しません。学習記録が運営者に送信されることはありません。',
+    '군인의 삶': '兵士の人生',
+    '군인의 삶 · WhiteSheep Game Studio': '兵士の人生 · WhiteSheep Game Studio',
+    '군인의 삶 · 개인정보 안내 · WhiteSheep Game Studio': '兵士の人生 · プライバシーポリシー · WhiteSheep Game Studio',
+    '군인의 삶 · 서비스 이용약관 · WhiteSheep Game Studio': '兵士の人生 · サービス利用規約 · WhiteSheep Game Studio',
+    '군인의 삶 · 지원 · WhiteSheep Game Studio': '兵士の人生 · サポート · WhiteSheep Game Studio',
+    '군인의 삶 · 출처·이용 조건 · WhiteSheep Game Studio': '兵士の人生 · 出典・利用条件 · WhiteSheep Game Studio',
+    '군인의 삶 개인정보처리방침': '兵士の人生 プライバシーポリシー',
+    '군인의 삶 서비스 이용약관': '兵士の人生 サービス利用規約',
+    '군인의 삶 지원': '兵士の人生 サポート',
+    '군인의 삶 출처·이용 조건': '兵士の人生 出典・利用条件',
+    '깬 스테이지와 스테이지별 최소 이동 횟수가 이 기기에 저장됩니다. 화면 언어, 테마, 효과, 진동, 모션 줄이기 설정도 기기에 저장합니다.':
+      'クリアしたステージとステージごとの最少手数がこの端末に保存されます。表示言語、テーマ、エフェクト、振動、モーション軽減の設定も端末に保存します。',
+    '나사 풀기 3D': 'ネジはずし3D',
+    '나사 풀기 3D · WhiteSheep Game Studio': 'ネジはずし3D · WhiteSheep Game Studio',
+    '나사 풀기 3D · 개인정보 안내 · WhiteSheep Game Studio': 'ネジはずし3D · プライバシーポリシー · WhiteSheep Game Studio',
+    '나사 풀기 3D · 서비스 이용약관 · WhiteSheep Game Studio': 'ネジはずし3D · サービス利用規約 · WhiteSheep Game Studio',
+    '나사 풀기 3D · 지원 · WhiteSheep Game Studio': 'ネジはずし3D · サポート · WhiteSheep Game Studio',
+    '나사 풀기 3D · 출처·이용 조건 · WhiteSheep Game Studio': 'ネジはずし3D · 出典・利用条件 · WhiteSheep Game Studio',
+    '나사 풀기 3D 개인정보처리방침': 'ネジはずし3D プライバシーポリシー',
+    '나사 풀기 3D 서비스 이용약관': 'ネジはずし3D サービス利用規約',
+    '나사 풀기 3D 지원': 'ネジはずし3D サポート',
+    '나사 풀기 3D 출처·이용 조건': 'ネジはずし3D 出典・利用条件',
+    '디자인 기초와 서비스·경험디자인기사 시험 준비를 돕는 오프라인 학습 앱입니다.': 'デザインの基礎と韓国のサービス・経験デザイン技師試験の準備を助けるオフライン学習アプリです。',
+    '레슨과 연습문제는 스튜디오가 직접 쓴 검수 전 초안입니다. 공개문제와 기출문제 원문은 싣지 않았습니다.':
+      'レッスンと練習問題はスタジオが独自に書いた検収前の草案です。公開問題や過去問の原文は載せていません。',
+    '매일매일 게임개발 공부': '毎日 ゲーム開発の勉強',
+    '매일매일 게임개발 공부 · WhiteSheep Game Studio': '毎日 ゲーム開発の勉強 · WhiteSheep Game Studio',
+    '매일매일 게임개발 공부 · 개인정보 안내 · WhiteSheep Game Studio': '毎日 ゲーム開発の勉強 · プライバシーポリシー · WhiteSheep Game Studio',
+    '매일매일 게임개발 공부 · 서비스 이용약관 · WhiteSheep Game Studio': '毎日 ゲーム開発の勉強 · サービス利用規約 · WhiteSheep Game Studio',
+    '매일매일 게임개발 공부 · 지원 · WhiteSheep Game Studio': '毎日 ゲーム開発の勉強 · サポート · WhiteSheep Game Studio',
+    '매일매일 게임개발 공부 · 출처·이용 조건 · WhiteSheep Game Studio': '毎日 ゲーム開発の勉強 · 出典・利用条件 · WhiteSheep Game Studio',
+    '매일매일 게임개발 공부 개인정보처리방침': '毎日 ゲーム開発の勉強 プライバシーポリシー',
+    '매일매일 게임개발 공부 서비스 이용약관': '毎日 ゲーム開発の勉強 サービス利用規約',
+    '매일매일 게임개발 공부 지원': '毎日 ゲーム開発の勉強 サポート',
+    '매일매일 게임개발 공부 출처·이용 조건': '毎日 ゲーム開発の勉強 出典・利用条件',
+    '매일매일 디자인 공부': '毎日 デザインの勉強',
+    '매일매일 디자인 공부 · WhiteSheep Game Studio': '毎日 デザインの勉強 · WhiteSheep Game Studio',
+    '매일매일 디자인 공부 · 개인정보 안내 · WhiteSheep Game Studio': '毎日 デザインの勉強 · プライバシーポリシー · WhiteSheep Game Studio',
+    '매일매일 디자인 공부 · 서비스 이용약관 · WhiteSheep Game Studio': '毎日 デザインの勉強 · サービス利用規約 · WhiteSheep Game Studio',
+    '매일매일 디자인 공부 · 지원 · WhiteSheep Game Studio': '毎日 デザインの勉強 · サポート · WhiteSheep Game Studio',
+    '매일매일 디자인 공부 · 출처·이용 조건 · WhiteSheep Game Studio': '毎日 デザインの勉強 · 出典・利用条件 · WhiteSheep Game Studio',
+    '매일매일 디자인 공부 개인정보처리방침': '毎日 デザインの勉強 プライバシーポリシー',
+    '매일매일 디자인 공부 서비스 이용약관': '毎日 デザインの勉強 サービス利用規約',
+    '매일매일 디자인 공부 지원': '毎日 デザインの勉強 サポート',
+    '매일매일 디자인 공부 출처·이용 조건': '毎日 デザインの勉強 出典・利用条件',
+    '매일매일 음식공부': '毎日 食の勉強',
+    '매일매일 음식공부 · WhiteSheep Game Studio': '毎日 食の勉強 · WhiteSheep Game Studio',
+    '매일매일 음식공부 · 개인정보 안내 · WhiteSheep Game Studio': '毎日 食の勉強 · プライバシーポリシー · WhiteSheep Game Studio',
+    '매일매일 음식공부 · 서비스 이용약관 · WhiteSheep Game Studio': '毎日 食の勉強 · サービス利用規約 · WhiteSheep Game Studio',
+    '매일매일 음식공부 · 지원 · WhiteSheep Game Studio': '毎日 食の勉強 · サポート · WhiteSheep Game Studio',
+    '매일매일 음식공부 · 출처·이용 조건 · WhiteSheep Game Studio': '毎日 食の勉強 · 出典・利用条件 · WhiteSheep Game Studio',
+    '매일매일 음식공부 개인정보처리방침': '毎日 食の勉強 プライバシーポリシー',
+    '매일매일 음식공부 서비스 이용약관': '毎日 食の勉強 サービス利用規約',
+    '매일매일 음식공부 지원': '毎日 食の勉強 サポート',
+    '매일매일 음식공부 출처·이용 조건': '毎日 食の勉強 出典・利用条件',
+    '문제가 생긴 장면, 앱 버전, 기기와 운영체제, 문제가 생긴 순서를 적어 주세요. 화면을 보내실 때는 개인 정보를 가려 주세요.':
+      '問題が起きた場面、アプリのバージョン、端末とOS、問題が起きるまでの手順をお書きください。画面を送る場合は個人情報を隠してください。',
+    '세 협객의 이야기를 따라가는 무협 턴제 RPG 3부작의 첫 편입니다.': '三人の侠客の物語を追う武侠ターン制RPG三部作の第一作です。',
+    '수동 저장 슬롯 3개와 자동 저장 1개, 화면 언어 선택이 이 기기에 저장됩니다.': '手動セーブスロット3つとオートセーブ1つ、表示言語の選択がこの端末に保存されます。',
+    '앱 버전, Windows 버전, 창 크기 모드와 문제가 생긴 순서를 적어 주세요. 화면을 보내실 때는 개인 정보를 가려 주세요.':
+      'アプリのバージョン、Windowsのバージョン、ウィンドウサイズのモード、問題が起きるまでの手順をお書きください。画面を送る場合は個人情報を隠してください。',
+    '앱 정보 화면의 개인정보처리방침과 출처 주소는 글자로 표시되며, 누르면 주소가 클립보드에 복사됩니다. 앱이 브라우저를 직접 열거나 주소에 사용자 정보를 덧붙이지 않습니다.':
+      'アプリ情報画面のプライバシーポリシーと出典のアドレスは文字で表示され、タップするとアドレスがクリップボードにコピーされます。アプリがブラウザを直接開いたり、アドレスに利用者情報を追加したりすることはありません。',
+    '앱은 Flutter로 만들었으며 제3자 구성 요소에는 각 라이선스가 적용됩니다.': 'アプリはFlutterで制作しており、第三者のコンポーネントにはそれぞれのライセンスが適用されます。',
+    '음식·조리·영양·식품 자격 학습을 돕는 오프라인 학습 앱입니다.': '韓国の食・調理・栄養・食品資格の学習を助けるオフライン学習アプリです。',
+    '이 게임은 가상의 이야기이며 실제 군 복무에 관한 정보나 조언을 제공하지 않습니다.': 'このゲームは架空の物語であり、実際の兵役に関する情報や助言を提供するものではありません。',
+    '이 게임의 나라와 이야기는 가상의 설정입니다. 이야기와 게임 규칙은 스튜디오에서 제작했습니다.':
+      'このゲームの国と物語は架空の設定です。物語とゲームのルールはスタジオが制作しました。',
+    '이 앱은 비공식 학습 보조 자료이며 시험 성적이나 합격을 보장하지 않습니다. 시험 일정과 출제 기준의 최신 내용은 공식 안내를 확인해 주세요.':
+      'このアプリは非公式の学習補助教材であり、試験の成績や合格を保証しません。試験日程と出題基準の最新情報は公式の案内をご確認ください。',
+    '이야기와 게임 규칙은 스튜디오에서 제작했습니다.': '物語とゲームのルールはスタジオが制作しました。',
+    '읽은 카드, 북마크, 오답과 복습 기록, 고른 공부 방식이 이 기기에 저장됩니다. 화면 언어, 번역 표시와 테마 설정도 기기에 저장합니다.':
+      '読んだカード、ブックマーク、間違えた問題と復習の記録、選んだ学習方法がこの端末に保存されます。表示言語、翻訳表示、テーマの設定も端末に保存します。',
+    '읽은 카드, 북마크, 오답과 복습 기록, 고른 학습 범위가 이 기기에 저장됩니다. 화면 언어, 번역 표시와 테마 설정도 기기에 저장합니다.':
+      '読んだカード、ブックマーク、間違えた問題と復習の記録、選んだ学習範囲がこの端末に保存されます。表示言語、翻訳表示、テーマの設定も端末に保存します。',
+    '자격증 과목명과 시험 구성은 한국콘텐츠진흥원 게임자격(KGQ) 자격 정보(2026-12-01 확인)를 따르며, 과목별 단원 구성은 공식 세부 출제기준과 대조하기 전의 초안입니다. 이 앱은 시험 시행기관의 공식 서비스가 아닙니다.':
+      '資格の科目名と試験構成は韓国コンテンツ振興院のゲーム資格(KGQ)の資格情報(2026-12-01確認)に従い、科目ごとの単元構成は公式の細部出題基準と照合する前の草案です。このアプリは試験実施機関の公式サービスではありません。',
+    '자격증별 공부의 과목·주요항목·세부항목 이름은 한국디자인진흥원의 서비스·경험디자인기사 출제기준(적용기간 2025.7.1~2028.12.31)을 따릅니다. 이 앱은 시험 시행기관의 공식 서비스가 아닙니다.':
+      '資格別学習の科目・主要項目・細部項目の名称は、韓国デザイン振興院のサービス・経験デザイン技師の出題基準(適用期間 2025.7.1〜2028.12.31)に従います。このアプリは試験実施機関の公式サービスではありません。',
+    '자격증별 공부의 과목·항목은 공식 출제기준을 확보하기 전에 앱 동작을 확인하려고 만든 표본 구조이며 공식 출제기준이 아닙니다. 시험 정보는 Q-Net과 한국보건의료인국가시험원의 최신 공고로 확인해 주세요. 이 앱은 시험 시행기관의 공식 서비스가 아닙니다.':
+      '資格別学習の科目・項目は、公式の出題基準を確保する前にアプリの動作を確認するためのサンプル構造で、公式の出題基準ではありません。試験情報はQ-Netと韓国保健医療人国家試験院の最新の公告でご確認ください。このアプリは試験実施機関の公式サービスではありません。',
+    '적을 만들기 위해 이 컴퓨터 전체의 CPU 사용률과 메모리 사용률을 몇 초마다 읽습니다. CPU 사용률은 Windows에 들어 있는 typeperf 도구로, 메모리 사용률은 운영체제 정보로 확인합니다. 어떤 프로그램을 쓰는지는 읽지 않으며, 읽은 값은 게임 안에서만 쓰고 저장하거나 전송하지 않습니다.':
+      '敵を出現させるため、このパソコン全体のCPU使用率とメモリ使用率を数秒ごとに読み取ります。CPU使用率はWindowsに含まれるtypeperfツールで、メモリ使用率はOSの情報で確認します。どのプログラムを使っているかは読み取らず、読み取った値はゲーム内でのみ使い、保存も送信もしません。',
+    '전체 23개': '全23件',
+    '조립품을 돌려 보며 나사를 빼고, 정해진 이동 횟수 안에 부품을 모두 떨어뜨리는 3D 퍼즐 게임입니다.':
+      '組み立て品を回しながらネジを外し、決められた手数以内に部品をすべて落とす3Dパズルゲームです。',
+    '진행 중인 판의 자동 저장, 지금까지 본 결말 목록과 화면 언어 선택이 이 기기에 저장됩니다.':
+      '進行中のプレイのオートセーブ、これまでに見たエンディングの一覧、表示言語の選択がこの端末に保存されます。',
+    '컴퓨터 사용량 읽기': 'パソコンの使用量の読み取り',
+    '컴퓨터의 CPU와 메모리 사용량에 맞춰 나타나는 적을 해병이 자동으로 물리치는 Windows용 방치형 게임입니다.':
+      'パソコンのCPUとメモリの使用量に応じて現れる敵を、海兵が自動で倒すWindows用の放置ゲームです。',
+    '크레딧, 경험치, 레벨, 처치 수와 강화 단계가 이 컴퓨터에 저장됩니다. 창 크기 모드, 투명도, 투명 배경, 항상 위 표시, 화면 언어와 창 위치 설정도 저장합니다.':
+      'クレジット、経験値、レベル、撃破数、強化段階がこのパソコンに保存されます。ウィンドウサイズのモード、不透明度、透明背景、常に手前に表示、表示言語、ウィンドウ位置の設定も保存します。',
+    '학습 내용은 검수 전 초안이라 틀린 곳이 있을 수 있습니다. 틀린 내용은 지원 이메일로 알려 주세요.':
+      '学習内容は検収前の草案のため、誤りが含まれる場合があります。誤りはサポートのメールでお知らせください。',
+    '학습 범위, 과목, 카드나 문제의 내용과 앱 버전, 기기와 운영체제를 적어 주세요. 화면을 보내실 때는 개인 정보를 가려 주세요.':
+      '学習範囲、科目、カードや問題の内容、アプリのバージョン、端末とOSをお書きください。画面を送る場合は個人情報を隠してください。',
+    한국디자인진흥원: '韓国デザイン振興院',
+    한국보건의료인국가시험원: '韓国保健医療人国家試験院',
     'Yarn Worm Rescue': '毛糸ムシ救出',
     '길을 정리해 실 벌레를 구출하는 오프라인 퍼즐 게임입니다.': '道を整え、毛糸ムシを救出するオフラインパズルゲームです。',
     'Yarn Worm Rescue · WhiteSheep Game Studio': '毛糸ムシ救出 · WhiteSheep Game Studio',
@@ -1183,6 +1319,145 @@ window.WHITESHEEP_TRANSLATIONS = {
       'アプリのデザイン、独自に作成した説明文およびソフトウェアに関する権利は、運営者または正当な権利者に帰属します。地図データに関する権利はOpenStreetMap寄稿者に、各機関の名称・商標に関する権利は各権利者に帰属します。'
   },
   en: {
+    'CPU Marine · 개인정보 안내 · WhiteSheep Game Studio': 'CPU Marine · Privacy Policy · WhiteSheep Game Studio',
+    'CPU Marine · 서비스 이용약관 · WhiteSheep Game Studio': 'CPU Marine · Terms of Service · WhiteSheep Game Studio',
+    'CPU Marine · 지원 · WhiteSheep Game Studio': 'CPU Marine · Support · WhiteSheep Game Studio',
+    'CPU Marine · 출처·이용 조건 · WhiteSheep Game Studio': 'CPU Marine · Sources & credits · WhiteSheep Game Studio',
+    'CPU Marine 개인정보처리방침': 'CPU Marine Privacy Policy',
+    'CPU Marine 서비스 이용약관': 'CPU Marine Terms of Service',
+    'CPU Marine 지원': 'CPU Marine Support',
+    'CPU Marine 출처·이용 조건': 'CPU Marine Sources & credits',
+    'KGQ 게임자격 정보': 'KGQ game certification information',
+    '가상의 분단국가에서 복무와 전쟁을 겪는 오프라인 선택형 군인 인생 시뮬레이션입니다. 이야기 본문은 현재 한국어로만 제공합니다.':
+      'An offline, choice-driven simulation of a soldier’s life through service and war in a fictional divided country. The story text is currently available in Korean only.',
+    강호삼협전: 'Three Heroes of the Jianghu',
+    '강호삼협전 · WhiteSheep Game Studio': 'Three Heroes of the Jianghu · WhiteSheep Game Studio',
+    '강호삼협전 · 개인정보 안내 · WhiteSheep Game Studio': 'Three Heroes of the Jianghu · Privacy Policy · WhiteSheep Game Studio',
+    '강호삼협전 · 서비스 이용약관 · WhiteSheep Game Studio': 'Three Heroes of the Jianghu · Terms of Service · WhiteSheep Game Studio',
+    '강호삼협전 · 지원 · WhiteSheep Game Studio': 'Three Heroes of the Jianghu · Support · WhiteSheep Game Studio',
+    '강호삼협전 · 출처·이용 조건 · WhiteSheep Game Studio': 'Three Heroes of the Jianghu · Sources & credits · WhiteSheep Game Studio',
+    '강호삼협전 개인정보처리방침': 'Three Heroes of the Jianghu Privacy Policy',
+    '강호삼협전 서비스 이용약관': 'Three Heroes of the Jianghu Terms of Service',
+    '강호삼협전 지원': 'Three Heroes of the Jianghu Support',
+    '강호삼협전 출처·이용 조건': 'Three Heroes of the Jianghu Sources & credits',
+    '개념 카드와 연습문제는 모두 직접 쓴 검수 전 초안이며 공식 기출문제와 정답은 들어 있지 않습니다.':
+      'All concept cards and practice questions are original unreviewed drafts, and no official past exam questions or answers are included.',
+    '개념 카드와 연습문제는 이 앱을 위해 직접 쓴 검수 전 초안입니다. 기출문제, 이론서와 디자인사전의 문장은 싣지 않았습니다.':
+      'All concept cards and practice questions are unreviewed drafts written for this app. No past exam questions and no text from theory books or design dictionaries are included.',
+    '개발 중': 'In development',
+    '게임 · Windows': 'Games · Windows',
+    '게임 규칙과 스테이지는 스튜디오에서 제작했습니다.': 'The game rules and stages were created by the studio.',
+    '게임 규칙은 스튜디오에서 제작했습니다.': 'The game rules were created by the studio.',
+    '게임 기록과 설정은 이 컴퓨터의 앱 데이터 폴더에 저장되며 운영자는 원격으로 볼 수 없습니다. 출시 전에 배포 방식에 맞는 삭제 방법을 이 문서에 적습니다.':
+      'Game records and settings are stored in the app data folder on this computer, and the operator cannot view them remotely. Before release, this document will describe how to delete them for the distribution method used.',
+    '게임개발 지식과 게임국가기술자격(게임기획·게임그래픽·게임프로그래밍전문가) 학습을 돕는 오프라인 학습 앱입니다.':
+      'An offline study app for game development and the Korean national game certifications (Game Planning, Game Graphics and Game Programming Specialist).',
+    '게임은 Godot 엔진으로 만들었으며 제3자 구성 요소에는 각 라이선스가 적용됩니다.':
+      'The game is built with the Godot Engine, and third-party components are covered by their own licenses.',
+    '계정, 자체 학습 서버, 광고, 분석 도구와 인앱 결제를 사용하지 않습니다. 학습 기록은 운영자에게 전송하지 않습니다.':
+      'The app uses no accounts, dedicated study server, ads, analytics tools or in-app purchases. Study records are not sent to the operator.',
+    '군인의 삶': 'The Life of a Soldier',
+    '군인의 삶 · WhiteSheep Game Studio': 'The Life of a Soldier · WhiteSheep Game Studio',
+    '군인의 삶 · 개인정보 안내 · WhiteSheep Game Studio': 'The Life of a Soldier · Privacy Policy · WhiteSheep Game Studio',
+    '군인의 삶 · 서비스 이용약관 · WhiteSheep Game Studio': 'The Life of a Soldier · Terms of Service · WhiteSheep Game Studio',
+    '군인의 삶 · 지원 · WhiteSheep Game Studio': 'The Life of a Soldier · Support · WhiteSheep Game Studio',
+    '군인의 삶 · 출처·이용 조건 · WhiteSheep Game Studio': 'The Life of a Soldier · Sources & credits · WhiteSheep Game Studio',
+    '군인의 삶 개인정보처리방침': 'The Life of a Soldier Privacy Policy',
+    '군인의 삶 서비스 이용약관': 'The Life of a Soldier Terms of Service',
+    '군인의 삶 지원': 'The Life of a Soldier Support',
+    '군인의 삶 출처·이용 조건': 'The Life of a Soldier Sources & credits',
+    '깬 스테이지와 스테이지별 최소 이동 횟수가 이 기기에 저장됩니다. 화면 언어, 테마, 효과, 진동, 모션 줄이기 설정도 기기에 저장합니다.':
+      'Cleared stages and your fewest moves for each stage are stored on this device. Display language, theme, effects, vibration and reduced-motion settings are also stored on the device.',
+    '나사 풀기 3D': 'Screw Fall 3D',
+    '나사 풀기 3D · WhiteSheep Game Studio': 'Screw Fall 3D · WhiteSheep Game Studio',
+    '나사 풀기 3D · 개인정보 안내 · WhiteSheep Game Studio': 'Screw Fall 3D · Privacy Policy · WhiteSheep Game Studio',
+    '나사 풀기 3D · 서비스 이용약관 · WhiteSheep Game Studio': 'Screw Fall 3D · Terms of Service · WhiteSheep Game Studio',
+    '나사 풀기 3D · 지원 · WhiteSheep Game Studio': 'Screw Fall 3D · Support · WhiteSheep Game Studio',
+    '나사 풀기 3D · 출처·이용 조건 · WhiteSheep Game Studio': 'Screw Fall 3D · Sources & credits · WhiteSheep Game Studio',
+    '나사 풀기 3D 개인정보처리방침': 'Screw Fall 3D Privacy Policy',
+    '나사 풀기 3D 서비스 이용약관': 'Screw Fall 3D Terms of Service',
+    '나사 풀기 3D 지원': 'Screw Fall 3D Support',
+    '나사 풀기 3D 출처·이용 조건': 'Screw Fall 3D Sources & credits',
+    '디자인 기초와 서비스·경험디자인기사 시험 준비를 돕는 오프라인 학습 앱입니다.':
+      'An offline study app for design basics and the Korean Service Experience Design Engineer exam.',
+    '레슨과 연습문제는 스튜디오가 직접 쓴 검수 전 초안입니다. 공개문제와 기출문제 원문은 싣지 않았습니다.':
+      'Lessons and practice questions are unreviewed drafts written by the studio. No original text of published or past exam questions is included.',
+    '매일매일 게임개발 공부': 'Daily Game Dev Study',
+    '매일매일 게임개발 공부 · WhiteSheep Game Studio': 'Daily Game Dev Study · WhiteSheep Game Studio',
+    '매일매일 게임개발 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Daily Game Dev Study · Privacy Policy · WhiteSheep Game Studio',
+    '매일매일 게임개발 공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'Daily Game Dev Study · Terms of Service · WhiteSheep Game Studio',
+    '매일매일 게임개발 공부 · 지원 · WhiteSheep Game Studio': 'Daily Game Dev Study · Support · WhiteSheep Game Studio',
+    '매일매일 게임개발 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Daily Game Dev Study · Sources & credits · WhiteSheep Game Studio',
+    '매일매일 게임개발 공부 개인정보처리방침': 'Daily Game Dev Study Privacy Policy',
+    '매일매일 게임개발 공부 서비스 이용약관': 'Daily Game Dev Study Terms of Service',
+    '매일매일 게임개발 공부 지원': 'Daily Game Dev Study Support',
+    '매일매일 게임개발 공부 출처·이용 조건': 'Daily Game Dev Study Sources & credits',
+    '매일매일 디자인 공부': 'Daily Design Study',
+    '매일매일 디자인 공부 · WhiteSheep Game Studio': 'Daily Design Study · WhiteSheep Game Studio',
+    '매일매일 디자인 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Daily Design Study · Privacy Policy · WhiteSheep Game Studio',
+    '매일매일 디자인 공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'Daily Design Study · Terms of Service · WhiteSheep Game Studio',
+    '매일매일 디자인 공부 · 지원 · WhiteSheep Game Studio': 'Daily Design Study · Support · WhiteSheep Game Studio',
+    '매일매일 디자인 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Daily Design Study · Sources & credits · WhiteSheep Game Studio',
+    '매일매일 디자인 공부 개인정보처리방침': 'Daily Design Study Privacy Policy',
+    '매일매일 디자인 공부 서비스 이용약관': 'Daily Design Study Terms of Service',
+    '매일매일 디자인 공부 지원': 'Daily Design Study Support',
+    '매일매일 디자인 공부 출처·이용 조건': 'Daily Design Study Sources & credits',
+    '매일매일 음식공부': 'Daily Food Study',
+    '매일매일 음식공부 · WhiteSheep Game Studio': 'Daily Food Study · WhiteSheep Game Studio',
+    '매일매일 음식공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Daily Food Study · Privacy Policy · WhiteSheep Game Studio',
+    '매일매일 음식공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'Daily Food Study · Terms of Service · WhiteSheep Game Studio',
+    '매일매일 음식공부 · 지원 · WhiteSheep Game Studio': 'Daily Food Study · Support · WhiteSheep Game Studio',
+    '매일매일 음식공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Daily Food Study · Sources & credits · WhiteSheep Game Studio',
+    '매일매일 음식공부 개인정보처리방침': 'Daily Food Study Privacy Policy',
+    '매일매일 음식공부 서비스 이용약관': 'Daily Food Study Terms of Service',
+    '매일매일 음식공부 지원': 'Daily Food Study Support',
+    '매일매일 음식공부 출처·이용 조건': 'Daily Food Study Sources & credits',
+    '문제가 생긴 장면, 앱 버전, 기기와 운영체제, 문제가 생긴 순서를 적어 주세요. 화면을 보내실 때는 개인 정보를 가려 주세요.':
+      'Tell us the scene where the problem happened, the app version, your device and operating system, and the steps that led to it. If you send a screenshot, hide any personal information.',
+    '세 협객의 이야기를 따라가는 무협 턴제 RPG 3부작의 첫 편입니다.': 'The first part of a wuxia turn-based RPG trilogy that follows three heroes.',
+    '수동 저장 슬롯 3개와 자동 저장 1개, 화면 언어 선택이 이 기기에 저장됩니다.':
+      'Three manual save slots, one autosave and your display language choice are stored on this device.',
+    '앱 버전, Windows 버전, 창 크기 모드와 문제가 생긴 순서를 적어 주세요. 화면을 보내실 때는 개인 정보를 가려 주세요.':
+      'Tell us the app version, your Windows version, the window size mode and the steps that led to the problem. If you send a screenshot, hide any personal information.',
+    '앱 정보 화면의 개인정보처리방침과 출처 주소는 글자로 표시되며, 누르면 주소가 클립보드에 복사됩니다. 앱이 브라우저를 직접 열거나 주소에 사용자 정보를 덧붙이지 않습니다.':
+      'The privacy policy and sources addresses on the app information screen are shown as text, and tapping one copies the address to the clipboard. The app does not open a browser itself or add user information to the address.',
+    '앱은 Flutter로 만들었으며 제3자 구성 요소에는 각 라이선스가 적용됩니다.': 'The app is built with Flutter, and third-party components are covered by their own licenses.',
+    '음식·조리·영양·식품 자격 학습을 돕는 오프라인 학습 앱입니다.': 'An offline study app for Korean food, cooking, nutrition and food science qualifications.',
+    '이 게임은 가상의 이야기이며 실제 군 복무에 관한 정보나 조언을 제공하지 않습니다.':
+      'This game is a fictional story and does not provide information or advice about actual military service.',
+    '이 게임의 나라와 이야기는 가상의 설정입니다. 이야기와 게임 규칙은 스튜디오에서 제작했습니다.':
+      'The country and story in this game are fictional. The story and game rules were created by the studio.',
+    '이 앱은 비공식 학습 보조 자료이며 시험 성적이나 합격을 보장하지 않습니다. 시험 일정과 출제 기준의 최신 내용은 공식 안내를 확인해 주세요.':
+      'This independent study aid does not guarantee a score or exam result. See the official notices for current exam schedules and syllabi.',
+    '이야기와 게임 규칙은 스튜디오에서 제작했습니다.': 'The story and game rules were created by the studio.',
+    '읽은 카드, 북마크, 오답과 복습 기록, 고른 공부 방식이 이 기기에 저장됩니다. 화면 언어, 번역 표시와 테마 설정도 기기에 저장합니다.':
+      'Cards you have read, bookmarks, wrong answers, review records and your chosen study mode are stored on this device. Display language, translation display and theme settings are also stored on the device.',
+    '읽은 카드, 북마크, 오답과 복습 기록, 고른 학습 범위가 이 기기에 저장됩니다. 화면 언어, 번역 표시와 테마 설정도 기기에 저장합니다.':
+      'Cards you have read, bookmarks, wrong answers, review records and your chosen study scope are stored on this device. Display language, translation display and theme settings are also stored on the device.',
+    '자격증 과목명과 시험 구성은 한국콘텐츠진흥원 게임자격(KGQ) 자격 정보(2026-12-01 확인)를 따르며, 과목별 단원 구성은 공식 세부 출제기준과 대조하기 전의 초안입니다. 이 앱은 시험 시행기관의 공식 서비스가 아닙니다.':
+      'Certification subjects and exam structure follow the Korea Creative Content Agency game certification (KGQ) pages (checked 2026-12-01); the units within each subject are a draft not yet checked against the detailed official syllabus. This app is not an official service of the exam body.',
+    '자격증별 공부의 과목·주요항목·세부항목 이름은 한국디자인진흥원의 서비스·경험디자인기사 출제기준(적용기간 2025.7.1~2028.12.31)을 따릅니다. 이 앱은 시험 시행기관의 공식 서비스가 아닙니다.':
+      'Subject and item names in certificate study follow the Korea Institute of Design Promotion syllabus for the Service Experience Design Engineer exam (in force 2025-07-01 to 2028-12-31). This app is not an official service of the exam body.',
+    '자격증별 공부의 과목·항목은 공식 출제기준을 확보하기 전에 앱 동작을 확인하려고 만든 표본 구조이며 공식 출제기준이 아닙니다. 시험 정보는 Q-Net과 한국보건의료인국가시험원의 최신 공고로 확인해 주세요. 이 앱은 시험 시행기관의 공식 서비스가 아닙니다.':
+      'The subjects and items in qualification study are a sample structure for checking the app before the official exam criteria are secured; they are not the official criteria. Check the latest notices from Q-Net and the Korea Health Personnel Licensing Examination Institute for exam information. This app is not an official service of the exam bodies.',
+    '적을 만들기 위해 이 컴퓨터 전체의 CPU 사용률과 메모리 사용률을 몇 초마다 읽습니다. CPU 사용률은 Windows에 들어 있는 typeperf 도구로, 메모리 사용률은 운영체제 정보로 확인합니다. 어떤 프로그램을 쓰는지는 읽지 않으며, 읽은 값은 게임 안에서만 쓰고 저장하거나 전송하지 않습니다.':
+      'To spawn enemies, the game reads the total CPU and memory usage of this computer every few seconds. CPU usage comes from the typeperf tool built into Windows and memory usage from operating system information. It does not read which programs you use, and the values are used only inside the game and are neither stored nor transmitted.',
+    '전체 23개': '23 total',
+    '조립품을 돌려 보며 나사를 빼고, 정해진 이동 횟수 안에 부품을 모두 떨어뜨리는 3D 퍼즐 게임입니다.':
+      'A 3D puzzle game: turn the assembly, pull out screws and drop every part within a set number of moves.',
+    '진행 중인 판의 자동 저장, 지금까지 본 결말 목록과 화면 언어 선택이 이 기기에 저장됩니다.':
+      'The autosave of your current playthrough, the list of endings you have seen and your display language choice are stored on this device.',
+    '컴퓨터 사용량 읽기': 'Reading computer load',
+    '컴퓨터의 CPU와 메모리 사용량에 맞춰 나타나는 적을 해병이 자동으로 물리치는 Windows용 방치형 게임입니다.':
+      'An idle game for Windows in which a marine automatically defeats enemies that appear according to the computer’s CPU and memory load.',
+    '크레딧, 경험치, 레벨, 처치 수와 강화 단계가 이 컴퓨터에 저장됩니다. 창 크기 모드, 투명도, 투명 배경, 항상 위 표시, 화면 언어와 창 위치 설정도 저장합니다.':
+      'Credits, experience, level, kill count and upgrade ranks are stored on this computer. Window size mode, opacity, transparent background, always-on-top, display language and window position settings are also stored.',
+    '학습 내용은 검수 전 초안이라 틀린 곳이 있을 수 있습니다. 틀린 내용은 지원 이메일로 알려 주세요.':
+      'The study content is an unreviewed draft and may contain errors. Please report errors to the support email address.',
+    '학습 범위, 과목, 카드나 문제의 내용과 앱 버전, 기기와 운영체제를 적어 주세요. 화면을 보내실 때는 개인 정보를 가려 주세요.':
+      'Tell us the study scope, subject, the card or question, the app version, and your device and operating system. If you send a screenshot, hide any personal information.',
+    한국디자인진흥원: 'Korea Institute of Design Promotion',
+    한국보건의료인국가시험원: 'Korea Health Personnel Licensing Examination Institute',
     'Yarn Worm Rescue': 'Yarn Worm Rescue',
     '길을 정리해 실 벌레를 구출하는 오프라인 퍼즐 게임입니다.': 'An offline puzzle game about clearing a path to rescue yarn worms.',
     'Yarn Worm Rescue · WhiteSheep Game Studio': 'Yarn Worm Rescue · WhiteSheep Game Studio',

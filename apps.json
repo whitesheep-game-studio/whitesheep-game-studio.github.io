@@ -193,5 +193,89 @@
     "platforms": ["Android", "iOS"],
     "icon": "/assets/house/icon.png",
     "policy_status": "출시 전 초안 · 2026-12-04"
+  },
+  {
+    "slug": "soldier",
+    "name": "군인의 삶",
+    "tagline": "가상의 분단국가에서 복무와 전쟁을 겪는 오프라인 선택형 군인 인생 시뮬레이션입니다. 이야기 본문은 현재 한국어로만 제공합니다.",
+    "description": "가상의 분단국가에서 복무와 전쟁을 겪는 오프라인 선택형 군인 인생 시뮬레이션입니다. 이야기 본문은 현재 한국어로만 제공합니다.",
+    "category": "게임",
+    "status": "출시 예정",
+    "status_label": "개발 중",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/soldier/icon.png",
+    "policy_status": "출시 전 초안 · 2026-12-04"
+  },
+  {
+    "slug": "design-study",
+    "name": "매일매일 디자인 공부",
+    "tagline": "디자인 기초와 서비스·경험디자인기사 시험 준비를 돕는 오프라인 학습 앱입니다.",
+    "description": "디자인 기초와 서비스·경험디자인기사 시험 준비를 돕는 오프라인 학습 앱입니다.",
+    "category": "학습",
+    "status": "출시 예정",
+    "status_label": "개발 중",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/design-study/icon.png",
+    "policy_status": "출시 전 초안 · 2026-12-04"
+  },
+  {
+    "slug": "food-study",
+    "name": "매일매일 음식공부",
+    "tagline": "음식·조리·영양·식품 자격 학습을 돕는 오프라인 학습 앱입니다.",
+    "description": "음식·조리·영양·식품 자격 학습을 돕는 오프라인 학습 앱입니다.",
+    "category": "학습",
+    "status": "출시 예정",
+    "status_label": "개발 중",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/food-study/icon.png",
+    "policy_status": "출시 전 초안 · 2026-12-04"
+  },
+  {
+    "slug": "gamedev-study",
+    "name": "매일매일 게임개발 공부",
+    "tagline": "게임개발 지식과 게임국가기술자격(게임기획·게임그래픽·게임프로그래밍전문가) 학습을 돕는 오프라인 학습 앱입니다.",
+    "description": "게임개발 지식과 게임국가기술자격(게임기획·게임그래픽·게임프로그래밍전문가) 학습을 돕는 오프라인 학습 앱입니다.",
+    "category": "학습",
+    "status": "출시 예정",
+    "status_label": "개발 중",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/gamedev-study/icon.png",
+    "policy_status": "출시 전 초안 · 2026-12-04"
+  },
+  {
+    "slug": "screw",
+    "name": "나사 풀기 3D",
+    "tagline": "조립품을 돌려 보며 나사를 빼고, 정해진 이동 횟수 안에 부품을 모두 떨어뜨리는 3D 퍼즐 게임입니다.",
+    "description": "조립품을 돌려 보며 나사를 빼고, 정해진 이동 횟수 안에 부품을 모두 떨어뜨리는 3D 퍼즐 게임입니다.",
+    "category": "게임",
+    "status": "출시 예정",
+    "status_label": "개발 중",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/screw/icon.png",
+    "policy_status": "출시 전 초안 · 2026-12-04"
+  },
+  {
+    "slug": "chronicle",
+    "name": "강호삼협전",
+    "tagline": "세 협객의 이야기를 따라가는 무협 턴제 RPG 3부작의 첫 편입니다.",
+    "description": "세 협객의 이야기를 따라가는 무협 턴제 RPG 3부작의 첫 편입니다.",
+    "category": "게임",
+    "status": "출시 예정",
+    "status_label": "개발 중",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/chronicle/icon.png",
+    "policy_status": "출시 전 초안 · 2026-12-04"
+  },
+  {
+    "slug": "cpu-marine",
+    "name": "CPU Marine",
+    "tagline": "컴퓨터의 CPU와 메모리 사용량에 맞춰 나타나는 적을 해병이 자동으로 물리치는 Windows용 방치형 게임입니다.",
+    "description": "컴퓨터의 CPU와 메모리 사용량에 맞춰 나타나는 적을 해병이 자동으로 물리치는 Windows용 방치형 게임입니다.",
+    "category": "게임",
+    "status": "출시 예정",
+    "status_label": "개발 중",
+    "platforms": ["Windows"],
+    "icon": "/assets/cpu-marine/icon.png",
+    "policy_status": "출시 전 초안 · 2026-12-04"
   }
 ]

@@ -37,11 +37,11 @@ test('language switching translates homepage and persists', async ({ page }) => 
 });
 test('app search and mobile layout', async ({ page }) => {
   await page.goto('/apps/');
-  await expect(page.locator('[data-app]')).toHaveCount(16);
+  await expect(page.locator('[data-app]')).toHaveCount(23);
   await page.locator('#app-search').fill('nothing-found-123');
   await expect(page.locator('[data-app]:visible')).toHaveCount(0);
   await page.locator('#app-search').fill('');
-  await expect(page.locator('[data-app]:visible')).toHaveCount(16);
+  await expect(page.locator('[data-app]:visible')).toHaveCount(23);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
 });
 test('homepage accessibility', async ({ page }) => {
@@ -55,21 +55,21 @@ test('localized counts preserve filters and update in all three languages', asyn
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="en"]').click();
   await page.locator('#app-status').selectOption('출시 예정');
-  await expect(page.locator('[data-app]:visible')).toHaveCount(13);
-  await expect(page.locator('#app-count')).toHaveText('13 / 16 total');
+  await expect(page.locator('[data-app]:visible')).toHaveCount(20);
+  await expect(page.locator('#app-count')).toHaveText('20 / 23 total');
   await page.locator('#app-search').fill('no-match-ci');
-  await expect(page.locator('#app-count')).toHaveText('0 / 16 total');
+  await expect(page.locator('#app-count')).toHaveText('0 / 23 total');
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ja"]').click();
-  await expect(page.locator('#app-count')).toHaveText('全16件中0件');
+  await expect(page.locator('#app-count')).toHaveText('全23件中0件');
   await expect(page.locator('#app-search')).toHaveValue('no-match-ci');
   await page.locator('#app-search').fill('');
-  await expect(page.locator('#app-count')).toHaveText('全16件中13件');
+  await expect(page.locator('#app-count')).toHaveText('全23件中20件');
   await page.locator('#app-status').selectOption('출시');
   await expect(page.locator('[data-app]:visible')).toHaveCount(3);
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ko"]').click();
-  await expect(page.locator('#app-count')).toHaveText('3개 / 전체 16개');
+  await expect(page.locator('#app-count')).toHaveText('3개 / 전체 23개');
 });
 
 test('release candidates publish only draft policy and support content, with app-specific purchase handling', async ({ page }) => {
@@ -100,6 +100,52 @@ test('release candidates publish only draft policy and support content, with app
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
     await page.reload();
     await expect(body.locator('h1')).toHaveText(`${enName} Privacy Policy`);
+  }
+});
+
+test('in-development apps show draft pages in every language without claiming a release', async ({ page }) => {
+  const drafts = [
+    ['soldier', '군인의 삶', '兵士の人生', 'The Life of a Soldier', 'com.whitesheep0601.soldier'],
+    ['design-study', '매일매일 디자인 공부', '毎日 デザインの勉強', 'Daily Design Study', 'com.whitesheep0601.designstudy'],
+    ['food-study', '매일매일 음식공부', '毎日 食の勉強', 'Daily Food Study', 'com.whitesheep0601.foodstudy'],
+    ['gamedev-study', '매일매일 게임개발 공부', '毎日 ゲーム開発の勉強', 'Daily Game Dev Study', 'com.whitesheep0601.gamedevstudy'],
+    ['screw', '나사 풀기 3D', 'ネジはずし3D', 'Screw Fall 3D', null],
+    ['chronicle', '강호삼협전', '江湖三侠伝', 'Three Heroes of the Jianghu', null],
+    ['cpu-marine', 'CPU Marine', 'CPU Marine', 'CPU Marine', null]
+  ];
+  await page.goto('/apps/');
+  for (const [language, label] of [
+    ['ko', '개발 중'],
+    ['en', 'In development']
+  ]) {
+    await page.locator('#language-trigger').click();
+    await page.locator(`[data-language="${language}"]`).click();
+    for (const [slug] of drafts) {
+      const card = page.locator(`[data-app]:has(a[href="/apps/${slug}/"])`);
+      await expect(card.locator('.status')).toHaveText(label);
+      await expect(card.locator('.store-links')).toHaveCount(0);
+    }
+  }
+  for (const [slug, koName, jaName, enName, packageName] of drafts) {
+    await page.goto(`/apps/${slug}/privacy/`);
+    const body = page.locator('article.doc');
+    await page.locator('#language-trigger').click();
+    await page.locator('[data-language="ko"]').click();
+    await expect(body.locator('h1')).toHaveText(`${koName} 개인정보처리방침`);
+    await expect(body).toContainText('출시 전 초안');
+    if (packageName) await expect(body).toContainText(packageName);
+    else await expect(body).not.toContainText('앱 ID');
+    await page.locator('#language-trigger').click();
+    await page.locator('[data-language="ja"]').click();
+    await expect(body.locator('h1')).toHaveText(`${jaName} プライバシーポリシー`);
+    await page.locator('#language-trigger').click();
+    await page.locator('[data-language="en"]').click();
+    await expect(body.locator('h1')).toHaveText(`${enName} Privacy Policy`);
+    await expect(body).toContainText('Pre-release draft');
+    const leftover = await body.evaluate((article) => article.innerText.replaceAll('초록지붕이층집', ''));
+    expect(leftover).not.toMatch(/[가-힣]/);
+    await page.goto(`/apps/${slug}/`);
+    await expect(page.locator('article.doc .status')).toHaveText('In development');
   }
 });
 
