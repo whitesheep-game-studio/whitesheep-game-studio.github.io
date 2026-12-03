@@ -967,7 +967,119 @@ window.WHITESHEEP_TRANSLATIONS = {
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 학습 앱 ‘안전 국가자격증 공부’의 이용 조건을 안내합니다.':
       'この規約は、초록지붕이층집（開発者ブランドWhiteSheep Game Studio）が提供する学習アプリ「安全衛生国家資格勉強」の利用条件を説明します。',
     '이 앱은 한국·일본 산업안전·산업보건 분야 자격의 핵심 개념과 용어를 학습하도록 돕는 비공식 교육용 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
-      'このアプリは、韓国・日本の労働安全・労働衛生分野の資格の主要な概念と用語の学習を支援する非公式の教育用アプリです。この規約は、このアプリと関連するサポートにのみ適用されます。'
+      'このアプリは、韓国・日本の労働安全・労働衛生分野の資格の主要な概念と用語の学習を支援する非公式の教育用アプリです。この規約は、このアプリと関連するサポートにのみ適用されます。',
+
+    // PawCradle (pawcradle)
+    '반려견의 하루와 평생을, 한 곳에.': '愛犬の毎日と一生を、ひとつの場所に。',
+    '식사·투약·산책·예방접종·진료를 기기에 기록하는 반려견 생애 케어 일지. 회원가입 없음.': '食事・投薬・散歩・ワクチン・通院を端末に記録する愛犬の生涯ケア日記。会員登録不要。',
+    라이프스타일: 'ライフスタイル',
+    '라이프스타일 · Android': 'ライフスタイル · Android',
+    '전체 13개': '全13件',
+    'Android 출시 준비 중': 'Android 公開準備中',
+    멍멍요람: 'わんわんゆりかご',
+    '멍멍요람 · WhiteSheep Game Studio': 'わんわんゆりかご · WhiteSheep Game Studio',
+    '멍멍요람 · 지원 · WhiteSheep Game Studio': 'わんわんゆりかご · サポート · WhiteSheep Game Studio',
+    '멍멍요람 · 개인정보 안내 · WhiteSheep Game Studio': 'わんわんゆりかご · プライバシーポリシー · WhiteSheep Game Studio',
+    '멍멍요람 · 출처·이용 조건 · WhiteSheep Game Studio': 'わんわんゆりかご · 出典・利用条件 · WhiteSheep Game Studio',
+    '멍멍요람 · 서비스 이용약관 · WhiteSheep Game Studio': 'わんわんゆりかご · 利用規約 · WhiteSheep Game Studio',
+    '반려견의 하루와 평생을,': '愛犬の毎日と一生を、',
+    '한 곳에.': 'ひとつの場所に。',
+    '기록은 기기에,': '記録は端末に、',
+    '돌봄은 차곡차곡.': 'お世話はこつこつと。',
+    '식사·배변·투약 같은 일상부터 예방접종과 동물병원 진료까지 한곳에 남기고 날짜별로 돌아볼 수 있습니다. 여러 마리를 등록할 수 있고, 한국어·영어·일본어 화면을 지원합니다.':
+      '食事・トイレ・投薬といった日常からワクチンや動物病院の受診まで一か所に残し、日付ごとに振り返れます。複数の犬を登録でき、韓国語・英語・日本語の画面に対応しています。',
+    '회원가입과 광고가 없고, 반려견 기록·사진·산책 경로는 기기에만 저장됩니다.': '会員登録と広告はなく、愛犬の記録・写真・散歩ルートは端末にのみ保存されます。',
+    '일상과 건강 기록': '日常と健康の記録',
+    '식사·물·배변을 빠르게 남기고 그날 일지에 자리비움, 투약, 행동, 컨디션을 적습니다. 예방접종, 투약 루틴, 진료와 처방도 기록합니다.':
+      '食事・水・トイレをすばやく記録し、その日の日誌に留守番、投薬、行動、体調を書き込みます。ワクチン、投薬ルーティン、受診と処方も記録します。',
+    산책: '散歩',
+    'GPS로 산책 경로·거리·시간을 기록하고 지도에서 다시 봅니다. 위치를 쓰지 않을 때는 직접 입력할 수 있습니다.':
+      'GPSで散歩のルート・距離・時間を記録し、地図で振り返ります。位置情報を使わないときは手動で入力できます。',
+    '가이드와 공부': 'ガイドと学習',
+    '기본 돌봄 안내, 체형(BCS) 확인과 간식 계산 도우미, 반려동물 자격 공부용 개념 카드와 확인 문제를 제공합니다.':
+      '基本的なお世話の案内、体型（BCS）チェックとおやつ計算ツール、ペット関連資格の学習用の概念カードと確認問題を提供します。',
+    '멍멍요람은 기록과 일반 정보를 위한 앱이며 진단·치료를 하지 않고 수의사의 진료를 대신하지 않습니다.':
+      'わんわんゆりかごは記録と一般情報のためのアプリであり、診断・治療は行わず、獣医師の診療に代わるものではありません。',
+    'Care journal': 'Care journal',
+    '기록은 어디에 저장되나요?': '記録はどこに保存されますか？',
+    '반려견 기록, 사진, 산책 경로와 설정은 기기에 저장됩니다. 운영자가 서버에서 기록을 조회하거나 복구할 수 없습니다. 기기를 바꾸기 전에는 앱의 백업 기능으로 기록을 복사해 두세요. 앱 삭제·데이터 삭제·백업 설정에 따라 기록이 사라지거나 복원될 수 있습니다.':
+      '愛犬の記録、写真、散歩ルートと設定は端末に保存されます。運営者がサーバーで記録を閲覧したり復旧したりすることはできません。機種変更の前にはアプリのバックアップ機能で記録をコピーしてください。アプリの削除・データ削除・バックアップ設定によって記録が消えたり復元されたりすることがあります。',
+    '반려견의 건강이 걱정된다면': '愛犬の健康が心配なときは',
+    '앱의 기록과 가이드는 일반 정보입니다. 증상이 있거나 건강이 걱정되면 동물병원에 문의해 주세요.':
+      'アプリの記録とガイドは一般的な情報です。症状があるときや健康が心配なときは動物病院にご相談ください。',
+    '멍멍요람 개인정보처리방침': 'わんわんゆりかご プライバシーポリシー',
+    '2026년 12월 3일 시행': '2026年12月3日施行',
+    '초록지붕이층집은 반려견 케어 기록 앱 ‘멍멍요람’(PawCradle)의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
+      '초록지붕이층집（運営者）は、愛犬ケア記録アプリ「わんわんゆりかご」（PawCradle、韓国語名 멍멍요람）における個人情報の取り扱いについてご案内します。開発者ブランドは WhiteSheep Game Studio です。本ポリシーは、アプリ、お問い合わせへの対応、および本ポリシーを掲載するウェブページに適用されます。',
+    '앱에는 광고 SDK, 분석 SDK, 결제 기능이 없습니다. 반려견 기록, 사진, 산책 경로는 기기에 저장되며 운영자에게 전송되지 않습니다. 앱은 산책 지도 이미지를 불러올 때와, 선택 기능인 가족 공유를 이용하는 경우에만 인터넷을 사용합니다.':
+      'アプリには広告SDK、分析SDK、決済機能はありません。愛犬の記録、写真、散歩ルートは端末に保存され、運営者には送信されません。アプリがインターネットを使うのは、散歩の地図画像を読み込むときと、任意機能の家族共有を利用する場合だけです。',
+    '2. 기기에 저장하는 정보': '2. 端末に保存する情報',
+    '반려견 프로필(이름, 견종, 성별, 생일, 중성화 여부, 체중, 마이크로칩 번호, 알레르기·질환, 메모), 식사·배변·투약 등 일상 기록과 일지, 예방접종·진료·처방 기록, 훈련·행동 기록, 산책 기록과 표시 언어 등 설정을 기기 안의 데이터베이스에 저장합니다. 운영자는 기기에만 있는 기록을 조회하거나 복구할 수 없습니다.':
+      '愛犬のプロフィール（名前、犬種、性別、誕生日、避妊・去勢の有無、体重、マイクロチップ番号、アレルギー・疾患、メモ）、食事・トイレ・投薬などの日常記録と日誌、ワクチン・受診・処方の記録、トレーニング・行動の記録、散歩の記録、表示言語などの設定を端末内のデータベースに保存します。運営者は端末にのみある記録を閲覧したり復旧したりすることはできません。',
+    '이 정보는 앱 데이터를 삭제하거나 앱을 제거할 때까지 기기에 남습니다. 운영체제의 백업·복원 설정에 따라 재설치 후 기록이 복원될 수 있습니다.':
+      'これらの情報は、アプリのデータを削除するかアプリをアンインストールするまで端末に残ります。OSのバックアップ・復元の設定によっては、再インストール後に記録が復元されることがあります。',
+    '3. 사진': '3. 写真',
+    '반려견 사진은 시스템 사진 선택기에서 이용자가 고른 사진만 앱 저장 공간에 복사해 저장합니다. 카메라를 사용하지 않고 사진 보관함 전체를 읽는 권한을 요청하지 않으며, 사진을 외부로 전송하지 않습니다.':
+      '愛犬の写真は、システムの写真選択画面で利用者が選んだ写真だけをアプリの保存領域にコピーして保存します。カメラは使用せず、写真ライブラリ全体を読み取る権限も求めず、写真を外部に送信しません。',
+    '4. 위치와 산책 지도': '4. 位置情報と散歩の地図',
+    '산책 경로를 기록할 때만 위치 권한을 요청하며, 앱을 사용하는 동안에만 위치를 사용합니다. 백그라운드 위치는 사용하지 않습니다. 경로 좌표, 거리, 시간은 기기에만 저장합니다. 위치 권한을 거부해도 산책을 직접 입력할 수 있습니다.':
+      '位置情報の権限は散歩のルートを記録するときにだけ求め、アプリの使用中にのみ使用します。バックグラウンドでの位置情報は使用しません。ルートの座標、距離、時間は端末にのみ保存します。位置情報の権限を許可しなくても、散歩を手動で入力できます。',
+    '산책 지도를 표시할 때 OpenStreetMap 재단이 운영하는 타일 서버에서 지도 이미지를 내려받습니다. 이때 기기의 IP 주소, 앱 식별 정보(User-Agent)와 화면에 보이는 지역의 지도 타일 좌표가 지도 제공자에게 전달됩니다. 경로 좌표 원본이나 반려견 기록은 전달하지 않습니다. 지도 제공자는 자체 방침에 따라 이 정보를 처리합니다.':
+      '散歩の地図を表示するとき、OpenStreetMap財団が運営するタイルサーバーから地図画像をダウンロードします。このとき、端末のIPアドレス、アプリの識別情報（User-Agent）、画面に表示されている地域の地図タイル座標が地図提供者に伝わります。ルート座標そのものや愛犬の記録は送信しません。地図提供者は自らのポリシーに従ってこれらの情報を取り扱います。',
+    '5. 백업과 상담 리포트': '5. バックアップと相談用レポート',
+    '백업과 상담 리포트는 이용자가 버튼을 눌러 클립보드에 복사하는 방식이며, 앱이 직접 전송하지 않습니다. 복사한 내용을 어디에 붙여 넣고 누구에게 보낼지는 이용자가 정합니다. 백업에는 산책 경로 좌표를 포함한 기록이 들어가며, 마이크로칩 번호와 사진은 이용자가 선택한 경우에만 포함됩니다. 상담 리포트에는 마이크로칩 번호와 위치 좌표가 포함되지 않습니다.':
+      'バックアップと相談用レポートは、利用者がボタンを押してクリップボードにコピーする方式で、アプリが直接送信することはありません。コピーした内容をどこに貼り付け、誰に送るかは利用者が決めます。バックアップには散歩ルートの座標を含む記録が入り、マイクロチップ番号と写真は利用者が選んだ場合にのみ含まれます。相談用レポートにはマイクロチップ番号と位置座標は含まれません。',
+    '6. 가족 공유(선택 기능)': '6. 家族共有（任意機能）',
+    '가족 공유는 앱에 가족 공유 화면이 표시되는 버전에서만 이용할 수 있습니다. 이용자가 로그인하고 공유 항목에 동의한 경우에만 아래 정보를 처리하며, 이용하지 않으면 처리하지 않습니다.':
+      '家族共有は、アプリに家族共有の画面が表示されるバージョンでのみ利用できます。利用者がログインし、共有する項目に同意した場合にのみ以下の情報を取り扱い、利用しない場合は取り扱いません。',
+    '계정: Google 계정으로 로그인하면 Google이 확인한 이메일 주소, 이름, 프로필 사진 주소 등 기본 프로필 정보와 계정 식별자를 받습니다. 이메일로 가입하면 이메일 주소와 비밀번호(복원할 수 없는 형태로 저장)를 처리합니다. 가족 그룹에서 보일 표시 이름도 저장합니다. 로그인 정보는 기기의 보안 저장소에 보관합니다.':
+      'アカウント：Googleアカウントでログインすると、Googleが確認したメールアドレス、名前、プロフィール写真のURLなどの基本プロフィール情報とアカウント識別子を受け取ります。メールアドレスで登録すると、メールアドレスとパスワード（復元できない形式で保存）を取り扱います。家族グループに表示される表示名も保存します。ログイン情報は端末の安全な保存領域に保管します。',
+    '공유 기록: 동의한 항목만 서버로 보냅니다. 반려견 기본 프로필(이름, 종, 견종, 성별, 생일, 중성화 여부)과 일상 체크 기록(식사·간식·물·배변·양치·목욕의 시각과 양 등 세부 값)입니다. 사진, 위치, 마이크로칩 번호, 체중, 알레르기·질환, 메모, 투약·예방접종·진료 기록은 보내지 않습니다. 보낸 기록은 같은 가족 그룹의 구성원이 볼 수 있습니다.':
+      '共有記録：同意した項目だけをサーバーに送ります。愛犬の基本プロフィール（名前、種、犬種、性別、誕生日、避妊・去勢の有無）と日常チェックの記録（食事・おやつ・水・トイレ・歯みがき・お風呂の時刻と量などの詳細）です。写真、位置情報、マイクロチップ番号、体重、アレルギー・疾患、メモ、投薬・ワクチン・受診の記録は送りません。送った記録は同じ家族グループのメンバーが見ることができます。',
+    '처리 제공자: 계정과 공유 기록은 Supabase(Supabase, Inc.)가 운영자를 대신해 저장·처리하며, 서버는 인도(뭄바이)에 있습니다.':
+      '委託先：アカウントと共有記録は、運営者に代わって Supabase（Supabase, Inc.）が保存・処理し、サーバーはインド（ムンバイ）にあります。',
+    '보유와 삭제: 공유 동의를 끄면 아직 보내지 않은 항목은 보내지 않습니다. 서버에 저장된 계정과 공유 기록은 이메일로 삭제를 요청하면 확인 후 삭제합니다. 가족 그룹의 소유자가 구성원을 제외하면 그 구성원은 이후 그룹의 기록을 받을 수 없습니다.':
+      '保存と削除：共有の同意をオフにすると、まだ送信していない項目は送信しません。サーバーに保存されたアカウントと共有記録は、メールで削除を依頼いただければ確認のうえ削除します。家族グループのオーナーがメンバーを外すと、そのメンバーはそれ以降グループの記録を受け取れなくなります。',
+    '7. 문의와 오류 제보': '7. お問い合わせと不具合報告',
+    '8. 외부 서비스': '8. 外部サービス',
+    '문의 이메일은 Google의 Gmail, 이 웹페이지는 GitHub Pages, 지도 이미지는 OpenStreetMap 재단, 가족 공유는 Supabase가 처리합니다. 이들 제공자는 미국과 인도를 포함한 여러 국가에서 정보를 처리할 수 있습니다.':
+      'お問い合わせメールはGoogleのGmail、このウェブページはGitHub Pages、地図画像はOpenStreetMap財団、家族共有はSupabaseが取り扱います。これらの提供者は、米国やインドを含む複数の国で情報を処理することがあります。',
+    'OpenStreetMap 재단 개인정보처리방침': 'OpenStreetMap財団 プライバシーポリシー',
+    'Supabase 개인정보처리방침': 'Supabase プライバシーポリシー',
+    '9. 이 웹페이지와 언어 설정': '9. このウェブページと言語設定',
+    '10. 이용자의 권리와 파기': '10. 利用者の権利と廃棄',
+    '운영자가 보유하거나 Supabase가 운영자를 대신해 보관하는 계정·공유 기록·문의 정보에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 기기에만 저장된 기록은 앱 데이터 삭제나 앱 제거로 지울 수 있습니다. 보유 기간이 끝난 메일과 첨부는 복구가 어렵도록 삭제합니다. Google, GitHub와 OpenStreetMap 재단이 독립적으로 보유하는 정보에는 각 제공자의 절차가 적용됩니다.':
+      '運営者が保有する、または運営者に代わってSupabaseが保管するアカウント・共有記録・お問い合わせ情報について、開示、訂正、削除、利用停止を請求できます。端末にのみ保存された記録は、アプリのデータ削除やアンインストールで消去できます。保存期間が終わったメールと添付ファイルは復元が困難な方法で削除します。Google、GitHub、OpenStreetMap財団が独自に保有する情報には、各提供者の手続きが適用されます。',
+    '11. 이용 대상과 변경': '11. 対象者と変更',
+    '이 앱은 어린이를 대상으로 하지 않으며 연령 확인을 위한 생년월일이나 신분증을 수집하지 않습니다. 처리 목적·항목·제공자가 바뀌면 이 페이지의 일자와 내용을 갱신하고 시행 전에 안내합니다.':
+      'このアプリは子どもを対象としておらず、年齢確認のための生年月日や身分証は収集しません。取り扱いの目的・項目・提供者が変わる場合は、このページの日付と内容を更新し、施行前にお知らせします。',
+    '지도 데이터': '地図データ',
+    '산책 지도는 OpenStreetMap 기여자의 지도 데이터를 사용하며 지도 화면에 © OpenStreetMap contributors를 표시합니다. 지도 데이터는 Open Database License(ODbL)에 따라 제공됩니다.':
+      '散歩の地図はOpenStreetMap寄稿者の地図データを使用し、地図画面に © OpenStreetMap contributors を表示します。地図データはOpen Database License（ODbL）に基づいて提供されています。',
+    'OpenStreetMap 저작권과 라이선스': 'OpenStreetMap 著作権とライセンス',
+    '공부 콘텐츠': '学習コンテンツ',
+    '개념 카드, 확인 문제, 용어와 실기 체크리스트는 운영자가 자체 작성했으며 기출문제가 아닙니다. 어떤 시험 주관·시행 기관이나 정부 기관과도 제휴하지 않은 비공식 학습 보조 자료이며 합격을 보장하지 않습니다. 수의학·법률 전문가의 감수를 받지 않았습니다.':
+      '概念カード、確認問題、用語、実技チェックリストは運営者が独自に作成したもので、過去問ではありません。試験の主催・実施機関や政府機関とは提携していない非公式の学習補助資料であり、合格を保証しません。獣医学・法律の専門家による監修は受けていません。',
+    '보호자 가이드': '飼い主向けガイド',
+    '돌봄 안내와 체형(BCS) 확인·간식 계산 도우미는 일반 정보이며 진단이나 수의사의 진료를 대신하지 않습니다.':
+      'お世話の案内と体型（BCS）チェック・おやつ計算ツールは一般的な情報であり、診断や獣医師の診療に代わるものではありません。',
+    '멍멍요람 서비스 이용약관': 'わんわんゆりかご 利用規約',
+    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 반려견 케어 기록 앱 ‘멍멍요람’의 이용 조건을 안내합니다.':
+      '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供する愛犬ケア記録アプリ「わんわんゆりかご」の利用条件を定めるものです。',
+    '이 앱은 반려견의 일상·건강·산책 기록과 반려동물 관련 학습을 돕는 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
+      'このアプリは、愛犬の日常・健康・散歩の記録とペット関連の学習を助けるアプリです。本規約はこのアプリと関連するサポートサービスにのみ適用されます。',
+    '이용자는 관련 법령을 준수하고 정상적인 목적으로 앱을 이용해야 합니다. 앱과 콘텐츠를 무단으로 복제·재배포하거나 서비스에 피해를 주는 방식으로 이용해서는 안 됩니다. 법령상 허용되는 이용자의 권리는 제한하지 않습니다.':
+      '利用者は関係法令を守り、正当な目的でアプリを利用するものとします。アプリとコンテンツを無断で複製・再配布したり、サービスに損害を与える方法で利用したりしてはなりません。法令上認められる利用者の権利を制限するものではありません。',
+    '3. 건강 정보와 의료 안내': '3. 健康情報と医療に関するご案内',
+    '앱의 기록·가이드·계산 도우미는 일반 정보이며 질병이나 행동 문제를 진단·치료하지 않고 수의사의 진료를 대신하지 않습니다. 반려견의 건강이 걱정되면 동물병원에 문의하세요. 공부 기능은 비공식 학습 보조 자료이며 합격을 보장하지 않습니다. 출처와 이용 조건은':
+      'アプリの記録・ガイド・計算ツールは一般的な情報であり、病気や行動の問題を診断・治療するものではなく、獣医師の診療に代わるものではありません。愛犬の健康が心配なときは動物病院にご相談ください。学習機能は非公式の学習補助資料であり、合格を保証しません。出典と利用条件は',
+    '4. 기록과 개인정보': '4. 記録と個人情報',
+    '기록은 기기에 저장되며 앱 삭제나 기기 변경에 따라 사라질 수 있으니 백업 기능을 이용해 주세요. 가족 공유를 이용하면 동의한 기록을 같은 가족 그룹의 구성원이 볼 수 있습니다. 자세한 내용은':
+      '記録は端末に保存され、アプリの削除や機種変更によって消えることがあるため、バックアップ機能をご利用ください。家族共有を利用すると、同意した記録を同じ家族グループのメンバーが見ることができます。詳しくは',
+    '현재 앱에는 광고와 유료 기능이 없습니다. 광고나 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
+      '現在、アプリに広告や有料機能はありません。広告や有料機能を導入する場合は、アプリ内のご案内と関連ポリシーを先に更新します。',
+    '앱의 디자인, 자체 작성 설명과 소프트웨어에 관한 권리는 운영자 또는 정당한 권리자에게 있습니다. 지도 데이터에 관한 권리는 OpenStreetMap 기여자에게, 각 기관의 명칭·상표에 관한 권리는 해당 권리자에게 있습니다.':
+      'アプリのデザイン、独自に作成した説明文およびソフトウェアに関する権利は、運営者または正当な権利者に帰属します。地図データに関する権利はOpenStreetMap寄稿者に、各機関の名称・商標に関する権利は各権利者に帰属します。'
   },
   en: {
     '2026년 12월 1일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': 'Updated December 1, 2026 · iOS ad changes apply from app version 1.1.0',
@@ -1944,7 +2056,120 @@ window.WHITESHEEP_TRANSLATIONS = {
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 학습 앱 ‘안전 국가자격증 공부’의 이용 조건을 안내합니다.':
       'These terms describe the conditions of use for “Safety Certification Study”, a study app provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
     '이 앱은 한국·일본 산업안전·산업보건 분야 자격의 핵심 개념과 용어를 학습하도록 돕는 비공식 교육용 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
-      'This is an unofficial educational app that helps you learn the core concepts and terms behind occupational safety and health qualifications in Korea and Japan. These terms apply only to this app and its related support.'
+      'This is an unofficial educational app that helps you learn the core concepts and terms behind occupational safety and health qualifications in Korea and Japan. These terms apply only to this app and its related support.',
+
+    // PawCradle (pawcradle)
+    '반려견의 하루와 평생을, 한 곳에.': "Your dog's days and lifetime, in one place.",
+    '식사·투약·산책·예방접종·진료를 기기에 기록하는 반려견 생애 케어 일지. 회원가입 없음.':
+      'A lifelong care journal for your dog: meals, medication, walks, vaccinations and vet visits, saved on your device. No sign-up.',
+    라이프스타일: 'Lifestyle',
+    '라이프스타일 · Android': 'Lifestyle · Android',
+    '전체 13개': '13 total',
+    'Android 출시 준비 중': 'Android release in preparation',
+    멍멍요람: 'PawCradle',
+    '멍멍요람 · WhiteSheep Game Studio': 'PawCradle · WhiteSheep Game Studio',
+    '멍멍요람 · 지원 · WhiteSheep Game Studio': 'PawCradle · Support · WhiteSheep Game Studio',
+    '멍멍요람 · 개인정보 안내 · WhiteSheep Game Studio': 'PawCradle · Privacy Policy · WhiteSheep Game Studio',
+    '멍멍요람 · 출처·이용 조건 · WhiteSheep Game Studio': 'PawCradle · Sources & terms of use · WhiteSheep Game Studio',
+    '멍멍요람 · 서비스 이용약관 · WhiteSheep Game Studio': 'PawCradle · Terms of Service · WhiteSheep Game Studio',
+    '반려견의 하루와 평생을,': "Your dog's days and lifetime,",
+    '한 곳에.': 'in one place.',
+    '기록은 기기에,': 'Records stay on your device,',
+    '돌봄은 차곡차곡.': 'care adds up day by day.',
+    '식사·배변·투약 같은 일상부터 예방접종과 동물병원 진료까지 한곳에 남기고 날짜별로 돌아볼 수 있습니다. 여러 마리를 등록할 수 있고, 한국어·영어·일본어 화면을 지원합니다.':
+      'Keep everything from meals, potty and medication to vaccinations and vet visits in one place and look back by date. You can register several dogs, and the app supports Korean, English and Japanese.',
+    '회원가입과 광고가 없고, 반려견 기록·사진·산책 경로는 기기에만 저장됩니다.': 'No sign-up and no ads. Dog records, photos and walk routes are stored only on your device.',
+    '일상과 건강 기록': 'Daily and health records',
+    '식사·물·배변을 빠르게 남기고 그날 일지에 자리비움, 투약, 행동, 컨디션을 적습니다. 예방접종, 투약 루틴, 진료와 처방도 기록합니다.':
+      "Log meals, water and potty in a tap, and add time alone, medication, behavior and condition to the day's journal. Vaccinations, medication routines, vet visits and prescriptions are recorded too.",
+    산책: 'Walks',
+    'GPS로 산책 경로·거리·시간을 기록하고 지도에서 다시 봅니다. 위치를 쓰지 않을 때는 직접 입력할 수 있습니다.':
+      'Record walk routes, distance and time with GPS and review them on a map. Without location, you can enter walks by hand.',
+    '가이드와 공부': 'Guides and study',
+    '기본 돌봄 안내, 체형(BCS) 확인과 간식 계산 도우미, 반려동물 자격 공부용 개념 카드와 확인 문제를 제공합니다.':
+      'Basic care guides, a body condition (BCS) check and treat calculator, plus concept cards and practice questions for pet-care certificate study.',
+    '멍멍요람은 기록과 일반 정보를 위한 앱이며 진단·치료를 하지 않고 수의사의 진료를 대신하지 않습니다.':
+      'PawCradle is for records and general information. It does not diagnose or treat and does not replace care from a veterinarian.',
+    'Care journal': 'Care journal',
+    '기록은 어디에 저장되나요?': 'Where are my records stored?',
+    '반려견 기록, 사진, 산책 경로와 설정은 기기에 저장됩니다. 운영자가 서버에서 기록을 조회하거나 복구할 수 없습니다. 기기를 바꾸기 전에는 앱의 백업 기능으로 기록을 복사해 두세요. 앱 삭제·데이터 삭제·백업 설정에 따라 기록이 사라지거나 복원될 수 있습니다.':
+      'Dog records, photos, walk routes and settings are stored on your device. The operator cannot view or recover them from a server. Before changing devices, copy your records with the in-app backup. Deleting the app or its data, and your backup settings, can remove or restore records.',
+    '반려견의 건강이 걱정된다면': "If you are worried about your dog's health",
+    '앱의 기록과 가이드는 일반 정보입니다. 증상이 있거나 건강이 걱정되면 동물병원에 문의해 주세요.':
+      "The app's records and guides are general information. If your dog has symptoms or you are worried, please contact a veterinary clinic.",
+    '멍멍요람 개인정보처리방침': 'PawCradle Privacy Policy',
+    '2026년 12월 3일 시행': 'Effective December 3, 2026',
+    '초록지붕이층집은 반려견 케어 기록 앱 ‘멍멍요람’(PawCradle)의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
+      '초록지붕이층집 (the operator) explains here how the dog care journal app PawCradle (멍멍요람) handles personal information. The developer brand is WhiteSheep Game Studio. This policy applies to the app, to support inquiries and to the web page that provides this policy.',
+    '앱에는 광고 SDK, 분석 SDK, 결제 기능이 없습니다. 반려견 기록, 사진, 산책 경로는 기기에 저장되며 운영자에게 전송되지 않습니다. 앱은 산책 지도 이미지를 불러올 때와, 선택 기능인 가족 공유를 이용하는 경우에만 인터넷을 사용합니다.':
+      'The app has no advertising SDK, no analytics SDK and no payments. Dog records, photos and walk routes are stored on your device and are not sent to the operator. The app uses the internet only to load walk map images and, if you use it, for the optional family sharing feature.',
+    '2. 기기에 저장하는 정보': '2. Information stored on your device',
+    '반려견 프로필(이름, 견종, 성별, 생일, 중성화 여부, 체중, 마이크로칩 번호, 알레르기·질환, 메모), 식사·배변·투약 등 일상 기록과 일지, 예방접종·진료·처방 기록, 훈련·행동 기록, 산책 기록과 표시 언어 등 설정을 기기 안의 데이터베이스에 저장합니다. 운영자는 기기에만 있는 기록을 조회하거나 복구할 수 없습니다.':
+      'Dog profiles (name, breed, sex, birthday, neutered status, weight, microchip number, allergies and conditions, notes), daily records such as meals, potty and medication, journals, vaccination, vet visit and prescription records, training and behavior records, walk records and settings such as display language are stored in a database on your device. The operator cannot view or recover records that exist only on your device.',
+    '이 정보는 앱 데이터를 삭제하거나 앱을 제거할 때까지 기기에 남습니다. 운영체제의 백업·복원 설정에 따라 재설치 후 기록이 복원될 수 있습니다.':
+      "This information stays on your device until you delete the app's data or uninstall the app. Depending on your operating system's backup and restore settings, records may be restored after reinstalling.",
+    '3. 사진': '3. Photos',
+    '반려견 사진은 시스템 사진 선택기에서 이용자가 고른 사진만 앱 저장 공간에 복사해 저장합니다. 카메라를 사용하지 않고 사진 보관함 전체를 읽는 권한을 요청하지 않으며, 사진을 외부로 전송하지 않습니다.':
+      "For dog photos, only the pictures you choose in the system photo picker are copied into the app's storage. The app does not use the camera, does not ask for access to your whole photo library and does not send photos off the device.",
+    '4. 위치와 산책 지도': '4. Location and walk maps',
+    '산책 경로를 기록할 때만 위치 권한을 요청하며, 앱을 사용하는 동안에만 위치를 사용합니다. 백그라운드 위치는 사용하지 않습니다. 경로 좌표, 거리, 시간은 기기에만 저장합니다. 위치 권한을 거부해도 산책을 직접 입력할 수 있습니다.':
+      'Location permission is requested only when you record a walk route, and location is used only while the app is in use. Background location is not used. Route coordinates, distance and time are stored only on your device. If you decline location permission, you can still enter walks by hand.',
+    '산책 지도를 표시할 때 OpenStreetMap 재단이 운영하는 타일 서버에서 지도 이미지를 내려받습니다. 이때 기기의 IP 주소, 앱 식별 정보(User-Agent)와 화면에 보이는 지역의 지도 타일 좌표가 지도 제공자에게 전달됩니다. 경로 좌표 원본이나 반려견 기록은 전달하지 않습니다. 지도 제공자는 자체 방침에 따라 이 정보를 처리합니다.':
+      "To show walk maps, the app downloads map images from tile servers run by the OpenStreetMap Foundation. These requests pass your device's IP address, the app identifier (User-Agent) and the map tile coordinates of the area on screen to the map provider. Raw route coordinates and dog records are not sent. The map provider handles this information under its own policy.",
+    '5. 백업과 상담 리포트': '5. Backups and consultation reports',
+    '백업과 상담 리포트는 이용자가 버튼을 눌러 클립보드에 복사하는 방식이며, 앱이 직접 전송하지 않습니다. 복사한 내용을 어디에 붙여 넣고 누구에게 보낼지는 이용자가 정합니다. 백업에는 산책 경로 좌표를 포함한 기록이 들어가며, 마이크로칩 번호와 사진은 이용자가 선택한 경우에만 포함됩니다. 상담 리포트에는 마이크로칩 번호와 위치 좌표가 포함되지 않습니다.':
+      'Backups and consultation reports are copied to the clipboard when you tap a button; the app does not send them itself. You decide where to paste the copied text and whom to send it to. Backups contain your records including walk route coordinates; microchip numbers and photos are included only if you choose. Consultation reports exclude microchip numbers and location coordinates.',
+    '6. 가족 공유(선택 기능)': '6. Family sharing (optional)',
+    '가족 공유는 앱에 가족 공유 화면이 표시되는 버전에서만 이용할 수 있습니다. 이용자가 로그인하고 공유 항목에 동의한 경우에만 아래 정보를 처리하며, 이용하지 않으면 처리하지 않습니다.':
+      'Family sharing is available only in app versions that show the family sharing screen. The information below is processed only if you sign in and agree to the shared items; if you do not use the feature, it is not processed.',
+    '계정: Google 계정으로 로그인하면 Google이 확인한 이메일 주소, 이름, 프로필 사진 주소 등 기본 프로필 정보와 계정 식별자를 받습니다. 이메일로 가입하면 이메일 주소와 비밀번호(복원할 수 없는 형태로 저장)를 처리합니다. 가족 그룹에서 보일 표시 이름도 저장합니다. 로그인 정보는 기기의 보안 저장소에 보관합니다.':
+      "Account: if you sign in with Google, we receive your Google-verified email address, basic profile information such as your name and profile picture URL, and an account identifier. If you register with email, we process your email address and password (stored in a form that cannot be reversed). We also store the display name shown in your family group. Sign-in data is kept in your device's secure storage.",
+    '공유 기록: 동의한 항목만 서버로 보냅니다. 반려견 기본 프로필(이름, 종, 견종, 성별, 생일, 중성화 여부)과 일상 체크 기록(식사·간식·물·배변·양치·목욕의 시각과 양 등 세부 값)입니다. 사진, 위치, 마이크로칩 번호, 체중, 알레르기·질환, 메모, 투약·예방접종·진료 기록은 보내지 않습니다. 보낸 기록은 같은 가족 그룹의 구성원이 볼 수 있습니다.':
+      'Shared records: only the items you agree to are sent to the server, namely basic dog profiles (name, species, breed, sex, birthday, neutered status) and daily check records (time and amounts for meals, snacks, water, potty, tooth brushing and baths). Photos, location, microchip numbers, weight, allergies and conditions, notes, and medication, vaccination and vet records are not sent. Records you send can be seen by members of the same family group.',
+    '처리 제공자: 계정과 공유 기록은 Supabase(Supabase, Inc.)가 운영자를 대신해 저장·처리하며, 서버는 인도(뭄바이)에 있습니다.':
+      'Service provider: accounts and shared records are stored and processed by Supabase (Supabase, Inc.) on behalf of the operator, on servers in India (Mumbai).',
+    '보유와 삭제: 공유 동의를 끄면 아직 보내지 않은 항목은 보내지 않습니다. 서버에 저장된 계정과 공유 기록은 이메일로 삭제를 요청하면 확인 후 삭제합니다. 가족 그룹의 소유자가 구성원을 제외하면 그 구성원은 이후 그룹의 기록을 받을 수 없습니다.':
+      "Retention and deletion: if you turn sharing consent off, items not yet sent are not sent. Accounts and shared records stored on the server are deleted after verification when you request deletion by email. When a family group owner removes a member, that member can no longer receive the group's records.",
+    '7. 문의와 오류 제보': '7. Inquiries and bug reports',
+    '8. 외부 서비스': '8. Third-party services',
+    '문의 이메일은 Google의 Gmail, 이 웹페이지는 GitHub Pages, 지도 이미지는 OpenStreetMap 재단, 가족 공유는 Supabase가 처리합니다. 이들 제공자는 미국과 인도를 포함한 여러 국가에서 정보를 처리할 수 있습니다.':
+      'Inquiry emails are handled by Google Gmail, this web page by GitHub Pages, map images by the OpenStreetMap Foundation and family sharing by Supabase. These providers may process information in several countries, including the United States and India.',
+    'OpenStreetMap 재단 개인정보처리방침': 'OpenStreetMap Foundation Privacy Policy',
+    'Supabase 개인정보처리방침': 'Supabase Privacy Policy',
+    '9. 이 웹페이지와 언어 설정': '9. This web page and language setting',
+    '10. 이용자의 권리와 파기': '10. Your rights and deletion',
+    '운영자가 보유하거나 Supabase가 운영자를 대신해 보관하는 계정·공유 기록·문의 정보에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 기기에만 저장된 기록은 앱 데이터 삭제나 앱 제거로 지울 수 있습니다. 보유 기간이 끝난 메일과 첨부는 복구가 어렵도록 삭제합니다. Google, GitHub와 OpenStreetMap 재단이 독립적으로 보유하는 정보에는 각 제공자의 절차가 적용됩니다.':
+      "You can request access to, correction, deletion or restriction of account data, shared records and inquiry information held by the operator or stored by Supabase on its behalf. Records stored only on your device can be erased by deleting the app's data or uninstalling it. Emails and attachments past their retention period are deleted so that they are hard to recover. Information held independently by Google, GitHub and the OpenStreetMap Foundation is subject to each provider's procedures.",
+    '11. 이용 대상과 변경': '11. Audience and changes',
+    '이 앱은 어린이를 대상으로 하지 않으며 연령 확인을 위한 생년월일이나 신분증을 수집하지 않습니다. 처리 목적·항목·제공자가 바뀌면 이 페이지의 일자와 내용을 갱신하고 시행 전에 안내합니다.':
+      'This app is not directed at children and does not collect birth dates or ID documents for age checks. If the purposes, items or providers change, we will update the date and content of this page and give notice before the change takes effect.',
+    '지도 데이터': 'Map data',
+    '산책 지도는 OpenStreetMap 기여자의 지도 데이터를 사용하며 지도 화면에 © OpenStreetMap contributors를 표시합니다. 지도 데이터는 Open Database License(ODbL)에 따라 제공됩니다.':
+      'Walk maps use map data from OpenStreetMap contributors and show © OpenStreetMap contributors on the map. The map data is available under the Open Database License (ODbL).',
+    'OpenStreetMap 저작권과 라이선스': 'OpenStreetMap copyright and license',
+    '공부 콘텐츠': 'Study content',
+    '개념 카드, 확인 문제, 용어와 실기 체크리스트는 운영자가 자체 작성했으며 기출문제가 아닙니다. 어떤 시험 주관·시행 기관이나 정부 기관과도 제휴하지 않은 비공식 학습 보조 자료이며 합격을 보장하지 않습니다. 수의학·법률 전문가의 감수를 받지 않았습니다.':
+      'Concept cards, practice questions, terms and practical checklists were written by the operator and are not past exam questions. They are unofficial study aids not affiliated with any exam body or government agency and do not guarantee a pass. They have not been reviewed by veterinary or legal experts.',
+    '보호자 가이드': 'Owner guides',
+    '돌봄 안내와 체형(BCS) 확인·간식 계산 도우미는 일반 정보이며 진단이나 수의사의 진료를 대신하지 않습니다.':
+      'Care guides and the body condition (BCS) check and treat calculator are general information and do not replace a diagnosis or care from a veterinarian.',
+    '멍멍요람 서비스 이용약관': 'PawCradle Terms of Service',
+    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 반려견 케어 기록 앱 ‘멍멍요람’의 이용 조건을 안내합니다.':
+      'These terms set out the conditions for using PawCradle, a dog care journal app provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
+    '이 앱은 반려견의 일상·건강·산책 기록과 반려동물 관련 학습을 돕는 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
+      "This app helps you record your dog's daily life, health and walks and supports pet-related study. These terms apply only to this app and related support services.",
+    '이용자는 관련 법령을 준수하고 정상적인 목적으로 앱을 이용해야 합니다. 앱과 콘텐츠를 무단으로 복제·재배포하거나 서비스에 피해를 주는 방식으로 이용해서는 안 됩니다. 법령상 허용되는 이용자의 권리는 제한하지 않습니다.':
+      'You must follow applicable laws and use the app for legitimate purposes. Do not copy or redistribute the app or its content without permission or use it in ways that harm the service. Your rights allowed by law are not limited.',
+    '3. 건강 정보와 의료 안내': '3. Health information and medical notice',
+    '앱의 기록·가이드·계산 도우미는 일반 정보이며 질병이나 행동 문제를 진단·치료하지 않고 수의사의 진료를 대신하지 않습니다. 반려견의 건강이 걱정되면 동물병원에 문의하세요. 공부 기능은 비공식 학습 보조 자료이며 합격을 보장하지 않습니다. 출처와 이용 조건은':
+      "The app's records, guides and calculators are general information. They do not diagnose or treat illness or behavior problems and do not replace care from a veterinarian. If you are worried about your dog's health, contact a veterinary clinic. The study feature is an unofficial study aid and does not guarantee a pass. For sources and terms of use, see",
+    '4. 기록과 개인정보': '4. Records and personal information',
+    '기록은 기기에 저장되며 앱 삭제나 기기 변경에 따라 사라질 수 있으니 백업 기능을 이용해 주세요. 가족 공유를 이용하면 동의한 기록을 같은 가족 그룹의 구성원이 볼 수 있습니다. 자세한 내용은':
+      'Records are stored on your device and can be lost if you delete the app or change devices, so please use the backup feature. If you use family sharing, members of the same family group can see the records you agreed to share. For details, see',
+    '현재 앱에는 광고와 유료 기능이 없습니다. 광고나 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
+      'The app currently has no ads and no paid features. If ads or paid features are introduced, we will update the in-app notice and related policies first.',
+    '앱의 디자인, 자체 작성 설명과 소프트웨어에 관한 권리는 운영자 또는 정당한 권리자에게 있습니다. 지도 데이터에 관한 권리는 OpenStreetMap 기여자에게, 각 기관의 명칭·상표에 관한 권리는 해당 권리자에게 있습니다.':
+      "Rights in the app's design, original text and software belong to the operator or the rightful holders. Rights in the map data belong to OpenStreetMap contributors, and rights in the names and trademarks of organizations belong to their respective owners."
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
