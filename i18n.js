@@ -476,14 +476,13 @@ window.WHITESHEEP_TRANSLATIONS = {
       'この情報はアプリのデータを削除するまで端末に残ります。アプリの削除やOSのバックアップ・復元設定により、再インストール後に記録が復元されることがあります。',
     '이메일 문의 시 회신 주소, 제목·본문 및 직접 첨부한 자료를 받아 문의 응대와 오류 확인에 사용합니다. 첨부는 선택 사항이며 비밀번호, 인증번호, 신분증, 건강정보와 다른 사람의 개인정보는 보내지 마세요. 문의 메일은 일반 Gmail에서 수신·보관하며 처리 종료 후 90일 이내 삭제합니다. 이는 운영자의 보유 기준이며 일률적인 법정 보존기간이 아닙니다.':
       'メールでのお問い合わせでは、返信先アドレス、件名・本文、ご自身で添付した資料を受け取り、問い合わせ対応と不具合の確認に使用します。添付は任意で、パスワード、認証コード、身分証、健康情報、他人の個人情報は送らないでください。問い合わせメールは通常のGmailで受信・保管し、対応終了後90日以内に削除します。これは運営者の保管基準であり、一律の法定保存期間ではありません。',
-    "2026년 12월 4일 갱신 · 광고 및 영구 광고 제거는 iOS 1.1.1부터 적용":
-      "2026年12月4日更新 · 広告と永久広告削除はiOS 1.1.1から",
-    "학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다. iOS 1.1.1부터 설정에서 선택적으로 영구 광고 제거를 구매하거나 복원할 수 있습니다.":
-      "学習履歴は端末に保存され、外部へ送信されません。iOS 1.1.1以降は設定から広告の永久削除を購入または復元できます。",
-    "iOS 1.1.1부터 Google UMP가 허용하는 경우 개념 카드 아래에 비개인 맞춤 AdMob 배너를 요청합니다. Google은 광고 제공, 측정 및 보안을 위해 IP 주소와 대략적 위치, 기기 식별자, 광고 및 앱 상호작용, 진단 정보와 동의 상태를 처리할 수 있습니다. 필요한 경우 앱 설정에서 동의 선택을 변경할 수 있습니다. 문의 이메일은 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 제공자는 미국 등 여러 국가에서 정보를 처리할 수 있습니다.":
-      "iOS 1.1.1以降、Google UMPで許可された場合に、概念カードの下にパーソナライズされていないAdMobバナーをリクエストします。Googleは広告配信、測定、セキュリティのため、IPアドレスとおおよその位置、端末識別子、広告やアプリの操作、診断情報、同意状況を処理する場合があります。必要に応じてアプリの設定で同意の選択を変更できます。問い合わせメールはGmail、本ページはGitHub Pagesが処理し、提供者は米国などで情報を処理する場合があります。",
-    "응원 팁과 영구 광고 제거는 선택 사항입니다. iOS 결제는 Apple이 처리하며, 앱은 상품 정보와 구매 상태를 받아 광고 제거 권한을 기기에 저장합니다. 앱은 카드번호를 받지 않습니다.":
-      "応援と広告の永久削除は任意です。iOSの決済はAppleが処理します。アプリは商品情報と購入状態を取得し、広告を削除する権利を端末に保存します。カード番号は受け取りません。",
+    '2026년 12월 4일 갱신 · 광고 및 영구 광고 제거는 iOS 1.1.1부터 적용': '2026年12月4日更新 · 広告と永久広告削除はiOS 1.1.1から',
+    '학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다. iOS 1.1.1부터 설정에서 선택적으로 영구 광고 제거를 구매하거나 복원할 수 있습니다.':
+      '学習履歴は端末に保存され、外部へ送信されません。iOS 1.1.1以降は設定から広告の永久削除を購入または復元できます。',
+    'iOS 1.1.1부터 Google UMP가 허용하는 경우 개념 카드 아래에 비개인 맞춤 AdMob 배너를 요청합니다. Google은 광고 제공, 측정 및 보안을 위해 IP 주소와 대략적 위치, 기기 식별자, 광고 및 앱 상호작용, 진단 정보와 동의 상태를 처리할 수 있습니다. 필요한 경우 앱 설정에서 동의 선택을 변경할 수 있습니다. 문의 이메일은 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 제공자는 미국 등 여러 국가에서 정보를 처리할 수 있습니다.':
+      'iOS 1.1.1以降、Google UMPで許可された場合に、概念カードの下にパーソナライズされていないAdMobバナーをリクエストします。Googleは広告配信、測定、セキュリティのため、IPアドレスとおおよその位置、端末識別子、広告やアプリの操作、診断情報、同意状況を処理する場合があります。必要に応じてアプリの設定で同意の選択を変更できます。問い合わせメールはGmail、本ページはGitHub Pagesが処理し、提供者は米国などで情報を処理する場合があります。',
+    '응원 팁과 영구 광고 제거는 선택 사항입니다. iOS 결제는 Apple이 처리하며, 앱은 상품 정보와 구매 상태를 받아 광고 제거 권한을 기기에 저장합니다. 앱은 카드번호를 받지 않습니다.':
+      '応援と広告の永久削除は任意です。iOSの決済はAppleが処理します。アプリは商品情報と購入状態を取得し、広告を削除する権利を端末に保存します。カード番号は受け取りません。',
     '4. 광고와 외부 서비스': '4. 広告と外部サービス',
     '앱에는 광고와 분석 도구가 없습니다. 도입하기 전에 이 방침을 갱신하고 필요한 안내와 선택 절차를 마련합니다. 문의 이메일은 Google의 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 두 제공자는 미국을 포함한 여러 국가에서 정보를 처리할 수 있습니다.':
       'アプリには広告と分析ツールはありません。導入する前にこの方針を更新し、必要な案内と選択手続を用意します。問い合わせメールはGoogleのGmail、このウェブページはGitHub Pagesが処理し、両提供者は米国を含む複数の国で情報を処理することがあります。',
@@ -1574,14 +1573,13 @@ window.WHITESHEEP_TRANSLATIONS = {
       'This information stays on your device until you delete the app data. Depending on app removal and your operating system backup and restore settings, records may be restored after reinstalling.',
     '이메일 문의 시 회신 주소, 제목·본문 및 직접 첨부한 자료를 받아 문의 응대와 오류 확인에 사용합니다. 첨부는 선택 사항이며 비밀번호, 인증번호, 신분증, 건강정보와 다른 사람의 개인정보는 보내지 마세요. 문의 메일은 일반 Gmail에서 수신·보관하며 처리 종료 후 90일 이내 삭제합니다. 이는 운영자의 보유 기준이며 일률적인 법정 보존기간이 아닙니다.':
       'When you email us, we receive your reply address, subject and message, and any material you attach, and use them to respond and check problems. Attachments are optional; please do not send passwords, verification codes, ID documents, health information or other people’s personal information. Support email is received and kept in ordinary Gmail and deleted within 90 days after handling ends. This is the operator’s retention standard, not a uniform statutory retention period.',
-    "2026년 12월 4일 갱신 · 광고 및 영구 광고 제거는 iOS 1.1.1부터 적용":
-      "Updated December 4, 2026 · Ads and lifetime ad removal apply from iOS 1.1.1",
-    "학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다. iOS 1.1.1부터 설정에서 선택적으로 영구 광고 제거를 구매하거나 복원할 수 있습니다.":
-      "Study records stay on your device. From iOS 1.1.1, you can optionally purchase or restore lifetime ad removal in Settings.",
-    "iOS 1.1.1부터 Google UMP가 허용하는 경우 개념 카드 아래에 비개인 맞춤 AdMob 배너를 요청합니다. Google은 광고 제공, 측정 및 보안을 위해 IP 주소와 대략적 위치, 기기 식별자, 광고 및 앱 상호작용, 진단 정보와 동의 상태를 처리할 수 있습니다. 필요한 경우 앱 설정에서 동의 선택을 변경할 수 있습니다. 문의 이메일은 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 제공자는 미국 등 여러 국가에서 정보를 처리할 수 있습니다.":
-      "From iOS 1.1.1, the app requests non-personalized AdMob banners below concept cards when Google UMP allows it. Google may process IP addresses and approximate location, device identifiers, ad and app interactions, diagnostics and consent status for ad delivery, measurement and security. When required, you can change consent choices in Settings. Gmail handles support email and GitHub Pages handles this page. These providers may process data in the United States and other countries.",
-    "응원 팁과 영구 광고 제거는 선택 사항입니다. iOS 결제는 Apple이 처리하며, 앱은 상품 정보와 구매 상태를 받아 광고 제거 권한을 기기에 저장합니다. 앱은 카드번호를 받지 않습니다.":
-      "Tips and lifetime ad removal are optional. Apple handles iOS payments. The app receives product and purchase status information and stores the ad-removal entitlement on your device. The app does not receive card numbers.",
+    '2026년 12월 4일 갱신 · 광고 및 영구 광고 제거는 iOS 1.1.1부터 적용': 'Updated December 4, 2026 · Ads and lifetime ad removal apply from iOS 1.1.1',
+    '학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다. iOS 1.1.1부터 설정에서 선택적으로 영구 광고 제거를 구매하거나 복원할 수 있습니다.':
+      'Study records stay on your device. From iOS 1.1.1, you can optionally purchase or restore lifetime ad removal in Settings.',
+    'iOS 1.1.1부터 Google UMP가 허용하는 경우 개념 카드 아래에 비개인 맞춤 AdMob 배너를 요청합니다. Google은 광고 제공, 측정 및 보안을 위해 IP 주소와 대략적 위치, 기기 식별자, 광고 및 앱 상호작용, 진단 정보와 동의 상태를 처리할 수 있습니다. 필요한 경우 앱 설정에서 동의 선택을 변경할 수 있습니다. 문의 이메일은 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 제공자는 미국 등 여러 국가에서 정보를 처리할 수 있습니다.':
+      'From iOS 1.1.1, the app requests non-personalized AdMob banners below concept cards when Google UMP allows it. Google may process IP addresses and approximate location, device identifiers, ad and app interactions, diagnostics and consent status for ad delivery, measurement and security. When required, you can change consent choices in Settings. Gmail handles support email and GitHub Pages handles this page. These providers may process data in the United States and other countries.',
+    '응원 팁과 영구 광고 제거는 선택 사항입니다. iOS 결제는 Apple이 처리하며, 앱은 상품 정보와 구매 상태를 받아 광고 제거 권한을 기기에 저장합니다. 앱은 카드번호를 받지 않습니다.':
+      'Tips and lifetime ad removal are optional. Apple handles iOS payments. The app receives product and purchase status information and stores the ad-removal entitlement on your device. The app does not receive card numbers.',
     '4. 광고와 외부 서비스': '4. Advertising and external services',
     '앱에는 광고와 분석 도구가 없습니다. 도입하기 전에 이 방침을 갱신하고 필요한 안내와 선택 절차를 마련합니다. 문의 이메일은 Google의 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 두 제공자는 미국을 포함한 여러 국가에서 정보를 처리할 수 있습니다.':
       'The app has no ads or analytics tools. Before adding any, we will update this policy and provide the necessary notices and choices. Support email is handled by Google’s Gmail and this web page by GitHub Pages; both providers may process information in several countries, including the United States.',
