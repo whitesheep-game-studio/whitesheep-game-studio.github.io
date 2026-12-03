@@ -160,5 +160,38 @@
     "platforms": ["Android"],
     "icon": "/assets/pawcradle/icon.svg",
     "policy_status": "개인정보처리방침 · 2026-12-03"
+  },
+  {
+    "slug": "yarn",
+    "name": "Yarn Worm Rescue",
+    "tagline": "길을 정리해 실 벌레를 구출하는 오프라인 퍼즐 게임입니다.",
+    "description": "길을 정리해 실 벌레를 구출하는 오프라인 퍼즐 게임입니다.",
+    "category": "게임",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/yarn/icon.png",
+    "policy_status": "출시 전 초안 · 2026-12-04"
+  },
+  {
+    "slug": "logis",
+    "name": "매일매일 물류·유통 공부",
+    "tagline": "물류관리사와 유통·전자상거래 자격을 위한 오프라인 학습 앱입니다. 물류관리사 기출 풀이와 관련 법령 열람을 제공합니다.",
+    "description": "물류관리사와 유통·전자상거래 자격을 위한 오프라인 학습 앱입니다. 물류관리사 기출 풀이와 관련 법령 열람을 제공합니다.",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/logis/icon.png",
+    "policy_status": "출시 전 초안 · 2026-12-04"
+  },
+  {
+    "slug": "house",
+    "name": "매일매일 공인중개사·주택관리사 공부",
+    "tagline": "공인중개사·주택관리사보 기출을 풀고 공식 최종정답으로 확인하는 오프라인 학습 앱입니다. 민법 전문을 열람할 수 있습니다.",
+    "description": "공인중개사·주택관리사보 기출을 풀고 공식 최종정답으로 확인하는 오프라인 학습 앱입니다. 민법 전문을 열람할 수 있습니다.",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/house/icon.png",
+    "policy_status": "출시 전 초안 · 2026-12-04"
   }
 ]

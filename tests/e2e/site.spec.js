@@ -37,11 +37,11 @@ test('language switching translates homepage and persists', async ({ page }) => 
 });
 test('app search and mobile layout', async ({ page }) => {
   await page.goto('/apps/');
-  await expect(page.locator('[data-app]')).toHaveCount(13);
+  await expect(page.locator('[data-app]')).toHaveCount(16);
   await page.locator('#app-search').fill('nothing-found-123');
   await expect(page.locator('[data-app]:visible')).toHaveCount(0);
   await page.locator('#app-search').fill('');
-  await expect(page.locator('[data-app]:visible')).toHaveCount(13);
+  await expect(page.locator('[data-app]:visible')).toHaveCount(16);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
 });
 test('homepage accessibility', async ({ page }) => {
@@ -55,21 +55,52 @@ test('localized counts preserve filters and update in all three languages', asyn
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="en"]').click();
   await page.locator('#app-status').selectOption('출시 예정');
-  await expect(page.locator('[data-app]:visible')).toHaveCount(10);
-  await expect(page.locator('#app-count')).toHaveText('10 / 13 total');
+  await expect(page.locator('[data-app]:visible')).toHaveCount(13);
+  await expect(page.locator('#app-count')).toHaveText('13 / 16 total');
   await page.locator('#app-search').fill('no-match-ci');
-  await expect(page.locator('#app-count')).toHaveText('0 / 13 total');
+  await expect(page.locator('#app-count')).toHaveText('0 / 16 total');
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ja"]').click();
-  await expect(page.locator('#app-count')).toHaveText('全13件中0件');
+  await expect(page.locator('#app-count')).toHaveText('全16件中0件');
   await expect(page.locator('#app-search')).toHaveValue('no-match-ci');
   await page.locator('#app-search').fill('');
-  await expect(page.locator('#app-count')).toHaveText('全13件中10件');
+  await expect(page.locator('#app-count')).toHaveText('全16件中13件');
   await page.locator('#app-status').selectOption('출시');
   await expect(page.locator('[data-app]:visible')).toHaveCount(3);
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ko"]').click();
-  await expect(page.locator('#app-count')).toHaveText('3개 / 전체 13개');
+  await expect(page.locator('#app-count')).toHaveText('3개 / 전체 16개');
+});
+
+test('release candidates publish only draft policy and support content, with app-specific purchase handling', async ({ page }) => {
+  const candidates = [
+    ['yarn', 'com.whitesheep0601.yarn', 'Yarn Worm Rescue', '毛糸ムシ救出', false],
+    ['logis', 'com.whitesheep0601.logisstudy', 'Daily Logistics & Distribution', '毎日 物流・流通の勉強', true],
+    ['house', 'com.whitesheep0601.housestudy', 'Daily Real Estate Agent & Housing Manager Study', '毎日 韓国公認仲介士・住宅管理士の勉強', true]
+  ];
+  for (const [slug, packageName, enName, jaName, acceptsTips] of candidates) {
+    await page.goto(`/apps/${slug}/support/`);
+    const body = page.locator('article.doc');
+    await page.locator('#language-trigger').click();
+    await page.locator('[data-language="ko"]').click();
+    await expect(body.locator('h1')).toContainText('지원');
+    await expect(body.locator('a[href="mailto:whitesheep0601@gmail.com"]')).toHaveCount(1);
+    await body.locator(`a[href="/apps/${slug}/privacy/"]`).click();
+    await expect(body).toContainText(packageName);
+    await expect(body).toContainText('출시 전 초안');
+    await expect(body.getByRole('heading', { name: '선택적 인앱 결제' })).toHaveCount(acceptsTips ? 1 : 0);
+    await page.locator('#language-trigger').click();
+    await page.locator('[data-language="ja"]').click();
+    await expect(body.locator('h1')).toHaveText(`${jaName} プライバシーポリシー`);
+    await page.locator('#language-trigger').click();
+    await page.locator('[data-language="en"]').click();
+    await expect(body.locator('h1')).toHaveText(`${enName} Privacy Policy`);
+    await expect(body).toContainText('Pre-release draft');
+    await expect(body.getByRole('heading', { name: 'Optional in-app purchases' })).toHaveCount(acceptsTips ? 1 : 0);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
+    await page.reload();
+    await expect(body.locator('h1')).toHaveText(`${enName} Privacy Policy`);
+  }
 });
 
 test('app privacy policy preserves data and advertising boundaries in every language', async ({ page }) => {
