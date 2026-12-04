@@ -56,10 +56,18 @@
     "tagline": "익숙한 한 판, 새로운 여유.",
     "description": "프리셀과 스파이더 솔리테어를 한 앱에서 즐기는 1인용 카드 게임.",
     "category": "게임",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/solitaire-duo/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-11-29"
+    "policy_status": "개인정보처리방침 · 2026-11-29",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6835057221",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6835057221",
+        "en": "https://apps.apple.com/us/app/id6835057221"
+      }
+    }
   },
   {
     "slug": "itkcert",

@@ -422,6 +422,23 @@ window.WHITESHEEP_TRANSLATIONS = {
     '새로운 만남부터 필요한 도움까지, 여기서 이어집니다.': '新しい発見からサポートまで、ここでつながります。',
     '게임과 앱 살펴보기 ↗': 'ゲーム・アプリを見る ↗',
     '지금 만들고 있어요.': 'ただいま制作中。',
+    '분류별 둘러보기': 'カテゴリから探す',
+    '게임과 앱을 한곳에서': 'ゲームとアプリを、ひとつの場所で',
+    'WhiteSheep Game Studio의 게임과 학습 앱을 둘러보세요.': 'WhiteSheep Game Studioのゲームと学習アプリをご覧ください。',
+    '게임·앱 지원': 'ゲーム・アプリのサポート',
+    '안내된 플랫폼': '掲載プラットフォーム',
+    '게임과 앱 · WhiteSheep Game Studio': 'ゲーム・アプリ · WhiteSheep Game Studio',
+    정렬: '並び順',
+    이름순: '名前順',
+    기본순: '標準',
+    초기화: 'リセット',
+    이전: '前へ',
+    다음: '次へ',
+    '대표 게임과 앱': '注目のゲーム・アプリ',
+    분류: 'カテゴリ',
+    '전체 분류': 'すべてのカテゴリ',
+    '카탈로그 페이지 이동': 'カタログのページ移動',
+    '페이지를 찾을 수 없습니다 · WhiteSheep Game Studio': 'ページが見つかりません · WhiteSheep Game Studio',
     '모든 게임과 앱 →': 'すべてのゲーム・アプリ →',
     '발견하는 곳도,': '見つける場所も、',
     '도움받는 곳도 하나로.': 'サポートもひとつに。',
@@ -1748,6 +1765,23 @@ window.WHITESHEEP_TRANSLATIONS = {
     '새로운 만남부터 필요한 도움까지, 여기서 이어집니다.': 'From discovering something new to finding support, it all starts here.',
     '게임과 앱 살펴보기 ↗': 'Explore Games & Apps ↗',
     '지금 만들고 있어요.': "What we're making.",
+    '분류별 둘러보기': 'Browse by category',
+    '게임과 앱을 한곳에서': 'Games & apps in one place',
+    'WhiteSheep Game Studio의 게임과 학습 앱을 둘러보세요.': 'Explore the games and learning apps from WhiteSheep Game Studio.',
+    '게임·앱 지원': 'Game & app support',
+    '안내된 플랫폼': 'Listed platforms',
+    '게임과 앱 · WhiteSheep Game Studio': 'Games & Apps · WhiteSheep Game Studio',
+    정렬: 'Sort by',
+    이름순: 'Name',
+    기본순: 'Default',
+    초기화: 'Reset',
+    이전: 'Previous',
+    다음: 'Next',
+    '대표 게임과 앱': 'Featured games & apps',
+    분류: 'Category',
+    '전체 분류': 'All categories',
+    '카탈로그 페이지 이동': 'Catalog pagination',
+    '페이지를 찾을 수 없습니다 · WhiteSheep Game Studio': 'Page not found · WhiteSheep Game Studio',
     '모든 게임과 앱 →': 'All games & apps →',
     '발견하는 곳도,': 'One place to discover,',
     '도움받는 곳도 하나로.': 'one place for support.',
@@ -2664,7 +2698,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       'nav.about': '스튜디오',
       'nav.support': '문의',
       'footer.privacy': '웹사이트 개인정보 안내',
-      'directory.count': '{count}개 / 전체 {total}개'
+      'directory.count': '{count}개 / 전체 {total}개',
+      'directory.page': '{page} / {pages} 페이지'
     },
     ja: {
       'lang.label': '言語を変更',
@@ -2676,7 +2711,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       'nav.about': 'スタジオ',
       'nav.support': 'お問い合わせ',
       'footer.privacy': 'ウェブサイトのプライバシー',
-      'directory.count': '全{total}件中{count}件'
+      'directory.count': '全{total}件中{count}件',
+      'directory.page': '{page} / {pages} ページ'
     },
     en: {
       'lang.label': 'Change language',
@@ -2688,7 +2724,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       'nav.about': 'Studio',
       'nav.support': 'Contact',
       'footer.privacy': 'Website Privacy',
-      'directory.count': '{count} / {total} total'
+      'directory.count': '{count} / {total} total',
+      'directory.page': 'Page {page} of {pages}'
     }
   };
   window.WHITESHEEP_UI_TRANSLATIONS = languages;

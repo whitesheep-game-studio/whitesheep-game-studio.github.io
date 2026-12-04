@@ -28,12 +28,12 @@ test('language switching translates homepage and persists', async ({ page }) => 
   await expect(page.locator('#language-menu')).toBeHidden();
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="en"]').click();
-  await expect(page.locator('h1')).toContainText('Small moments of joy');
+  await expect(page.locator('h1')).toContainText('Games & apps in one place');
   await page.reload();
-  await expect(page.locator('h1')).toContainText('Small moments of joy');
+  await expect(page.locator('h1')).toContainText('Games & apps in one place');
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ja"]').click();
-  await expect(page.locator('h1')).toContainText('小さな楽しさを');
+  await expect(page.locator('h1')).toContainText('ゲームとアプリを、ひとつの場所で');
 });
 test('app search and mobile layout', async ({ page }) => {
   await page.goto('/apps/');
@@ -41,7 +41,7 @@ test('app search and mobile layout', async ({ page }) => {
   await page.locator('#app-search').fill('nothing-found-123');
   await expect(page.locator('[data-app]:visible')).toHaveCount(0);
   await page.locator('#app-search').fill('');
-  await expect(page.locator('[data-app]:visible')).toHaveCount(23);
+  await expect(page.locator('[data-app]:visible')).toHaveCount(12);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
 });
 test('homepage accessibility', async ({ page }) => {
@@ -55,8 +55,8 @@ test('localized counts preserve filters and update in all three languages', asyn
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="en"]').click();
   await page.locator('#app-status').selectOption('출시 예정');
-  await expect(page.locator('[data-app]:visible')).toHaveCount(20);
-  await expect(page.locator('#app-count')).toHaveText('20 / 23 total');
+  await expect(page.locator('[data-app]:visible')).toHaveCount(12);
+  await expect(page.locator('#app-count')).toHaveText('19 / 23 total');
   await page.locator('#app-search').fill('no-match-ci');
   await expect(page.locator('#app-count')).toHaveText('0 / 23 total');
   await page.locator('#language-trigger').click();
@@ -64,12 +64,12 @@ test('localized counts preserve filters and update in all three languages', asyn
   await expect(page.locator('#app-count')).toHaveText('全23件中0件');
   await expect(page.locator('#app-search')).toHaveValue('no-match-ci');
   await page.locator('#app-search').fill('');
-  await expect(page.locator('#app-count')).toHaveText('全23件中20件');
+  await expect(page.locator('#app-count')).toHaveText('全23件中19件');
   await page.locator('#app-status').selectOption('출시');
-  await expect(page.locator('[data-app]:visible')).toHaveCount(3);
+  await expect(page.locator('[data-app]:visible')).toHaveCount(4);
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ko"]').click();
-  await expect(page.locator('#app-count')).toHaveText('3개 / 전체 23개');
+  await expect(page.locator('#app-count')).toHaveText('4개 / 전체 23개');
 });
 
 test('release candidates publish only draft policy and support content, with app-specific purchase handling', async ({ page }) => {
@@ -196,15 +196,17 @@ for (const [locale, status, label, playLabel] of [
     for (const route of ['/', '/apps/', '/apps/kanjigyeol/']) {
       await page.goto(route);
       await expect(page.locator('html')).toHaveAttribute('lang', locale);
-      const badge = page.getByRole('link', { name: label, exact: true }).first();
-      const playBadge = page.getByRole('link', { name: playLabel, exact: true }).first();
+      const app = route === '/apps/kanjigyeol/' ? page.locator('main') : page.locator('[data-slug="kanjigyeol"]');
+      const badge = app.getByRole('link', { name: label, exact: true }).first();
+      const playBadge = app.getByRole('link', { name: playLabel, exact: true }).first();
       await expect(badge).toHaveAttribute('href', APP_STORE_HREF);
       await expect(playBadge).toHaveAttribute('href', PLAY_STORE_HREF);
-      await expect(page.locator('.status').first()).toHaveText(status);
+      await expect(app.locator('.status').first()).toHaveText(status);
       await expect(badge.locator('img')).toBeVisible();
       await expect(playBadge.locator('img')).toBeVisible();
-      const icon = page.locator('img[src="/assets/kanjigyeol/icon.svg"]').first();
+      const icon = app.locator('img[src="/assets/kanjigyeol/icon.svg"]').first();
       await expect(icon).toBeVisible();
+      await icon.scrollIntoViewIfNeeded();
       expect(await icon.evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
       expect(await badge.locator('img').evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
       expect(await playBadge.locator('img').evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);

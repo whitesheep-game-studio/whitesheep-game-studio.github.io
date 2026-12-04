@@ -130,12 +130,6 @@
       "locations": ["privacy/index.html:text"]
     },
     {
-      "id": "text.c71e61023a040d2b1e84",
-      "source": "게임과 앱 · WhiteSheep Game Studio",
-      "locales": ["en", "ja"],
-      "locations": ["404.html:meta:og:title", "404.html:title", "apps/index.html:meta:og:title", "apps/index.html:title"]
-    },
-    {
       "id": "text.cbf7d701dd7b428a7c25",
       "source": "학습 위치·열람 기록·테마는 기기에 저장됩니다. 운영자가 서버에서 기록을 조회하거나 복구할 수 없습니다. 앱 삭제·OS 데이터 삭제·백업 설정에 따라 기록이 사라지거나 복원될 수 있습니다.",
       "locales": ["en", "ja"],
@@ -170,12 +164,6 @@
       "source": "펼친 책을 표현한 칸지결 심벌",
       "locales": ["en", "ja"],
       "locations": ["apps/kanjigyeol/index.html:alt"]
-    },
-    {
-      "id": "text.f1e139cc8a3c86c9a59f",
-      "source": "학습 · Android / iOS",
-      "locales": ["en", "ja"],
-      "locations": ["404.html:text", "apps/index.html:text", "index.html:text", "support/index.html:text"]
     },
     {
       "id": "text.f7de9841bbf87b2445c0",
