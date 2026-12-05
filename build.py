@@ -220,6 +220,71 @@ def catalog_page(apps,categories):
 </div>'''
 
 
+def app_help_pages(registered_slugs):
+    """Publish App Store support links for apps that are not in the catalog yet."""
+    help_apps = json.loads((ROOT / 'content/app-help.json').read_text(encoding='utf-8'))
+    slugs = [app['slug'] for app in help_apps]
+    if (len(set(slugs)) != len(slugs) or set(slugs) & set(registered_slugs)
+            or any(not re.fullmatch(r'[a-z][a-z0-9-]*', slug) for slug in slugs)):
+        raise ValueError('App help slugs must be unique and separate from the app catalog')
+
+    routes = []
+    contact = f'<p class="contact"><a href="mailto:{EMAIL}">{EMAIL}</a></p>'
+    for app in help_apps:
+        name, slug = escape(app['name']), app['slug']
+        scope = escape(app['scope'])
+        root = f'apps/{slug}'
+        local_data, store_purchases = {
+            'storekit': ('학습 진도와 풀이 기록, 북마크, 마지막 학습 위치, 표시 언어와 화면 설정은 해당 기능을 사용할 때 기기에 저장됩니다. 이 앱은 스튜디오 계정 없이 이용하며 스튜디오는 기기의 학습 기록을 원격으로 조회하거나 복구할 수 없습니다.', '<p>앱은 시작하거나 다시 열 때 스토어 결제 상태를 확인할 수 있습니다. 스토어에 개발자 응원 상품이 제공되는 버전에서는 상품과 거래 상태를 스토어에서 받아 처리하고 응원 기록을 기기에 저장합니다. 결제수단과 스토어 계정은 Apple 또는 Google이 처리하며, 앱은 카드번호를 받지 않습니다.</p>'),
+            'study': ('학습 진도와 풀이 기록, 북마크, 마지막 학습 위치, 표시 언어와 화면 설정은 해당 기능을 사용할 때 기기에 저장됩니다. 이 앱은 스튜디오 계정 없이 이용하며 스튜디오는 기기의 학습 기록을 원격으로 조회하거나 복구할 수 없습니다.', ''),
+            'reading': ('읽기 위치와 계획, 완료 기록, 북마크, 사용자가 작성한 묵상·기도 메모, 표시 설정은 기기에 저장됩니다. 이 앱은 스튜디오 계정 없이 이용하며 스튜디오는 기기의 독서 기록이나 메모를 원격으로 조회하거나 복구할 수 없습니다. 문의 메일에 개인 메모를 보내지 마세요.', ''),
+        }[app['profile']]
+        support = f'''<article class="doc">
+<p class="eyebrow">출시 준비 중</p>
+<h1><span>{name}</span> <span>지원</span></h1>
+<p class="lead">{scope}</p>
+<h2>문의·오류 제보·개인정보 관련 요청</h2>
+{contact}
+<h2>문의할 때 알려 주세요</h2>
+<p>앱 버전과 기기·운영체제, 문제가 생기는 순서를 알려 주세요. 내용 오류라면 과목·단원 또는 읽고 있던 부분도 적어 주세요. 화면을 첨부할 때는 이름이나 개인 기록을 가려 주세요.</p>
+<p><a href="/{root}/privacy/">개인정보처리방침</a></p>
+</article>'''
+        privacy = f'''<article class="doc">
+<p class="eyebrow">출시 준비 중</p>
+<h1><span>{name}</span> <span>개인정보처리방침</span></h1>
+<p class="lead">앱과 문의의 개인정보 처리 안내</p>
+<p class="meta">최종 갱신 2026년 12월 5일</p>
+<h2>운영자와 적용 범위</h2>
+<p>초록지붕이층집(WhiteSheep Game Studio)이 운영합니다. 이 안내는 출시 준비 중인 앱과 문의에 적용됩니다. 출시판의 처리 방식이 달라지면 이 페이지를 갱신합니다.</p>
+<h2>기기에 저장하는 정보</h2>
+<p>{local_data}</p>
+<p>이 기록은 기기의 앱 데이터에서 지울 수 있습니다. 기기 백업·복원 설정에 따라 앱을 다시 설치할 때 이전 기록이 복원될 수 있습니다.</p>
+<h2>광고와 스토어 결제</h2>
+<p>현재 출시 준비 구성에서는 앱 광고를 표시하지 않습니다. 초기 설정에서는 유료 기능과 개발자 응원 상품이 활성화되어 있지 않습니다.</p>
+{store_purchases}
+<h2>문의 정보와 보유 기간</h2>
+<p>이메일로 문의하면 회신 주소, 제목·본문과 선택적으로 첨부한 자료를 오류 확인과 답변에 사용합니다. 일반 Gmail로 처리하며, 문의가 끝난 뒤 90일 이내 삭제합니다. 법령상 보존이나 분쟁 대응이 필요할 경우에는 근거와 보유 기간을 별도로 확인합니다. 비밀번호, 인증번호, 민감한 기록은 보내지 마세요.</p>
+<h2>웹사이트에 접속할 때</h2>
+<p>GitHub Pages에서 이 페이지를 제공합니다. GitHub는 제공과 보안을 위해 접속 관련 정보를 처리할 수 있습니다. 이 사이트는 문의 폼과 분석 스크립트를 사용하지 않으며, 선택한 언어를 브라우저에 저장합니다.</p>
+<p>이메일과 호스팅 서비스는 미국을 포함한 여러 국가에서 정보를 처리할 수 있습니다. 각 서비스의 개인정보 안내를 확인할 수 있습니다.</p>
+<ul>
+<li><a href="https://policies.google.com/privacy">Google 개인정보처리방침</a></li>
+<li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a></li>
+</ul>
+<h2>열람·정정·삭제 요청</h2>
+<p>운영자가 보유한 문의 정보의 열람·정정·삭제·처리 정지는 아래 이메일로 요청할 수 있습니다.</p>
+{contact}
+<p><a href="/{root}/support/">지원</a></p>
+</article>'''
+        for part, label, content in (
+            ('support', '지원', support), ('privacy', '개인정보 안내', privacy)
+        ):
+            route = f'{root}/{part}'
+            write_page(route, f"{app['name']} · {label}", content)
+            routes.append(route)
+    return routes
+
+
 def main():
     apps=json.loads((ROOT/'apps.json').read_text(encoding='utf-8'))
     slugs=[a['slug'] for a in apps]
@@ -255,6 +320,7 @@ def main():
             trail=f'<div class="app-nav"><a href="/apps/">게임과 앱</a><span>/</span><a href="/apps/{slug}/">{escape(app["name"])}</a><a href="/apps/{slug}/support/">지원</a><a href="/apps/{slug}/privacy/">개인정보</a><a href="/apps/{slug}/terms/">이용약관</a></div>'
             write_page(route,title,trail+content.read_text(encoding='utf-8').replace('<!-- app-store -->',app_store_badge(app)))
             routes.append(route)
+    routes.extend(app_help_pages(slugs))
     write_page('','페이지를 찾을 수 없습니다','<article class="doc"><h1>페이지를 찾을 수 없습니다</h1><p><a class="button" href="/apps/">게임과 앱 살펴보기 ↗</a></p></article>',filename='404.html')
     (OUT/'.nojekyll').write_text('',encoding='utf-8',newline='\n')
     (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n',encoding='utf-8',newline='\n')
