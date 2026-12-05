@@ -1426,7 +1426,11 @@ window.WHITESHEEP_TRANSLATIONS = {
     '매일매일 한국사 공부': '毎日 韓国史の勉強',
     '한국사와 한국사능력검정시험 학습': '韓国史と韓国史能力検定試験の学習',
     '매일매일 한국사 공부 · 지원 · WhiteSheep Game Studio': '毎日 韓国史の勉強 · サポート · WhiteSheep Game Studio',
-    '매일매일 한국사 공부 · 개인정보 안내 · WhiteSheep Game Studio': '毎日 韓国史の勉強 · プライバシーポリシー · WhiteSheep Game Studio'
+    '매일매일 한국사 공부 · 개인정보 안내 · WhiteSheep Game Studio': '毎日 韓国史の勉強 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 디자인자격증 공부': 'ポケット デザイン資格学習',
+    '디자인 기초와 서비스·경험디자인기사 시험 학습': 'デザインの基礎と韓国のサービス・経験デザイン技師試験の学習',
+    '포켓 디자인자격증 공부 · 지원 · WhiteSheep Game Studio': 'ポケット デザイン資格学習 · サポート · WhiteSheep Game Studio',
+    '포켓 디자인자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット デザイン資格学習 · プライバシーポリシー · WhiteSheep Game Studio'
   },
   en: {
     'CPU Marine · 개인정보 안내 · WhiteSheep Game Studio': 'CPU Marine · Privacy Policy · WhiteSheep Game Studio',
@@ -2867,7 +2871,11 @@ window.WHITESHEEP_TRANSLATIONS = {
     '매일매일 한국사 공부': 'Daily Korean History Study',
     '한국사와 한국사능력검정시험 학습': 'Study Korean history and prepare for the Korean History Proficiency Test',
     '매일매일 한국사 공부 · 지원 · WhiteSheep Game Studio': 'Daily Korean History Study · Support · WhiteSheep Game Studio',
-    '매일매일 한국사 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Daily Korean History Study · Privacy Policy · WhiteSheep Game Studio'
+    '매일매일 한국사 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Daily Korean History Study · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 디자인자격증 공부': 'Pocket Design Study',
+    '디자인 기초와 서비스·경험디자인기사 시험 학습': 'Study design fundamentals and prepare for Korea’s Service and Experience Design Engineer exam',
+    '포켓 디자인자격증 공부 · 지원 · WhiteSheep Game Studio': 'Pocket Design Study · Support · WhiteSheep Game Studio',
+    '포켓 디자인자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Design Study · Privacy Policy · WhiteSheep Game Studio'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */

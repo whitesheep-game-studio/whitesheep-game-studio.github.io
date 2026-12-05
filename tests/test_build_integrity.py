@@ -81,7 +81,7 @@ class BuildIntegrityTests(unittest.TestCase):
 
     def test_app_help_routes_stay_out_of_catalog_and_disclose_relevant_data(self):
         apps = json.loads((ROOT / "content/app-help.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(apps), 15)
+        self.assertEqual(len(apps), 16)
         catalog = (self.output / "apps/index.html").read_text(encoding="utf-8")
         for app in apps:
             slug = app["slug"]
