@@ -88,5 +88,11 @@
     "name": "매일매일 한국사 공부",
     "profile": "study",
     "scope": "한국사와 한국사능력검정시험 학습"
+  },
+  {
+    "slug": "pocket-design",
+    "name": "포켓 디자인자격증 공부",
+    "profile": "study",
+    "scope": "디자인 기초와 서비스·경험디자인기사 시험 학습"
   }
 ]
