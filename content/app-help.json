@@ -37,19 +37,19 @@
   },
   {
     "slug": "pocket-insurance",
-    "name": "포켓 보험",
+    "name": "포켓 보험자격증 공부",
     "profile": "study",
     "scope": "한국 보험 관련 자격시험 학습"
   },
   {
     "slug": "pocket-counselor",
-    "name": "포켓 상담사",
+    "name": "포켓 상담자격증 공부",
     "profile": "study",
     "scope": "한국 상담 분야 자격시험 학습"
   },
   {
     "slug": "pocket-lawyer",
-    "name": "포켓 변호사",
+    "name": "포켓 법률자격증 공부",
     "profile": "storekit",
     "scope": "한국 변호사·법무사·행정사 시험 학습"
   },
