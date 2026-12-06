@@ -692,7 +692,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       'ITパスポートの公開過去問題とIT用語を日本語の原文で学べる学習アプリ、IT国家資格 勉強。',
     'Android 출시 예정': 'Android公開予定',
     '앱 알아보기 ↓': 'アプリを見る ↓',
-    '펼친 책과 톱니, 실뭉치를 표현한 포켓 IT 자격증 공부(일본) 심벌': '開いた本、歯車、毛糸玉を表したIT国家資格 勉強のシンボル',
+    '주머니에 든 반도체 칩을 그린 포켓 IT 자격증 공부(일본) 아이콘': 'ポケットに入った半導体チップを描いた日本IT資格の学習アプリアイコン',
     '기출은 원문 그대로,': '過去問は原文のまま、',
     '도움은 내 수준에 맞게.': 'サポートは自分のレベルに合わせて。',
     'IPA가 공개한 IT 패스포트 시험 공개 문제 200문항을 출제 이미지 그대로 풀어 보고, IT 용어 500개를 일본어·한국어·영어로 확인합니다. 일본어 이해도에 따라 번역과 후리가나 표시를 고를 수 있습니다.':
@@ -2141,7 +2141,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       'A study app for the public IT Passport past questions and IT terms in the original Japanese: Japanese IT Cert Study.',
     'Android 출시 예정': 'Android coming soon',
     '앱 알아보기 ↓': 'Explore the app ↓',
-    '펼친 책과 톱니, 실뭉치를 표현한 포켓 IT 자격증 공부(일본) 심벌': 'Japanese IT Cert Study symbol showing an open book, a gear and a ball of yarn',
+    '주머니에 든 반도체 칩을 그린 포켓 IT 자격증 공부(일본) 아이콘': 'Japanese IT certification study app icon showing a microchip in a pocket',
     '기출은 원문 그대로,': 'Past questions as published,',
     '도움은 내 수준에 맞게.': 'support that fits your level.',
     'IPA가 공개한 IT 패스포트 시험 공개 문제 200문항을 출제 이미지 그대로 풀어 보고, IT 용어 500개를 일본어·한국어·영어로 확인합니다. 일본어 이해도에 따라 번역과 후리가나 표시를 고를 수 있습니다.':
