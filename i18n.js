@@ -173,16 +173,16 @@ window.WHITESHEEP_TRANSLATIONS = {
     'Yarn Worm Rescue 서비스 이용약관': '毛糸ムシ救出 サービス利用規約',
     '이 조건은 이 게임과 관련 지원에 적용합니다. 게임은 정상적인 개인 이용 목적으로 제공되며 제3자 구성 요소에는 각 라이선스가 적용됩니다.':
       'この利用条件は本ゲームと関連サポートに適用されます。ゲームは通常の個人利用を想定して提供され、第三者コンポーネントには各ライセンスが適用されます。',
-    '매일매일 물류·유통 공부': '毎日 物流・流通の勉強',
+    '포켓 물류, 유통관리사': 'ポケット物流・流通管理士',
     '물류관리사와 유통·전자상거래 자격을 위한 오프라인 학습 앱입니다. 물류관리사 기출 풀이와 관련 법령 열람을 제공합니다.':
       '韓国の物流管理士、流通・電子商取引の資格向けのオフライン学習アプリです。物流管理士の過去問題と関連法令を閲覧できます。',
     학습: '学習',
-    '매일매일 물류·유통 공부 · WhiteSheep Game Studio': '毎日 物流・流通の勉強 · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 지원 · WhiteSheep Game Studio': '毎日 物流・流通の勉強 · サポート · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 개인정보 안내 · WhiteSheep Game Studio': '毎日 物流・流通の勉強 · プライバシーポリシー · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 출처·이용 조건 · WhiteSheep Game Studio': '毎日 物流・流通の勉強 · 出典・利用条件 · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 서비스 이용약관 · WhiteSheep Game Studio': '毎日 物流・流通の勉強 · サービス利用規約 · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 개인정보처리방침': '毎日 物流・流通の勉強 プライバシーポリシー',
+    '포켓 물류, 유통관리사 · WhiteSheep Game Studio': 'ポケット物流・流通管理士 · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 지원 · WhiteSheep Game Studio': 'ポケット物流・流通管理士 · サポート · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット物流・流通管理士 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット物流・流通管理士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット物流・流通管理士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 개인정보처리방침': 'ポケット物流・流通管理士 プライバシーポリシー',
     '계정, 자체 학습 서버, 광고 및 별도 분석 도구를 사용하지 않습니다. 학습 기록은 운영자에게 전송하지 않습니다. 선택적 스토어 결제와 이메일 문의에는 아래 처리가 적용됩니다.':
       'アカウント、独自の学習サーバー、広告、独自の分析ツールは使用しません。学習履歴は運営者に送信されません。任意のストア決済とメールでのお問い合わせについては以下をご確認ください。',
     '학습 기록, 기출 선택 답안, 오답, 북마크와 화면 설정이 기기에 저장됩니다. 저장한 답안은 다시 열어 이어 풀거나 복습할 때 사용합니다.':
@@ -196,38 +196,38 @@ window.WHITESHEEP_TRANSLATIONS = {
       '開発者の応援は任意の商品です。購入の有無にかかわらず学習機能を利用できます。ストアアカウントと支払い方法はGoogle Playが処理します。アプリは商品情報、購入状態、取引識別情報を受け取って購入を処理し、応援の記録を端末内に保存します。アプリの起動時に未完了の購入を確認することがあります。カード番号や支払い方法の情報は受け取らず、アプリが購入情報を独自のサーバーに送信することもありません。運営者はストアから販売者に提供される注文・販売記録を確認できます。返金は各ストアの手続きに従います。',
     '스토어는 다운로드, 업데이트, 결제와 관련된 활동을 자체 방침에 따라 처리할 수 있습니다. 이와 별도로, 이메일과 사이트 방문의 처리 방식은 웹사이트 개인정보 안내에서 확인할 수 있습니다.':
       'ストアはダウンロード、更新、購入に関する活動を各自の方針に従って処理することがあります。メールとサイト訪問に関する取り扱いは、ウェブサイトのプライバシー案内をご確認ください。',
-    '매일매일 물류·유통 공부 지원': '毎日 物流・流通の勉強 サポート',
+    '포켓 물류, 유통관리사 지원': 'ポケット物流・流通管理士 サポート',
     '과목 이름, 시험 연도와 문항 번호 또는 법령 이름과 조문을 함께 적어 주세요. 앱 버전, 기기와 운영체제, 재현 순서도 확인에 도움이 됩니다.':
       '科目名、試験年度と問題番号、または法令名と条文をお知らせください。アプリのバージョン、端末とOS、再現手順も確認に役立ちます。',
-    '매일매일 물류·유통 공부 출처·이용 조건': '毎日 物流・流通の勉強 出典・利用条件',
+    '포켓 물류, 유통관리사 출처·이용 조건': 'ポケット物流・流通管理士 出典・利用条件',
     '물류관리사 기출과 최종 정답의 출처는 Q-Net입니다. 유통·전자상거래 자격 안내는 대한상공회의소 자격평가사업단을, 법령 원문은 국가법령정보센터를 참고합니다. 이 앱은 시험 시행기관의 공식 서비스가 아닙니다.':
       '物流管理士の過去問題と最終解答の出典はQ-Netです。流通・電子商取引の資格情報は大韓商工会議所の資格評価事業団を、法令原文は国家法令情報センターを参照しています。このアプリは試験実施機関の公式サービスではありません。',
     'Q-Net 자격 정보': 'Q-Net資格情報',
     '대한상공회의소 자격평가사업단': '大韓商工会議所 資格評価事業団',
     국가법령정보센터: '国家法令情報センター',
-    '매일매일 물류·유통 공부 서비스 이용약관': '毎日 物流・流通の勉強 サービス利用規約',
+    '포켓 물류, 유통관리사 서비스 이용약관': 'ポケット物流・流通管理士 サービス利用規約',
     '이 앱은 비공식 학습 보조 자료이며 시험 성적이나 합격을 보장하지 않습니다. 시험 일정, 출제 기준과 법령의 최신 내용은 공식 안내를 확인해 주세요.':
       'このアプリは非公式の学習補助資料で、試験の得点や合格を保証するものではありません。試験日程、出題基準、最新の法令は公式情報をご確認ください。',
     '개발자 응원으로 학습 기능이 바뀌지 않습니다. 결제와 환불은 스토어의 절차와 관련 법령을 따릅니다.':
       '開発者を応援しても学習機能は変わりません。決済と返金には、ストアの手続きと関連法令が適用されます。',
-    '매일매일 공인중개사·주택관리사 공부': '毎日 韓国公認仲介士・住宅管理士の勉強',
+    '포켓 공인중개사, 주택관리사보': 'ポケット公認仲介士・住宅管理士補',
     '공인중개사·주택관리사보 기출을 풀고 공식 최종정답으로 확인하는 오프라인 학습 앱입니다. 민법 전문을 열람할 수 있습니다.':
       '韓国の公認仲介士・住宅管理士補の過去問題を解き、公式の最終解答を確認できるオフライン学習アプリです。韓国の民法全文を閲覧できます。',
-    '매일매일 공인중개사·주택관리사 공부 · WhiteSheep Game Studio': '毎日 韓国公認仲介士・住宅管理士の勉強 · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 지원 · WhiteSheep Game Studio': '毎日 韓国公認仲介士・住宅管理士の勉強 · サポート · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 개인정보 안내 · WhiteSheep Game Studio': '毎日 韓国公認仲介士・住宅管理士の勉強 · プライバシーポリシー · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 출처·이용 조건 · WhiteSheep Game Studio': '毎日 韓国公認仲介士・住宅管理士の勉強 · 出典・利用条件 · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 서비스 이용약관 · WhiteSheep Game Studio': '毎日 韓国公認仲介士・住宅管理士の勉強 · サービス利用規約 · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 개인정보처리방침': '毎日 韓国公認仲介士・住宅管理士の勉強 プライバシーポリシー',
+    '포켓 공인중개사, 주택관리사보 · WhiteSheep Game Studio': 'ポケット公認仲介士・住宅管理士補 · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 지원 · WhiteSheep Game Studio': 'ポケット公認仲介士・住宅管理士補 · サポート · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット公認仲介士・住宅管理士補 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット公認仲介士・住宅管理士補 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット公認仲介士・住宅管理士補 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 개인정보처리방침': 'ポケット公認仲介士・住宅管理士補 プライバシーポリシー',
     '학습 기록, 기출 답안, 오답 복습 대기 목록, 북마크와 화면 설정이 기기에 저장됩니다. 기출 답안과 오답은 앱에서 과목별로 초기화할 수 있습니다.':
       '学習履歴、過去問題の解答、誤答の復習リスト、ブックマーク、画面設定は端末に保存されます。過去問題の解答と誤答はアプリで科目ごとにリセットできます。',
-    '매일매일 공인중개사·주택관리사 공부 지원': '毎日 韓国公認仲介士・住宅管理士の勉強 サポート',
+    '포켓 공인중개사, 주택관리사보 지원': 'ポケット公認仲介士・住宅管理士補 サポート',
     '공인중개사·주택관리사보 중 해당 시험 이름과 과목, 회차 또는 문항 번호를 적어 주세요. 민법은 표시된 조문과 판본을 알려 주세요.':
       '公認仲介士・住宅管理士補のうち、該当する試験名、科目、実施回または問題番号をお知らせください。民法については表示された条文と版をお知らせください。',
-    '매일매일 공인중개사·주택관리사 공부 출처·이용 조건': '毎日 韓国公認仲介士・住宅管理士の勉強 出典・利用条件',
+    '포켓 공인중개사, 주택관리사보 출처·이용 조건': 'ポケット公認仲介士・住宅管理士補 出典・利用条件',
     '공인중개사·주택관리사보 기출과 최종정답은 Q-Net에서, 민법 전문은 국가법령정보센터에서 확인할 수 있습니다. 이 앱은 시험 시행기관의 공식 서비스가 아닙니다.':
       '公認仲介士・住宅管理士補の過去問題と最終解答はQ-Netで、韓国の民法全文は国家法令情報センターで確認できます。このアプリは試験実施機関の公式サービスではありません。',
-    '매일매일 공인중개사·주택관리사 공부 서비스 이용약관': '毎日 韓国公認仲介士・住宅管理士の勉強 サービス利用規約',
+    '포켓 공인중개사, 주택관리사보 서비스 이용약관': 'ポケット公認仲介士・住宅管理士補 サービス利用規約',
     '전체 16개': '全16件',
     '2026년 12월 1일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': '2026年12月1日更新・iOS広告の変更はアプリ1.1.0から適用',
     '뜻과 독음, 사용단어와 암기 팁을 함께 읽는 일본어 한자 학습 앱.': '意味と読み、使用単語と暗記のヒントを一緒に学ぶ日本語漢字学習アプリ。',
@@ -1615,16 +1615,16 @@ window.WHITESHEEP_TRANSLATIONS = {
     'Yarn Worm Rescue 서비스 이용약관': 'Yarn Worm Rescue Terms of Service',
     '이 조건은 이 게임과 관련 지원에 적용합니다. 게임은 정상적인 개인 이용 목적으로 제공되며 제3자 구성 요소에는 각 라이선스가 적용됩니다.':
       'These terms cover this game and its support. The game is provided for ordinary personal use, and third-party components remain subject to their own licenses.',
-    '매일매일 물류·유통 공부': 'Daily Logistics & Distribution',
+    '포켓 물류, 유통관리사': 'Pocket Logistics & Distribution Manager',
     '물류관리사와 유통·전자상거래 자격을 위한 오프라인 학습 앱입니다. 물류관리사 기출 풀이와 관련 법령 열람을 제공합니다.':
       'An offline study app for Korean logistics, distribution and e-commerce qualifications, with past logistics questions and relevant statutes.',
     학습: 'Study',
-    '매일매일 물류·유통 공부 · WhiteSheep Game Studio': 'Daily Logistics & Distribution · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 지원 · WhiteSheep Game Studio': 'Daily Logistics & Distribution · Support · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Daily Logistics & Distribution · Privacy Policy · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Daily Logistics & Distribution · Sources & credits · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'Daily Logistics & Distribution · Terms of Service · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 개인정보처리방침': 'Daily Logistics & Distribution Privacy Policy',
+    '포켓 물류, 유통관리사 · WhiteSheep Game Studio': 'Pocket Logistics & Distribution Manager · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 지원 · WhiteSheep Game Studio': 'Pocket Logistics & Distribution Manager · Support · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Logistics & Distribution Manager · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Logistics & Distribution Manager · Sources & credits · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Logistics & Distribution Manager · Terms of Service · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 개인정보처리방침': 'Pocket Logistics & Distribution Manager Privacy Policy',
     '계정, 자체 학습 서버, 광고 및 별도 분석 도구를 사용하지 않습니다. 학습 기록은 운영자에게 전송하지 않습니다. 선택적 스토어 결제와 이메일 문의에는 아래 처리가 적용됩니다.':
       'The app has no accounts, dedicated study servers, ads or separate analytics tools. Study records are not sent to the operator. The sections below describe optional store purchases and email support.',
     '학습 기록, 기출 선택 답안, 오답, 북마크와 화면 설정이 기기에 저장됩니다. 저장한 답안은 다시 열어 이어 풀거나 복습할 때 사용합니다.':
@@ -1638,38 +1638,38 @@ window.WHITESHEEP_TRANSLATIONS = {
       'Developer tips are optional, and all study features are available without a purchase. Google Play handles store accounts and payment methods. The app receives product details, purchase status and transaction identifiers to process purchases and saves tip records on the device. It may check for unfinished purchases at startup. The app does not receive card numbers or payment method details, or send purchase information to its own servers. The operator may view the order and sales records the store makes available to sellers. Refunds follow the store’s procedures.',
     '스토어는 다운로드, 업데이트, 결제와 관련된 활동을 자체 방침에 따라 처리할 수 있습니다. 이와 별도로, 이메일과 사이트 방문의 처리 방식은 웹사이트 개인정보 안내에서 확인할 수 있습니다.':
       'Store providers may process downloads, updates and purchases under their own policies. See the website privacy notice for how email and site visits are handled.',
-    '매일매일 물류·유통 공부 지원': 'Daily Logistics & Distribution Support',
+    '포켓 물류, 유통관리사 지원': 'Pocket Logistics & Distribution Manager Support',
     '과목 이름, 시험 연도와 문항 번호 또는 법령 이름과 조문을 함께 적어 주세요. 앱 버전, 기기와 운영체제, 재현 순서도 확인에 도움이 됩니다.':
       'Include the subject, exam year and question number, or the statute and article. The app version, device, operating system and steps to reproduce are also helpful.',
-    '매일매일 물류·유통 공부 출처·이용 조건': 'Daily Logistics & Distribution Sources & credits',
+    '포켓 물류, 유통관리사 출처·이용 조건': 'Pocket Logistics & Distribution Manager Sources & credits',
     '물류관리사 기출과 최종 정답의 출처는 Q-Net입니다. 유통·전자상거래 자격 안내는 대한상공회의소 자격평가사업단을, 법령 원문은 국가법령정보센터를 참고합니다. 이 앱은 시험 시행기관의 공식 서비스가 아닙니다.':
       'Q-Net is the source for the logistics past questions and final answers. The Korea Chamber of Commerce and Industry provides distribution and e-commerce qualification information, and the Korean Law Information Center provides the statutory texts. This app is independent of the exam authorities.',
     'Q-Net 자격 정보': 'Q-Net qualifications',
     '대한상공회의소 자격평가사업단': 'Korea Chamber of Commerce and Industry qualifications',
     국가법령정보센터: 'Korean Law Information Center',
-    '매일매일 물류·유통 공부 서비스 이용약관': 'Daily Logistics & Distribution Terms of Service',
+    '포켓 물류, 유통관리사 서비스 이용약관': 'Pocket Logistics & Distribution Manager Terms of Service',
     '이 앱은 비공식 학습 보조 자료이며 시험 성적이나 합격을 보장하지 않습니다. 시험 일정, 출제 기준과 법령의 최신 내용은 공식 안내를 확인해 주세요.':
       'This independent study aid does not guarantee a score or exam result. See the official notices for current schedules, exam requirements and laws.',
     '개발자 응원으로 학습 기능이 바뀌지 않습니다. 결제와 환불은 스토어의 절차와 관련 법령을 따릅니다.':
       'Developer tips do not change study features. Payments and refunds follow the store’s procedures and applicable law.',
-    '매일매일 공인중개사·주택관리사 공부': 'Daily Real Estate Agent & Housing Manager Study',
+    '포켓 공인중개사, 주택관리사보': 'Pocket Real Estate Agent & Housing Manager',
     '공인중개사·주택관리사보 기출을 풀고 공식 최종정답으로 확인하는 오프라인 학습 앱입니다. 민법 전문을 열람할 수 있습니다.':
       'An offline study app with past questions and official final answer keys for Korea’s real estate agent and assistant housing manager exams, plus the text of the Civil Act.',
-    '매일매일 공인중개사·주택관리사 공부 · WhiteSheep Game Studio': 'Daily Real Estate Agent & Housing Manager Study · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 지원 · WhiteSheep Game Studio': 'Daily Real Estate Agent & Housing Manager Study · Support · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Daily Real Estate Agent & Housing Manager Study · Privacy Policy · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Daily Real Estate Agent & Housing Manager Study · Sources & credits · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'Daily Real Estate Agent & Housing Manager Study · Terms of Service · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 개인정보처리방침': 'Daily Real Estate Agent & Housing Manager Study Privacy Policy',
+    '포켓 공인중개사, 주택관리사보 · WhiteSheep Game Studio': 'Pocket Real Estate Agent & Housing Manager · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 지원 · WhiteSheep Game Studio': 'Pocket Real Estate Agent & Housing Manager · Support · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Real Estate Agent & Housing Manager · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Real Estate Agent & Housing Manager · Sources & credits · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Real Estate Agent & Housing Manager · Terms of Service · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 개인정보처리방침': 'Pocket Real Estate Agent & Housing Manager Privacy Policy',
     '학습 기록, 기출 답안, 오답 복습 대기 목록, 북마크와 화면 설정이 기기에 저장됩니다. 기출 답안과 오답은 앱에서 과목별로 초기화할 수 있습니다.':
       'Study progress, past-paper answers, the review list, bookmarks and display preferences are stored on your device. Past-paper answers and the review list can be reset by subject.',
-    '매일매일 공인중개사·주택관리사 공부 지원': 'Daily Real Estate Agent & Housing Manager Study Support',
+    '포켓 공인중개사, 주택관리사보 지원': 'Pocket Real Estate Agent & Housing Manager Support',
     '공인중개사·주택관리사보 중 해당 시험 이름과 과목, 회차 또는 문항 번호를 적어 주세요. 민법은 표시된 조문과 판본을 알려 주세요.':
       'Include the exam, subject, session or question number. For Civil Act issues, include the article and edition shown in the app.',
-    '매일매일 공인중개사·주택관리사 공부 출처·이용 조건': 'Daily Real Estate Agent & Housing Manager Study Sources & credits',
+    '포켓 공인중개사, 주택관리사보 출처·이용 조건': 'Pocket Real Estate Agent & Housing Manager Sources & credits',
     '공인중개사·주택관리사보 기출과 최종정답은 Q-Net에서, 민법 전문은 국가법령정보센터에서 확인할 수 있습니다. 이 앱은 시험 시행기관의 공식 서비스가 아닙니다.':
       'Q-Net provides past papers and final answer keys for Korea’s real estate agent and assistant housing manager exams. The Korean Law Information Center provides the Civil Act. This app is independent of the exam authorities.',
-    '매일매일 공인중개사·주택관리사 공부 서비스 이용약관': 'Daily Real Estate Agent & Housing Manager Study Terms of Service',
+    '포켓 공인중개사, 주택관리사보 서비스 이용약관': 'Pocket Real Estate Agent & Housing Manager Terms of Service',
     '전체 16개': '16 total',
     '2026년 12월 1일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': 'Updated December 1, 2026 · iOS ad changes apply from app version 1.1.0',
     '뜻과 독음, 사용단어와 암기 팁을 함께 읽는 일본어 한자 학습 앱.': 'Learn Japanese kanji with meanings, readings, vocabulary and memory tips.',
