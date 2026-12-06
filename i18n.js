@@ -1430,7 +1430,12 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 디자인자격증 공부': 'ポケット デザイン資格学習',
     '디자인 기초와 서비스·경험디자인기사 시험 학습': 'デザインの基礎と韓国のサービス・経験デザイン技師試験の学習',
     '포켓 디자인자격증 공부 · 지원 · WhiteSheep Game Studio': 'ポケット デザイン資格学習 · サポート · WhiteSheep Game Studio',
-    '포켓 디자인자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット デザイン資格学習 · プライバシーポリシー · WhiteSheep Game Studio'
+    '포켓 디자인자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット デザイン資格学習 · プライバシーポリシー · WhiteSheep Game Studio',
+    한문결: 'ハンムンギョル',
+    '한국 한자와 한자어, 사자성어·고전 읽기': '韓国漢字・漢字語、故事成語と古典の読解',
+    '한문결 · 지원 · WhiteSheep Game Studio': 'ハンムンギョル · サポート · WhiteSheep Game Studio',
+    '한문결 · 개인정보 안내 · WhiteSheep Game Studio': 'ハンムンギョル · プライバシーポリシー · WhiteSheep Game Studio',
+    '최종 갱신 2026년 12월 6일': '最終更新 2026年12月6日'
   },
   en: {
     'CPU Marine · 개인정보 안내 · WhiteSheep Game Studio': 'CPU Marine · Privacy Policy · WhiteSheep Game Studio',
@@ -2875,7 +2880,12 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 디자인자격증 공부': 'Pocket Design Study',
     '디자인 기초와 서비스·경험디자인기사 시험 학습': 'Study design fundamentals and prepare for Korea’s Service and Experience Design Engineer exam',
     '포켓 디자인자격증 공부 · 지원 · WhiteSheep Game Studio': 'Pocket Design Study · Support · WhiteSheep Game Studio',
-    '포켓 디자인자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Design Study · Privacy Policy · WhiteSheep Game Studio'
+    '포켓 디자인자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Design Study · Privacy Policy · WhiteSheep Game Studio',
+    한문결: 'HanjaGyeol',
+    '한국 한자와 한자어, 사자성어·고전 읽기': 'Study Korean Hanja and Hanja vocabulary, and read classical idioms and texts',
+    '한문결 · 지원 · WhiteSheep Game Studio': 'HanjaGyeol · Support · WhiteSheep Game Studio',
+    '한문결 · 개인정보 안내 · WhiteSheep Game Studio': 'HanjaGyeol · Privacy Policy · WhiteSheep Game Studio',
+    '최종 갱신 2026년 12월 6일': 'Last updated December 6, 2026'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
