@@ -233,6 +233,7 @@ def app_help_pages(registered_slugs):
     for app in help_apps:
         name, slug = escape(app['name']), app['slug']
         scope = escape(app['scope'])
+        updated = escape(app.get('updated', '2026년 12월 5일'))
         root = f'apps/{slug}'
         local_data, store_purchases = {
             'storekit': ('학습 진도와 풀이 기록, 북마크, 마지막 학습 위치, 표시 언어와 화면 설정은 해당 기능을 사용할 때 기기에 저장됩니다. 이 앱은 스튜디오 계정 없이 이용하며 스튜디오는 기기의 학습 기록을 원격으로 조회하거나 복구할 수 없습니다.', '<p>앱은 시작하거나 다시 열 때 스토어 결제 상태를 확인할 수 있습니다. 스토어에 개발자 응원 상품이 제공되는 버전에서는 상품과 거래 상태를 스토어에서 받아 처리하고 응원 기록을 기기에 저장합니다. 결제수단과 스토어 계정은 Apple 또는 Google이 처리하며, 앱은 카드번호를 받지 않습니다.</p>'),
@@ -253,7 +254,7 @@ def app_help_pages(registered_slugs):
 <p class="eyebrow">출시 준비 중</p>
 <h1><span>{name}</span> <span>개인정보처리방침</span></h1>
 <p class="lead">앱과 문의의 개인정보 처리 안내</p>
-<p class="meta">최종 갱신 2026년 12월 5일</p>
+<p class="meta">최종 갱신 {updated}</p>
 <h2>운영자와 적용 범위</h2>
 <p>초록지붕이층집(WhiteSheep Game Studio)이 운영합니다. 이 안내는 출시 준비 중인 앱과 문의에 적용됩니다. 출시판의 처리 방식이 달라지면 이 페이지를 갱신합니다.</p>
 <h2>기기에 저장하는 정보</h2>

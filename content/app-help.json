@@ -94,5 +94,12 @@
     "name": "포켓 디자인자격증 공부",
     "profile": "study",
     "scope": "디자인 기초와 서비스·경험디자인기사 시험 학습"
+  },
+  {
+    "slug": "hanmun",
+    "name": "한문결",
+    "profile": "study",
+    "scope": "한국 한자와 한자어, 사자성어·고전 읽기",
+    "updated": "2026년 12월 6일"
   }
 ]
