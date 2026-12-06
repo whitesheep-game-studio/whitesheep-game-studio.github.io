@@ -83,7 +83,7 @@ test('release candidates publish only draft policy and support content, with app
     const body = page.locator('article.doc');
     await page.locator('#language-trigger').click();
     await page.locator('[data-language="ko"]').click();
-    await expect(body.locator('h1')).toContainText('지원');
+    await expect(body.locator('h1')).toHaveText(`${koName} 지원`);
     await expect(body.locator('a[href="mailto:whitesheep0601@gmail.com"]')).toHaveCount(1);
     await body.locator(`a[href="/apps/${slug}/privacy/"]`).click();
     await expect(body).toContainText(packageName);
