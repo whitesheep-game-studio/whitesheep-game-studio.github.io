@@ -173,16 +173,16 @@ window.WHITESHEEP_TRANSLATIONS = {
     'Yarn Worm Rescue 서비스 이용약관': '毛糸ムシ救出 サービス利用規約',
     '이 조건은 이 게임과 관련 지원에 적용합니다. 게임은 정상적인 개인 이용 목적으로 제공되며 제3자 구성 요소에는 각 라이선스가 적용됩니다.':
       'この利用条件は本ゲームと関連サポートに適用されます。ゲームは通常の個人利用を想定して提供され、第三者コンポーネントには各ライセンスが適用されます。',
-    '매일매일 물류·유통 공부': '毎日 物流・流通の勉強',
+    '포켓 물류, 유통관리사': 'ポケット物流・流通管理士',
     '물류관리사와 유통·전자상거래 자격을 위한 오프라인 학습 앱입니다. 물류관리사 기출 풀이와 관련 법령 열람을 제공합니다.':
       '韓国の物流管理士、流通・電子商取引の資格向けのオフライン学習アプリです。物流管理士の過去問題と関連法令を閲覧できます。',
     학습: '学習',
-    '매일매일 물류·유통 공부 · WhiteSheep Game Studio': '毎日 物流・流通の勉強 · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 지원 · WhiteSheep Game Studio': '毎日 物流・流通の勉強 · サポート · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 개인정보 안내 · WhiteSheep Game Studio': '毎日 物流・流通の勉強 · プライバシーポリシー · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 출처·이용 조건 · WhiteSheep Game Studio': '毎日 物流・流通の勉強 · 出典・利用条件 · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 서비스 이용약관 · WhiteSheep Game Studio': '毎日 物流・流通の勉強 · サービス利用規約 · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 개인정보처리방침': '毎日 物流・流通の勉強 プライバシーポリシー',
+    '포켓 물류, 유통관리사 · WhiteSheep Game Studio': 'ポケット物流・流通管理士 · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 지원 · WhiteSheep Game Studio': 'ポケット物流・流通管理士 · サポート · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット物流・流通管理士 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット物流・流通管理士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット物流・流通管理士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 개인정보처리방침': 'ポケット物流・流通管理士 プライバシーポリシー',
     '계정, 자체 학습 서버, 광고 및 별도 분석 도구를 사용하지 않습니다. 학습 기록은 운영자에게 전송하지 않습니다. 선택적 스토어 결제와 이메일 문의에는 아래 처리가 적용됩니다.':
       'アカウント、独自の学習サーバー、広告、独自の分析ツールは使用しません。学習履歴は運営者に送信されません。任意のストア決済とメールでのお問い合わせについては以下をご確認ください。',
     '학습 기록, 기출 선택 답안, 오답, 북마크와 화면 설정이 기기에 저장됩니다. 저장한 답안은 다시 열어 이어 풀거나 복습할 때 사용합니다.':
@@ -196,38 +196,38 @@ window.WHITESHEEP_TRANSLATIONS = {
       '開発者の応援は任意の商品です。購入の有無にかかわらず学習機能を利用できます。ストアアカウントと支払い方法はGoogle Playが処理します。アプリは商品情報、購入状態、取引識別情報を受け取って購入を処理し、応援の記録を端末内に保存します。アプリの起動時に未完了の購入を確認することがあります。カード番号や支払い方法の情報は受け取らず、アプリが購入情報を独自のサーバーに送信することもありません。運営者はストアから販売者に提供される注文・販売記録を確認できます。返金は各ストアの手続きに従います。',
     '스토어는 다운로드, 업데이트, 결제와 관련된 활동을 자체 방침에 따라 처리할 수 있습니다. 이와 별도로, 이메일과 사이트 방문의 처리 방식은 웹사이트 개인정보 안내에서 확인할 수 있습니다.':
       'ストアはダウンロード、更新、購入に関する活動を各自の方針に従って処理することがあります。メールとサイト訪問に関する取り扱いは、ウェブサイトのプライバシー案内をご確認ください。',
-    '매일매일 물류·유통 공부 지원': '毎日 物流・流通の勉強 サポート',
+    '포켓 물류, 유통관리사 지원': 'ポケット物流・流通管理士 サポート',
     '과목 이름, 시험 연도와 문항 번호 또는 법령 이름과 조문을 함께 적어 주세요. 앱 버전, 기기와 운영체제, 재현 순서도 확인에 도움이 됩니다.':
       '科目名、試験年度と問題番号、または法令名と条文をお知らせください。アプリのバージョン、端末とOS、再現手順も確認に役立ちます。',
-    '매일매일 물류·유통 공부 출처·이용 조건': '毎日 物流・流通の勉強 出典・利用条件',
+    '포켓 물류, 유통관리사 출처·이용 조건': 'ポケット物流・流通管理士 出典・利用条件',
     '물류관리사 기출과 최종 정답의 출처는 Q-Net입니다. 유통·전자상거래 자격 안내는 대한상공회의소 자격평가사업단을, 법령 원문은 국가법령정보센터를 참고합니다. 이 앱은 시험 시행기관의 공식 서비스가 아닙니다.':
       '物流管理士の過去問題と最終解答の出典はQ-Netです。流通・電子商取引の資格情報は大韓商工会議所の資格評価事業団を、法令原文は国家法令情報センターを参照しています。このアプリは試験実施機関の公式サービスではありません。',
     'Q-Net 자격 정보': 'Q-Net資格情報',
     '대한상공회의소 자격평가사업단': '大韓商工会議所 資格評価事業団',
     국가법령정보센터: '国家法令情報センター',
-    '매일매일 물류·유통 공부 서비스 이용약관': '毎日 物流・流通の勉強 サービス利用規約',
+    '포켓 물류, 유통관리사 서비스 이용약관': 'ポケット物流・流通管理士 サービス利用規約',
     '이 앱은 비공식 학습 보조 자료이며 시험 성적이나 합격을 보장하지 않습니다. 시험 일정, 출제 기준과 법령의 최신 내용은 공식 안내를 확인해 주세요.':
       'このアプリは非公式の学習補助資料で、試験の得点や合格を保証するものではありません。試験日程、出題基準、最新の法令は公式情報をご確認ください。',
     '개발자 응원으로 학습 기능이 바뀌지 않습니다. 결제와 환불은 스토어의 절차와 관련 법령을 따릅니다.':
       '開発者を応援しても学習機能は変わりません。決済と返金には、ストアの手続きと関連法令が適用されます。',
-    '매일매일 공인중개사·주택관리사 공부': '毎日 韓国公認仲介士・住宅管理士の勉強',
+    '포켓 공인중개사, 주택관리사보': 'ポケット公認仲介士・住宅管理士補',
     '공인중개사·주택관리사보 기출을 풀고 공식 최종정답으로 확인하는 오프라인 학습 앱입니다. 민법 전문을 열람할 수 있습니다.':
       '韓国の公認仲介士・住宅管理士補の過去問題を解き、公式の最終解答を確認できるオフライン学習アプリです。韓国の民法全文を閲覧できます。',
-    '매일매일 공인중개사·주택관리사 공부 · WhiteSheep Game Studio': '毎日 韓国公認仲介士・住宅管理士の勉強 · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 지원 · WhiteSheep Game Studio': '毎日 韓国公認仲介士・住宅管理士の勉強 · サポート · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 개인정보 안내 · WhiteSheep Game Studio': '毎日 韓国公認仲介士・住宅管理士の勉強 · プライバシーポリシー · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 출처·이용 조건 · WhiteSheep Game Studio': '毎日 韓国公認仲介士・住宅管理士の勉強 · 出典・利用条件 · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 서비스 이용약관 · WhiteSheep Game Studio': '毎日 韓国公認仲介士・住宅管理士の勉強 · サービス利用規約 · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 개인정보처리방침': '毎日 韓国公認仲介士・住宅管理士の勉強 プライバシーポリシー',
+    '포켓 공인중개사, 주택관리사보 · WhiteSheep Game Studio': 'ポケット公認仲介士・住宅管理士補 · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 지원 · WhiteSheep Game Studio': 'ポケット公認仲介士・住宅管理士補 · サポート · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット公認仲介士・住宅管理士補 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット公認仲介士・住宅管理士補 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット公認仲介士・住宅管理士補 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 개인정보처리방침': 'ポケット公認仲介士・住宅管理士補 プライバシーポリシー',
     '학습 기록, 기출 답안, 오답 복습 대기 목록, 북마크와 화면 설정이 기기에 저장됩니다. 기출 답안과 오답은 앱에서 과목별로 초기화할 수 있습니다.':
       '学習履歴、過去問題の解答、誤答の復習リスト、ブックマーク、画面設定は端末に保存されます。過去問題の解答と誤答はアプリで科目ごとにリセットできます。',
-    '매일매일 공인중개사·주택관리사 공부 지원': '毎日 韓国公認仲介士・住宅管理士の勉強 サポート',
+    '포켓 공인중개사, 주택관리사보 지원': 'ポケット公認仲介士・住宅管理士補 サポート',
     '공인중개사·주택관리사보 중 해당 시험 이름과 과목, 회차 또는 문항 번호를 적어 주세요. 민법은 표시된 조문과 판본을 알려 주세요.':
       '公認仲介士・住宅管理士補のうち、該当する試験名、科目、実施回または問題番号をお知らせください。民法については表示された条文と版をお知らせください。',
-    '매일매일 공인중개사·주택관리사 공부 출처·이용 조건': '毎日 韓国公認仲介士・住宅管理士の勉強 出典・利用条件',
+    '포켓 공인중개사, 주택관리사보 출처·이용 조건': 'ポケット公認仲介士・住宅管理士補 出典・利用条件',
     '공인중개사·주택관리사보 기출과 최종정답은 Q-Net에서, 민법 전문은 국가법령정보센터에서 확인할 수 있습니다. 이 앱은 시험 시행기관의 공식 서비스가 아닙니다.':
       '公認仲介士・住宅管理士補の過去問題と最終解答はQ-Netで、韓国の民法全文は国家法令情報センターで確認できます。このアプリは試験実施機関の公式サービスではありません。',
-    '매일매일 공인중개사·주택관리사 공부 서비스 이용약관': '毎日 韓国公認仲介士・住宅管理士の勉強 サービス利用規約',
+    '포켓 공인중개사, 주택관리사보 서비스 이용약관': 'ポケット公認仲介士・住宅管理士補 サービス利用規約',
     '전체 16개': '全16件',
     '2026년 12월 1일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': '2026年12月1日更新・iOS広告の変更はアプリ1.1.0から適用',
     '뜻과 독음, 사용단어와 암기 팁을 함께 읽는 일본어 한자 학습 앱.': '意味と読み、使用単語と暗記のヒントを一緒に学ぶ日本語漢字学習アプリ。',
@@ -684,15 +684,15 @@ window.WHITESHEEP_TRANSLATIONS = {
     '8. 책임과 이용자 권리': '8. 責任と利用者の権利',
     '9. 약관 변경과 문의': '9. 規約の変更とお問い合わせ',
     '일본문법결 · 서비스 이용약관 · WhiteSheep Game Studio': '日本文法結 · サービス利用規約 · WhiteSheep Game Studio',
-    '일본 IT 국가자격증 공부 · WhiteSheep Game Studio': 'IT国家資格 勉強 · WhiteSheep Game Studio',
-    '일본 IT 국가자격증 공부': 'IT国家資格 勉強',
+    '포켓 IT 자격증 공부(일본) · WhiteSheep Game Studio': 'IT国家資格 勉強 · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부(일본)': 'IT国家資格 勉強',
     '일본 IT 국가자격증,': '日本のIT国家資格を、',
     '결 따라 차근차근.': '結のペースで着実に。',
-    'IT 패스포트 공개 기출과 IT 용어를 일본어 원문으로 익히는 학습 앱, 일본 IT 국가자격증 공부.':
+    'IT 패스포트 공개 기출과 IT 용어를 일본어 원문으로 익히는 학습 앱, 포켓 IT 자격증 공부(일본).':
       'ITパスポートの公開過去問題とIT用語を日本語の原文で学べる学習アプリ、IT国家資格 勉強。',
     'Android 출시 예정': 'Android公開予定',
     '앱 알아보기 ↓': 'アプリを見る ↓',
-    '펼친 책과 톱니, 실뭉치를 표현한 일본 IT 국가자격증 공부 심벌': '開いた本、歯車、毛糸玉を表したIT国家資格 勉強のシンボル',
+    '펼친 책과 톱니, 실뭉치를 표현한 포켓 IT 자격증 공부(일본) 심벌': '開いた本、歯車、毛糸玉を表したIT国家資格 勉強のシンボル',
     '기출은 원문 그대로,': '過去問は原文のまま、',
     '도움은 내 수준에 맞게.': 'サポートは自分のレベルに合わせて。',
     'IPA가 공개한 IT 패스포트 시험 공개 문제 200문항을 출제 이미지 그대로 풀어 보고, IT 용어 500개를 일본어·한국어·영어로 확인합니다. 일본어 이해도에 따라 번역과 후리가나 표시를 고를 수 있습니다.':
@@ -707,10 +707,10 @@ window.WHITESHEEP_TRANSLATIONS = {
     '최대 10문항 15분 모의시험과 틀린 문제 기록을 기기에 저장합니다. 계정과 서버는 필요하지 않습니다.':
       '最大10問・15分の模擬試験と間違えた問題の記録を端末に保存します。アカウントもサーバーも不要です。',
     '문제 번호와 앱 버전을 함께 보내 주시면 확인에 도움이 됩니다.': '問題番号とアプリのバージョンを一緒に送っていただけると、確認の助けになります。',
-    '일본 IT 국가자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'IT国家資格 勉強 · プライバシーポリシー · WhiteSheep Game Studio',
-    '일본 IT 국가자격증 공부 개인정보처리방침': 'IT国家資格 勉強 プライバシーポリシー',
+    '포켓 IT 자격증 공부(일본) · 개인정보 안내 · WhiteSheep Game Studio': 'IT国家資格 勉強 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부(일본) 개인정보처리방침': 'IT国家資格 勉強 プライバシーポリシー',
     '최종 갱신 2026년 12월 1일': '最終更新：2026年12月1日',
-    '초록지붕이층집은 일본 IT 국가자격증 공부 — 일본 IT 자격시험 학습 앱의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
+    '초록지붕이층집은 포켓 IT 자격증 공부(일본) — 일본 IT 자격시험 학습 앱의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
       '초록지붕이층집は、日本のIT資格試験学習アプリ「IT国家資格 勉強」の個人情報の取扱いを説明します。開発者ブランドはWhiteSheep Game Studioです。本方針はアプリ、お問い合わせ対応、本方針の掲載ページに適用されます。',
     '앱에는 회원가입, 자체 서버, 분석 SDK 및 광고 SDK가 없습니다. 학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다. 선택적 인앱 결제(개발자 응원)의 처리는 아래에서 설명합니다.':
       'アプリにはアカウント登録、独自サーバー、分析SDK、広告SDKはありません。学習履歴は端末に保存され、アプリが外部へ送信することはありません。任意のアプリ内課金（開発者の応援）の取り扱いは以下で説明します。',
@@ -743,7 +743,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '7. 이용 대상과 변경': '7. 対象となる利用者と変更',
     '연령 확인을 위한 생년월일이나 신분증을 수집하지 않습니다. 처리 목적·항목·제공자가 바뀌면 이 페이지의 일자와 내용을 갱신하고 시행 전에 안내합니다.':
       '年齢確認のための生年月日や身分証は収集しません。処理の目的・項目・提供者が変わる場合は、このページの日付と内容を更新し、施行前にお知らせします。',
-    '일본 IT 국가자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'IT国家資格 勉強 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부(일본) · 출처·이용 조건 · WhiteSheep Game Studio': 'IT国家資格 勉強 · 出典・利用条件 · WhiteSheep Game Studio',
     '이 페이지는 앱이 가리키는 출처와 이용 조건 안내입니다.': 'このページはアプリが参照する出典と利用条件の案内です。',
     '비공식 앱': '非公式アプリ',
     '이 앱은 독립행정법인 정보처리추진기구(IPA)와 관련이 없는 비공식 학습 앱입니다. IPA의 인증이나 추천을 받지 않았으며 합격을 보장하지 않습니다. IPA의 로고와 명칭을 사용한 공식 표시는 없습니다.':
@@ -764,16 +764,16 @@ window.WHITESHEEP_TRANSLATIONS = {
     '수록 내용은 IT 패스포트·정보보안관리·기본정보기술자·응용정보기술자 시험 실라버스와 위에 적은 공개 문제를 기준으로 합니다.':
       '収録内容は、ITパスポート・情報セキュリティマネジメント・基本情報技術者・応用情報技術者の各試験シラバスと、上記の公開問題を基準としています。',
     '틀린 곳은 문의 메일로 알려 주세요.': '誤りを見つけたら、問い合わせメールでお知らせください。',
-    '일본 IT 국가자격증 공부 · 지원 · WhiteSheep Game Studio': 'IT国家資格 勉強 · サポート · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부(일본) · 지원 · WhiteSheep Game Studio': 'IT国家資格 勉強 · サポート · WhiteSheep Game Studio',
     '연도와 문제 번호 또는 용어 이름, 앱 버전, 잘못된 내용을 적어 보내 주세요. 필요하면 화면을 첨부하되 개인적인 정보는 가려 주세요.':
       '年度と問題番号または用語名、アプリのバージョン、誤っている内容を書いてお送りください。必要なら画面を添付し、個人情報は隠してください。',
     '풀이 기록, 오답, 북마크, 모의시험 진행 상황, 표시 언어와 읽기 도움 설정은 기기에 저장됩니다. 운영자가 서버에서 기록을 조회하거나 복구할 수 없습니다. 앱 삭제·데이터 삭제·백업 설정에 따라 기록이 사라지거나 복원될 수 있습니다.':
       '解答履歴、間違えた問題、ブックマーク、模擬試験の進行状況、表示言語と読み補助の設定は端末に保存されます。運営者がサーバーから記録を閲覧・復旧することはできません。アプリの削除・データ削除・バックアップ設定により、記録が消えたり復元されたりすることがあります。',
     '담당자: 초록지붕이층집 운영자. 위 이메일로 열람·정정·삭제 등 요청을 보내주세요. 문의 메일은 처리 종료 후 90일 이내에 삭제합니다.':
       '担当者：초록지붕이층집 運営者。上記のメールアドレスに、閲覧・訂正・削除などのご依頼をお送りください。問い合わせメールは対応終了後90日以内に削除します。',
-    '일본 IT 국가자격증 공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'IT国家資格 勉強 · サービス利用規約 · WhiteSheep Game Studio',
-    '일본 IT 국가자격증 공부 서비스 이용약관': 'IT国家資格 勉強 サービス利用規約',
-    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 일본 IT 자격시험 학습 앱 ‘일본 IT 국가자격증 공부’의 이용 조건을 안내합니다.':
+    '포켓 IT 자격증 공부(일본) · 서비스 이용약관 · WhiteSheep Game Studio': 'IT国家資格 勉強 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부(일본) 서비스 이용약관': 'IT国家資格 勉強 サービス利用規約',
+    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 일본 IT 자격시험 학습 앱 ‘포켓 IT 자격증 공부(일본)’의 이용 조건을 안내합니다.':
       'この規約は、초록지붕이층집（開発者ブランドWhiteSheep Game Studio）が提供する日本のIT資格試験学習アプリ「IT国家資格 勉強」の利用条件を説明します。',
     '이 앱은 IT 패스포트 공개 기출과 IT 용어를 학습하도록 돕는 비공식 교육용 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
       'このアプリは、ITパスポートの公開過去問題とIT用語の学習を支援する非公式の教育用アプリです。この規約は、このアプリと関連するサポートにのみ適用されます。',
@@ -813,7 +813,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       '学習位置や閲覧履歴などは端末に保存されます。アプリの削除、データの初期化、端末の変更、OSの動作により、記録が消えたり復元されたりすることがあります。個人情報と外部SDKに関する事項は',
     '현재 앱에는 운영 광고 및 앱 내 결제 기능이 활성화되어 있지 않습니다. 향후 광고나 유료 기능이 도입되면 앱 내 안내와 관련 정책을 갱신합니다. 스토어를 통한 구매가 도입되는 경우 해당 스토어의 결제·환불 규정과 관련 법령이 적용됩니다.':
       '現在、アプリでは運用広告とアプリ内決済機能は有効になっていません。今後広告や有料機能を導入する場合は、アプリ内の案内と関連ポリシーを更新します。ストアでの購入を導入する場合は、そのストアの決済・返金規定と関連法令が適用されます。',
-    'IT 패스포트·SG·FE·AP 출제 영역별로, 기출에 나온 개념을 일본어로 설명하는 학습 앱, 일본 IT 국가자격증 공부.':
+    'IT 패스포트·SG·FE·AP 출제 영역별로, 기출에 나온 개념을 일본어로 설명하는 학습 앱, 포켓 IT 자격증 공부(일본).':
       'ITパスポート・SG・FE・APの出題分野ごとに、過去問に出た概念を日本語で解説する学習アプリ、IT国家資格 勉強。',
     '기출을 푸는 대신,': '過去問を解く代わりに、',
     '나온 개념을 이해하세요.': '出題された概念を理解しよう。',
@@ -1012,19 +1012,19 @@ window.WHITESHEEP_TRANSLATIONS = {
       '本アプリは、韓国産業人力公団（Q-Net）、大韓商工会議所、韓国経営技術指導士会などの試験実施・関連機関や政府機関とは関係のない非公式の学習アプリで、合格を保証するものではありません。試験日程と出題基準は、必ず各実施機関の案内をご確認ください。',
     '공개된 공식 출제기준과 표준 문서를 바탕으로 운영자가 자체 정리한 학습 자료입니다. 기출문제 본문·보기·정답은 앱에 담지 않았습니다.':
       '公開されている公式の出題基準と標準文書をもとに、運営者が独自にまとめた学習資料です。過去問題の本文・選択肢・正答はアプリに含めていません。',
-    '한국 IT 국가자격증 공부': '韓国IT国家資格勉強',
-    '한국 IT 국가자격증 공부 · WhiteSheep Game Studio': '韓国IT国家資格勉強 · WhiteSheep Game Studio',
-    '한국 IT 국가자격증 공부 · 지원 · WhiteSheep Game Studio': '韓国IT国家資格勉強 · サポート · WhiteSheep Game Studio',
-    '한국 IT 국가자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': '韓国IT国家資格勉強 · プライバシーポリシー · WhiteSheep Game Studio',
-    '한국 IT 국가자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': '韓国IT国家資格勉強 · 出典・利用条件 · WhiteSheep Game Studio',
-    '한국 IT 국가자격증 공부 · 서비스 이용약관 · WhiteSheep Game Studio': '韓国IT国家資格勉強 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부': '韓国IT国家資格勉強',
+    '포켓 IT 자격증 공부 · WhiteSheep Game Studio': '韓国IT国家資格勉強 · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부 · 지원 · WhiteSheep Game Studio': '韓国IT国家資格勉強 · サポート · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': '韓国IT国家資格勉強 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': '韓国IT国家資格勉強 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부 · 서비스 이용약관 · WhiteSheep Game Studio': '韓国IT国家資格勉強 · サービス利用規約 · WhiteSheep Game Studio',
     '한국 IT 자격 16종, 기초 개념부터 차근차근.': '韓国のIT資格16種、基礎概念から一歩ずつ。',
-    '한국 IT 국가자격증 공부 앱 아이콘': '韓国IT国家資格勉強のアプリアイコン',
-    '한국 IT 국가자격증 공부 개인정보처리방침': '韓国IT国家資格勉強 プライバシーポリシー',
-    '한국 IT 국가자격증 공부 서비스 이용약관': '韓国IT国家資格勉強 サービス利用規約',
-    '초록지붕이층집은 학습 앱 ‘한국 IT 국가자격증 공부’의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
+    '포켓 IT 자격증 공부 앱 아이콘': '韓国IT国家資格勉強のアプリアイコン',
+    '포켓 IT 자격증 공부 개인정보처리방침': '韓国IT国家資格勉強 プライバシーポリシー',
+    '포켓 IT 자격증 공부 서비스 이용약관': '韓国IT国家資格勉強 サービス利用規約',
+    '초록지붕이층집은 학습 앱 ‘포켓 IT 자격증 공부’의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
       '초록지붕이층집は、学習アプリ「韓国IT国家資格勉強」の個人情報の取扱いを説明します。開発者ブランドはWhiteSheep Game Studioです。本方針はアプリ、お問い合わせ対応、本方針を掲載するウェブページに適用されます。',
-    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 학습 앱 ‘한국 IT 국가자격증 공부’의 이용 조건을 안내합니다.':
+    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 학습 앱 ‘포켓 IT 자격증 공부’의 이용 조건을 안내합니다.':
       'この規約は、초록지붕이층집（開発者ブランドWhiteSheep Game Studio）が提供する学習アプリ「韓国IT国家資格勉強」の利用条件を説明します。',
     '이 앱은 한국 IT 자격 16종의 기초 개념과 IT 용어를 학습하도록 돕는 비공식 교육용 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
       'このアプリは、韓国のIT資格16種の基礎概念とIT用語の学習を支援する非公式の教育用アプリです。この規約は、このアプリと関連するサポートにのみ適用されます。',
@@ -1205,19 +1205,19 @@ window.WHITESHEEP_TRANSLATIONS = {
     '산업안전보건 관계 법령과 공식 출제기준을 바탕으로 운영자가 자체 정리한 학습 자료입니다.': '労働安全衛生関係法令と公式の出題基準をもとに、運営者が独自にまとめた学習資料です。',
     '각 자격의 출제 범위 전체를 다루지 않으며, 기출문제의 본문·보기·정답은 담지 않았습니다. 사업장의 안전보건교육, 관계 법령, 전문가의 판단을 대신하지 않습니다. 법령과 기준은 개정될 수 있으므로 실제 업무와 시험 응시 요건은 반드시 최신 법령과 공식 안내로 확인하세요.':
       '各資格の出題範囲のすべてを扱うものではなく、過去問題の本文・選択肢・正答は収録していません。事業場での安全衛生教育、関係法令、専門家の判断に代わるものではありません。法令や基準は改正されることがあるため、実務や受験要件は必ず最新の法令と公式の案内で確認してください。',
-    '안전 국가자격증 공부': '安全衛生国家資格勉強',
-    '안전 국가자격증 공부 · WhiteSheep Game Studio': '安全衛生国家資格勉強 · WhiteSheep Game Studio',
-    '안전 국가자격증 공부 · 지원 · WhiteSheep Game Studio': '安全衛生国家資格勉強 · サポート · WhiteSheep Game Studio',
-    '안전 국가자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': '安全衛生国家資格勉強 · プライバシーポリシー · WhiteSheep Game Studio',
-    '안전 국가자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': '安全衛生国家資格勉強 · 出典・利用条件 · WhiteSheep Game Studio',
-    '안전 국가자격증 공부 · 서비스 이용약관 · WhiteSheep Game Studio': '安全衛生国家資格勉強 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 안전자격증 공부': '安全衛生国家資格勉強',
+    '포켓 안전자격증 공부 · WhiteSheep Game Studio': '安全衛生国家資格勉強 · WhiteSheep Game Studio',
+    '포켓 안전자격증 공부 · 지원 · WhiteSheep Game Studio': '安全衛生国家資格勉強 · サポート · WhiteSheep Game Studio',
+    '포켓 안전자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': '安全衛生国家資格勉強 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 안전자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': '安全衛生国家資格勉強 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 안전자격증 공부 · 서비스 이용약관 · WhiteSheep Game Studio': '安全衛生国家資格勉強 · サービス利用規約 · WhiteSheep Game Studio',
     '산업안전·보건 자격, 핵심 개념을 카드로.': '労働安全衛生の資格、基礎概念をカードで。',
-    '안전 국가자격증 공부 앱 아이콘': '安全衛生国家資格勉強のアプリアイコン',
-    '안전 국가자격증 공부 개인정보처리방침': '安全衛生国家資格勉強 プライバシーポリシー',
-    '안전 국가자격증 공부 서비스 이용약관': '安全衛生国家資格勉強 サービス利用規約',
-    '초록지붕이층집은 학습 앱 ‘안전 국가자격증 공부’의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
+    '포켓 안전자격증 공부 앱 아이콘': '安全衛生国家資格勉強のアプリアイコン',
+    '포켓 안전자격증 공부 개인정보처리방침': '安全衛生国家資格勉強 プライバシーポリシー',
+    '포켓 안전자격증 공부 서비스 이용약관': '安全衛生国家資格勉強 サービス利用規約',
+    '초록지붕이층집은 학습 앱 ‘포켓 안전자격증 공부’의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
       '초록지붕이층집は、学習アプリ「安全衛生国家資格勉強」の個人情報の取扱いを説明します。開発者ブランドはWhiteSheep Game Studioです。本方針はアプリ、お問い合わせ対応、本方針を掲載するウェブページに適用されます。',
-    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 학습 앱 ‘안전 국가자격증 공부’의 이용 조건을 안내합니다.':
+    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 학습 앱 ‘포켓 안전자격증 공부’의 이용 조건을 안내합니다.':
       'この規約は、초록지붕이층집（開発者ブランドWhiteSheep Game Studio）が提供する学習アプリ「安全衛生国家資格勉強」の利用条件を説明します。',
     '이 앱은 한국·일본 산업안전·산업보건 분야 자격의 핵심 개념과 용어를 학습하도록 돕는 비공식 교육용 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
       'このアプリは、韓国・日本の労働安全・労働衛生分野の資格の主要な概念と用語の学習を支援する非公式の教育用アプリです。この規約は、このアプリと関連するサポートにのみ適用されます。',
@@ -1615,16 +1615,16 @@ window.WHITESHEEP_TRANSLATIONS = {
     'Yarn Worm Rescue 서비스 이용약관': 'Yarn Worm Rescue Terms of Service',
     '이 조건은 이 게임과 관련 지원에 적용합니다. 게임은 정상적인 개인 이용 목적으로 제공되며 제3자 구성 요소에는 각 라이선스가 적용됩니다.':
       'These terms cover this game and its support. The game is provided for ordinary personal use, and third-party components remain subject to their own licenses.',
-    '매일매일 물류·유통 공부': 'Daily Logistics & Distribution',
+    '포켓 물류, 유통관리사': 'Pocket Logistics & Distribution Manager',
     '물류관리사와 유통·전자상거래 자격을 위한 오프라인 학습 앱입니다. 물류관리사 기출 풀이와 관련 법령 열람을 제공합니다.':
       'An offline study app for Korean logistics, distribution and e-commerce qualifications, with past logistics questions and relevant statutes.',
     학습: 'Study',
-    '매일매일 물류·유통 공부 · WhiteSheep Game Studio': 'Daily Logistics & Distribution · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 지원 · WhiteSheep Game Studio': 'Daily Logistics & Distribution · Support · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Daily Logistics & Distribution · Privacy Policy · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Daily Logistics & Distribution · Sources & credits · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'Daily Logistics & Distribution · Terms of Service · WhiteSheep Game Studio',
-    '매일매일 물류·유통 공부 개인정보처리방침': 'Daily Logistics & Distribution Privacy Policy',
+    '포켓 물류, 유통관리사 · WhiteSheep Game Studio': 'Pocket Logistics & Distribution Manager · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 지원 · WhiteSheep Game Studio': 'Pocket Logistics & Distribution Manager · Support · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Logistics & Distribution Manager · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Logistics & Distribution Manager · Sources & credits · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Logistics & Distribution Manager · Terms of Service · WhiteSheep Game Studio',
+    '포켓 물류, 유통관리사 개인정보처리방침': 'Pocket Logistics & Distribution Manager Privacy Policy',
     '계정, 자체 학습 서버, 광고 및 별도 분석 도구를 사용하지 않습니다. 학습 기록은 운영자에게 전송하지 않습니다. 선택적 스토어 결제와 이메일 문의에는 아래 처리가 적용됩니다.':
       'The app has no accounts, dedicated study servers, ads or separate analytics tools. Study records are not sent to the operator. The sections below describe optional store purchases and email support.',
     '학습 기록, 기출 선택 답안, 오답, 북마크와 화면 설정이 기기에 저장됩니다. 저장한 답안은 다시 열어 이어 풀거나 복습할 때 사용합니다.':
@@ -1638,38 +1638,38 @@ window.WHITESHEEP_TRANSLATIONS = {
       'Developer tips are optional, and all study features are available without a purchase. Google Play handles store accounts and payment methods. The app receives product details, purchase status and transaction identifiers to process purchases and saves tip records on the device. It may check for unfinished purchases at startup. The app does not receive card numbers or payment method details, or send purchase information to its own servers. The operator may view the order and sales records the store makes available to sellers. Refunds follow the store’s procedures.',
     '스토어는 다운로드, 업데이트, 결제와 관련된 활동을 자체 방침에 따라 처리할 수 있습니다. 이와 별도로, 이메일과 사이트 방문의 처리 방식은 웹사이트 개인정보 안내에서 확인할 수 있습니다.':
       'Store providers may process downloads, updates and purchases under their own policies. See the website privacy notice for how email and site visits are handled.',
-    '매일매일 물류·유통 공부 지원': 'Daily Logistics & Distribution Support',
+    '포켓 물류, 유통관리사 지원': 'Pocket Logistics & Distribution Manager Support',
     '과목 이름, 시험 연도와 문항 번호 또는 법령 이름과 조문을 함께 적어 주세요. 앱 버전, 기기와 운영체제, 재현 순서도 확인에 도움이 됩니다.':
       'Include the subject, exam year and question number, or the statute and article. The app version, device, operating system and steps to reproduce are also helpful.',
-    '매일매일 물류·유통 공부 출처·이용 조건': 'Daily Logistics & Distribution Sources & credits',
+    '포켓 물류, 유통관리사 출처·이용 조건': 'Pocket Logistics & Distribution Manager Sources & credits',
     '물류관리사 기출과 최종 정답의 출처는 Q-Net입니다. 유통·전자상거래 자격 안내는 대한상공회의소 자격평가사업단을, 법령 원문은 국가법령정보센터를 참고합니다. 이 앱은 시험 시행기관의 공식 서비스가 아닙니다.':
       'Q-Net is the source for the logistics past questions and final answers. The Korea Chamber of Commerce and Industry provides distribution and e-commerce qualification information, and the Korean Law Information Center provides the statutory texts. This app is independent of the exam authorities.',
     'Q-Net 자격 정보': 'Q-Net qualifications',
     '대한상공회의소 자격평가사업단': 'Korea Chamber of Commerce and Industry qualifications',
     국가법령정보센터: 'Korean Law Information Center',
-    '매일매일 물류·유통 공부 서비스 이용약관': 'Daily Logistics & Distribution Terms of Service',
+    '포켓 물류, 유통관리사 서비스 이용약관': 'Pocket Logistics & Distribution Manager Terms of Service',
     '이 앱은 비공식 학습 보조 자료이며 시험 성적이나 합격을 보장하지 않습니다. 시험 일정, 출제 기준과 법령의 최신 내용은 공식 안내를 확인해 주세요.':
       'This independent study aid does not guarantee a score or exam result. See the official notices for current schedules, exam requirements and laws.',
     '개발자 응원으로 학습 기능이 바뀌지 않습니다. 결제와 환불은 스토어의 절차와 관련 법령을 따릅니다.':
       'Developer tips do not change study features. Payments and refunds follow the store’s procedures and applicable law.',
-    '매일매일 공인중개사·주택관리사 공부': 'Daily Real Estate Agent & Housing Manager Study',
+    '포켓 공인중개사, 주택관리사보': 'Pocket Real Estate Agent & Housing Manager',
     '공인중개사·주택관리사보 기출을 풀고 공식 최종정답으로 확인하는 오프라인 학습 앱입니다. 민법 전문을 열람할 수 있습니다.':
       'An offline study app with past questions and official final answer keys for Korea’s real estate agent and assistant housing manager exams, plus the text of the Civil Act.',
-    '매일매일 공인중개사·주택관리사 공부 · WhiteSheep Game Studio': 'Daily Real Estate Agent & Housing Manager Study · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 지원 · WhiteSheep Game Studio': 'Daily Real Estate Agent & Housing Manager Study · Support · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Daily Real Estate Agent & Housing Manager Study · Privacy Policy · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Daily Real Estate Agent & Housing Manager Study · Sources & credits · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'Daily Real Estate Agent & Housing Manager Study · Terms of Service · WhiteSheep Game Studio',
-    '매일매일 공인중개사·주택관리사 공부 개인정보처리방침': 'Daily Real Estate Agent & Housing Manager Study Privacy Policy',
+    '포켓 공인중개사, 주택관리사보 · WhiteSheep Game Studio': 'Pocket Real Estate Agent & Housing Manager · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 지원 · WhiteSheep Game Studio': 'Pocket Real Estate Agent & Housing Manager · Support · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Real Estate Agent & Housing Manager · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Real Estate Agent & Housing Manager · Sources & credits · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Real Estate Agent & Housing Manager · Terms of Service · WhiteSheep Game Studio',
+    '포켓 공인중개사, 주택관리사보 개인정보처리방침': 'Pocket Real Estate Agent & Housing Manager Privacy Policy',
     '학습 기록, 기출 답안, 오답 복습 대기 목록, 북마크와 화면 설정이 기기에 저장됩니다. 기출 답안과 오답은 앱에서 과목별로 초기화할 수 있습니다.':
       'Study progress, past-paper answers, the review list, bookmarks and display preferences are stored on your device. Past-paper answers and the review list can be reset by subject.',
-    '매일매일 공인중개사·주택관리사 공부 지원': 'Daily Real Estate Agent & Housing Manager Study Support',
+    '포켓 공인중개사, 주택관리사보 지원': 'Pocket Real Estate Agent & Housing Manager Support',
     '공인중개사·주택관리사보 중 해당 시험 이름과 과목, 회차 또는 문항 번호를 적어 주세요. 민법은 표시된 조문과 판본을 알려 주세요.':
       'Include the exam, subject, session or question number. For Civil Act issues, include the article and edition shown in the app.',
-    '매일매일 공인중개사·주택관리사 공부 출처·이용 조건': 'Daily Real Estate Agent & Housing Manager Study Sources & credits',
+    '포켓 공인중개사, 주택관리사보 출처·이용 조건': 'Pocket Real Estate Agent & Housing Manager Sources & credits',
     '공인중개사·주택관리사보 기출과 최종정답은 Q-Net에서, 민법 전문은 국가법령정보센터에서 확인할 수 있습니다. 이 앱은 시험 시행기관의 공식 서비스가 아닙니다.':
       'Q-Net provides past papers and final answer keys for Korea’s real estate agent and assistant housing manager exams. The Korean Law Information Center provides the Civil Act. This app is independent of the exam authorities.',
-    '매일매일 공인중개사·주택관리사 공부 서비스 이용약관': 'Daily Real Estate Agent & Housing Manager Study Terms of Service',
+    '포켓 공인중개사, 주택관리사보 서비스 이용약관': 'Pocket Real Estate Agent & Housing Manager Terms of Service',
     '전체 16개': '16 total',
     '2026년 12월 1일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': 'Updated December 1, 2026 · iOS ad changes apply from app version 1.1.0',
     '뜻과 독음, 사용단어와 암기 팁을 함께 읽는 일본어 한자 학습 앱.': 'Learn Japanese kanji with meanings, readings, vocabulary and memory tips.',
@@ -2133,15 +2133,15 @@ window.WHITESHEEP_TRANSLATIONS = {
     '8. 책임과 이용자 권리': '8. Responsibility and user rights',
     '9. 약관 변경과 문의': '9. Changes to these terms and contact',
     '일본문법결 · 서비스 이용약관 · WhiteSheep Game Studio': 'Japanese Grammar Grain · Terms of Service · WhiteSheep Game Studio',
-    '일본 IT 국가자격증 공부 · WhiteSheep Game Studio': 'Japanese IT Cert Study · WhiteSheep Game Studio',
-    '일본 IT 국가자격증 공부': 'Japanese IT Cert Study',
+    '포켓 IT 자격증 공부(일본) · WhiteSheep Game Studio': 'Japanese IT Cert Study · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부(일본)': 'Japanese IT Cert Study',
     '일본 IT 국가자격증,': 'Japan’s IT certification,',
     '결 따라 차근차근.': 'one step at a time.',
-    'IT 패스포트 공개 기출과 IT 용어를 일본어 원문으로 익히는 학습 앱, 일본 IT 국가자격증 공부.':
+    'IT 패스포트 공개 기출과 IT 용어를 일본어 원문으로 익히는 학습 앱, 포켓 IT 자격증 공부(일본).':
       'A study app for the public IT Passport past questions and IT terms in the original Japanese: Japanese IT Cert Study.',
     'Android 출시 예정': 'Android coming soon',
     '앱 알아보기 ↓': 'Explore the app ↓',
-    '펼친 책과 톱니, 실뭉치를 표현한 일본 IT 국가자격증 공부 심벌': 'Japanese IT Cert Study symbol showing an open book, a gear and a ball of yarn',
+    '펼친 책과 톱니, 실뭉치를 표현한 포켓 IT 자격증 공부(일본) 심벌': 'Japanese IT Cert Study symbol showing an open book, a gear and a ball of yarn',
     '기출은 원문 그대로,': 'Past questions as published,',
     '도움은 내 수준에 맞게.': 'support that fits your level.',
     'IPA가 공개한 IT 패스포트 시험 공개 문제 200문항을 출제 이미지 그대로 풀어 보고, IT 용어 500개를 일본어·한국어·영어로 확인합니다. 일본어 이해도에 따라 번역과 후리가나 표시를 고를 수 있습니다.':
@@ -2156,10 +2156,10 @@ window.WHITESHEEP_TRANSLATIONS = {
     '최대 10문항 15분 모의시험과 틀린 문제 기록을 기기에 저장합니다. 계정과 서버는 필요하지 않습니다.':
       'A mock exam of up to 10 questions in 15 minutes and your record of missed questions are saved on your device. No account or server is needed.',
     '문제 번호와 앱 버전을 함께 보내 주시면 확인에 도움이 됩니다.': 'Sending the question number together with the app version helps us check.',
-    '일본 IT 국가자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Japanese IT Cert Study · Privacy Policy · WhiteSheep Game Studio',
-    '일본 IT 국가자격증 공부 개인정보처리방침': 'Japanese IT Cert Study Privacy Policy',
+    '포켓 IT 자격증 공부(일본) · 개인정보 안내 · WhiteSheep Game Studio': 'Japanese IT Cert Study · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부(일본) 개인정보처리방침': 'Japanese IT Cert Study Privacy Policy',
     '최종 갱신 2026년 12월 1일': 'Last updated December 1, 2026',
-    '초록지붕이층집은 일본 IT 국가자격증 공부 — 일본 IT 자격시험 학습 앱의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
+    '초록지붕이층집은 포켓 IT 자격증 공부(일본) — 일본 IT 자격시험 학습 앱의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
       '초록지붕이층집 explains how personal information is handled in Japanese IT Cert Study, a study app for Japanese IT exams. The developer brand is WhiteSheep Game Studio. This policy applies to the app, support correspondence and the web page that hosts this policy.',
     '앱에는 회원가입, 자체 서버, 분석 SDK 및 광고 SDK가 없습니다. 학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다. 선택적 인앱 결제(개발자 응원)의 처리는 아래에서 설명합니다.':
       'The app has no account sign-up, no server of its own, and no analytics SDK or advertising SDK. Study records are stored on your device and are not sent anywhere by the app. The sections below explain how optional in-app purchases (developer tips) are handled.',
@@ -2192,7 +2192,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '7. 이용 대상과 변경': '7. Intended users and changes',
     '연령 확인을 위한 생년월일이나 신분증을 수집하지 않습니다. 처리 목적·항목·제공자가 바뀌면 이 페이지의 일자와 내용을 갱신하고 시행 전에 안내합니다.':
       'We do not collect birth dates or ID documents to verify age. If purposes, items or providers of processing change, we will update the date and content of this page and give notice before the change takes effect.',
-    '일본 IT 국가자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Japanese IT Cert Study · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부(일본) · 출처·이용 조건 · WhiteSheep Game Studio': 'Japanese IT Cert Study · Sources and Terms of Use · WhiteSheep Game Studio',
     '이 페이지는 앱이 가리키는 출처와 이용 조건 안내입니다.': 'This page describes the sources and terms the app points to.',
     '비공식 앱': 'Unofficial app',
     '이 앱은 독립행정법인 정보처리추진기구(IPA)와 관련이 없는 비공식 학습 앱입니다. IPA의 인증이나 추천을 받지 않았으며 합격을 보장하지 않습니다. IPA의 로고와 명칭을 사용한 공식 표시는 없습니다.':
@@ -2213,16 +2213,16 @@ window.WHITESHEEP_TRANSLATIONS = {
     '수록 내용은 IT 패스포트·정보보안관리·기본정보기술자·응용정보기술자 시험 실라버스와 위에 적은 공개 문제를 기준으로 합니다.':
       'Content is based on the syllabi of IT Passport, Information Security Management, Fundamental Information Technology Engineer and Applied Information Technology Engineer, and the public questions listed above.',
     '틀린 곳은 문의 메일로 알려 주세요.': 'If you find a mistake, please let us know by email.',
-    '일본 IT 국가자격증 공부 · 지원 · WhiteSheep Game Studio': 'Japanese IT Cert Study · Support · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부(일본) · 지원 · WhiteSheep Game Studio': 'Japanese IT Cert Study · Support · WhiteSheep Game Studio',
     '연도와 문제 번호 또는 용어 이름, 앱 버전, 잘못된 내용을 적어 보내 주세요. 필요하면 화면을 첨부하되 개인적인 정보는 가려 주세요.':
       'Please send the year and question number or the term, the app version and what is wrong. Attach a screenshot if helpful, with personal information hidden.',
     '풀이 기록, 오답, 북마크, 모의시험 진행 상황, 표시 언어와 읽기 도움 설정은 기기에 저장됩니다. 운영자가 서버에서 기록을 조회하거나 복구할 수 없습니다. 앱 삭제·데이터 삭제·백업 설정에 따라 기록이 사라지거나 복원될 수 있습니다.':
       'Answer history, missed questions, bookmarks, mock exam progress, display language and reading aid settings are stored on your device. The operator cannot view or recover records from a server. Depending on app removal, data deletion and backup settings, records may disappear or be restored.',
     '담당자: 초록지붕이층집 운영자. 위 이메일로 열람·정정·삭제 등 요청을 보내주세요. 문의 메일은 처리 종료 후 90일 이내에 삭제합니다.':
       'Contact person: operator of 초록지붕이층집. Please send requests for access, correction or deletion to the email address above. Support email is deleted within 90 days after handling ends.',
-    '일본 IT 국가자격증 공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'Japanese IT Cert Study · Terms of Service · WhiteSheep Game Studio',
-    '일본 IT 국가자격증 공부 서비스 이용약관': 'Japanese IT Cert Study Terms of Service',
-    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 일본 IT 자격시험 학습 앱 ‘일본 IT 국가자격증 공부’의 이용 조건을 안내합니다.':
+    '포켓 IT 자격증 공부(일본) · 서비스 이용약관 · WhiteSheep Game Studio': 'Japanese IT Cert Study · Terms of Service · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부(일본) 서비스 이용약관': 'Japanese IT Cert Study Terms of Service',
+    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 일본 IT 자격시험 학습 앱 ‘포켓 IT 자격증 공부(일본)’의 이용 조건을 안내합니다.':
       'These terms describe the conditions of use for “Japanese IT Cert Study”, a study app for Japanese IT exams provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
     '이 앱은 IT 패스포트 공개 기출과 IT 용어를 학습하도록 돕는 비공식 교육용 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
       'This is an unofficial educational app that helps you study public IT Passport past questions and IT terms. These terms apply only to this app and its related support.',
@@ -2262,7 +2262,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       'Your study position and viewing history are stored on your device. Depending on app removal, data reset, device changes or operating system behavior, records may disappear or be restored. For personal information and external SDKs, see',
     '현재 앱에는 운영 광고 및 앱 내 결제 기능이 활성화되어 있지 않습니다. 향후 광고나 유료 기능이 도입되면 앱 내 안내와 관련 정책을 갱신합니다. 스토어를 통한 구매가 도입되는 경우 해당 스토어의 결제·환불 규정과 관련 법령이 적용됩니다.':
       'Live advertising and in-app payment features are not currently enabled in the app. If ads or paid features are introduced, we will update in-app notices and related policies. If purchases through a store are introduced, that store’s payment and refund rules and applicable laws will apply.',
-    'IT 패스포트·SG·FE·AP 출제 영역별로, 기출에 나온 개념을 일본어로 설명하는 학습 앱, 일본 IT 국가자격증 공부.':
+    'IT 패스포트·SG·FE·AP 출제 영역별로, 기출에 나온 개념을 일본어로 설명하는 학습 앱, 포켓 IT 자격증 공부(일본).':
       'A study app that explains, in Japanese, the concepts that appeared in past questions, organized by exam area for IT Passport, SG, FE and AP: Japanese IT Cert Study.',
     '기출을 푸는 대신,': 'Instead of solving past papers,',
     '나온 개념을 이해하세요.': 'understand the concepts they test.',
@@ -2463,19 +2463,19 @@ window.WHITESHEEP_TRANSLATIONS = {
       'This is an unofficial study app. It is not affiliated with HRD Korea (Q-Net), the Korea Chamber of Commerce and Industry, the Korea Management & Technology Consultant Association, or any other exam body or government agency, and it does not guarantee a pass. Always check each exam body’s announcements for exam schedules and syllabi.',
     '공개된 공식 출제기준과 표준 문서를 바탕으로 운영자가 자체 정리한 학습 자료입니다. 기출문제 본문·보기·정답은 앱에 담지 않았습니다.':
       'The material is study content organized by the operator from published official exam syllabi and standards documents. No past-question text, answer choices or answers are included.',
-    '한국 IT 국가자격증 공부': 'Korean IT Certification Study',
-    '한국 IT 국가자격증 공부 · WhiteSheep Game Studio': 'Korean IT Certification Study · WhiteSheep Game Studio',
-    '한국 IT 국가자격증 공부 · 지원 · WhiteSheep Game Studio': 'Korean IT Certification Study · Support · WhiteSheep Game Studio',
-    '한국 IT 국가자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Korean IT Certification Study · Privacy Policy · WhiteSheep Game Studio',
-    '한국 IT 국가자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Korean IT Certification Study · Sources and Terms of Use · WhiteSheep Game Studio',
-    '한국 IT 국가자격증 공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'Korean IT Certification Study · Terms of Service · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부': 'Korean IT Certification Study',
+    '포켓 IT 자격증 공부 · WhiteSheep Game Studio': 'Korean IT Certification Study · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부 · 지원 · WhiteSheep Game Studio': 'Korean IT Certification Study · Support · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Korean IT Certification Study · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Korean IT Certification Study · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 IT 자격증 공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'Korean IT Certification Study · Terms of Service · WhiteSheep Game Studio',
     '한국 IT 자격 16종, 기초 개념부터 차근차근.': '16 Korean IT certifications, from the fundamentals up.',
-    '한국 IT 국가자격증 공부 앱 아이콘': 'Korean IT Certification Study app icon',
-    '한국 IT 국가자격증 공부 개인정보처리방침': 'Korean IT Certification Study Privacy Policy',
-    '한국 IT 국가자격증 공부 서비스 이용약관': 'Korean IT Certification Study Terms of Service',
-    '초록지붕이층집은 학습 앱 ‘한국 IT 국가자격증 공부’의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
+    '포켓 IT 자격증 공부 앱 아이콘': 'Korean IT Certification Study app icon',
+    '포켓 IT 자격증 공부 개인정보처리방침': 'Korean IT Certification Study Privacy Policy',
+    '포켓 IT 자격증 공부 서비스 이용약관': 'Korean IT Certification Study Terms of Service',
+    '초록지붕이층집은 학습 앱 ‘포켓 IT 자격증 공부’의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
       '초록지붕이층집 explains how personal information is handled for the study app “Korean IT Certification Study”. The developer brand is WhiteSheep Game Studio. This policy applies to the app, support correspondence, and the web page that provides this policy.',
-    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 학습 앱 ‘한국 IT 국가자격증 공부’의 이용 조건을 안내합니다.':
+    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 학습 앱 ‘포켓 IT 자격증 공부’의 이용 조건을 안내합니다.':
       'These terms describe the conditions of use for “Korean IT Certification Study”, a study app provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
     '이 앱은 한국 IT 자격 16종의 기초 개념과 IT 용어를 학습하도록 돕는 비공식 교육용 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
       'This is an unofficial educational app that helps you learn the foundation concepts and IT terms behind 16 Korean IT certifications. These terms apply only to this app and its related support.',
@@ -2654,19 +2654,19 @@ window.WHITESHEEP_TRANSLATIONS = {
       'The material is study content organized by the operator from occupational safety and health statutes and official exam syllabi.',
     '각 자격의 출제 범위 전체를 다루지 않으며, 기출문제의 본문·보기·정답은 담지 않았습니다. 사업장의 안전보건교육, 관계 법령, 전문가의 판단을 대신하지 않습니다. 법령과 기준은 개정될 수 있으므로 실제 업무와 시험 응시 요건은 반드시 최신 법령과 공식 안내로 확인하세요.':
       'It does not cover the full scope of any exam and contains no past-question text, answer choices or answers. It does not replace workplace safety and health training, applicable laws and regulations or professional judgement. Laws and standards change, so always check current legislation and official guidance for real work and for exam requirements.',
-    '안전 국가자격증 공부': 'Safety Certification Study',
-    '안전 국가자격증 공부 · WhiteSheep Game Studio': 'Safety Certification Study · WhiteSheep Game Studio',
-    '안전 국가자격증 공부 · 지원 · WhiteSheep Game Studio': 'Safety Certification Study · Support · WhiteSheep Game Studio',
-    '안전 국가자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Safety Certification Study · Privacy Policy · WhiteSheep Game Studio',
-    '안전 국가자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Safety Certification Study · Sources and Terms of Use · WhiteSheep Game Studio',
-    '안전 국가자격증 공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'Safety Certification Study · Terms of Service · WhiteSheep Game Studio',
+    '포켓 안전자격증 공부': 'Safety Certification Study',
+    '포켓 안전자격증 공부 · WhiteSheep Game Studio': 'Safety Certification Study · WhiteSheep Game Studio',
+    '포켓 안전자격증 공부 · 지원 · WhiteSheep Game Studio': 'Safety Certification Study · Support · WhiteSheep Game Studio',
+    '포켓 안전자격증 공부 · 개인정보 안내 · WhiteSheep Game Studio': 'Safety Certification Study · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 안전자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Safety Certification Study · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 안전자격증 공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'Safety Certification Study · Terms of Service · WhiteSheep Game Studio',
     '산업안전·보건 자격, 핵심 개념을 카드로.': 'Safety and health certifications, core concepts in cards.',
-    '안전 국가자격증 공부 앱 아이콘': 'Safety Certification Study app icon',
-    '안전 국가자격증 공부 개인정보처리방침': 'Safety Certification Study Privacy Policy',
-    '안전 국가자격증 공부 서비스 이용약관': 'Safety Certification Study Terms of Service',
-    '초록지붕이층집은 학습 앱 ‘안전 국가자격증 공부’의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
+    '포켓 안전자격증 공부 앱 아이콘': 'Safety Certification Study app icon',
+    '포켓 안전자격증 공부 개인정보처리방침': 'Safety Certification Study Privacy Policy',
+    '포켓 안전자격증 공부 서비스 이용약관': 'Safety Certification Study Terms of Service',
+    '초록지붕이층집은 학습 앱 ‘포켓 안전자격증 공부’의 개인정보 처리 내용을 안내합니다. 개발자 브랜드는 WhiteSheep Game Studio입니다. 이 방침은 앱, 문의 응대 및 이 방침을 제공하는 웹페이지에 적용됩니다.':
       '초록지붕이층집 explains how personal information is handled for the study app “Safety Certification Study”. The developer brand is WhiteSheep Game Studio. This policy applies to the app, support correspondence, and the web page that provides this policy.',
-    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 학습 앱 ‘안전 국가자격증 공부’의 이용 조건을 안내합니다.':
+    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 학습 앱 ‘포켓 안전자격증 공부’의 이용 조건을 안내합니다.':
       'These terms describe the conditions of use for “Safety Certification Study”, a study app provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
     '이 앱은 한국·일본 산업안전·산업보건 분야 자격의 핵심 개념과 용어를 학습하도록 돕는 비공식 교육용 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
       'This is an unofficial educational app that helps you learn the core concepts and terms behind occupational safety and health qualifications in Korea and Japan. These terms apply only to this app and its related support.',

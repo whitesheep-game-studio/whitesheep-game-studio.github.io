@@ -74,16 +74,16 @@ test('localized counts preserve filters and update in all three languages', asyn
 
 test('release candidates publish only draft policy and support content, with app-specific purchase handling', async ({ page }) => {
   const candidates = [
-    ['yarn', 'com.whitesheep0601.yarn', 'Yarn Worm Rescue', '毛糸ムシ救出', false],
-    ['logis', 'com.whitesheep0601.logisstudy', 'Daily Logistics & Distribution', '毎日 物流・流通の勉強', true],
-    ['house', 'com.whitesheep0601.housestudy', 'Daily Real Estate Agent & Housing Manager Study', '毎日 韓国公認仲介士・住宅管理士の勉強', true]
+    ['yarn', 'com.whitesheep0601.yarn', 'Yarn Worm Rescue', '毛糸ムシ救出', 'Yarn Worm Rescue', false],
+    ['logis', 'com.whitesheep0601.logisstudy', 'Pocket Logistics & Distribution Manager', 'ポケット物流・流通管理士', '포켓 물류, 유통관리사', true],
+    ['house', 'com.whitesheep0601.housestudy', 'Pocket Real Estate Agent & Housing Manager', 'ポケット公認仲介士・住宅管理士補', '포켓 공인중개사, 주택관리사보', true]
   ];
-  for (const [slug, packageName, enName, jaName, acceptsTips] of candidates) {
+  for (const [slug, packageName, enName, jaName, koName, acceptsTips] of candidates) {
     await page.goto(`/apps/${slug}/support/`);
     const body = page.locator('article.doc');
     await page.locator('#language-trigger').click();
     await page.locator('[data-language="ko"]').click();
-    await expect(body.locator('h1')).toContainText('지원');
+    await expect(body.locator('h1')).toHaveText(`${koName} 지원`);
     await expect(body.locator('a[href="mailto:whitesheep0601@gmail.com"]')).toHaveCount(1);
     await body.locator(`a[href="/apps/${slug}/privacy/"]`).click();
     await expect(body).toContainText(packageName);
@@ -237,14 +237,14 @@ test('only the released Android app links to Google Play; other apps keep their 
 
 test('unreleased study apps show a coming-soon status, translated policies and no store links', async ({ page }) => {
   const apps = [
-    ['itkcert', '한국 IT 국가자격증 공부', '韓国IT国家資格勉強', 'Korean IT Certification Study'],
+    ['itkcert', '포켓 IT 자격증 공부', '韓国IT国家資格勉強', 'Korean IT Certification Study'],
     ['ac', '매일매일 회계학', '毎日会計学', 'Daily Accounting'],
     ['fi', '매일매일 재무관리', '毎日財務管理', 'Daily Finance'],
     ['ec', '매일매일 경제학', '毎日経済学', 'Daily Economics'],
     ['tax', '매일매일 세법', '毎日税法', 'Daily Tax Law'],
     ['claw', '매일매일 상법', '毎日商法', 'Daily Commercial Law'],
     ['audit', '매일매일 회계감사', '毎日会計監査', 'Daily Auditing'],
-    ['safetyengineer', '안전 국가자격증 공부', '安全衛生国家資格勉強', 'Safety Certification Study']
+    ['safetyengineer', '포켓 안전자격증 공부', '安全衛生国家資格勉強', 'Safety Certification Study']
   ];
   await page.goto('/');
   for (const [index, locale, status, privacy, draft] of [
