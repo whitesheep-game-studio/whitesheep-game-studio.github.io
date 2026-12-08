@@ -1444,7 +1444,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '한국 한자와 한자어, 사자성어·고전 읽기': '韓国漢字・漢字語、故事成語と古典の読解',
     '한문결 · 지원 · WhiteSheep Game Studio': 'ハンムンギョル · サポート · WhiteSheep Game Studio',
     '한문결 · 개인정보 안내 · WhiteSheep Game Studio': 'ハンムンギョル · プライバシーポリシー · WhiteSheep Game Studio',
-    '최종 갱신 2026년 12월 6일': '最終更新 2026年12月6日'
+    '최종 갱신 2026년 12월 6일': '最終更新 2026年12月6日',
+    '최종 갱신 2026년 12월 8일': '最終更新 2026年12月8日'
   },
   en: {
     'CPU Marine · 개인정보 안내 · WhiteSheep Game Studio': 'CPU Marine · Privacy Policy · WhiteSheep Game Studio',
@@ -2903,7 +2904,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '한국 한자와 한자어, 사자성어·고전 읽기': 'Study Korean Hanja and Hanja vocabulary, and read classical idioms and texts',
     '한문결 · 지원 · WhiteSheep Game Studio': 'HanjaGyeol · Support · WhiteSheep Game Studio',
     '한문결 · 개인정보 안내 · WhiteSheep Game Studio': 'HanjaGyeol · Privacy Policy · WhiteSheep Game Studio',
-    '최종 갱신 2026년 12월 6일': 'Last updated December 6, 2026'
+    '최종 갱신 2026년 12월 6일': 'Last updated December 6, 2026',
+    '최종 갱신 2026년 12월 8일': 'Last updated December 8, 2026'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
