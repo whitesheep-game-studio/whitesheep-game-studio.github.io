@@ -89,6 +89,12 @@ class BuildIntegrityTests(unittest.TestCase):
                 self.assertNotIn(f'data-slug="{slug}"', catalog)
                 pages = self.output / "apps" / slug
                 support = (pages / "support/index.html").read_text(encoding="utf-8")
+                root = (pages / "index.html").read_text(encoding="utf-8")
+                self.assertIn(f'<link rel="canonical" href="{build.ORIGIN}/apps/{slug}/">', root)
+                self.assertEqual(
+                    root[root.index('<article'):root.index('</article>')],
+                    support[support.index('<article'):support.index('</article>')],
+                )
                 privacy = (pages / "privacy/index.html").read_text(encoding="utf-8")
                 self.assertIn(app["name"], support)
                 self.assertIn(app["scope"], support)

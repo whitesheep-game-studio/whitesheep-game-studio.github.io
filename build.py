@@ -286,10 +286,11 @@ def app_help_pages(registered_slugs):
 {contact}
 <p><a href="/{root}/support/">지원</a></p>
 </article>'''
+        # The app root (/apps/<slug>/) shows the support page so store links never 404.
         for part, label, content in (
-            ('support', '지원', support), ('privacy', '개인정보 안내', privacy)
+            ('', '지원', support), ('support', '지원', support), ('privacy', '개인정보 안내', privacy)
         ):
-            route = f'{root}/{part}'
+            route = f'{root}/{part}' if part else root
             write_page(route, f"{app['name']} · {label}", content)
             routes.append(route)
     return routes
