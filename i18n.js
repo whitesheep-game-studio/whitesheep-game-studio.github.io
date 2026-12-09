@@ -1813,7 +1813,27 @@ window.WHITESHEEP_TRANSLATIONS = {
     '한국에서 쓰는 한자·한자어·사자성어와 고전 읽기를 공부하는 비공식 학습 앱입니다.': '韓国で使われる漢字・漢字語・四字熟語と古典の読みを学ぶ非公式の学習アプリです。',
     '한자어와 사자성어의 뜻 설명, 예문, 고사 요약, 고전 풀이와 문제는 WhiteSheep Game Studio가 작성한 자료입니다. 외부 사전의 설명, 현대 번역·주해, 획순 그림, 글꼴, 음원은 옮기지 않았습니다.':
       '漢字語と四字熟語の意味の説明、例文、故事の要約、古典の解説と問題はWhiteSheep Game Studioが作成した資料です。外部辞書の説明、現代語訳・注釈、筆順図、フォント、音声は転載していません。',
-    '함께 제공하는 공개 데이터': '同梱している公開データ'
+    '함께 제공하는 공개 데이터': '同梱している公開データ',
+    '(IANA 시간대 데이터베이스 포함) — BSD 2-Clause License': '（IANAタイムゾーンデータベースを含む） — BSD 2-Clause License',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 정부 기관이나 Apple, Google을 대표하거나 이들과 제휴하지 않습니다. 앱의 공휴일 표시는 참고용이며 정확성을 보장하지 않습니다. 중요한 일정은 정부의 공식 발표로 확인해 주세요.':
+      'WhiteSheep Game Studioが独自に制作しており、政府機関やApple、Googleを代表するものではなく、提携もしていません。アプリの祝日表示は参考用で、正確性を保証するものではありません。大切な予定は政府の公式発表でご確認ください。',
+    '공휴일 계산 규칙과 날짜 표는 아래 법령과 공식 자료를 바탕으로 직접 작성했습니다. 선거일과 임시공휴일은 포함하지 않습니다.':
+      '祝日の計算ルールと日付表は、以下の法令と公式資料をもとに独自に作成しました。選挙日と臨時の休日は含みません。',
+    '공휴일 정보의 출처': '祝日情報の出典',
+    '국가법령정보센터 공휴일에 관한 법률': '韓国 国家法令情報センター「公休日に関する法律」',
+    '국가법령정보센터 관공서의 공휴일에 관한 규정': '韓国 国家法令情報センター「官公署の公休日に関する規定」',
+    '기기 기능과 외부 앱 연결': '端末の機能と外部アプリとの連携',
+    '미리 알림 연동은 사용자가 설정에서 켠 경우에만 기기의 미리 알림 앱과 할 일을 맞춥니다. 데이터는 기기 밖으로 보내지 않습니다.':
+      'リマインダー連携は、設定でオンにした場合にのみ、端末のリマインダーアプリとやることを同期します。データは端末の外に送信しません。',
+    '선택 후원은 앱 스토어의 결제로 처리되며 어떤 기능도 열지 않습니다.': '任意の応援はアプリストアの決済で処理され、機能が追加されることはありません。',
+    '앱 화면, 문구, 도움말과 앱 아이콘은 WhiteSheep Game Studio가 직접 만들었습니다. 앱에 포함된 글꼴과 라이브러리는 다음과 같습니다. 전체 라이선스 고지는 앱의 설정 › 오픈소스 라이선스에서 볼 수 있습니다.':
+      'アプリの画面、文言、ヘルプ、アプリアイコンはWhiteSheep Game Studioが制作しました。アプリに含まれるフォントとライブラリは以下のとおりです。ライセンスの全文は、アプリの「設定 › オープンソースライセンス」で確認できます。',
+    '일정, 할 일, 프로젝트, 가계부, 근무 시간을 달력 하나에서 관리하는 플래너 앱입니다.':
+      '予定、やること、プロジェクト、家計簿、勤務時間をひとつのカレンダーで管理するプランナーアプリです。',
+    '일정의 장소를 누르면 iPhone에서는 Apple 지도, Android에서는 기기의 지도 앱이나 웹 Google 지도에 장소 글자만 넘겨 엽니다.':
+      '予定の場所をタップすると、iPhoneではAppleマップ、Androidでは端末の地図アプリまたはWeb版Googleマップに、場所の文字だけを渡して開きます。',
+    '자체 제작 자료와 오픈소스 라이선스': '独自制作の素材とオープンソースライセンス',
+    '한국천문연구원 천문우주지식정보 (월력요항)': '韓国天文研究院 天文宇宙知識情報（月暦要項）'
   },
   en: {
     '포켓 관세사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Customs Broker · Sources and Terms · WhiteSheep Game Studio',
@@ -3652,7 +3672,27 @@ window.WHITESHEEP_TRANSLATIONS = {
       'An unofficial study app for the hanja, Sino-Korean words and four-character idioms used in Korean, and for reading classical texts.',
     '한자어와 사자성어의 뜻 설명, 예문, 고사 요약, 고전 풀이와 문제는 WhiteSheep Game Studio가 작성한 자료입니다. 외부 사전의 설명, 현대 번역·주해, 획순 그림, 글꼴, 음원은 옮기지 않았습니다.':
       'Meanings of words and idioms, example sentences, story summaries, explanations of classical texts and quiz questions are written by WhiteSheep Game Studio. No dictionary definitions, modern translations or commentary, stroke-order images, fonts or audio have been copied from other sources.',
-    '함께 제공하는 공개 데이터': 'Open data included in the app'
+    '함께 제공하는 공개 데이터': 'Open data included in the app',
+    '(IANA 시간대 데이터베이스 포함) — BSD 2-Clause License': '(includes the IANA time zone database) — BSD 2-Clause License',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 정부 기관이나 Apple, Google을 대표하거나 이들과 제휴하지 않습니다. 앱의 공휴일 표시는 참고용이며 정확성을 보장하지 않습니다. 중요한 일정은 정부의 공식 발표로 확인해 주세요.':
+      'Time Grain is made independently by WhiteSheep Game Studio. It does not represent and is not affiliated with any government agency, Apple or Google. Holidays shown in the app are for reference only and their accuracy is not guaranteed. Please check official government announcements for important dates.',
+    '공휴일 계산 규칙과 날짜 표는 아래 법령과 공식 자료를 바탕으로 직접 작성했습니다. 선거일과 임시공휴일은 포함하지 않습니다.':
+      'The holiday rules and date tables were written by us from the laws and official sources below. Election days and one-off temporary holidays are not included.',
+    '공휴일 정보의 출처': 'Sources of holiday information',
+    '국가법령정보센터 공휴일에 관한 법률': 'Korea Law Information Center: Act on Public Holidays',
+    '국가법령정보센터 관공서의 공휴일에 관한 규정': 'Korea Law Information Center: Regulations on Holidays of Government Offices',
+    '기기 기능과 외부 앱 연결': 'Device features and other apps',
+    '미리 알림 연동은 사용자가 설정에서 켠 경우에만 기기의 미리 알림 앱과 할 일을 맞춥니다. 데이터는 기기 밖으로 보내지 않습니다.':
+      'Reminders sync keeps to-dos in step with the Reminders app on your device only when you turn it on in Settings. No data leaves your device.',
+    '선택 후원은 앱 스토어의 결제로 처리되며 어떤 기능도 열지 않습니다.': "Optional tips are processed through the app store's payments and do not unlock any features.",
+    '앱 화면, 문구, 도움말과 앱 아이콘은 WhiteSheep Game Studio가 직접 만들었습니다. 앱에 포함된 글꼴과 라이브러리는 다음과 같습니다. 전체 라이선스 고지는 앱의 설정 › 오픈소스 라이선스에서 볼 수 있습니다.':
+      "The app's screens, text, help and icon were made by WhiteSheep Game Studio. The fonts and libraries included in the app are listed below. Full license notices are in the app under Settings › Open source licenses.",
+    '일정, 할 일, 프로젝트, 가계부, 근무 시간을 달력 하나에서 관리하는 플래너 앱입니다.':
+      'A planner app that keeps your schedule, to-dos, projects, money and work hours on one calendar.',
+    '일정의 장소를 누르면 iPhone에서는 Apple 지도, Android에서는 기기의 지도 앱이나 웹 Google 지도에 장소 글자만 넘겨 엽니다.':
+      "Tapping an event's location opens it by passing only the location text to Apple Maps on iPhone, or to your map app or Google Maps on the web on Android.",
+    '자체 제작 자료와 오픈소스 라이선스': 'Our own material and open-source licenses',
+    '한국천문연구원 천문우주지식정보 (월력요항)': 'Korea Astronomy and Space Science Institute (annual calendar data)'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
