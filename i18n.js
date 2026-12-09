@@ -1494,7 +1494,90 @@ window.WHITESHEEP_TRANSLATIONS = {
     '시간결 · 출처·이용 조건 · WhiteSheep Game Studio': '時間結 · 出典・利用条件 · WhiteSheep Game Studio',
     '앱에서 사용하는 자료와 콘텐츠의 출처와 이용 조건을 정리하고 있습니다.': 'アプリで使用する資料とコンテンツの出典および利用条件を整理しています。',
     '확인한 출처 목록과 이용 조건은 준비되는 대로 이 페이지에 공개합니다. 출처나 내용에 관한 문의는 아래 이메일로 보내 주세요.':
-      '確認した出典の一覧と利用条件は、準備ができ次第このページで公開します。出典や内容に関するお問い合わせは、以下のメールアドレスまでお送りください。'
+      '確認した出典の一覧と利用条件は、準備ができ次第このページで公開します。出典や内容に関するお問い合わせは、以下のメールアドレスまでお送りください。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 경찰청·한국산업인력공단(Q-Net)을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않습니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国警察庁・韓国産業人力公団(Q-Net)をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではありません。',
+    '개념 카드, 연습문제와 해설은 운영자가 직접 작성한 학습 자료입니다. 기출문제나 수험서의 문장을 옮기지 않았으며, 공식 출제기준이 공개되어 있지 않아 과목 안의 단원 구성은 자체 편성했습니다. 모의고사는 Q-Net에 공개된 문항 수·시간을 적용해 앱의 연습문제를 풀어 보는 비공식 참고용이며 실제 기출이 아닙니다.':
+      '概念カード、練習問題と解説は運営者が独自に作成した学習資料です。過去問や受験書の文章は転載しておらず、公式の出題基準が公開されていないため、科目内の単元構成は独自に編成しました。模試はQ-Netが公開する問題数・時間でアプリの練習問題を解く非公式の参考用で、実際の過去問ではありません。',
+    '경비지도사 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.': '韓国の警備指導士試験を準備する受験者のための非公式の学習アプリです。',
+    '국가법령정보센터 경비업법': '国家法令情報センター 警備業法',
+    '국가법령정보센터 경비업법 시행령': '国家法令情報センター 警備業法施行令',
+    '시험 과목·문항 수·시간·합격 기준과 법령 학습 내용은 다음 공식 자료를 근거로 합니다.': '試験科目・問題数・時間・合格基準と法令の学習内容は、次の公式資料に基づいています。',
+    '한국산업인력공단 Q-Net 경비지도사 공지사항(시험 시행계획 공고)': '韓国産業人力公団 Q-Net 警備指導士 お知らせ(試験実施計画の公告)',
+    '한국산업인력공단 Q-Net 기계경비지도사 종목 상세정보': '韓国産業人力公団 Q-Net 機械警備指導士 種目詳細情報',
+    '한국산업인력공단 Q-Net 일반경비지도사 종목 상세정보': '韓国産業人力公団 Q-Net 一般警備指導士 種目詳細情報',
+    'Q-Net 건축기사': 'Q-Net 建築技師',
+    'Q-Net 건축산업기사': 'Q-Net 建築産業技師',
+    'Q-Net 건축시공기술사': 'Q-Net 建築施工技術士',
+    'Q-Net 건축시공기술사 제140회 문제지': 'Q-Net 建築施工技術士 第140回 問題用紙',
+    'Q-Net 공공누리 표시 안내': 'Q-Net 公共ヌリ表示のお知らせ',
+    'Q-Net 전산응용건축제도기능사': 'Q-Net コンピュータ応用建築製図技能士',
+    'UNESCO 세계유산 목록': 'UNESCO 世界遺産リスト',
+    'WBDG Whole Building Design Guide (미국 국립건축과학원)': 'WBDG Whole Building Design Guide(米国国立建築科学研究所)',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 관련 부처·한국산업인력공단(Q-Net)을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않습니다.':
+      'WhiteSheep Game Studioが独自に制作しており、関係省庁・韓国産業人力公団(Q-Net)をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではありません。',
+    '개념 카드, 연습문제, 해설과 용어 설명은 운영자가 직접 작성한 창작물입니다. 내용을 쓰고 확인할 때 다음 공개 자료를 참고했으며, 이 자료의 문장이나 이미지를 옮겨 싣지 않았습니다.':
+      '概念カード、練習問題、解説、用語説明は運営者が独自に作成した創作物です。執筆と確認の際に次の公開資料を参考にしましたが、これらの資料の文章や画像は転載していません。',
+    '건축기사·건축산업기사·전산응용건축제도기능사·건축시공기술사 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.':
+      '建築技師・建築産業技師・コンピュータ応用建築製図技能士・建築施工技術士の試験を準備する受験者のための非公式学習アプリです。',
+    '건축시공기술사 제140회 1교시 문제는 한국산업인력공단 Q-Net이 공공누리 제1유형으로 공개한 자료를 출처를 표시하여 사용합니다. 자체 창작 연습문제와 공식 기출문제는 구분합니다.':
+      '建築施工技術士 第140回1時限の問題は、韓国産業人力公団Q-Netが公共ヌリ第1類型で公開した資料を、出典を表示して使用しています。独自に作成した練習問題と公式過去問は区別しています。',
+    '국사편찬위원회 우리역사넷': '国史編纂委員会 ウリ歴史ネット',
+    '르코르뷔지에 재단 빌라 사보아': 'ル・コルビュジエ財団 サヴォア邸',
+    '메트로폴리탄 미술관 Heilbrunn Timeline of Art History': 'メトロポリタン美術館 Heilbrunn Timeline of Art History',
+    '미국 국립공원관리청 NPGallery': '米国国立公園局 NPGallery',
+    '미국 국립표준기술연구소(NIST)': '米国国立標準技術研究所(NIST)',
+    '미국 에너지부 Better Buildings Solution Center': '米国エネルギー省 Better Buildings Solution Center',
+    '미국 연방도로청(FHWA)': '米国連邦道路庁(FHWA)',
+    '미국 주택도시개발부 HUD User': '米国住宅都市開発省 HUD User',
+    '미국 지질조사국(USGS) 지형도 기호 안내': '米国地質調査所(USGS) 地形図記号ガイド',
+    '북아일랜드 감사원(NIAO)': '北アイルランド会計検査院(NIAO)',
+    '시험 과목·문항 수·시간은 한국산업인력공단 Q-Net의 출제기준을, 합격 기준은 Q-Net 종목별 상세정보를 따릅니다.':
+      '試験科目・問題数・時間は韓国産業人力公団Q-Netの出題基準に、合格基準はQ-Netの種目別詳細情報に従います。',
+    '시험 정보의 공식 출처': '試験情報の公式出典',
+    '영국 정부 National Design Guide': '英国政府 National Design Guide',
+    '이탈리아 문화부 판테온': 'イタリア文化省 パンテオン',
+    '자체 작성 자료와 참고 자료': '独自作成資料と参考資料',
+    한국민족문화대백과사전: '韓国民族文化大百科事典',
+    'AMD UltraScale CLB 사용자 가이드': 'AMD UltraScale CLB ユーザーガイド',
+    'Analog Devices MT 튜토리얼': 'Analog Devices MTチュートリアル',
+    'MIT Computation Structures 강의 노트': 'MIT Computation Structures 講義ノート',
+    'Microchip 개발자 문서': 'Microchip 開発者ドキュメント',
+    'Micron 메모리 소개 자료': 'Micron メモリ紹介資料',
+    'Q-Net 전자기능사': 'Q-Net 電子技能士',
+    'Q-Net 전자기능장': 'Q-Net 電子技能長',
+    'Q-Net 전자기사': 'Q-Net 電子技師',
+    'Q-Net 전자산업기사': 'Q-Net 電子産業技師',
+    'Q-Net 전자응용기술사': 'Q-Net 電子応用技術士',
+    'Texas Instruments 데이터시트·응용 노트': 'Texas Instruments データシート・アプリケーションノート',
+    'WhiteSheep Game Studio가 독립적으로 제작합니다. 관련 정부 부처나 한국산업인력공단(Q-Net)의 공식 앱이 아니며, 이들 기관이 제작하거나 보증하지 않았습니다. 합격을 보장하지 않습니다.':
+      'WhiteSheep Game Studioが独自に制作しています。関係省庁や韓国産業人力公団(Q-Net)の公式アプリではなく、これらの機関が制作または保証したものではありません。合格を保証するものではありません。',
+    '개념 카드와 연습문제는 자체 작성한 원본입니다. 기출문제나 수험서의 내용을 옮기지 않았으며, 기출문제 원문은 수록하지 않습니다.':
+      '概念カードと練習問題は独自に作成した原本です。過去問や受験書の内容を転載しておらず、過去問の原文は収録していません。',
+    '시험 종목, 시험과목, 검정방법, 합격기준은 한국산업인력공단 Q-Net의 종목별 상세정보를 따릅니다(2026-12-05 확인).':
+      '試験種目、試験科目、検定方法、合格基準は韓国産業人力公団Q-Netの種目別詳細情報に従います(2026-12-05確認)。',
+    '앱의 과목·단원 분류는 Q-Net에 공개된 시험과목명을 바탕으로 만든 편집 분류입니다. 2027년 1월 1일부터 적용되는 출제기준 원문(주요항목·세부항목)과는 아직 대조하지 않았습니다.':
+      'アプリの科目・単元の分類は、Q-Netで公開されている試験科目名をもとに作った編集上の分類です。2027年1月1日から適用される出題基準の原文(主要項目・細目)とはまだ照合していません。',
+    '전자 분야 국가기술자격 필기시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.': '韓国の電子分野の国家技術資格の筆記試験を準備する受験者のための非公式学習アプリです。',
+    '카드 내용의 사실 확인에는 다음 공개 기술 자료를 참고했습니다. 각 카드에 참고한 자료의 주소를 기록해 두었습니다.':
+      'カードの内容の事実確認には、次の公開技術資料を参考にしました。各カードに参考資料のアドレスを記録しています。',
+    '학습 자료': '学習資料',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 문화체육관광부·국민체육진흥공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않습니다.':
+      'WhiteSheep Game Studioが独自に制作しており、文化体育観光部・国民体育振興公団をはじめとする政府機関や試験実施機関を代表するものではなく、これらと提携していません。合格を保証するものではありません。',
+    '개념 카드, 설명과 사례, 연습문제는 모두 자체 창작한 학습 자료입니다. 공식 기출문제와 수험서·강의자료는 싣거나 변형하지 않습니다. 영어·일본어 과목명과 설명은 편집 번역입니다.':
+      '概念カード、解説と事例、練習問題はすべて独自に作成した学習資料です。公式の過去問題や受験書・講義資料は収録・改変していません。英語・日本語の科目名と解説は編集部による翻訳です。',
+    '국가법령정보센터 국민체육진흥법 시행규칙': '国家法令情報センター 国民体育振興法施行規則',
+    '국가법령정보센터 국민체육진흥법 시행령': '国家法令情報センター 国民体育振興法施行令',
+    '국민체육진흥공단 체육지도자 연간일정계획': '国民体育振興公団 体育指導者 年間日程計画',
+    '국민체육진흥공단 체육지도자 자주하는 질문': '国民体育振興公団 体育指導者 よくある質問',
+    '국민체육진흥공단 체육지도자 필기시험 과목총괄표': '国民体育振興公団 体育指導者筆記試験 科目総括表',
+    '국민체육진흥공단 체육지도자 필기시험 출제기준': '国民体育振興公団 体育指導者筆記試験 出題基準',
+    '시험 일정과 제도는 바뀔 수 있습니다. 응시 전 해당 연도 시행계획 공고를 반드시 확인하세요.':
+      '試験日程や制度は変更されることがあります。受験前に必ずその年度の実施計画公告をご確認ください。',
+    '시험 제도(자격 종류, 필기 과목, 합격 기준, 일정)는 다음 공식 출처의 내용을 확인해 정리했습니다. 과목과 단원 구성은 국민체육진흥공단의 필기시험 출제기준을 따릅니다.':
+      '試験制度(資格の種類、筆記科目、合格基準、日程)は、次の公式出典の内容を確認して整理しました。科目と単元の構成は国民体育振興公団の筆記試験出題基準に従っています。',
+    '자체 창작 자료': '独自に作成した資料',
+    '체육지도자 필기시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.': '韓国の体育指導者筆記試験を準備する受験生のための非公式学習アプリです。'
   },
   en: {
     '포켓 관세사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Customs Broker · Sources and Terms · WhiteSheep Game Studio',
@@ -3003,7 +3086,92 @@ window.WHITESHEEP_TRANSLATIONS = {
     '시간결 · 출처·이용 조건 · WhiteSheep Game Studio': 'Time Grain · Sources and Terms · WhiteSheep Game Studio',
     '앱에서 사용하는 자료와 콘텐츠의 출처와 이용 조건을 정리하고 있습니다.': 'We are compiling the sources and terms of use for the materials and content used in this app.',
     '확인한 출처 목록과 이용 조건은 준비되는 대로 이 페이지에 공개합니다. 출처나 내용에 관한 문의는 아래 이메일로 보내 주세요.':
-      'We will publish the verified list of sources and terms of use on this page once it is ready. Please send questions about sources or content to the email address below.'
+      'We will publish the verified list of sources and terms of use on this page once it is ready. Please send questions about sources or content to the email address below.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 경찰청·한국산업인력공단(Q-Net)을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않습니다.':
+      'WhiteSheep Game Studio makes this app independently. It does not represent and is not affiliated with the Korean National Police Agency, HRD Korea (Q-Net) or any other government body or exam administrator. It does not guarantee a pass.',
+    '개념 카드, 연습문제와 해설은 운영자가 직접 작성한 학습 자료입니다. 기출문제나 수험서의 문장을 옮기지 않았으며, 공식 출제기준이 공개되어 있지 않아 과목 안의 단원 구성은 자체 편성했습니다. 모의고사는 Q-Net에 공개된 문항 수·시간을 적용해 앱의 연습문제를 풀어 보는 비공식 참고용이며 실제 기출이 아닙니다.':
+      "Concept cards, practice questions and explanations are original study material written by the operator. No text is copied from past exams or textbooks. Because no official syllabus is published, the units within each subject are the operator's own arrangement. Mock exams are an unofficial practice run of the app's questions using the question counts and time published on Q-Net; they are not past exam questions.",
+    '경비지도사 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.': 'An unofficial study app for candidates preparing for the Korean security instructor exam.',
+    '국가법령정보센터 경비업법': 'Korea Law Information Center: Security Services Industry Act',
+    '국가법령정보센터 경비업법 시행령': 'Korea Law Information Center: Enforcement Decree of the Security Services Industry Act',
+    '시험 과목·문항 수·시간·합격 기준과 법령 학습 내용은 다음 공식 자료를 근거로 합니다.':
+      'Exam subjects, question counts, time, pass rules and the law content are based on the following official sources.',
+    '한국산업인력공단 Q-Net 경비지도사 공지사항(시험 시행계획 공고)': 'HRD Korea Q-Net: Security instructor notices (exam schedule announcements)',
+    '한국산업인력공단 Q-Net 기계경비지도사 종목 상세정보': 'HRD Korea Q-Net: Machine Security Instructor exam details',
+    '한국산업인력공단 Q-Net 일반경비지도사 종목 상세정보': 'HRD Korea Q-Net: General Security Instructor exam details',
+    'Q-Net 건축기사': 'Q-Net Architecture Engineer',
+    'Q-Net 건축산업기사': 'Q-Net Industrial Architecture Engineer',
+    'Q-Net 건축시공기술사': 'Q-Net Professional Engineer Building Construction',
+    'Q-Net 건축시공기술사 제140회 문제지': 'Q-Net Professional Engineer Building Construction, 140th exam paper',
+    'Q-Net 공공누리 표시 안내': 'Q-Net notice on the KOGL licence',
+    'Q-Net 전산응용건축제도기능사': 'Q-Net Craftsman Computer Aided Architectural Drawing',
+    'UNESCO 세계유산 목록': 'UNESCO World Heritage List',
+    'WBDG Whole Building Design Guide (미국 국립건축과학원)': 'WBDG Whole Building Design Guide (National Institute of Building Sciences)',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 관련 부처·한국산업인력공단(Q-Net)을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않습니다.':
+      'WhiteSheep Game Studio makes this app independently. It does not represent and is not affiliated with the competent ministry, HRD Korea (Q-Net) or any other government agency or exam body. It does not guarantee a pass.',
+    '개념 카드, 연습문제, 해설과 용어 설명은 운영자가 직접 작성한 창작물입니다. 내용을 쓰고 확인할 때 다음 공개 자료를 참고했으며, 이 자료의 문장이나 이미지를 옮겨 싣지 않았습니다.':
+      'Concept cards, practice questions, explanations and glossary entries are original material written by the operator. The following public materials were consulted while writing and checking them; their text and images are not reproduced.',
+    '건축기사·건축산업기사·전산응용건축제도기능사·건축시공기술사 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for candidates preparing for the Korean Architecture Engineer, Industrial Architecture Engineer, Craftsman Computer Aided Architectural Drawing and Professional Engineer Building Construction exams.',
+    '건축시공기술사 제140회 1교시 문제는 한국산업인력공단 Q-Net이 공공누리 제1유형으로 공개한 자료를 출처를 표시하여 사용합니다. 자체 창작 연습문제와 공식 기출문제는 구분합니다.':
+      'The questions of session 1 of the 140th Professional Engineer Building Construction exam are used with attribution from material that HRD Korea Q-Net published under KOGL Type 1. Original practice questions are kept separate from official past questions.',
+    '국사편찬위원회 우리역사넷': 'National Institute of Korean History, Contents of Korean History',
+    '르코르뷔지에 재단 빌라 사보아': 'Fondation Le Corbusier, Villa Savoye',
+    '메트로폴리탄 미술관 Heilbrunn Timeline of Art History': 'The Metropolitan Museum of Art, Heilbrunn Timeline of Art History',
+    '미국 국립공원관리청 NPGallery': 'U.S. National Park Service, NPGallery',
+    '미국 국립표준기술연구소(NIST)': 'U.S. National Institute of Standards and Technology (NIST)',
+    '미국 에너지부 Better Buildings Solution Center': 'U.S. Department of Energy, Better Buildings Solution Center',
+    '미국 연방도로청(FHWA)': 'U.S. Federal Highway Administration (FHWA)',
+    '미국 주택도시개발부 HUD User': 'U.S. Department of Housing and Urban Development, HUD User',
+    '미국 지질조사국(USGS) 지형도 기호 안내': 'U.S. Geological Survey (USGS) topographic map symbol guide',
+    '북아일랜드 감사원(NIAO)': 'Northern Ireland Audit Office (NIAO)',
+    '시험 과목·문항 수·시간은 한국산업인력공단 Q-Net의 출제기준을, 합격 기준은 Q-Net 종목별 상세정보를 따릅니다.':
+      'Exam subjects, question counts and times follow the HRD Korea Q-Net exam outlines; pass rules follow the Q-Net qualification pages.',
+    '시험 정보의 공식 출처': 'Official sources for exam information',
+    '영국 정부 National Design Guide': 'UK Government National Design Guide',
+    '이탈리아 문화부 판테온': 'Italian Ministry of Culture, Pantheon',
+    '자체 작성 자료와 참고 자료': 'Original material and references',
+    한국민족문화대백과사전: 'Encyclopedia of Korean Culture',
+    'AMD UltraScale CLB 사용자 가이드': 'AMD UltraScale CLB user guide',
+    'Analog Devices MT 튜토리얼': 'Analog Devices MT tutorials',
+    'MIT Computation Structures 강의 노트': 'MIT Computation Structures course notes',
+    'Microchip 개발자 문서': 'Microchip developer documentation',
+    'Micron 메모리 소개 자료': 'Micron introduction to memory',
+    'Q-Net 전자기능사': 'Q-Net Electronics Craftsman',
+    'Q-Net 전자기능장': 'Q-Net Electronics Master Craftsman',
+    'Q-Net 전자기사': 'Q-Net Electronics Engineer',
+    'Q-Net 전자산업기사': 'Q-Net Electronics Industrial Engineer',
+    'Q-Net 전자응용기술사': 'Q-Net Professional Engineer, Electronics Application',
+    'Texas Instruments 데이터시트·응용 노트': 'Texas Instruments datasheets and application notes',
+    'WhiteSheep Game Studio가 독립적으로 제작합니다. 관련 정부 부처나 한국산업인력공단(Q-Net)의 공식 앱이 아니며, 이들 기관이 제작하거나 보증하지 않았습니다. 합격을 보장하지 않습니다.':
+      'WhiteSheep Game Studio makes this app independently. It is not an official app of the government ministries concerned or of HRD Korea (Q-Net), and these bodies did not make or endorse it. It does not guarantee a pass.',
+    '개념 카드와 연습문제는 자체 작성한 원본입니다. 기출문제나 수험서의 내용을 옮기지 않았으며, 기출문제 원문은 수록하지 않습니다.':
+      'Concept cards and practice questions are original writing. Nothing is copied from past papers or study guides, and the app contains no past exam questions.',
+    '시험 종목, 시험과목, 검정방법, 합격기준은 한국산업인력공단 Q-Net의 종목별 상세정보를 따릅니다(2026-12-05 확인).':
+      "Exam items, subjects, formats and pass rules follow the item pages of HRD Korea's Q-Net (checked 2026-12-05).",
+    '앱의 과목·단원 분류는 Q-Net에 공개된 시험과목명을 바탕으로 만든 편집 분류입니다. 2027년 1월 1일부터 적용되는 출제기준 원문(주요항목·세부항목)과는 아직 대조하지 않았습니다.':
+      "The app's subject and unit outline is an editorial outline built from the exam subject names published on Q-Net. It has not yet been checked against the full exam criteria (main and detailed items) that apply from 1 January 2027.",
+    '전자 분야 국가기술자격 필기시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for candidates preparing for the written Korean national technical qualification exams in electronics.',
+    '카드 내용의 사실 확인에는 다음 공개 기술 자료를 참고했습니다. 각 카드에 참고한 자료의 주소를 기록해 두었습니다.':
+      'The following public technical material was consulted to check the facts in the cards. Each card records the addresses of the material it consulted.',
+    '학습 자료': 'Study material',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 문화체육관광부·국민체육진흥공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않습니다.':
+      'It is made independently by WhiteSheep Game Studio and does not represent, and is not affiliated with, the Ministry of Culture, Sports and Tourism, the Korea Sports Promotion Foundation, or any other government agency or exam body. Passing is not guaranteed.',
+    '개념 카드, 설명과 사례, 연습문제는 모두 자체 창작한 학습 자료입니다. 공식 기출문제와 수험서·강의자료는 싣거나 변형하지 않습니다. 영어·일본어 과목명과 설명은 편집 번역입니다.':
+      'All concept cards, explanations, examples and practice questions are original study material. Official past exam questions, prep books and lecture materials are not included or adapted. English and Japanese subject names and explanations are editorial translations.',
+    '국가법령정보센터 국민체육진흥법 시행규칙': 'Korean Law Information Center: Enforcement Rule of the National Sports Promotion Act',
+    '국가법령정보센터 국민체육진흥법 시행령': 'Korean Law Information Center: Enforcement Decree of the National Sports Promotion Act',
+    '국민체육진흥공단 체육지도자 연간일정계획': 'Korea Sports Promotion Foundation: Sports instructor annual schedule',
+    '국민체육진흥공단 체육지도자 자주하는 질문': 'Korea Sports Promotion Foundation: Sports instructor FAQ',
+    '국민체육진흥공단 체육지도자 필기시험 과목총괄표': 'Korea Sports Promotion Foundation: Sports instructor written exam subject table',
+    '국민체육진흥공단 체육지도자 필기시험 출제기준': 'Korea Sports Promotion Foundation: Sports instructor written exam syllabus',
+    '시험 일정과 제도는 바뀔 수 있습니다. 응시 전 해당 연도 시행계획 공고를 반드시 확인하세요.':
+      'Exam schedules and rules may change. Always check the official exam plan announcement for the year before you apply.',
+    '시험 제도(자격 종류, 필기 과목, 합격 기준, 일정)는 다음 공식 출처의 내용을 확인해 정리했습니다. 과목과 단원 구성은 국민체육진흥공단의 필기시험 출제기준을 따릅니다.':
+      "Exam facts (qualification types, written subjects, pass criteria and schedules) were checked against the official sources below. Subjects and units follow the Korea Sports Promotion Foundation's written exam syllabus.",
+    '자체 창작 자료': 'Original material',
+    '체육지도자 필기시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.': "An unofficial study app for candidates preparing for Korea's sports instructor written exams."
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
