@@ -1,5 +1,22 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '포켓 관세사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット関税士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '관세사 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.': '韓国の関税士試験を準備する受験者向けの非公式学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 관세청·한국산업인력공단(Q-Net)을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않습니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国関税庁・韓国産業人力公団(Q-Net)を含む政府機関や試験実施機関を代表せず、提携もしていません。合格を保証しません。',
+    '학습 자료의 공식 출처': '学習資料の公式出典',
+    '개념 카드와 연습문제는 자체 창작한 학습 자료입니다. 수록된 공식 기출문제와 최종정답, 시험 과목·형식 및 법령 학습의 원문 출처는 다음과 같습니다.':
+      '概念カードと練習問題は独自制作の学習資料です。収録した公式過去問と最終正答、試験科目・形式および法令学習の原文出典は以下のとおりです。',
+    '한국산업인력공단 Q-Net 관세사': '韓国産業人力公団 Q-Net 関税士',
+    '2026년 제43회 관세사 1차 공식 문제지': '2026年第43回関税士1次試験の公式問題',
+    '2026년 제43회 관세사 1차 공식 최종정답': '2026年第43回関税士1次試験の公式最終正答',
+    '국가법령정보센터 관세사법': '国家法令情報センター：関税士法',
+    '국가법령정보센터 관세사법 시행령': '国家法令情報センター：関税士法施行令',
+    '국가법령정보센터 관세법': '国家法令情報センター：関税法',
+    '공식 기출문제 이용 조건': '公式過去問の利用条件',
+    '한국산업인력공단 Q-Net의 공공누리 제1유형 자료를 출처를 표시하여 사용합니다. 문제지는 문항 단위로 자르고 일반 텍스트를 재배치했습니다. 자체 창작 연습문제와 공식 기출문제는 구분합니다.':
+      '韓国産業人力公団Q-Netの公共ヌリ第1類型資料を出典を表示して使用します。問題用紙は設問単位で切り分け、通常テキストを再配置しました。独自制作の練習問題と公式過去問は区別しています。',
+    '공공누리 제1유형 이용 조건': '公共ヌリ第1類型の利用条件',
     'CPU Marine · 개인정보 안내 · WhiteSheep Game Studio': 'CPU Marine · プライバシーポリシー · WhiteSheep Game Studio',
     'CPU Marine · 서비스 이용약관 · WhiteSheep Game Studio': 'CPU Marine · サービス利用規約 · WhiteSheep Game Studio',
     'CPU Marine · 지원 · WhiteSheep Game Studio': 'CPU Marine · サポート · WhiteSheep Game Studio',
@@ -1448,6 +1465,23 @@ window.WHITESHEEP_TRANSLATIONS = {
     '최종 갱신 2026년 12월 8일': '最終更新 2026年12月8日'
   },
   en: {
+    '포켓 관세사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Customs Broker · Sources and Terms · WhiteSheep Game Studio',
+    '관세사 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.': 'An unofficial study app for people preparing for the Korean customs broker exam.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 관세청·한국산업인력공단(Q-Net)을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않습니다.':
+      'Independently created by WhiteSheep Game Studio. It does not represent or have any affiliation with government bodies or exam administrators, including the Korea Customs Service and HRD Korea (Q-Net). It does not guarantee a pass.',
+    '학습 자료의 공식 출처': 'Official sources for study materials',
+    '개념 카드와 연습문제는 자체 창작한 학습 자료입니다. 수록된 공식 기출문제와 최종정답, 시험 과목·형식 및 법령 학습의 원문 출처는 다음과 같습니다.':
+      'Concept cards and practice questions are original study materials. The sources for included official past questions and final answers, exam subjects and formats, and statute study are listed below.',
+    '한국산업인력공단 Q-Net 관세사': 'HRD Korea Q-Net: Customs Broker',
+    '2026년 제43회 관세사 1차 공식 문제지': '2026 43rd Customs Broker First-Stage Exam: Official Questions',
+    '2026년 제43회 관세사 1차 공식 최종정답': '2026 43rd Customs Broker First-Stage Exam: Official Final Answers',
+    '국가법령정보센터 관세사법': 'Korean Law Information Center: Customs Broker Act',
+    '국가법령정보센터 관세사법 시행령': 'Korean Law Information Center: Enforcement Decree of the Customs Broker Act',
+    '국가법령정보센터 관세법': 'Korean Law Information Center: Customs Act',
+    '공식 기출문제 이용 조건': 'Terms for official past questions',
+    '한국산업인력공단 Q-Net의 공공누리 제1유형 자료를 출처를 표시하여 사용합니다. 문제지는 문항 단위로 자르고 일반 텍스트를 재배치했습니다. 자체 창작 연습문제와 공식 기출문제는 구분합니다.':
+      'HRD Korea Q-Net materials under KOGL Type 1 are used with attribution. Question papers have been cropped by question and plain text has been rearranged. Original practice questions are distinguished from official past questions.',
+    '공공누리 제1유형 이용 조건': 'KOGL Type 1 terms',
     'CPU Marine · 개인정보 안내 · WhiteSheep Game Studio': 'CPU Marine · Privacy Policy · WhiteSheep Game Studio',
     'CPU Marine · 서비스 이용약관 · WhiteSheep Game Studio': 'CPU Marine · Terms of Service · WhiteSheep Game Studio',
     'CPU Marine · 지원 · WhiteSheep Game Studio': 'CPU Marine · Support · WhiteSheep Game Studio',

@@ -99,6 +99,18 @@ class BuildIntegrityTests(unittest.TestCase):
                 self.assertEqual("스토어 결제 상태를 확인" in privacy, app["profile"] == "storekit")
                 self.assertEqual("묵상·기도 메모" in privacy, app["profile"] == "reading")
 
+    def test_customs_sources_are_published_and_linked_from_support(self):
+        support = (self.output / 'apps/pocket-customs/support/index.html').read_text(encoding='utf-8')
+        self.assertIn('href="/apps/pocket-customs/sources/"', support)
+        sources = (self.output / 'apps/pocket-customs/sources/index.html').read_text(encoding='utf-8')
+        self.assertIn('비공식 학습 앱', sources)
+        self.assertIn('대표하거나 이들과 제휴하지 않습니다', sources)
+        self.assertIn('https://www.q-net.or.kr/site/customs', sources)
+        self.assertIn('https://www.law.go.kr/법령/관세법', sources)
+        self.assertIn('artlSeq=5256324', sources)
+        self.assertIn('artlSeq=5275925', sources)
+        self.assertNotIn('최신 공고', sources)
+
     def test_asset_change_updates_integrity_and_cache_key(self):
         before = Assets((self.output / "index.html").read_text(encoding="utf-8")).refs
         script = self.output / "i18n.js"

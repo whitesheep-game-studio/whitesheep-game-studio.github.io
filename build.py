@@ -250,6 +250,13 @@ def app_help_pages(registered_slugs):
 <p>앱 버전과 기기·운영체제, 문제가 생기는 순서를 알려 주세요. 내용 오류라면 과목·단원 또는 읽고 있던 부분도 적어 주세요. 화면을 첨부할 때는 이름이나 개인 기록을 가려 주세요.</p>
 <p><a href="/{root}/privacy/">개인정보처리방침</a></p>
 </article>'''
+        sources_fragment = ROOT / 'content' / slug / 'sources.html'
+        if sources_fragment.is_file():
+            source_link = f'<p><a href="/{root}/sources/">출처·이용 조건</a></p>'
+            support = support.replace('</article>', source_link + '</article>')
+            route = f'{root}/sources'
+            write_page(route, f"{app['name']} · 출처·이용 조건", sources_fragment.read_text(encoding='utf-8'))
+            routes.append(route)
         privacy = f'''<article class="doc">
 <p class="eyebrow">출시 준비 중</p>
 <h1><span>{name}</span> <span>개인정보처리방침</span></h1>
