@@ -1462,7 +1462,19 @@ window.WHITESHEEP_TRANSLATIONS = {
     '한문결 · 지원 · WhiteSheep Game Studio': 'ハンムンギョル · サポート · WhiteSheep Game Studio',
     '한문결 · 개인정보 안내 · WhiteSheep Game Studio': 'ハンムンギョル · プライバシーポリシー · WhiteSheep Game Studio',
     '최종 갱신 2026년 12월 6일': '最終更新 2026年12月6日',
-    '최종 갱신 2026년 12월 8일': '最終更新 2026年12月8日'
+    '최종 갱신 2026년 12월 8일': '最終更新 2026年12月8日',
+    '최종 갱신 2026년 12월 9일': '最終更新 2026年12月9日',
+    '계정, 자체 학습 서버, 광고와 분석 도구를 사용하지 않습니다. 학습 기록은 운영자에게 전송하지 않습니다.':
+      'アカウント、独自の学習サーバー、広告、アクセス解析ツールは使用しません。学習記録は運営者に送信しません。',
+    '출시 전 초안 · 2026-12-09': '公開前の草案・2026年12月9日',
+    시간결: '時間結',
+    '일정·할 일·가계부·근태를 달력 하나에서 관리': '予定・ToDo・家計簿・勤怠を一つのカレンダーで管理',
+    '시간결 · 지원 · WhiteSheep Game Studio': '時間結 · サポート · WhiteSheep Game Studio',
+    '시간결 · 개인정보 안내 · WhiteSheep Game Studio': '時間結 · プライバシーポリシー · WhiteSheep Game Studio',
+    '일정, 할 일, 프로젝트, 가계부와 근태 기록, 알림 설정, 표시 언어와 화면 설정은 기기에 저장됩니다. iPhone의 미리 알림과 연동하면 사용자가 허용한 범위에서 기기의 미리 알림을 읽고 씁니다. 장소를 지도 앱으로 열면 입력한 장소 이름이나 주소가 해당 지도 앱으로 전달됩니다. 이 앱은 스튜디오 계정 없이 이용하며 스튜디오는 기기의 기록을 원격으로 조회하거나 복구할 수 없습니다. 문의 메일에 개인 일정이나 금액 기록을 보내지 마세요.':
+      '予定、ToDo、プロジェクト、家計簿と勤怠の記録、通知設定、表示言語や画面設定は端末に保存されます。iPhoneのリマインダーと連携すると、利用者が許可した範囲で端末のリマインダーを読み書きします。場所を地図アプリで開くと、入力した場所名や住所がその地図アプリに渡されます。スタジオのアカウントは不要で、運営者は端末内の記録を遠隔で閲覧・復元できません。お問い合わせメールに個人の予定や金額の記録を送らないでください。',
+    '현재 출시 준비 구성에서는 앱 광고를 표시하지 않습니다. 유료 기능은 없으며, 앱 안의 개발자 응원은 선택 사항입니다.':
+      '現在の公開準備構成ではアプリ広告を表示しません。有料機能はなく、アプリ内の開発者支援は任意です。'
   },
   en: {
     '포켓 관세사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Customs Broker · Sources and Terms · WhiteSheep Game Studio',
@@ -2939,7 +2951,19 @@ window.WHITESHEEP_TRANSLATIONS = {
     '한문결 · 지원 · WhiteSheep Game Studio': 'HanjaGyeol · Support · WhiteSheep Game Studio',
     '한문결 · 개인정보 안내 · WhiteSheep Game Studio': 'HanjaGyeol · Privacy Policy · WhiteSheep Game Studio',
     '최종 갱신 2026년 12월 6일': 'Last updated December 6, 2026',
-    '최종 갱신 2026년 12월 8일': 'Last updated December 8, 2026'
+    '최종 갱신 2026년 12월 8일': 'Last updated December 8, 2026',
+    '최종 갱신 2026년 12월 9일': 'Last updated December 9, 2026',
+    '계정, 자체 학습 서버, 광고와 분석 도구를 사용하지 않습니다. 학습 기록은 운영자에게 전송하지 않습니다.':
+      'The app uses no account, no study server of its own, no ads and no analytics tools. Your study records are not sent to the operator.',
+    '출시 전 초안 · 2026-12-09': 'Pre-release draft · December 9, 2026',
+    시간결: 'Time Grain',
+    '일정·할 일·가계부·근태를 달력 하나에서 관리': 'Manage events, to-dos, budgets and attendance in one calendar',
+    '시간결 · 지원 · WhiteSheep Game Studio': 'Time Grain · Support · WhiteSheep Game Studio',
+    '시간결 · 개인정보 안내 · WhiteSheep Game Studio': 'Time Grain · Privacy Policy · WhiteSheep Game Studio',
+    '일정, 할 일, 프로젝트, 가계부와 근태 기록, 알림 설정, 표시 언어와 화면 설정은 기기에 저장됩니다. iPhone의 미리 알림과 연동하면 사용자가 허용한 범위에서 기기의 미리 알림을 읽고 씁니다. 장소를 지도 앱으로 열면 입력한 장소 이름이나 주소가 해당 지도 앱으로 전달됩니다. 이 앱은 스튜디오 계정 없이 이용하며 스튜디오는 기기의 기록을 원격으로 조회하거나 복구할 수 없습니다. 문의 메일에 개인 일정이나 금액 기록을 보내지 마세요.':
+      'Your events, to-dos, projects, budget and attendance records, notification settings, display language and screen settings are saved on your device. If you connect iPhone Reminders, the app reads and writes reminders on the device within the access you allow. When you open a place in a maps app, the place name or address you entered is passed to that app. You use the app without a studio account, and the studio cannot view or restore the records on your device remotely. Please do not send personal schedules or money records in support emails.',
+    '현재 출시 준비 구성에서는 앱 광고를 표시하지 않습니다. 유료 기능은 없으며, 앱 안의 개발자 응원은 선택 사항입니다.':
+      'This pre-release build shows no ads. There are no paid features, and the in-app developer tips are optional.'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */

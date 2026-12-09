@@ -81,7 +81,7 @@ class BuildIntegrityTests(unittest.TestCase):
 
     def test_app_help_routes_stay_out_of_catalog_and_disclose_relevant_data(self):
         apps = json.loads((ROOT / "content/app-help.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(apps), 17)
+        self.assertEqual(len(apps), 18)
         catalog = (self.output / "apps/index.html").read_text(encoding="utf-8")
         for app in apps:
             slug = app["slug"]
@@ -96,8 +96,9 @@ class BuildIntegrityTests(unittest.TestCase):
                 self.assertIn(f'href="/apps/{slug}/support/"', privacy)
                 self.assertIn(f'href="mailto:{build.EMAIL}"', privacy)
                 self.assertEqual(privacy.count("<h1>"), 1)
-                self.assertEqual("스토어 결제 상태를 확인" in privacy, app["profile"] == "storekit")
+                self.assertEqual("스토어 결제 상태를 확인" in privacy, app.get("tips", False))
                 self.assertEqual("묵상·기도 메모" in privacy, app["profile"] == "reading")
+                self.assertEqual("가계부와 근태 기록" in privacy, app["profile"] == "planner")
 
     def test_customs_sources_are_published_and_linked_from_support(self):
         support = (self.output / 'apps/pocket-customs/support/index.html').read_text(encoding='utf-8')
