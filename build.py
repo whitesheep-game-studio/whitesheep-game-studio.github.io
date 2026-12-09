@@ -254,11 +254,23 @@ def app_help_pages(registered_slugs):
 </article>'''
         sources_fragment = ROOT / 'content' / slug / 'sources.html'
         if sources_fragment.is_file():
-            source_link = f'<p><a href="/{root}/sources/">출처·이용 조건</a></p>'
-            support = support.replace('</article>', source_link + '</article>')
-            route = f'{root}/sources'
-            write_page(route, f"{app['name']} · 출처·이용 조건", sources_fragment.read_text(encoding='utf-8'))
-            routes.append(route)
+            sources = sources_fragment.read_text(encoding='utf-8')
+        else:
+            # Placeholder until the app's verified source list is written.
+            sources = f'''<article class="doc">
+<p class="eyebrow">출시 준비 중</p>
+<h1><span>{name}</span> <span>출처·이용 조건</span></h1>
+<p class="lead">앱에서 사용하는 자료와 콘텐츠의 출처와 이용 조건을 정리하고 있습니다.</p>
+<p>확인한 출처 목록과 이용 조건은 준비되는 대로 이 페이지에 공개합니다. 출처나 내용에 관한 문의는 아래 이메일로 보내 주세요.</p>
+{contact}
+<p><a href="/{root}/support/">지원</a></p>
+<p><a href="/{root}/privacy/">개인정보처리방침</a></p>
+</article>'''
+        source_link = f'<p><a href="/{root}/sources/">출처·이용 조건</a></p>'
+        support = support.replace('</article>', source_link + '</article>')
+        route = f'{root}/sources'
+        write_page(route, f"{app['name']} · 출처·이용 조건", sources)
+        routes.append(route)
         privacy = f'''<article class="doc">
 <p class="eyebrow">출시 준비 중</p>
 <h1><span>{name}</span> <span>개인정보처리방침</span></h1>

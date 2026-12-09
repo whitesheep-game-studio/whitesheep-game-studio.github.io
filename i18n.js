@@ -1474,7 +1474,27 @@ window.WHITESHEEP_TRANSLATIONS = {
     '일정, 할 일, 프로젝트, 가계부와 근태 기록, 알림 설정, 표시 언어와 화면 설정은 기기에 저장됩니다. iPhone의 미리 알림과 연동하면 사용자가 허용한 범위에서 기기의 미리 알림을 읽고 씁니다. 장소를 지도 앱으로 열면 입력한 장소 이름이나 주소가 해당 지도 앱으로 전달됩니다. 이 앱은 스튜디오 계정 없이 이용하며 스튜디오는 기기의 기록을 원격으로 조회하거나 복구할 수 없습니다. 문의 메일에 개인 일정이나 금액 기록을 보내지 마세요.':
       '予定、ToDo、プロジェクト、家計簿と勤怠の記録、通知設定、表示言語や画面設定は端末に保存されます。iPhoneのリマインダーと連携すると、利用者が許可した範囲で端末のリマインダーを読み書きします。場所を地図アプリで開くと、入力した場所名や住所がその地図アプリに渡されます。スタジオのアカウントは不要で、運営者は端末内の記録を遠隔で閲覧・復元できません。お問い合わせメールに個人の予定や金額の記録を送らないでください。',
     '현재 출시 준비 구성에서는 앱 광고를 표시하지 않습니다. 유료 기능은 없으며, 앱 안의 개발자 응원은 선택 사항입니다.':
-      '現在の公開準備構成ではアプリ広告を表示しません。有料機能はなく、アプリ内の開発者支援は任意です。'
+      '現在の公開準備構成ではアプリ広告を表示しません。有料機能はなく、アプリ内の開発者支援は任意です。',
+    '포켓 회계사,세무사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット CPA, CTA · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 전기기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット電気技師 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 전자기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット電子技師 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 건축기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット建築技師 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 경비지도사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット警備指導士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 스포츠지도사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケットスポーツ指導士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 보험자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット保険 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 상담자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケットカウンセラー · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 법률자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット弁護士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 노무사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット労務士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 변리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット弁理士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 감평사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット鑑定評価士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '매일매일 성경읽기 · 출처·이용 조건 · WhiteSheep Game Studio': '毎日聖書リーディング · 出典・利用条件 · WhiteSheep Game Studio',
+    '매일매일 한국사 공부 · 출처·이용 조건 · WhiteSheep Game Studio': '毎日 韓国史の勉強 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 디자인자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット デザイン資格学習 · 出典・利用条件 · WhiteSheep Game Studio',
+    '한문결 · 출처·이용 조건 · WhiteSheep Game Studio': 'ハンムンギョル · 出典・利用条件 · WhiteSheep Game Studio',
+    '시간결 · 출처·이용 조건 · WhiteSheep Game Studio': '時間結 · 出典・利用条件 · WhiteSheep Game Studio',
+    '앱에서 사용하는 자료와 콘텐츠의 출처와 이용 조건을 정리하고 있습니다.': 'アプリで使用する資料とコンテンツの出典および利用条件を整理しています。',
+    '확인한 출처 목록과 이용 조건은 준비되는 대로 이 페이지에 공개합니다. 출처나 내용에 관한 문의는 아래 이메일로 보내 주세요.':
+      '確認した出典の一覧と利用条件は、準備ができ次第このページで公開します。出典や内容に関するお問い合わせは、以下のメールアドレスまでお送りください。'
   },
   en: {
     '포켓 관세사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Customs Broker · Sources and Terms · WhiteSheep Game Studio',
@@ -2963,7 +2983,27 @@ window.WHITESHEEP_TRANSLATIONS = {
     '일정, 할 일, 프로젝트, 가계부와 근태 기록, 알림 설정, 표시 언어와 화면 설정은 기기에 저장됩니다. iPhone의 미리 알림과 연동하면 사용자가 허용한 범위에서 기기의 미리 알림을 읽고 씁니다. 장소를 지도 앱으로 열면 입력한 장소 이름이나 주소가 해당 지도 앱으로 전달됩니다. 이 앱은 스튜디오 계정 없이 이용하며 스튜디오는 기기의 기록을 원격으로 조회하거나 복구할 수 없습니다. 문의 메일에 개인 일정이나 금액 기록을 보내지 마세요.':
       'Your events, to-dos, projects, budget and attendance records, notification settings, display language and screen settings are saved on your device. If you connect iPhone Reminders, the app reads and writes reminders on the device within the access you allow. When you open a place in a maps app, the place name or address you entered is passed to that app. You use the app without a studio account, and the studio cannot view or restore the records on your device remotely. Please do not send personal schedules or money records in support emails.',
     '현재 출시 준비 구성에서는 앱 광고를 표시하지 않습니다. 유료 기능은 없으며, 앱 안의 개발자 응원은 선택 사항입니다.':
-      'This pre-release build shows no ads. There are no paid features, and the in-app developer tips are optional.'
+      'This pre-release build shows no ads. There are no paid features, and the in-app developer tips are optional.',
+    '포켓 회계사,세무사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket CPA,CTA · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 전기기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Electrical Engineer · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 전자기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Electronics Engineer · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 건축기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Architecture Engineer · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 경비지도사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Security Instructor · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 스포츠지도사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Sports Instructor · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 보험자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Insurance · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 상담자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Counselor Study · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 법률자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Lawyer Study · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 노무사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Labor Attorney · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 변리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Patent Attorney · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 감평사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Appraiser · Sources and Terms · WhiteSheep Game Studio',
+    '매일매일 성경읽기 · 출처·이용 조건 · WhiteSheep Game Studio': 'Daily Bible Reading · Sources and Terms · WhiteSheep Game Studio',
+    '매일매일 한국사 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Daily Korean History Study · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 디자인자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Design Study · Sources and Terms · WhiteSheep Game Studio',
+    '한문결 · 출처·이용 조건 · WhiteSheep Game Studio': 'HanjaGyeol · Sources and Terms · WhiteSheep Game Studio',
+    '시간결 · 출처·이용 조건 · WhiteSheep Game Studio': 'Time Grain · Sources and Terms · WhiteSheep Game Studio',
+    '앱에서 사용하는 자료와 콘텐츠의 출처와 이용 조건을 정리하고 있습니다.': 'We are compiling the sources and terms of use for the materials and content used in this app.',
+    '확인한 출처 목록과 이용 조건은 준비되는 대로 이 페이지에 공개합니다. 출처나 내용에 관한 문의는 아래 이메일로 보내 주세요.':
+      'We will publish the verified list of sources and terms of use on this page once it is ready. Please send questions about sources or content to the email address below.'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
