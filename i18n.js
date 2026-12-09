@@ -1833,7 +1833,30 @@ window.WHITESHEEP_TRANSLATIONS = {
     '일정의 장소를 누르면 iPhone에서는 Apple 지도, Android에서는 기기의 지도 앱이나 웹 Google 지도에 장소 글자만 넘겨 엽니다.':
       '予定の場所をタップすると、iPhoneではAppleマップ、Androidでは端末の地図アプリまたはWeb版Googleマップに、場所の文字だけを渡して開きます。',
     '자체 제작 자료와 오픈소스 라이선스': '独自制作の素材とオープンソースライセンス',
-    '한국천문연구원 천문우주지식정보 (월력요항)': '韓国天文研究院 天文宇宙知識情報（月暦要項）'
+    '한국천문연구원 천문우주지식정보 (월력요항)': '韓国天文研究院 天文宇宙知識情報（月暦要項）',
+    '2026년 제37회 감정평가사 1차 공식 문제지': '2026年 第37回 鑑定評価士 第1次 公式問題用紙',
+    '2026년 제37회 감정평가사 1차 공식 최종정답': '2026年 第37回 鑑定評価士 第1次 公式最終正答',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 국토교통부·한국산업인력공단(Q-Net)을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않습니다.':
+      'WhiteSheep Game Studioが独自に制作しており、国土交通部・韓国産業人力公団(Q-Net)をはじめとする政府機関や試験実施機関を代表するものではなく、これらと提携していません。合格を保証するものではありません。',
+    '감정평가사 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.': '韓国の鑑定評価士試験の受験生のための非公式学習アプリです。',
+    '개념 카드, 연습문제와 해설은 WhiteSheep Game Studio가 법령과 공식 자료를 바탕으로 자체 제작한 학습 자료입니다. 기출문제·수험서·강의의 문장을 옮기지 않았으며, 자체 제작 연습문제와 공식 기출문제는 구분해서 보여 줍니다.':
+      '概念カード、練習問題と解説は、WhiteSheep Game Studioが法令と公式資料をもとに独自に制作した学習資料です。過去問・受験書・講義の文章は転載しておらず、独自の練習問題と公式過去問は区別して表示します。',
+    '개념 카드의 근거 원문에는 법령 조문을 번역하지 않고 그대로 싣습니다. 법령은 저작권법 제7조에 따라 저작권 보호 대상이 아닙니다.':
+      '概念カードの根拠原文には、法令の条文を翻訳せずそのまま掲載しています。法令は韓国著作権法第7条により著作権保護の対象外です。',
+    '국가법령정보센터 감정평가 및 감정평가사에 관한 법률': '国家法令情報センター 鑑定評価及び鑑定評価士に関する法律',
+    '국가법령정보센터 감정평가 및 감정평가사에 관한 법률 시행령': '国家法令情報センター 鑑定評価及び鑑定評価士に関する法律施行令',
+    '국가법령정보센터 감정평가에 관한 규칙': '国家法令情報センター 鑑定評価に関する規則',
+    '국가법령정보센터 공익사업을 위한 토지 등의 취득 및 보상에 관한 법률': '国家法令情報センター 公益事業のための土地等の取得及び補償に関する法律',
+    '국가법령정보센터 판례 대법원 64다165': '国家法令情報センター 判例 大法院 64다165',
+    '수록된 공식 기출문제와 최종정답, 시험 과목·형식·합격 기준과 법령 학습의 원문 출처는 다음과 같습니다.':
+      '収録した公式過去問と最終正答、試験科目・形式・合格基準、法令学習の原文の出典は次のとおりです。',
+    '앱은 Flutter와 오픈소스 패키지로 만들었으며, 각 구성 요소는 고유한 라이선스를 따릅니다.':
+      'アプリはFlutterとオープンソースのパッケージで作られており、各コンポーネントはそれぞれのライセンスに従います。',
+    '오픈소스 소프트웨어': 'オープンソースソフトウェア',
+    '포켓 감정평가사': 'ポケット鑑定評価士',
+    '한국산업인력공단 Q-Net 감정평가사': '韓国産業人力公団 Q-Net 鑑定評価士',
+    '한국산업인력공단 Q-Net의 공공누리 제1유형 자료를 출처를 표시하여 사용합니다. 문제지는 문항 단위로 자르고 일반 텍스트를 재배치했으며, 표·수식·도표가 있는 문항은 문항별 이미지로 보여 줍니다. 채점에는 해당 회차의 공식 최종정답을 사용합니다.':
+      '韓国産業人力公団 Q-Netの公共ヌリ第1類型の資料を、出典を表示して使用しています。問題用紙は問題ごとに切り分けて本文テキストを再配置し、表・数式・図表を含む問題は問題ごとの画像で表示します。採点には該当回の公式最終正答を使用します。'
   },
   en: {
     '포켓 관세사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Customs Broker · Sources and Terms · WhiteSheep Game Studio',
@@ -3692,7 +3715,31 @@ window.WHITESHEEP_TRANSLATIONS = {
     '일정의 장소를 누르면 iPhone에서는 Apple 지도, Android에서는 기기의 지도 앱이나 웹 Google 지도에 장소 글자만 넘겨 엽니다.':
       "Tapping an event's location opens it by passing only the location text to Apple Maps on iPhone, or to your map app or Google Maps on the web on Android.",
     '자체 제작 자료와 오픈소스 라이선스': 'Our own material and open-source licenses',
-    '한국천문연구원 천문우주지식정보 (월력요항)': 'Korea Astronomy and Space Science Institute (annual calendar data)'
+    '한국천문연구원 천문우주지식정보 (월력요항)': 'Korea Astronomy and Space Science Institute (annual calendar data)',
+    '2026년 제37회 감정평가사 1차 공식 문제지': '2026 (37th) Certified Appraiser first-stage official question papers',
+    '2026년 제37회 감정평가사 1차 공식 최종정답': '2026 (37th) Certified Appraiser first-stage official final answers',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 국토교통부·한국산업인력공단(Q-Net)을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않습니다.':
+      'It is made independently by WhiteSheep Game Studio. It does not represent and is not affiliated with the Ministry of Land, Infrastructure and Transport, HRD Korea (Q-Net) or any other government body or exam authority. It does not guarantee a pass.',
+    '감정평가사 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.': 'An unofficial study app for candidates preparing for the Korean certified appraiser exam.',
+    '개념 카드, 연습문제와 해설은 WhiteSheep Game Studio가 법령과 공식 자료를 바탕으로 자체 제작한 학습 자료입니다. 기출문제·수험서·강의의 문장을 옮기지 않았으며, 자체 제작 연습문제와 공식 기출문제는 구분해서 보여 줍니다.':
+      'Concept cards, practice questions and explanations are original material made by WhiteSheep Game Studio from the statutes and official sources. No text is copied from past papers, textbooks or lectures, and the app keeps its own practice questions apart from official past questions.',
+    '개념 카드의 근거 원문에는 법령 조문을 번역하지 않고 그대로 싣습니다. 법령은 저작권법 제7조에 따라 저작권 보호 대상이 아닙니다.':
+      'The source text on concept cards quotes statute articles verbatim, without translation. Under Article 7 of the Korean Copyright Act, statutes are not protected by copyright.',
+    '국가법령정보센터 감정평가 및 감정평가사에 관한 법률': 'Korea Law Information Center: Act on Appraisal and Certified Appraisers',
+    '국가법령정보센터 감정평가 및 감정평가사에 관한 법률 시행령': 'Korea Law Information Center: Enforcement Decree of the Act on Appraisal and Certified Appraisers',
+    '국가법령정보센터 감정평가에 관한 규칙': 'Korea Law Information Center: Rules on Appraisal',
+    '국가법령정보센터 공익사업을 위한 토지 등의 취득 및 보상에 관한 법률':
+      'Korea Law Information Center: Act on Acquisition of and Compensation for Land for Public Works Projects',
+    '국가법령정보센터 판례 대법원 64다165': 'Korea Law Information Center: Supreme Court decision 64Da165',
+    '수록된 공식 기출문제와 최종정답, 시험 과목·형식·합격 기준과 법령 학습의 원문 출처는 다음과 같습니다.':
+      'The official past questions and final answers, the exam subjects, formats and pass rules, and the statute texts used for study come from these sources.',
+    '앱은 Flutter와 오픈소스 패키지로 만들었으며, 각 구성 요소는 고유한 라이선스를 따릅니다.':
+      'The app is built with Flutter and open-source packages; each component is under its own license.',
+    '오픈소스 소프트웨어': 'Open-source software',
+    '포켓 감정평가사': 'Pocket Appraiser',
+    '한국산업인력공단 Q-Net 감정평가사': 'HRD Korea Q-Net: Certified Appraiser',
+    '한국산업인력공단 Q-Net의 공공누리 제1유형 자료를 출처를 표시하여 사용합니다. 문제지는 문항 단위로 자르고 일반 텍스트를 재배치했으며, 표·수식·도표가 있는 문항은 문항별 이미지로 보여 줍니다. 채점에는 해당 회차의 공식 최종정답을 사용합니다.':
+      'HRD Korea Q-Net material released under KOGL Type 1 is used with attribution. The papers were split into single questions and their plain text was re-laid out; questions with tables, formulas or charts are shown as per-question images. Scoring uses the official final answers for that exam.'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
