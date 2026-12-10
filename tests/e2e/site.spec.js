@@ -37,7 +37,7 @@ test('language switching translates homepage and persists', async ({ page }) => 
 });
 test('app search and mobile layout', async ({ page }) => {
   await page.goto('/apps/');
-  await expect(page.locator('[data-app]')).toHaveCount(38);
+  await expect(page.locator('[data-app]')).toHaveCount(40);
   await page.locator('#app-search').fill('nothing-found-123');
   await expect(page.locator('[data-app]:visible')).toHaveCount(0);
   await page.locator('#app-search').fill('');
@@ -55,21 +55,21 @@ test('localized counts preserve filters and update in all three languages', asyn
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="en"]').click();
   await page.locator('#app-status').selectOption('출시 예정');
-  await expect(page.locator('[data-app]:visible')).toHaveCount(11);
-  await expect(page.locator('#app-count')).toHaveText('11 / 38 total');
+  await expect(page.locator('[data-app]:visible')).toHaveCount(13);
+  await expect(page.locator('#app-count')).toHaveText('13 / 40 total');
   await page.locator('#app-search').fill('no-match-ci');
-  await expect(page.locator('#app-count')).toHaveText('0 / 38 total');
+  await expect(page.locator('#app-count')).toHaveText('0 / 40 total');
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ja"]').click();
-  await expect(page.locator('#app-count')).toHaveText('全38件中0件');
+  await expect(page.locator('#app-count')).toHaveText('全40件中0件');
   await expect(page.locator('#app-search')).toHaveValue('no-match-ci');
   await page.locator('#app-search').fill('');
-  await expect(page.locator('#app-count')).toHaveText('全38件中11件');
+  await expect(page.locator('#app-count')).toHaveText('全40件中13件');
   await page.locator('#app-status').selectOption('출시');
   await expect(page.locator('[data-app]:visible')).toHaveCount(12);
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ko"]').click();
-  await expect(page.locator('#app-count')).toHaveText('27개 / 전체 38개');
+  await expect(page.locator('#app-count')).toHaveText('27개 / 전체 40개');
 });
 
 test('release candidates publish only draft policy and support content, with app-specific purchase handling', async ({ page }) => {
