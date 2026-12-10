@@ -174,7 +174,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       '資格別学習の科目・項目は、公式の出題基準を確保する前にアプリの動作を確認するためのサンプル構造で、公式の出題基準ではありません。試験情報はQ-Netと韓国保健医療人国家試験院の最新の公告でご確認ください。このアプリは試験実施機関の公式サービスではありません。',
     '적을 만들기 위해 이 컴퓨터 전체의 CPU 사용률과 메모리 사용률을 몇 초마다 읽습니다. CPU 사용률은 Windows에 들어 있는 typeperf 도구로, 메모리 사용률은 운영체제 정보로 확인합니다. 어떤 프로그램을 쓰는지는 읽지 않으며, 읽은 값은 게임 안에서만 쓰고 저장하거나 전송하지 않습니다.':
       '敵を出現させるため、このパソコン全体のCPU使用率とメモリ使用率を数秒ごとに読み取ります。CPU使用率はWindowsに含まれるtypeperfツールで、メモリ使用率はOSの情報で確認します。どのプログラムを使っているかは読み取らず、読み取った値はゲーム内でのみ使い、保存も送信もしません。',
-    '전체 36개': '全36件',
+    '전체 38개': '全38件',
     '조립품을 돌려 보며 나사를 빼고, 정해진 이동 횟수 안에 부품을 모두 떨어뜨리는 3D 퍼즐 게임입니다.':
       '組み立て品を回しながらネジを外し、決められた手数以内に部品をすべて落とす3Dパズルゲームです。',
     '진행 중인 판의 자동 저장, 지금까지 본 결말 목록과 화면 언어 선택이 이 기기에 저장됩니다.':
@@ -1528,6 +1528,47 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 법률자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット弁護士 · 出典・利用条件 · WhiteSheep Game Studio',
     '포켓 노무사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット労務士 · 出典・利用条件 · WhiteSheep Game Studio',
     '포켓 변리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット弁理士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 가스기사': 'ポケットガス',
+    '한국 가스 분야 자격시험 학습': '韓国のガス分野の資格試験の学習',
+    '포켓 가스기사 · 지원 · WhiteSheep Game Studio': 'ポケットガス · サポート · WhiteSheep Game Studio',
+    '포켓 가스기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケットガス · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 가스기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケットガス · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 가스기사 · WhiteSheep Game Studio': 'ポケットガス · WhiteSheep Game Studio',
+    '포켓 가스기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケットガス · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 가스기사 서비스 이용약관': 'ポケットガス サービス利用規約',
+    '포켓 광학기사': 'ポケット光学',
+    '한국 광학 분야 자격시험 학습': '韓国の光学分野の資格試験の学習',
+    '포켓 광학기사 · 지원 · WhiteSheep Game Studio': 'ポケット光学 · サポート · WhiteSheep Game Studio',
+    '포켓 광학기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット光学 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 광학기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット光学 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 광학기사 · WhiteSheep Game Studio': 'ポケット光学 · WhiteSheep Game Studio',
+    '포켓 광학기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット光学 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 광학기사 서비스 이용약관': 'ポケット光学 サービス利用規約',
+    '가스기능사·가스산업기사·가스기사·가스기능장·가스기술사 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.':
+      '韓国のガス技能士・ガス産業技師・ガス技師・ガス技能長・ガス技術士の試験の受験者向けの非公式学習アプリです。',
+    '광학기사·광학기기산업기사 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.': '韓国の光学技師・光学機器産業技師の試験の受験者向けの非公式学習アプリです。',
+    '앱의 목차는 한국산업인력공단 Q-Net 자료실에 공개된 가스 5종목 출제기준을 바탕으로 정리한 편집 분류입니다. 공식 과목명을 그대로 나열한 것은 아닙니다.':
+      'アプリの目次は、韓国産業人力公団 Q-Netの資料室で公開されているガス分野5種目の出題基準をもとに整理した編集上の分類です。公式の科目名をそのまま並べたものではありません。',
+    '앱의 목차는 한국산업인력공단의 광학기사·광학기기산업기사 출제기준을 바탕으로 두 시험을 하나로 합친 편집 분류입니다. 공식 과목명을 그대로 나열한 것은 아닙니다.':
+      'アプリの目次は、韓国産業人力公団の光学技師・光学機器産業技師の出題基準をもとに、二つの試験を一つにまとめた編集上の分類です。公式の科目名をそのまま並べたものではありません。',
+    '한국산업인력공단 Q-Net 자료실 출제기준': '韓国産業人力公団 Q-Net 資料室 出題基準',
+    '개념 카드, 연습문제와 용어 설명은 자체 작성한 학습 자료입니다. 기출문제 원문은 수록하지 않습니다. 출제 경향을 분석할 때 Q-Net에 공개된 가스기술사 문제지와 공개 복원 기출을 열람했지만, 문항의 지문·보기·정답은 저장하거나 앱에 싣지 않았습니다.':
+      '概念カード、練習問題と用語の説明は独自に作成した学習資料です。過去問の原文は収録していません。出題傾向の分析にあたりQ-Netで公開されたガス技術士の問題用紙と公開されている復元過去問を閲覧しましたが、問題の本文・選択肢・正答は保存しておらず、アプリにも掲載していません。',
+    '국가법령정보센터 법령·행정규칙': '国家法令情報センター 法令・行政規則',
+    한국가스안전공사: '韓国ガス安全公社',
+    안전보건공단: '安全保健公団',
+    '내용은 사람 전문가의 검수 대신 서로 독립된 AI 사이의 교차 검증을 거쳤습니다. 오류를 발견하면 지원 페이지의 이메일로 알려 주세요.':
+      '内容は、人の専門家による検収の代わりに、互いに独立したAI同士の相互検証を経ています。誤りを見つけた場合は、サポートページのメールアドレスまでお知らせください。',
+    'Wikipedia (영어·일본어)': 'Wikipedia（英語・日本語）',
+    'University of Arizona Wyant College of Optical Sciences 광기계 강의 자료': 'University of Arizona Wyant College of Optical Sciences 光機械の講義資料',
+    '기출문제 원문은 수록하지 않습니다. 출제 경향을 분석할 때 공개 복원 기출을 열람해 문항마다 관련 개념을 연결했지만, 문항의 지문·보기·정답은 앱에 싣지 않았습니다.':
+      '過去問の原文は収録していません。出題傾向の分析にあたり公開されている復元過去問を閲覧して問題ごとに関連する概念を結び付けましたが、問題の本文・選択肢・正答はアプリに掲載していません。',
+    '개념 카드, 풀이 예제, 연습문제와 용어 설명은 자체 작성한 학습 자료입니다. 필기 모의고사는 자체 작성한 연습문제에서 뽑아 구성합니다.':
+      '概念カード、解答例、練習問題と用語の説明は独自に作成した学習資料です。筆記の模擬試験は、独自に作成した練習問題から出題して構成します。',
+    '초록지붕이층집(WhiteSheep Game Studio)이 운영합니다. 이 안내는 이 앱과 문의에 적용됩니다. 처리 방식이 달라지면 이 페이지를 갱신합니다.':
+      '초록지붕이층집（WhiteSheep Game Studio）が運営しています。この案内はこのアプリとお問い合わせに適用されます。取り扱いが変わる場合は、このページを更新します。',
+    '앱은 광고를 표시하지 않으며, 개인정보를 수집하거나 운영자에게 보내지 않습니다. 유료 기능은 없으며, 앱 안의 개발자 응원은 선택 사항입니다.':
+      'アプリは広告を表示せず、個人情報を収集したり運営者に送信したりしません。有料機能はなく、アプリ内の開発者支援は任意です。',
     '포켓 감평사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット鑑定評価士 · 出典・利用条件 · WhiteSheep Game Studio',
     '매일매일 성경읽기 · 출처·이용 조건 · WhiteSheep Game Studio': '毎日聖書リーディング · 出典・利用条件 · WhiteSheep Game Studio',
     '매일매일 한국사 공부 · 출처·이용 조건 · WhiteSheep Game Studio': '毎日 韓国史の勉強 · 出典・利用条件 · WhiteSheep Game Studio',
@@ -2099,7 +2140,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       'The subjects and items in qualification study are a sample structure for checking the app before the official exam criteria are secured; they are not the official criteria. Check the latest notices from Q-Net and the Korea Health Personnel Licensing Examination Institute for exam information. This app is not an official service of the exam bodies.',
     '적을 만들기 위해 이 컴퓨터 전체의 CPU 사용률과 메모리 사용률을 몇 초마다 읽습니다. CPU 사용률은 Windows에 들어 있는 typeperf 도구로, 메모리 사용률은 운영체제 정보로 확인합니다. 어떤 프로그램을 쓰는지는 읽지 않으며, 읽은 값은 게임 안에서만 쓰고 저장하거나 전송하지 않습니다.':
       'To spawn enemies, the game reads the total CPU and memory usage of this computer every few seconds. CPU usage comes from the typeperf tool built into Windows and memory usage from operating system information. It does not read which programs you use, and the values are used only inside the game and are neither stored nor transmitted.',
-    '전체 36개': '36 total',
+    '전체 38개': '38 total',
     '조립품을 돌려 보며 나사를 빼고, 정해진 이동 횟수 안에 부품을 모두 떨어뜨리는 3D 퍼즐 게임입니다.':
       'A 3D puzzle game: turn the assembly, pull out screws and drop every part within a set number of moves.',
     '진행 중인 판의 자동 저장, 지금까지 본 결말 목록과 화면 언어 선택이 이 기기에 저장됩니다.':
@@ -3462,6 +3503,48 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 법률자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Lawyer Study · Sources and Terms · WhiteSheep Game Studio',
     '포켓 노무사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Labor Attorney · Sources and Terms · WhiteSheep Game Studio',
     '포켓 변리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Patent Attorney · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 가스기사': 'Pocket Gas',
+    '한국 가스 분야 자격시험 학습': 'Study for Korean gas qualifications',
+    '포켓 가스기사 · 지원 · WhiteSheep Game Studio': 'Pocket Gas · Support · WhiteSheep Game Studio',
+    '포켓 가스기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Gas · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 가스기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Gas · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 가스기사 · WhiteSheep Game Studio': 'Pocket Gas · WhiteSheep Game Studio',
+    '포켓 가스기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Gas · Terms of Service · WhiteSheep Game Studio',
+    '포켓 가스기사 서비스 이용약관': 'Pocket Gas Terms of Service',
+    '포켓 광학기사': 'Pocket Optics',
+    '한국 광학 분야 자격시험 학습': 'Study for Korean optics qualifications',
+    '포켓 광학기사 · 지원 · WhiteSheep Game Studio': 'Pocket Optics · Support · WhiteSheep Game Studio',
+    '포켓 광학기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Optics · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 광학기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Optics · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 광학기사 · WhiteSheep Game Studio': 'Pocket Optics · WhiteSheep Game Studio',
+    '포켓 광학기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Optics · Terms of Service · WhiteSheep Game Studio',
+    '포켓 광학기사 서비스 이용약관': 'Pocket Optics Terms of Service',
+    '가스기능사·가스산업기사·가스기사·가스기능장·가스기술사 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for candidates preparing for the Korean Gas Craftsman, Gas Industrial Engineer, Gas Engineer, Gas Master Craftsman and Gas Professional Engineer exams.',
+    '광학기사·광학기기산업기사 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for candidates preparing for the Korean Optical Engineer and Optical Instrument Industrial Engineer exams.',
+    '앱의 목차는 한국산업인력공단 Q-Net 자료실에 공개된 가스 5종목 출제기준을 바탕으로 정리한 편집 분류입니다. 공식 과목명을 그대로 나열한 것은 아닙니다.':
+      'The app’s table of contents is an editorial classification based on the exam criteria for the five gas exams published in the HRDK Q-Net library. It is not a verbatim list of official subject names.',
+    '앱의 목차는 한국산업인력공단의 광학기사·광학기기산업기사 출제기준을 바탕으로 두 시험을 하나로 합친 편집 분류입니다. 공식 과목명을 그대로 나열한 것은 아닙니다.':
+      'The app’s table of contents is an editorial classification that combines the two exams, based on the HRDK exam criteria for the Optical Engineer and Optical Instrument Industrial Engineer exams. It is not a verbatim list of official subject names.',
+    '한국산업인력공단 Q-Net 자료실 출제기준': 'HRDK Q-Net library: exam criteria',
+    '개념 카드, 연습문제와 용어 설명은 자체 작성한 학습 자료입니다. 기출문제 원문은 수록하지 않습니다. 출제 경향을 분석할 때 Q-Net에 공개된 가스기술사 문제지와 공개 복원 기출을 열람했지만, 문항의 지문·보기·정답은 저장하거나 앱에 싣지 않았습니다.':
+      'Concept cards, practice questions and glossary entries are original study material. Past exam questions are not reproduced. To analyse exam trends we read the Gas Professional Engineer question papers published on Q-Net and publicly available reconstructed past exams, but no question text, choices or answers were stored or included in the app.',
+    '국가법령정보센터 법령·행정규칙': 'Korea Law Information Center: statutes and administrative rules',
+    한국가스안전공사: 'Korea Gas Safety Corporation',
+    안전보건공단: 'Korea Occupational Safety and Health Agency',
+    '내용은 사람 전문가의 검수 대신 서로 독립된 AI 사이의 교차 검증을 거쳤습니다. 오류를 발견하면 지원 페이지의 이메일로 알려 주세요.':
+      'Instead of review by a human expert, the content was cross-checked by independent AI reviewers. If you find an error, please let us know at the email address on the support page.',
+    'Wikipedia (영어·일본어)': 'Wikipedia (English and Japanese)',
+    'University of Arizona Wyant College of Optical Sciences 광기계 강의 자료': 'University of Arizona Wyant College of Optical Sciences: opto-mechanics course material',
+    '기출문제 원문은 수록하지 않습니다. 출제 경향을 분석할 때 공개 복원 기출을 열람해 문항마다 관련 개념을 연결했지만, 문항의 지문·보기·정답은 앱에 싣지 않았습니다.':
+      'Past exam questions are not reproduced. To analyse exam trends we read publicly available reconstructed past exams and linked each question to related concepts, but no question text, choices or answers are included in the app.',
+    '개념 카드, 풀이 예제, 연습문제와 용어 설명은 자체 작성한 학습 자료입니다. 필기 모의고사는 자체 작성한 연습문제에서 뽑아 구성합니다.':
+      'Concept cards, worked examples, practice questions and glossary entries are original study material. Written mock exams are assembled from these original practice questions.',
+    '초록지붕이층집(WhiteSheep Game Studio)이 운영합니다. 이 안내는 이 앱과 문의에 적용됩니다. 처리 방식이 달라지면 이 페이지를 갱신합니다.':
+      'The operator is 초록지붕이층집 (WhiteSheep Game Studio). This notice covers the app and support requests. We will update this page if the way information is handled changes.',
+    '앱은 광고를 표시하지 않으며, 개인정보를 수집하거나 운영자에게 보내지 않습니다. 유료 기능은 없으며, 앱 안의 개발자 응원은 선택 사항입니다.':
+      'The app shows no ads and does not collect personal information or send it to the operator. There are no paid features, and the in-app developer tips are optional.',
     '포켓 감평사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Appraiser · Sources and Terms · WhiteSheep Game Studio',
     '매일매일 성경읽기 · 출처·이용 조건 · WhiteSheep Game Studio': 'Daily Bible Reading · Sources and Terms · WhiteSheep Game Studio',
     '매일매일 한국사 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Daily Korean History Study · Sources and Terms · WhiteSheep Game Studio',
