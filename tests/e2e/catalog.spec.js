@@ -68,7 +68,7 @@ test('static catalog links remain usable without JavaScript', async ({ browser, 
     await expect(page.locator('#catalog-filters')).toBeHidden();
     await expect(page.locator('#catalog-sort')).toBeHidden();
     await expect(page.locator('#catalog-pagination')).toBeHidden();
-    await expect(page.locator('[data-app]:visible')).toHaveCount(40);
+    await expect(page.locator('[data-app]:visible')).toHaveCount(41);
     await page.locator('[data-app] a[href="/apps/cpu-marine/support/"]').click();
     await expect(page).toHaveURL(/\/apps\/cpu-marine\/support\/$/);
   } finally {
