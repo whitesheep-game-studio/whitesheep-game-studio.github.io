@@ -174,7 +174,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       '資格別学習の科目・項目は、公式の出題基準を確保する前にアプリの動作を確認するためのサンプル構造で、公式の出題基準ではありません。試験情報はQ-Netと韓国保健医療人国家試験院の最新の公告でご確認ください。このアプリは試験実施機関の公式サービスではありません。',
     '적을 만들기 위해 이 컴퓨터 전체의 CPU 사용률과 메모리 사용률을 몇 초마다 읽습니다. CPU 사용률은 Windows에 들어 있는 typeperf 도구로, 메모리 사용률은 운영체제 정보로 확인합니다. 어떤 프로그램을 쓰는지는 읽지 않으며, 읽은 값은 게임 안에서만 쓰고 저장하거나 전송하지 않습니다.':
       '敵を出現させるため、このパソコン全体のCPU使用率とメモリ使用率を数秒ごとに読み取ります。CPU使用率はWindowsに含まれるtypeperfツールで、メモリ使用率はOSの情報で確認します。どのプログラムを使っているかは読み取らず、読み取った値はゲーム内でのみ使い、保存も送信もしません。',
-    '전체 41개': '全41件',
+    '전체 42개': '全42件',
     '조립품을 돌려 보며 나사를 빼고, 정해진 이동 횟수 안에 부품을 모두 떨어뜨리는 3D 퍼즐 게임입니다.':
       '組み立て品を回しながらネジを外し、決められた手数以内に部品をすべて落とす3Dパズルゲームです。',
     '진행 중인 판의 자동 저장, 지금까지 본 결말 목록과 화면 언어 선택이 이 기기에 저장됩니다.':
@@ -1528,6 +1528,17 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 법률자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット弁護士 · 出典・利用条件 · WhiteSheep Game Studio',
     '포켓 노무사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット労務士 · 出典・利用条件 · WhiteSheep Game Studio',
     '포켓 변리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット弁理士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 기술지도사': 'ポケット技術指導士',
+    '한국 기술지도사 시험 학습': '韓国の技術指導士試験の学習',
+    '포켓 기술지도사 · 지원 · WhiteSheep Game Studio': 'ポケット技術指導士 · サポート · WhiteSheep Game Studio',
+    '포켓 기술지도사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット技術指導士 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 기술지도사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット技術指導士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 기술지도사 · WhiteSheep Game Studio': 'ポケット技術指導士 · WhiteSheep Game Studio',
+    '포켓 기술지도사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット技術指導士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 기술지도사 서비스 이용약관': 'ポケット技術指導士 サービス利用規約',
+    '기술지도사 1차 시험과 2차 기술혁신관리·정보기술관리 분야를 준비하는 수험생을 위한 비공식 학습 앱입니다. 2차 기술혁신관리의 유전공학개론 선택과목은 포함하지 않습니다.':
+      '韓国の技術指導士の一次試験と、二次試験の技術革新管理・情報技術管理分野の受験者向けの非公式学習アプリです。二次試験の技術革新管理の選択科目のうち、遺伝子工学概論は含みません。',
+    'Q-Net 기술지도사': 'Q-Net 技術指導士',
     '포켓 경영지도사': 'ポケット経営指導士',
     '한국 경영지도사 시험 학습': '韓国の経営指導士試験の学習',
     '포켓 경영지도사 · 지원 · WhiteSheep Game Studio': 'ポケット経営指導士 · サポート · WhiteSheep Game Studio',
@@ -2195,7 +2206,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       'The subjects and items in qualification study are a sample structure for checking the app before the official exam criteria are secured; they are not the official criteria. Check the latest notices from Q-Net and the Korea Health Personnel Licensing Examination Institute for exam information. This app is not an official service of the exam bodies.',
     '적을 만들기 위해 이 컴퓨터 전체의 CPU 사용률과 메모리 사용률을 몇 초마다 읽습니다. CPU 사용률은 Windows에 들어 있는 typeperf 도구로, 메모리 사용률은 운영체제 정보로 확인합니다. 어떤 프로그램을 쓰는지는 읽지 않으며, 읽은 값은 게임 안에서만 쓰고 저장하거나 전송하지 않습니다.':
       'To spawn enemies, the game reads the total CPU and memory usage of this computer every few seconds. CPU usage comes from the typeperf tool built into Windows and memory usage from operating system information. It does not read which programs you use, and the values are used only inside the game and are neither stored nor transmitted.',
-    '전체 41개': '41 total',
+    '전체 42개': '42 total',
     '조립품을 돌려 보며 나사를 빼고, 정해진 이동 횟수 안에 부품을 모두 떨어뜨리는 3D 퍼즐 게임입니다.':
       'A 3D puzzle game: turn the assembly, pull out screws and drop every part within a set number of moves.',
     '진행 중인 판의 자동 저장, 지금까지 본 결말 목록과 화면 언어 선택이 이 기기에 저장됩니다.':
@@ -3558,6 +3569,17 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 법률자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Lawyer Study · Sources and Terms · WhiteSheep Game Studio',
     '포켓 노무사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Labor Attorney · Sources and Terms · WhiteSheep Game Studio',
     '포켓 변리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Patent Attorney · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 기술지도사': 'Pocket Technology Consultant',
+    '한국 기술지도사 시험 학습': 'Study for Korea’s technology consultant exam',
+    '포켓 기술지도사 · 지원 · WhiteSheep Game Studio': 'Pocket Technology Consultant · Support · WhiteSheep Game Studio',
+    '포켓 기술지도사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Technology Consultant · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 기술지도사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Technology Consultant · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 기술지도사 · WhiteSheep Game Studio': 'Pocket Technology Consultant · WhiteSheep Game Studio',
+    '포켓 기술지도사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Technology Consultant · Terms of Service · WhiteSheep Game Studio',
+    '포켓 기술지도사 서비스 이용약관': 'Pocket Technology Consultant Terms of Service',
+    '기술지도사 1차 시험과 2차 기술혁신관리·정보기술관리 분야를 준비하는 수험생을 위한 비공식 학습 앱입니다. 2차 기술혁신관리의 유전공학개론 선택과목은 포함하지 않습니다.':
+      'An unofficial study app for candidates preparing for the first stage of the Korean technology consultant exam and the second-stage fields of technology innovation management and IT management. The Introduction to Genetic Engineering elective in technology innovation management is not included.',
+    'Q-Net 기술지도사': 'Q-Net Technology Consultant',
     '포켓 경영지도사': 'Pocket Management Consultant',
     '한국 경영지도사 시험 학습': 'Study for Korea’s management consultant exam',
     '포켓 경영지도사 · 지원 · WhiteSheep Game Studio': 'Pocket Management Consultant · Support · WhiteSheep Game Studio',
