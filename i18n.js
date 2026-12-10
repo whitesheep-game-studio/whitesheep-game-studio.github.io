@@ -1857,7 +1857,27 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 감정평가사': 'ポケット鑑定評価士',
     '한국산업인력공단 Q-Net 감정평가사': '韓国産業人力公団 Q-Net 鑑定評価士',
     '한국산업인력공단 Q-Net의 공공누리 제1유형 자료를 출처를 표시하여 사용합니다. 문제지는 문항 단위로 자르고 일반 텍스트를 재배치했으며, 표·수식·도표가 있는 문항은 문항별 이미지로 보여 줍니다. 채점에는 해당 회차의 공식 최종정답을 사용합니다.':
-      '韓国産業人力公団 Q-Netの公共ヌリ第1類型の資料を、出典を表示して使用しています。問題用紙は問題ごとに切り分けて本文テキストを再配置し、表・数式・図表を含む問題は問題ごとの画像で表示します。採点には該当回の公式最終正答を使用します。'
+      '韓国産業人力公団 Q-Netの公共ヌリ第1類型の資料を、出典を表示して使用しています。問題用紙は問題ごとに切り分けて本文テキストを再配置し、表・数式・図表を含む問題は問題ごとの画像で表示します。採点には該当回の公式最終正答を使用します。',
+    '성경을 매일 조금씩 읽도록 돕는 오프라인 성경 읽기 앱입니다.': '聖書を毎日少しずつ読み進めるためのオフライン聖書アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 어떤 교회·교단·성서공회의 공식 앱이 아니고 이들을 대표하거나 이들과 제휴하지 않습니다.':
+      'WhiteSheep Game Studioが独自に制作したアプリで、いかなる教会・教派・聖書協会の公式アプリでもなく、これらを代表したり提携したりするものではありません。',
+    '영어 성경 본문': '英語の聖書本文',
+    'eBible.org가 퍼블릭 도메인이라고 안내하는 두 판본을 원문 그대로 수록합니다. World English Bible은 eBible.org의 상표이며, 본문을 바꾸지 않는 조건으로 이름을 표시합니다.':
+      'eBible.orgがパブリックドメインと案内している2つの版を原文のまま収録しています。World English BibleはeBible.orgの商標で、本文を変更しない条件で名称を表示しています。',
+    'World English Bible (Protestant Edition) — eBible.org': 'World English Bible (Protestant Edition) — eBible.org',
+    'World English Bible 저작권 안내': 'World English Bible 著作権の案内',
+    'American Standard Version (1901) — eBible.org': 'American Standard Version (1901) — eBible.org',
+    'American Standard Version 저작권 안내': 'American Standard Version 著作権の案内',
+    'eBible.org 퍼블릭 도메인 안내': 'eBible.org パブリックドメインの案内',
+    '한국어·일본어 성경 본문': '韓国語・日本語の聖書本文',
+    '성경전서 개역한글판(대한성서공회, 1961)과 口語訳聖書(日本聖書協会, 신약 1954년·구약 1955년)는 각 발행처가 저작재산권 보호기간이 끝났다고 안내하는 판본입니다. 개역한글판은 위키문헌 본문을 사용합니다. 디지털 사본의 오자 5곳과 후대 개정 문구 1곳만 발행처의 원래 문구로 되돌렸고, 다른 글자는 바꾸지 않았습니다.':
+      '성경전서 개역한글판(大韓聖書公会、1961年)と口語訳聖書(日本聖書協会、新約1954年・旧約1955年)は、各発行元が著作権の保護期間が満了したと案内している版です。개역한글판はウィキソース(韓国語版)の本文を使用しています。デジタル版の誤字5か所と後年の改訂文言1か所のみを発行元の元の文言に戻し、それ以外の文字は変更していません。',
+    '대한성서공회 저작권 안내': '大韓聖書公会 著作権の案内',
+    '위키문헌 개역한글판': 'ウィキソース 개역한글판',
+    '日本聖書協会 著作権について': '日本聖書協会 著作権について',
+    '그 밖의 자료': 'その他の資料',
+    '통독 계획, 화면 문구와 안내문은 자체 제작했습니다. 해설·묵상·퀴즈 같은 성경 내용 해석은 싣지 않습니다. 읽기 기록과 메모는 기기에만 저장됩니다.':
+      '通読計画、画面の文言と案内文は独自に制作しました。解説・黙想・クイズなど聖書内容の解釈は掲載していません。読書記録とメモは端末内にのみ保存されます。'
   },
   en: {
     '포켓 관세사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Customs Broker · Sources and Terms · WhiteSheep Game Studio',
@@ -3741,7 +3761,27 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 감정평가사': 'Pocket Appraiser',
     '한국산업인력공단 Q-Net 감정평가사': 'HRD Korea Q-Net: Certified Appraiser',
     '한국산업인력공단 Q-Net의 공공누리 제1유형 자료를 출처를 표시하여 사용합니다. 문제지는 문항 단위로 자르고 일반 텍스트를 재배치했으며, 표·수식·도표가 있는 문항은 문항별 이미지로 보여 줍니다. 채점에는 해당 회차의 공식 최종정답을 사용합니다.':
-      'HRD Korea Q-Net material released under KOGL Type 1 is used with attribution. The papers were split into single questions and their plain text was re-laid out; questions with tables, formulas or charts are shown as per-question images. Scoring uses the official final answers for that exam.'
+      'HRD Korea Q-Net material released under KOGL Type 1 is used with attribution. The papers were split into single questions and their plain text was re-laid out; questions with tables, formulas or charts are shown as per-question images. Scoring uses the official final answers for that exam.',
+    '성경을 매일 조금씩 읽도록 돕는 오프라인 성경 읽기 앱입니다.': 'An offline Bible reading app that helps you read the Bible a little every day.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 어떤 교회·교단·성서공회의 공식 앱이 아니고 이들을 대표하거나 이들과 제휴하지 않습니다.':
+      'Made independently by WhiteSheep Game Studio. It is not an official app of any church, denomination or Bible society, and does not represent or partner with any of them.',
+    '영어 성경 본문': 'English Bible texts',
+    'eBible.org가 퍼블릭 도메인이라고 안내하는 두 판본을 원문 그대로 수록합니다. World English Bible은 eBible.org의 상표이며, 본문을 바꾸지 않는 조건으로 이름을 표시합니다.':
+      'Two editions that eBible.org states are in the public domain are included unmodified. World English Bible is a trademark of eBible.org; the name is shown on the condition that the text is not changed.',
+    'World English Bible (Protestant Edition) — eBible.org': 'World English Bible (Protestant Edition) — eBible.org',
+    'World English Bible 저작권 안내': 'World English Bible copyright notice',
+    'American Standard Version (1901) — eBible.org': 'American Standard Version (1901) — eBible.org',
+    'American Standard Version 저작권 안내': 'American Standard Version copyright notice',
+    'eBible.org 퍼블릭 도메인 안내': 'eBible.org public domain notice',
+    '한국어·일본어 성경 본문': 'Korean and Japanese Bible texts',
+    '성경전서 개역한글판(대한성서공회, 1961)과 口語訳聖書(日本聖書協会, 신약 1954년·구약 1955년)는 각 발행처가 저작재산권 보호기간이 끝났다고 안내하는 판본입니다. 개역한글판은 위키문헌 본문을 사용합니다. 디지털 사본의 오자 5곳과 후대 개정 문구 1곳만 발행처의 원래 문구로 되돌렸고, 다른 글자는 바꾸지 않았습니다.':
+      "The Korean Revised Version (Korean Bible Society, 1961) and the Japanese Colloquial Bible (Japan Bible Society, New Testament 1954, Old Testament 1955) are editions whose publishers state that their copyright term has expired. The Korean text comes from Korean Wikisource. Only five typos in the digital copies and one later-revised phrase were restored to the publishers' original wording; no other characters were changed.",
+    '대한성서공회 저작권 안내': 'Korean Bible Society copyright notice',
+    '위키문헌 개역한글판': 'Korean Wikisource: 개역한글판',
+    '日本聖書協会 著作権について': 'Japan Bible Society copyright notice',
+    '그 밖의 자료': 'Other material',
+    '통독 계획, 화면 문구와 안내문은 자체 제작했습니다. 해설·묵상·퀴즈 같은 성경 내용 해석은 싣지 않습니다. 읽기 기록과 메모는 기기에만 저장됩니다.':
+      'Reading plans, interface text and notices are our own work. The app contains no commentary, devotionals or quizzes interpreting the Bible. Reading history and notes are stored only on your device.'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
