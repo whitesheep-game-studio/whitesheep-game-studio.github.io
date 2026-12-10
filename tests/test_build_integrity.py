@@ -81,7 +81,7 @@ class BuildIntegrityTests(unittest.TestCase):
 
     def test_app_help_routes_stay_out_of_catalog_and_disclose_relevant_data(self):
         apps = json.loads((ROOT / "content/app-help.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(apps), 7)
+        self.assertEqual(len(apps), 5)
         catalog = (self.output / "apps/index.html").read_text(encoding="utf-8")
         for app in apps:
             slug = app["slug"]
@@ -109,11 +109,16 @@ class BuildIntegrityTests(unittest.TestCase):
                 self.assertEqual("스토어 결제 상태를 확인" in privacy, app.get("tips", False))
                 self.assertEqual("묵상·기도 메모" in privacy, app["profile"] == "reading")
                 self.assertEqual("가계부와 근태 기록" in privacy, app["profile"] == "planner")
+                live = bool(app.get("app_store_url"))
+                self.assertEqual('<p class="eyebrow">iOS 출시</p>' in support, live)
+                self.assertEqual('<p class="eyebrow">iOS 출시</p>' in privacy, live)
+                self.assertEqual("출시 준비 중" in support, not live)
+                self.assertEqual(f'class="store-badge" href="{app.get("app_store_url")}"' in support, live)
 
     def test_all_released_apps_render_valid_app_store_badges(self):
         apps = json.loads((ROOT / "apps.json").read_text(encoding="utf-8"))
         released = [app for app in apps if app["status"] == "출시"]
-        self.assertEqual(len(released), 24)
+        self.assertEqual(len(released), 27)
         catalog = (self.output / "apps/index.html").read_text(encoding="utf-8")
         for app in released:
             slug = app["slug"]

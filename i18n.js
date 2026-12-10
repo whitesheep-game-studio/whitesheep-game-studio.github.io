@@ -6,6 +6,13 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 전기기사 · WhiteSheep Game Studio': 'ポケット電気技師 · WhiteSheep Game Studio',
     '포켓 전기기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット電気技師 · サービス利用規約 · WhiteSheep Game Studio',
     '포켓 전기기사 서비스 이용약관': 'ポケット電気技師 サービス利用規約',
+    'iOS 출시': 'iOS 公開済み',
+    '포켓 상담자격증 공부 · WhiteSheep Game Studio': 'ポケットカウンセラー · WhiteSheep Game Studio',
+    '포켓 상담자격증 공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケットカウンセラー · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 상담자격증 공부 서비스 이용약관': 'ポケットカウンセラー サービス利用規約',
+    '포켓 변리사 · WhiteSheep Game Studio': 'ポケット弁理士 · WhiteSheep Game Studio',
+    '포켓 변리사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット弁理士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 변리사 서비스 이용약관': 'ポケット弁理士 サービス利用規約',
     '포켓 건축기사 · WhiteSheep Game Studio': 'ポケット建築技師 · WhiteSheep Game Studio',
     '포켓 건축기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット建築技師 · サービス利用規約 · WhiteSheep Game Studio',
     '포켓 건축기사 서비스 이용약관': 'ポケット建築技師 サービス利用規約',
@@ -167,7 +174,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       '資格別学習の科目・項目は、公式の出題基準を確保する前にアプリの動作を確認するためのサンプル構造で、公式の出題基準ではありません。試験情報はQ-Netと韓国保健医療人国家試験院の最新の公告でご確認ください。このアプリは試験実施機関の公式サービスではありません。',
     '적을 만들기 위해 이 컴퓨터 전체의 CPU 사용률과 메모리 사용률을 몇 초마다 읽습니다. CPU 사용률은 Windows에 들어 있는 typeperf 도구로, 메모리 사용률은 운영체제 정보로 확인합니다. 어떤 프로그램을 쓰는지는 읽지 않으며, 읽은 값은 게임 안에서만 쓰고 저장하거나 전송하지 않습니다.':
       '敵を出現させるため、このパソコン全体のCPU使用率とメモリ使用率を数秒ごとに読み取ります。CPU使用率はWindowsに含まれるtypeperfツールで、メモリ使用率はOSの情報で確認します。どのプログラムを使っているかは読み取らず、読み取った値はゲーム内でのみ使い、保存も送信もしません。',
-    '전체 34개': '全34件',
+    '전체 36개': '全36件',
     '조립품을 돌려 보며 나사를 빼고, 정해진 이동 횟수 안에 부품을 모두 떨어뜨리는 3D 퍼즐 게임입니다.':
       '組み立て品を回しながらネジを外し、決められた手数以内に部品をすべて落とす3Dパズルゲームです。',
     '진행 중인 판의 자동 저장, 지금까지 본 결말 목록과 화면 언어 선택이 이 기기에 저장됩니다.':
@@ -1921,6 +1928,13 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 전기기사 · WhiteSheep Game Studio': 'Pocket Electrical Engineer · WhiteSheep Game Studio',
     '포켓 전기기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Electrical Engineer · Terms of Service · WhiteSheep Game Studio',
     '포켓 전기기사 서비스 이용약관': 'Pocket Electrical Engineer Terms of Service',
+    'iOS 출시': 'iOS released',
+    '포켓 상담자격증 공부 · WhiteSheep Game Studio': 'Pocket Counselor Study · WhiteSheep Game Studio',
+    '포켓 상담자격증 공부 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Counselor Study · Terms of Service · WhiteSheep Game Studio',
+    '포켓 상담자격증 공부 서비스 이용약관': 'Pocket Counselor Study Terms of Service',
+    '포켓 변리사 · WhiteSheep Game Studio': 'Pocket Patent Attorney · WhiteSheep Game Studio',
+    '포켓 변리사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Patent Attorney · Terms of Service · WhiteSheep Game Studio',
+    '포켓 변리사 서비스 이용약관': 'Pocket Patent Attorney Terms of Service',
     '포켓 건축기사 · WhiteSheep Game Studio': 'Pocket Architecture Engineer · WhiteSheep Game Studio',
     '포켓 건축기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Architecture Engineer · Terms of Service · WhiteSheep Game Studio',
     '포켓 건축기사 서비스 이용약관': 'Pocket Architecture Engineer Terms of Service',
@@ -2085,7 +2099,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       'The subjects and items in qualification study are a sample structure for checking the app before the official exam criteria are secured; they are not the official criteria. Check the latest notices from Q-Net and the Korea Health Personnel Licensing Examination Institute for exam information. This app is not an official service of the exam bodies.',
     '적을 만들기 위해 이 컴퓨터 전체의 CPU 사용률과 메모리 사용률을 몇 초마다 읽습니다. CPU 사용률은 Windows에 들어 있는 typeperf 도구로, 메모리 사용률은 운영체제 정보로 확인합니다. 어떤 프로그램을 쓰는지는 읽지 않으며, 읽은 값은 게임 안에서만 쓰고 저장하거나 전송하지 않습니다.':
       'To spawn enemies, the game reads the total CPU and memory usage of this computer every few seconds. CPU usage comes from the typeperf tool built into Windows and memory usage from operating system information. It does not read which programs you use, and the values are used only inside the game and are neither stored nor transmitted.',
-    '전체 34개': '34 total',
+    '전체 36개': '36 total',
     '조립품을 돌려 보며 나사를 빼고, 정해진 이동 횟수 안에 부품을 모두 떨어뜨리는 3D 퍼즐 게임입니다.':
       'A 3D puzzle game: turn the assembly, pull out screws and drop every part within a set number of moves.',
     '진행 중인 판의 자동 저장, 지금까지 본 결말 목록과 화면 언어 선택이 이 기기에 저장됩니다.':

@@ -1,26 +1,18 @@
 [
   {
-    "slug": "pocket-counselor",
-    "name": "포켓 상담자격증 공부",
-    "profile": "study",
-    "tips": true,
-    "scope": "한국 상담 분야 자격시험 학습",
-    "updated": "2026년 12월 9일"
-  },
-  {
-    "slug": "pocket-patent",
-    "name": "포켓 변리사",
-    "profile": "study",
-    "tips": true,
-    "scope": "한국 변리사 시험 학습"
-  },
-  {
     "slug": "bible",
     "name": "매일매일 성경읽기",
     "profile": "reading",
     "tips": true,
     "scope": "성경 읽기와 개인 기록",
-    "updated": "2026년 12월 9일"
+    "updated": "2026년 12월 9일",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843315241",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843315241",
+        "en": "https://apps.apple.com/us/app/id6843315241"
+      }
+    }
   },
   {
     "slug": "khistory",
@@ -44,7 +36,14 @@
     "profile": "study",
     "tips": true,
     "scope": "한국 한자와 한자어, 사자성어·고전 읽기",
-    "updated": "2026년 12월 9일"
+    "updated": "2026년 12월 9일",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843560205",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843560205",
+        "en": "https://apps.apple.com/us/app/id6843560205"
+      }
+    }
   },
   {
     "slug": "timegrain",
@@ -52,6 +51,13 @@
     "profile": "planner",
     "tips": true,
     "scope": "일정·할 일·가계부·근태를 달력 하나에서 관리",
-    "updated": "2026년 12월 9일"
+    "updated": "2026년 12월 9일",
+    "app_store_url": "https://apps.apple.com/kr/app/id6845025705",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6845025705",
+        "en": "https://apps.apple.com/us/app/id6845025705"
+      }
+    }
   }
 ]

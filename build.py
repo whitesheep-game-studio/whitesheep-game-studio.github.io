@@ -242,10 +242,13 @@ def app_help_pages(registered_slugs):
         }[app['profile']]
         ads_note = ('현재 출시 준비 구성에서는 앱 광고를 표시하지 않습니다. 유료 기능은 없으며, 앱 안의 개발자 응원은 선택 사항입니다.' if app.get('tips') else '현재 출시 준비 구성에서는 앱 광고를 표시하지 않습니다. 초기 설정에서는 유료 기능과 개발자 응원 상품이 활성화되어 있지 않습니다.')
         store_purchases = '<p>앱은 시작하거나 다시 열 때 스토어 결제 상태를 확인할 수 있습니다. 스토어에 개발자 응원 상품이 제공되는 버전에서는 상품과 거래 상태를 스토어에서 받아 처리하고 응원 기록을 기기에 저장합니다. 결제수단과 스토어 계정은 Apple 또는 Google이 처리하며, 앱은 카드번호를 받지 않습니다.</p>' if app.get('tips') else ''
+        # Live on the App Store but not in the catalog yet: released label and badge.
+        stage = 'iOS 출시' if app.get('app_store_url') else '출시 준비 중'
         support = f'''<article class="doc">
-<p class="eyebrow">출시 준비 중</p>
+<p class="eyebrow">{stage}</p>
 <h1><span>{name}</span> <span>지원</span></h1>
 <p class="lead">{scope}</p>
+{app_store_badge(app)}
 <h2>문의·오류 제보·개인정보 관련 요청</h2>
 {contact}
 <h2>문의할 때 알려 주세요</h2>
@@ -272,7 +275,7 @@ def app_help_pages(registered_slugs):
         write_page(route, f"{app['name']} · 출처·이용 조건", sources)
         routes.append(route)
         privacy = f'''<article class="doc">
-<p class="eyebrow">출시 준비 중</p>
+<p class="eyebrow">{stage}</p>
 <h1><span>{name}</span> <span>개인정보처리방침</span></h1>
 <p class="lead">앱과 문의의 개인정보 처리 안내</p>
 <p class="meta">최종 갱신 {updated}</p>
