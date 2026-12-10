@@ -612,5 +612,29 @@
         "en": "https://apps.apple.com/us/app/id6843315157"
       }
     }
+  },
+  {
+    "slug": "pocket-optics",
+    "name": "포켓 광학기사",
+    "tagline": "한국 광학 분야 자격시험 학습",
+    "description": "한국 광학 분야 자격시험 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-optics/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-10",
+    "status_label": "iOS 심사 중 · Android 출시 예정"
+  },
+  {
+    "slug": "pocket-gas",
+    "name": "포켓 가스기사",
+    "tagline": "한국 가스 분야 자격시험 학습",
+    "description": "한국 가스 분야 자격시험 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-gas/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-10",
+    "status_label": "iOS 심사 중 · Android 출시 예정"
   }
 ]
