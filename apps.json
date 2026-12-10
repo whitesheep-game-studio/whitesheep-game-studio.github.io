@@ -636,5 +636,29 @@
     "icon": "/assets/pocket-gas/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-10",
     "status_label": "iOS 심사 중 · Android 출시 예정"
+  },
+  {
+    "slug": "pocket-forest",
+    "name": "포켓 산림기사",
+    "tagline": "한국 산림·식물보호 분야 자격시험 학습",
+    "description": "한국 산림·식물보호 분야 자격시험 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-forest/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-10",
+    "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-landscape",
+    "name": "포켓 조경기사",
+    "tagline": "한국 조경 분야 자격시험 학습",
+    "description": "한국 조경 분야 자격시험 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-landscape/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-10",
+    "status_label": "출시 예정"
   }
 ]
