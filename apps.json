@@ -75,10 +75,18 @@
     "tagline": "한국 IT 자격 16종, 기초 개념부터 차근차근.",
     "description": "정보처리기사·정보보안기사 등 한국 IT 자격 16종의 기초 개념과 IT 용어 500개를 카드와 퀴즈로 공부합니다.",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/itkcert/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17"
+    "policy_status": "개인정보처리방침 초안 · 2026-11-17",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6841485079",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6841485079",
+        "en": "https://apps.apple.com/us/app/id6841485079"
+      }
+    }
   },
   {
     "slug": "ac",
@@ -86,10 +94,18 @@
     "tagline": "회계기준마다 다른 처리, 카드로 나누어 정리.",
     "description": "K-IFRS·IFRS, US-GAAP, 일본기준, 일반기업회계기준과 원가관리회계의 핵심 개념을 카드와 퀴즈로 공부합니다.",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/ac/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17"
+    "policy_status": "개인정보처리방침 초안 · 2026-11-17",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6841485440",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6841485440",
+        "en": "https://apps.apple.com/us/app/id6841485440"
+      }
+    }
   },
   {
     "slug": "fi",
@@ -97,10 +113,18 @@
     "tagline": "재무관리 핵심 개념, 카드와 퀴즈로 매일.",
     "description": "재무관리(CPA 1·2차)와 CFA Level 1~3 핵심 개념을 카드·용어집·퀴즈로 공부하는 오프라인 학습 앱.",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/fi/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17"
+    "policy_status": "개인정보처리방침 초안 · 2026-11-17",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6841485432",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6841485432",
+        "en": "https://apps.apple.com/us/app/id6841485432"
+      }
+    }
   },
   {
     "slug": "ec",
@@ -108,10 +132,18 @@
     "tagline": "경제학·재정학·경영학, 개념 카드로 매일.",
     "description": "경제학·재정학·일반경영학을 개념 카드 213장, 용어집, 연습문제와 퀴즈로 공부하는 오프라인 학습 앱.",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/ec/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-11-28"
+    "policy_status": "개인정보처리방침 · 2026-11-28",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6840339291",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6840339291",
+        "en": "https://apps.apple.com/us/app/id6840339291"
+      }
+    }
   },
   {
     "slug": "tax",
@@ -119,10 +151,18 @@
     "tagline": "세무회계·세법·세법학, 영역별로 차근차근.",
     "description": "세무회계·세법·세법학의 핵심 개념을 카드, 용어집, 퀴즈로 공부합니다. 오프라인, 광고 없음.",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/tax/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17"
+    "policy_status": "개인정보처리방침 초안 · 2026-11-17",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6841485833",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6841485833",
+        "en": "https://apps.apple.com/us/app/id6841485833"
+      }
+    }
   },
   {
     "slug": "claw",
@@ -130,10 +170,18 @@
     "tagline": "회사법 중심의 상법, 조문 번호와 함께.",
     "description": "상법 회사편·총칙·상행위와 외부감사법·공인회계사법의 핵심 개념을 카드, 용어집, 퀴즈로 공부합니다.",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/claw/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17"
+    "policy_status": "개인정보처리방침 초안 · 2026-11-17",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6841485745",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6841485745",
+        "en": "https://apps.apple.com/us/app/id6841485745"
+      }
+    }
   },
   {
     "slug": "audit",
@@ -141,10 +189,18 @@
     "tagline": "회계감사 핵심 개념, 짧은 카드로 정리.",
     "description": "한국 CPA 회계감사와 USCPA AUD의 핵심 개념을 카드·퀴즈·오답노트로 익히는 오프라인 학습 앱.",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/audit/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17"
+    "policy_status": "개인정보처리방침 초안 · 2026-11-17",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6841486380",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6841486380",
+        "en": "https://apps.apple.com/us/app/id6841486380"
+      }
+    }
   },
   {
     "slug": "safetyengineer",
@@ -152,10 +208,18 @@
     "tagline": "산업안전·보건 자격, 핵심 개념을 카드로.",
     "description": "한국·일본 산업안전·보건 자격의 핵심 개념을 카드로 공부합니다. 용어집·퀴즈·오답노트, 오프라인.",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/safetyengineer/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17"
+    "policy_status": "개인정보처리방침 초안 · 2026-11-17",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6841486509",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6841486509",
+        "en": "https://apps.apple.com/us/app/id6841486509"
+      }
+    }
   },
   {
     "slug": "pawcradle",
@@ -186,10 +250,18 @@
     "tagline": "물류관리사와 유통·전자상거래 자격을 위한 오프라인 학습 앱입니다. 물류관리사 기출 풀이와 관련 법령 열람을 제공합니다.",
     "description": "물류관리사와 유통·전자상거래 자격을 위한 오프라인 학습 앱입니다. 물류관리사 기출 풀이와 관련 법령 열람을 제공합니다.",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/logis/icon.png",
-    "policy_status": "출시 전 초안 · 2026-12-04"
+    "policy_status": "출시 전 초안 · 2026-12-04",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843583737",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843583737",
+        "en": "https://apps.apple.com/us/app/id6843583737"
+      }
+    }
   },
   {
     "slug": "house",
@@ -197,10 +269,18 @@
     "tagline": "공인중개사·주택관리사보 기출을 풀고 공식 최종정답으로 확인하는 오프라인 학습 앱입니다. 민법 전문을 열람할 수 있습니다.",
     "description": "공인중개사·주택관리사보 기출을 풀고 공식 최종정답으로 확인하는 오프라인 학습 앱입니다. 민법 전문을 열람할 수 있습니다.",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/house/icon.png",
-    "policy_status": "출시 전 초안 · 2026-12-04"
+    "policy_status": "출시 전 초안 · 2026-12-04",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843583698",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843583698",
+        "en": "https://apps.apple.com/us/app/id6843583698"
+      }
+    }
   },
   {
     "slug": "soldier",
@@ -285,5 +365,195 @@
     "platforms": ["Windows"],
     "icon": "/assets/cpu-marine/icon.png",
     "policy_status": "출시 전 초안 · 2026-12-04"
+  },
+  {
+    "slug": "pocket-cpa-cta",
+    "name": "포켓 회계사,세무사",
+    "tagline": "한국 공인회계사·세무사 시험 학습",
+    "description": "한국 공인회계사·세무사 시험 학습",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-cpa-cta/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843312984",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843312984",
+        "en": "https://apps.apple.com/us/app/id6843312984"
+      }
+    }
+  },
+  {
+    "slug": "pocket-electric",
+    "name": "포켓 전기기사",
+    "tagline": "한국 전기 분야 자격시험 학습",
+    "description": "한국 전기 분야 자격시험 학습",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-electric/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843314405",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843314405",
+        "en": "https://apps.apple.com/us/app/id6843314405"
+      }
+    }
+  },
+  {
+    "slug": "pocket-architecture",
+    "name": "포켓 건축기사",
+    "tagline": "한국 건축 분야 자격시험 학습",
+    "description": "한국 건축 분야 자격시험 학습",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-architecture/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843314641",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843314641",
+        "en": "https://apps.apple.com/us/app/id6843314641"
+      }
+    }
+  },
+  {
+    "slug": "pocket-security-instructor",
+    "name": "포켓 경비지도사",
+    "tagline": "한국 경비지도사 자격시험 학습",
+    "description": "한국 경비지도사 자격시험 학습",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-security-instructor/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843314531",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843314531",
+        "en": "https://apps.apple.com/us/app/id6843314531"
+      }
+    }
+  },
+  {
+    "slug": "pocket-sports-instructor",
+    "name": "포켓 스포츠지도사",
+    "tagline": "한국 체육지도자 자격시험 학습",
+    "description": "한국 체육지도자 자격시험 학습",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-sports-instructor/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843314809",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843314809",
+        "en": "https://apps.apple.com/us/app/id6843314809"
+      }
+    }
+  },
+  {
+    "slug": "pocket-insurance",
+    "name": "포켓 보험자격증 공부",
+    "tagline": "한국 보험 관련 자격시험 학습",
+    "description": "한국 보험 관련 자격시험 학습",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-insurance/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843314820",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843314820",
+        "en": "https://apps.apple.com/us/app/id6843314820"
+      }
+    }
+  },
+  {
+    "slug": "pocket-lawyer",
+    "name": "포켓 법률자격증 공부",
+    "tagline": "한국 변호사·법무사·행정사 시험 학습",
+    "description": "한국 변호사·법무사·행정사 시험 학습",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-lawyer/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843314971",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843314971",
+        "en": "https://apps.apple.com/us/app/id6843314971"
+      }
+    }
+  },
+  {
+    "slug": "pocket-labor",
+    "name": "포켓 노무사",
+    "tagline": "한국 공인노무사 시험 학습",
+    "description": "한국 공인노무사 시험 학습",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-labor/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843315154",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843315154",
+        "en": "https://apps.apple.com/us/app/id6843315154"
+      }
+    }
+  },
+  {
+    "slug": "pocket-customs",
+    "name": "포켓 관세사",
+    "tagline": "한국 관세사 시험 학습",
+    "description": "한국 관세사 시험 학습",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-customs/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843315043",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843315043",
+        "en": "https://apps.apple.com/us/app/id6843315043"
+      }
+    }
+  },
+  {
+    "slug": "pocket-appraiser",
+    "name": "포켓 감평사",
+    "tagline": "한국 감정평가사 시험 학습",
+    "description": "한국 감정평가사 시험 학습",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-appraiser/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843315257",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843315257",
+        "en": "https://apps.apple.com/us/app/id6843315257"
+      }
+    }
   }
 ]

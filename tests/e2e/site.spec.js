@@ -37,7 +37,7 @@ test('language switching translates homepage and persists', async ({ page }) => 
 });
 test('app search and mobile layout', async ({ page }) => {
   await page.goto('/apps/');
-  await expect(page.locator('[data-app]')).toHaveCount(23);
+  await expect(page.locator('[data-app]')).toHaveCount(33);
   await page.locator('#app-search').fill('nothing-found-123');
   await expect(page.locator('[data-app]:visible')).toHaveCount(0);
   await page.locator('#app-search').fill('');
@@ -55,21 +55,21 @@ test('localized counts preserve filters and update in all three languages', asyn
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="en"]').click();
   await page.locator('#app-status').selectOption('출시 예정');
-  await expect(page.locator('[data-app]:visible')).toHaveCount(12);
-  await expect(page.locator('#app-count')).toHaveText('19 / 23 total');
+  await expect(page.locator('[data-app]:visible')).toHaveCount(9);
+  await expect(page.locator('#app-count')).toHaveText('9 / 33 total');
   await page.locator('#app-search').fill('no-match-ci');
-  await expect(page.locator('#app-count')).toHaveText('0 / 23 total');
+  await expect(page.locator('#app-count')).toHaveText('0 / 33 total');
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ja"]').click();
-  await expect(page.locator('#app-count')).toHaveText('全23件中0件');
+  await expect(page.locator('#app-count')).toHaveText('全33件中0件');
   await expect(page.locator('#app-search')).toHaveValue('no-match-ci');
   await page.locator('#app-search').fill('');
-  await expect(page.locator('#app-count')).toHaveText('全23件中19件');
+  await expect(page.locator('#app-count')).toHaveText('全33件中9件');
   await page.locator('#app-status').selectOption('출시');
-  await expect(page.locator('[data-app]:visible')).toHaveCount(4);
+  await expect(page.locator('[data-app]:visible')).toHaveCount(12);
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ko"]').click();
-  await expect(page.locator('#app-count')).toHaveText('4개 / 전체 23개');
+  await expect(page.locator('#app-count')).toHaveText('24개 / 전체 33개');
 });
 
 test('release candidates publish only draft policy and support content, with app-specific purchase handling', async ({ page }) => {
@@ -235,7 +235,7 @@ test('only the released Android app links to Google Play; other apps keep their 
   await expect(page.locator('a[href*="play.google.com"]')).toHaveCount(1);
 });
 
-test('unreleased study apps show a coming-soon status, translated policies and no store links', async ({ page }) => {
+test('released iOS study apps show iOS release status, App Store links, and translated policies', async ({ page }) => {
   const apps = [
     ['itkcert', '포켓 IT 자격증 공부', '韓国IT国家資格勉強', 'Korean IT Certification Study'],
     ['ac', '매일매일 회계학', '毎日会計学', 'Daily Accounting'],
@@ -247,10 +247,10 @@ test('unreleased study apps show a coming-soon status, translated policies and n
     ['safetyengineer', '포켓 안전자격증 공부', '安全衛生国家資格勉強', 'Safety Certification Study']
   ];
   await page.goto('/');
-  for (const [index, locale, status, privacy, draft] of [
-    [1, 'ko', 'Android·iOS 출시 준비 중', '개인정보처리방침', '이 방침은 출시 전 초안이며 앱 출시와 함께 확정됩니다.'],
-    [2, 'ja', 'Android・iOS 公開準備中', 'プライバシーポリシー', '本ポリシーは公開前のドラフトであり、アプリの公開に合わせて確定します。'],
-    [3, 'en', 'Android and iOS coming soon', 'Privacy Policy', 'This policy is a pre-release draft and will be finalized with the app release.']
+  for (const [index, locale, status, storefront, privacy, draft] of [
+    [1, 'ko', 'iOS 출시 · Android 출시 예정', 'kr', '개인정보처리방침', '이 방침은 출시 전 초안이며 앱 출시와 함께 확정됩니다.'],
+    [2, 'ja', 'iOS 公開済み · Android 公開予定', 'jp', 'プライバシーポリシー', '本ポリシーは公開前のドラフトであり、アプリの公開に合わせて確定します。'],
+    [3, 'en', 'iOS released · Android coming soon', 'us', 'Privacy Policy', 'This policy is a pre-release draft and will be finalized with the app release.']
   ]) {
     await page.locator('#language-trigger').click();
     await page.locator(`[data-language="${locale}"]`).click();
@@ -259,7 +259,8 @@ test('unreleased study apps show a coming-soon status, translated policies and n
       await expect(page.locator('html')).toHaveAttribute('lang', locale);
       await expect(page).toHaveTitle(`${app[index]} · WhiteSheep Game Studio`);
       await expect(page.locator('.hero .status')).toHaveText(status);
-      await expect(page.locator('a[href*="apps.apple.com"], a[href*="play.google.com"]')).toHaveCount(0);
+      await expect(page.locator('.hero .store-badge')).toHaveAttribute('href', new RegExp(`^https://apps\\.apple\\.com/${storefront}/app/id[0-9]+$`));
+      await expect(page.locator('a[href*="play.google.com"]')).toHaveCount(0);
       const icon = page.locator('.hero-mark img');
       expect(await icon.evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
       await page.goto(`/apps/${app[0]}/privacy/`);

@@ -81,7 +81,7 @@ class BuildIntegrityTests(unittest.TestCase):
 
     def test_app_help_routes_stay_out_of_catalog_and_disclose_relevant_data(self):
         apps = json.loads((ROOT / "content/app-help.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(apps), 18)
+        self.assertEqual(len(apps), 8)
         catalog = (self.output / "apps/index.html").read_text(encoding="utf-8")
         for app in apps:
             slug = app["slug"]
@@ -109,6 +109,21 @@ class BuildIntegrityTests(unittest.TestCase):
                 self.assertEqual("스토어 결제 상태를 확인" in privacy, app.get("tips", False))
                 self.assertEqual("묵상·기도 메모" in privacy, app["profile"] == "reading")
                 self.assertEqual("가계부와 근태 기록" in privacy, app["profile"] == "planner")
+
+    def test_all_released_apps_render_valid_app_store_badges(self):
+        apps = json.loads((ROOT / "apps.json").read_text(encoding="utf-8"))
+        released = [app for app in apps if app["status"] == "출시"]
+        self.assertEqual(len(released), 24)
+        catalog = (self.output / "apps/index.html").read_text(encoding="utf-8")
+        for app in released:
+            slug = app["slug"]
+            url = app["app_store_url"]
+            with self.subTest(slug=slug):
+                self.assertEqual(build.public_store_url(url, "ios"), url)
+                self.assertIn(url, catalog)
+                detail = (self.output / "apps" / slug / "index.html").read_text(encoding="utf-8")
+                self.assertIn(url, detail)
+                self.assertGreaterEqual(detail.count('class="store-badge"'), 1)
 
     def test_customs_sources_are_published_and_linked_from_support(self):
         support = (self.output / 'apps/pocket-customs/support/index.html').read_text(encoding='utf-8')

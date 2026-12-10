@@ -26,7 +26,7 @@ test('catalog composes Korean and Japanese queries and returns to the results', 
   await expect(visible).toHaveCount(12);
   await next.focus();
   await page.keyboard.press('Enter');
-  await expect(visible).toHaveCount(11);
+  await expect(visible).toHaveCount(12);
   await expect(page.locator('#app-count')).toBeFocused();
   await expect(page).toHaveURL(/#page=2$/);
   await page.goBack();
@@ -68,7 +68,7 @@ test('static catalog links remain usable without JavaScript', async ({ browser, 
     await expect(page.locator('#catalog-filters')).toBeHidden();
     await expect(page.locator('#catalog-sort')).toBeHidden();
     await expect(page.locator('#catalog-pagination')).toBeHidden();
-    await expect(page.locator('[data-app]:visible')).toHaveCount(23);
+    await expect(page.locator('[data-app]:visible')).toHaveCount(33);
     await page.locator('[data-app] a[href="/apps/cpu-marine/support/"]').click();
     await expect(page).toHaveURL(/\/apps\/cpu-marine\/support\/$/);
   } finally {

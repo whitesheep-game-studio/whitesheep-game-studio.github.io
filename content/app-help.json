@@ -1,54 +1,10 @@
 [
   {
-    "slug": "pocket-cpa-cta",
-    "name": "포켓 회계사,세무사",
-    "profile": "study",
-    "tips": true,
-    "scope": "한국 공인회계사·세무사 시험 학습"
-  },
-  {
-    "slug": "pocket-electric",
-    "name": "포켓 전기기사",
-    "profile": "study",
-    "tips": true,
-    "scope": "한국 전기 분야 자격시험 학습"
-  },
-  {
     "slug": "pocket-electronics",
     "name": "포켓 전자기사",
     "profile": "study",
     "tips": true,
     "scope": "한국 전자 분야 자격시험 학습"
-  },
-  {
-    "slug": "pocket-architecture",
-    "name": "포켓 건축기사",
-    "profile": "study",
-    "tips": true,
-    "scope": "한국 건축 분야 자격시험 학습"
-  },
-  {
-    "slug": "pocket-security-instructor",
-    "name": "포켓 경비지도사",
-    "profile": "study",
-    "tips": true,
-    "scope": "한국 경비지도사 자격시험 학습"
-  },
-  {
-    "slug": "pocket-sports-instructor",
-    "name": "포켓 스포츠지도사",
-    "profile": "study",
-    "tips": true,
-    "scope": "한국 체육지도자 자격시험 학습",
-    "updated": "2026년 12월 9일"
-  },
-  {
-    "slug": "pocket-insurance",
-    "name": "포켓 보험자격증 공부",
-    "profile": "study",
-    "tips": true,
-    "scope": "한국 보험 관련 자격시험 학습",
-    "updated": "2026년 12월 9일"
   },
   {
     "slug": "pocket-counselor",
@@ -59,39 +15,11 @@
     "updated": "2026년 12월 9일"
   },
   {
-    "slug": "pocket-lawyer",
-    "name": "포켓 법률자격증 공부",
-    "profile": "study",
-    "tips": true,
-    "scope": "한국 변호사·법무사·행정사 시험 학습"
-  },
-  {
-    "slug": "pocket-labor",
-    "name": "포켓 노무사",
-    "profile": "study",
-    "tips": true,
-    "scope": "한국 공인노무사 시험 학습"
-  },
-  {
     "slug": "pocket-patent",
     "name": "포켓 변리사",
     "profile": "study",
     "tips": true,
     "scope": "한국 변리사 시험 학습"
-  },
-  {
-    "slug": "pocket-customs",
-    "name": "포켓 관세사",
-    "profile": "study",
-    "tips": true,
-    "scope": "한국 관세사 시험 학습"
-  },
-  {
-    "slug": "pocket-appraiser",
-    "name": "포켓 감평사",
-    "profile": "study",
-    "tips": true,
-    "scope": "한국 감정평가사 시험 학습"
   },
   {
     "slug": "bible",

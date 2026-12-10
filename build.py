@@ -149,7 +149,7 @@ def app_store_badge(app):
     url=app.get('app_store_url')
     if url:
         # The catalog and detail pages use storefronts confirmed for this title.
-        localized=localized_store_urls(app,'ios','app_store_url',url) if app['slug']=='solitaire-duo' else None
+        localized=localized_store_urls(app,'ios','app_store_url',url) if app['slug'] not in JAPANESE_APPS and app.get('localized_store_urls',{}).get('app_store_url') else None
         badges.append(store_badge(url,'app-store.svg','App Store에서 다운로드',localized))
     if app.get('play_store_url'):
         badges.append(store_badge(app['play_store_url'],'google-play-official.png','Google Play에서 다운로드'))
