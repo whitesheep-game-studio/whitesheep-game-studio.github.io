@@ -1825,7 +1825,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '기기 기능과 외부 앱 연결': '端末の機能と外部アプリとの連携',
     '미리 알림 연동은 사용자가 설정에서 켠 경우에만 기기의 미리 알림 앱과 할 일을 맞춥니다. 데이터는 기기 밖으로 보내지 않습니다.':
       'リマインダー連携は、設定でオンにした場合にのみ、端末のリマインダーアプリとやることを同期します。データは端末の外に送信しません。',
-    '선택 후원은 앱 스토어의 결제로 처리되며 어떤 기능도 열지 않습니다.': '任意の応援はアプリストアの決済で処理され、機能が追加されることはありません。',
+    '선택 후원은 앱 마켓(스토어)의 결제로 처리되며 어떤 기능도 열지 않습니다.': '任意の応援はアプリマーケット（ストア）の決済で処理され、機能が追加されることはありません。',
+    '(Flutter SDK에 포함) —': '（Flutter SDKに同梱） —',
     '앱 화면, 문구, 도움말과 앱 아이콘은 WhiteSheep Game Studio가 직접 만들었습니다. 앱에 포함된 글꼴과 라이브러리는 다음과 같습니다. 전체 라이선스 고지는 앱의 설정 › 오픈소스 라이선스에서 볼 수 있습니다.':
       'アプリの画面、文言、ヘルプ、アプリアイコンはWhiteSheep Game Studioが制作しました。アプリに含まれるフォントとライブラリは以下のとおりです。ライセンスの全文は、アプリの「設定 › オープンソースライセンス」で確認できます。',
     '일정, 할 일, 프로젝트, 가계부, 근무 시간을 달력 하나에서 관리하는 플래너 앱입니다.':
@@ -1833,7 +1834,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '일정의 장소를 누르면 iPhone에서는 Apple 지도, Android에서는 기기의 지도 앱이나 웹 Google 지도에 장소 글자만 넘겨 엽니다.':
       '予定の場所をタップすると、iPhoneではAppleマップ、Androidでは端末の地図アプリまたはWeb版Googleマップに、場所の文字だけを渡して開きます。',
     '자체 제작 자료와 오픈소스 라이선스': '独自制作の素材とオープンソースライセンス',
-    '한국천문연구원 천문우주지식정보 (월력요항)': '韓国天文研究院 天文宇宙知識情報（月暦要項）',
+    '한국천문연구원 월력요항': '韓国天文研究院「月暦要項」',
     '2026년 제37회 감정평가사 1차 공식 문제지': '2026年 第37回 鑑定評価士 第1次 公式問題用紙',
     '2026년 제37회 감정평가사 1차 공식 최종정답': '2026年 第37回 鑑定評価士 第1次 公式最終正答',
     'WhiteSheep Game Studio가 독립적으로 제작하며, 국토교통부·한국산업인력공단(Q-Net)을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않습니다.':
@@ -3707,7 +3708,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '기기 기능과 외부 앱 연결': 'Device features and other apps',
     '미리 알림 연동은 사용자가 설정에서 켠 경우에만 기기의 미리 알림 앱과 할 일을 맞춥니다. 데이터는 기기 밖으로 보내지 않습니다.':
       'Reminders sync keeps to-dos in step with the Reminders app on your device only when you turn it on in Settings. No data leaves your device.',
-    '선택 후원은 앱 스토어의 결제로 처리되며 어떤 기능도 열지 않습니다.': "Optional tips are processed through the app store's payments and do not unlock any features.",
+    '선택 후원은 앱 마켓(스토어)의 결제로 처리되며 어떤 기능도 열지 않습니다.': 'Optional tips are paid through the app marketplace (store) and do not unlock any features.',
+    '(Flutter SDK에 포함) —': '(included in the Flutter SDK) —',
     '앱 화면, 문구, 도움말과 앱 아이콘은 WhiteSheep Game Studio가 직접 만들었습니다. 앱에 포함된 글꼴과 라이브러리는 다음과 같습니다. 전체 라이선스 고지는 앱의 설정 › 오픈소스 라이선스에서 볼 수 있습니다.':
       "The app's screens, text, help and icon were made by WhiteSheep Game Studio. The fonts and libraries included in the app are listed below. Full license notices are in the app under Settings › Open source licenses.",
     '일정, 할 일, 프로젝트, 가계부, 근무 시간을 달력 하나에서 관리하는 플래너 앱입니다.':
@@ -3715,7 +3717,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '일정의 장소를 누르면 iPhone에서는 Apple 지도, Android에서는 기기의 지도 앱이나 웹 Google 지도에 장소 글자만 넘겨 엽니다.':
       "Tapping an event's location opens it by passing only the location text to Apple Maps on iPhone, or to your map app or Google Maps on the web on Android.",
     '자체 제작 자료와 오픈소스 라이선스': 'Our own material and open-source licenses',
-    '한국천문연구원 천문우주지식정보 (월력요항)': 'Korea Astronomy and Space Science Institute (annual calendar data)',
+    '한국천문연구원 월력요항': 'Korea Astronomy and Space Science Institute: Wollyeok Yohang (annual calendar data)',
     '2026년 제37회 감정평가사 1차 공식 문제지': '2026 (37th) Certified Appraiser first-stage official question papers',
     '2026년 제37회 감정평가사 1차 공식 최종정답': '2026 (37th) Certified Appraiser first-stage official final answers',
     'WhiteSheep Game Studio가 독립적으로 제작하며, 국토교통부·한국산업인력공단(Q-Net)을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않습니다.':
