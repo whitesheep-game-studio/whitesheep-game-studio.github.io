@@ -135,7 +135,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/ec/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-11-28",
+    "policy_status": "개인정보처리방침 · 2026-12-11",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6840339291",
     "localized_store_urls": {
