@@ -272,6 +272,8 @@ test('released iOS study apps show iOS release status, App Store links, and tran
         await expect(page.locator('article.doc .note')).toHaveCount(0);
         const policy = await page.locator('article.doc').innerText();
         expect(policy).not.toMatch(/초안|ドラフト|draft/iu);
+        // The app has no in-app menu to change ad consent.
+        expect(policy).not.toMatch(/동의 선택을 변경|同意の選択を変更|change consent choices/iu);
         expect(policy).toMatch({ ko: /학습 알림[^]*홈 화면 위젯/u, ja: /学習リマインダー[^]*ウィジェット/u, en: /study reminder[^]*widget/u }[locale]);
       } else if (IOS_AD_POLICIES[app[0]]) {
         // These policies are final and disclose iOS AdMob ads, the 24-hour reward and an ad-free Android app.

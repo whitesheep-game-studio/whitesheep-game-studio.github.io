@@ -788,8 +788,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '2026년 12월 4일 갱신 · 광고 및 영구 광고 제거는 iOS 1.1.1부터 적용': '2026年12月4日更新 · 広告と永久広告削除はiOS 1.1.1から',
     '학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다. iOS 1.1.1부터 설정에서 선택적으로 영구 광고 제거를 구매하거나 복원할 수 있습니다.':
       '学習履歴は端末に保存され、外部へ送信されません。iOS 1.1.1以降は設定から広告の永久削除を購入または復元できます。',
-    'iOS 1.1.1부터 Google UMP가 허용하는 경우 개념 카드 아래에 비개인 맞춤 AdMob 배너를 요청합니다. Google은 광고 제공, 측정 및 보안을 위해 IP 주소와 대략적 위치, 기기 식별자, 광고 및 앱 상호작용, 진단 정보와 동의 상태를 처리할 수 있습니다. 필요한 경우 앱 설정에서 동의 선택을 변경할 수 있습니다. 문의 이메일은 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 제공자는 미국 등 여러 국가에서 정보를 처리할 수 있습니다.':
-      'iOS 1.1.1以降、Google UMPで許可された場合に、概念カードの下にパーソナライズされていないAdMobバナーをリクエストします。Googleは広告配信、測定、セキュリティのため、IPアドレスとおおよその位置、端末識別子、広告やアプリの操作、診断情報、同意状況を処理する場合があります。必要に応じてアプリの設定で同意の選択を変更できます。問い合わせメールはGmail、本ページはGitHub Pagesが処理し、提供者は米国などで情報を処理する場合があります。',
+    'iOS 1.1.1부터 Google UMP가 허용하는 경우 개념 카드 아래에 비개인 맞춤 AdMob 배너를 요청합니다. Google은 광고 제공, 측정 및 보안을 위해 IP 주소와 대략적 위치, 기기 식별자, 광고 및 앱 상호작용, 진단 정보와 동의 상태를 처리할 수 있습니다. 문의 이메일은 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 제공자는 미국 등 여러 국가에서 정보를 처리할 수 있습니다.':
+      'iOS 1.1.1以降、Google UMPで許可された場合に、概念カードの下にパーソナライズされていないAdMobバナーをリクエストします。Googleは広告配信、測定、セキュリティのため、IPアドレスとおおよその位置、端末識別子、広告やアプリの操作、診断情報、同意状況を処理する場合があります。問い合わせメールはGmail、本ページはGitHub Pagesが処理し、提供者は米国などで情報を処理する場合があります。',
     '응원 팁과 영구 광고 제거는 선택 사항입니다. iOS 결제는 Apple이 처리하며, 앱은 상품 정보와 구매 상태를 받아 광고 제거 권한을 기기에 저장합니다. 앱은 카드번호를 받지 않습니다.':
       '応援と広告の永久削除は任意です。iOSの決済はAppleが処理します。アプリは商品情報と購入状態を取得し、広告を削除する権利を端末に保存します。カード番号は受け取りません。',
     '2026년 12월 11일 갱신 · 광고는 iOS 1.3.0부터 적용': '2026年12月11日更新 · 広告はiOS 1.3.0から',
@@ -813,6 +813,10 @@ window.WHITESHEEP_TRANSLATIONS = {
     '세무회계·세법·세법학의 핵심 개념을 카드, 용어집, 퀴즈로 공부하는 오프라인 학습 앱.':
       '韓国の税務会計・税法・税法学の重要概念を、カード・用語集・クイズで学習するオフライン学習アプリ。',
     '개인정보처리방침 · 2026-12-11': 'プライバシーポリシー・2026-12-11',
+    '2026년 12월 11일 갱신 · 광고 및 영구 광고 제거는 iOS 1.1.1부터 적용': '2026年12月11日更新 · 広告と永久広告削除はiOS 1.1.1から',
+    '2026년 12월 11일 갱신': '2026年12月11日更新',
+    'iOS 1.1.1부터 학습 화면에 광고가 표시됩니다. iOS 1.2.0부터 ‘광고 보고 24시간 광고 제거’ 화면에서 보상형 광고를 끝까지 보면 24시간 동안 배너가 표시되지 않습니다. Android 앱에는 광고가 없습니다. 앱 설정의 ‘개발자 응원하기’에서 개발자 응원을 선택해 구매하는 기능이 있습니다. 이 기능이 없는 이전 버전도 있습니다. 모든 학습 기능은 구매 없이 이용할 수 있습니다. 개발자 응원은 여러 번 구매할 수 있으며, 추가 기능을 열거나 광고를 제거하지 않습니다. 결제와 환불에는 해당 스토어의 규정과 관련 법령이 적용됩니다. 광고에 따른 정보 처리는 개인정보처리방침에서 안내합니다. 다른 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
+      'iOS 1.1.1以降、学習画面に広告が表示されます。iOS 1.2.0以降は「広告を見て24時間バナーを非表示」の画面でリワード広告を最後まで視聴すると、24時間バナーが表示されなくなります。Android版には広告はありません。アプリの設定の「開発者を応援する」から、開発者の応援を任意で購入できる機能があります。この機能がない以前のバージョンもあります。すべての学習機能は購入せずに利用できます。開発者の応援は何度でも購入でき、追加機能が使えるようになったり広告が削除されたりすることはありません。決済と返金には各ストアの規定と関連法令が適用されます。広告に伴う情報の取り扱いはプライバシーポリシーで説明します。その他の有料機能を導入する場合は、アプリ内の案内と関連ポリシーを先に更新します。',
     '4. 광고와 외부 서비스': '4. 広告と外部サービス',
     '앱에는 광고와 분석 도구가 없습니다. 도입하기 전에 이 방침을 갱신하고 필요한 안내와 선택 절차를 마련합니다. 문의 이메일은 Google의 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 두 제공자는 미국을 포함한 여러 국가에서 정보를 처리할 수 있습니다.':
       'アプリには広告と分析ツールはありません。導入する前にこの方針を更新し、必要な案内と選択手続を用意します。問い合わせメールはGoogleのGmail、このウェブページはGitHub Pagesが処理し、両提供者は米国を含む複数の国で情報を処理することがあります。',
@@ -2849,8 +2853,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '2026년 12월 4일 갱신 · 광고 및 영구 광고 제거는 iOS 1.1.1부터 적용': 'Updated December 4, 2026 · Ads and lifetime ad removal apply from iOS 1.1.1',
     '학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다. iOS 1.1.1부터 설정에서 선택적으로 영구 광고 제거를 구매하거나 복원할 수 있습니다.':
       'Study records stay on your device. From iOS 1.1.1, you can optionally purchase or restore lifetime ad removal in Settings.',
-    'iOS 1.1.1부터 Google UMP가 허용하는 경우 개념 카드 아래에 비개인 맞춤 AdMob 배너를 요청합니다. Google은 광고 제공, 측정 및 보안을 위해 IP 주소와 대략적 위치, 기기 식별자, 광고 및 앱 상호작용, 진단 정보와 동의 상태를 처리할 수 있습니다. 필요한 경우 앱 설정에서 동의 선택을 변경할 수 있습니다. 문의 이메일은 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 제공자는 미국 등 여러 국가에서 정보를 처리할 수 있습니다.':
-      'From iOS 1.1.1, the app requests non-personalized AdMob banners below concept cards when Google UMP allows it. Google may process IP addresses and approximate location, device identifiers, ad and app interactions, diagnostics and consent status for ad delivery, measurement and security. When required, you can change consent choices in Settings. Gmail handles support email and GitHub Pages handles this page. These providers may process data in the United States and other countries.',
+    'iOS 1.1.1부터 Google UMP가 허용하는 경우 개념 카드 아래에 비개인 맞춤 AdMob 배너를 요청합니다. Google은 광고 제공, 측정 및 보안을 위해 IP 주소와 대략적 위치, 기기 식별자, 광고 및 앱 상호작용, 진단 정보와 동의 상태를 처리할 수 있습니다. 문의 이메일은 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 제공자는 미국 등 여러 국가에서 정보를 처리할 수 있습니다.':
+      'From iOS 1.1.1, the app requests non-personalized AdMob banners below concept cards when Google UMP allows it. Google may process IP addresses and approximate location, device identifiers, ad and app interactions, diagnostics and consent status for ad delivery, measurement and security. Gmail handles support email and GitHub Pages handles this page. These providers may process data in the United States and other countries.',
     '응원 팁과 영구 광고 제거는 선택 사항입니다. iOS 결제는 Apple이 처리하며, 앱은 상품 정보와 구매 상태를 받아 광고 제거 권한을 기기에 저장합니다. 앱은 카드번호를 받지 않습니다.':
       'Tips and lifetime ad removal are optional. Apple handles iOS payments. The app receives product and purchase status information and stores the ad-removal entitlement on your device. The app does not receive card numbers.',
     '2026년 12월 11일 갱신 · 광고는 iOS 1.3.0부터 적용': 'Updated December 11, 2026 · Ads apply from iOS 1.3.0',
@@ -2873,6 +2877,10 @@ window.WHITESHEEP_TRANSLATIONS = {
     '최종 갱신 2026년 12월 11일 · 출시 전 초안': 'Last updated December 11, 2026 · Pre-release draft',
     '세무회계·세법·세법학의 핵심 개념을 카드, 용어집, 퀴즈로 공부하는 오프라인 학습 앱.': 'Korean tax accounting and tax law concepts in cards, a glossary and quizzes.',
     '개인정보처리방침 · 2026-12-11': 'Privacy policy · 2026-12-11',
+    '2026년 12월 11일 갱신 · 광고 및 영구 광고 제거는 iOS 1.1.1부터 적용': 'Updated December 11, 2026 · Ads and lifetime ad removal apply from iOS 1.1.1',
+    '2026년 12월 11일 갱신': 'Updated December 11, 2026',
+    'iOS 1.1.1부터 학습 화면에 광고가 표시됩니다. iOS 1.2.0부터 ‘광고 보고 24시간 광고 제거’ 화면에서 보상형 광고를 끝까지 보면 24시간 동안 배너가 표시되지 않습니다. Android 앱에는 광고가 없습니다. 앱 설정의 ‘개발자 응원하기’에서 개발자 응원을 선택해 구매하는 기능이 있습니다. 이 기능이 없는 이전 버전도 있습니다. 모든 학습 기능은 구매 없이 이용할 수 있습니다. 개발자 응원은 여러 번 구매할 수 있으며, 추가 기능을 열거나 광고를 제거하지 않습니다. 결제와 환불에는 해당 스토어의 규정과 관련 법령이 적용됩니다. 광고에 따른 정보 처리는 개인정보처리방침에서 안내합니다. 다른 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
+      'From iOS 1.1.1, ads appear on study screens. From iOS 1.2.0, if you watch a rewarded ad to the end on the “Watch an ad: no banner for 24 hours” screen, banners are hidden for 24 hours. The Android app has no ads. The app has an option in Settings, under “Support the Developer”, to buy a developer tip if you choose. Some earlier versions do not have it. All study features are available without buying anything. Developer tips can be bought more than once and do not remove ads or unlock any other feature. Payments and refunds are subject to each store’s rules and applicable law. The privacy policy explains how information is handled for ads. If other paid features are introduced, we will update in-app notices and related policies first.',
     '4. 광고와 외부 서비스': '4. Advertising and external services',
     '앱에는 광고와 분석 도구가 없습니다. 도입하기 전에 이 방침을 갱신하고 필요한 안내와 선택 절차를 마련합니다. 문의 이메일은 Google의 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 두 제공자는 미국을 포함한 여러 국가에서 정보를 처리할 수 있습니다.':
       'The app has no ads or analytics tools. Before adding any, we will update this policy and provide the necessary notices and choices. Support email is handled by Google’s Gmail and this web page by GitHub Pages; both providers may process information in several countries, including the United States.',
