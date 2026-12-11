@@ -97,7 +97,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/ac/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17",
+    "policy_status": "개인정보처리방침 · 2026-12-11",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6841485440",
     "localized_store_urls": {
@@ -116,7 +116,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/fi/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17",
+    "policy_status": "개인정보처리방침 · 2026-12-11",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6841485432",
     "localized_store_urls": {
@@ -149,12 +149,12 @@
     "slug": "tax",
     "name": "매일매일 세법",
     "tagline": "세무회계·세법·세법학, 영역별로 차근차근.",
-    "description": "세무회계·세법·세법학의 핵심 개념을 카드, 용어집, 퀴즈로 공부합니다. 오프라인, 광고 없음.",
+    "description": "세무회계·세법·세법학의 핵심 개념을 카드, 용어집, 퀴즈로 공부하는 오프라인 학습 앱.",
     "category": "학습",
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/tax/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17",
+    "policy_status": "개인정보처리방침 · 2026-12-11",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6841485833",
     "localized_store_urls": {
@@ -173,7 +173,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/claw/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17",
+    "policy_status": "개인정보처리방침 · 2026-12-11",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6841485745",
     "localized_store_urls": {
@@ -192,7 +192,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/audit/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17",
+    "policy_status": "개인정보처리방침 · 2026-12-11",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6841486380",
     "localized_store_urls": {

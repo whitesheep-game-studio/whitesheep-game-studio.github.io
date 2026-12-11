@@ -235,6 +235,8 @@ test('only the released Android app links to Google Play; other apps keep their 
   await expect(page.locator('a[href*="play.google.com"]')).toHaveCount(1);
 });
 
+const IOS_AD_POLICIES = { ac: '1.3.0', fi: '1.1.0', tax: '1.3.0', claw: '1.3.0', audit: '1.2.0' };
+
 test('released iOS study apps show iOS release status, App Store links, and translated policies', async ({ page }) => {
   const apps = [
     ['itkcert', '포켓 IT 자격증 공부', '韓国IT国家資格勉強', 'Korean IT Certification Study'],
@@ -271,6 +273,19 @@ test('released iOS study apps show iOS release status, App Store links, and tran
         const policy = await page.locator('article.doc').innerText();
         expect(policy).not.toMatch(/초안|ドラフト|draft/iu);
         expect(policy).toMatch({ ko: /학습 알림[^]*홈 화면 위젯/u, ja: /学習リマインダー[^]*ウィジェット/u, en: /study reminder[^]*widget/u }[locale]);
+      } else if (IOS_AD_POLICIES[app[0]]) {
+        // These policies are final and disclose iOS AdMob ads, the 24-hour reward and an ad-free Android app.
+        await expect(page.locator('article.doc .note')).toHaveCount(0);
+        const policy = await page.locator('article.doc').innerText();
+        expect(policy).not.toMatch(/초안|ドラフト|draft|광고 SDK가 없습니다|広告SDKはありません|advertising SDK/iu);
+        expect(policy).toContain(`iOS ${IOS_AD_POLICIES[app[0]]}`);
+        expect(policy).toMatch(
+          {
+            ko: /AdMob[^]*24시간[^]*Android 앱은 광고를 표시하지 않습니다/u,
+            ja: /AdMob[^]*24時間[^]*Android版は広告を表示しません/u,
+            en: /AdMob[^]*24 hours[^]*The Android app shows no ads/u
+          }[locale]
+        );
       } else {
         await expect(page.locator('article.doc .note')).toHaveText(draft);
       }
