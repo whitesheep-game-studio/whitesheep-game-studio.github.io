@@ -112,7 +112,7 @@ class BuildIntegrityTests(unittest.TestCase):
                 live = bool(app.get("app_store_url"))
                 self.assertEqual('<p class="eyebrow">iOS 출시</p>' in support, live)
                 self.assertEqual('<p class="eyebrow">iOS 출시</p>' in privacy, live)
-                self.assertEqual("출시 준비 중" in support, not live)
+                self.assertEqual("출시 예정" in support, not live)
                 self.assertEqual(f'class="store-badge" href="{app.get("app_store_url")}"' in support, live)
 
     def test_all_released_apps_render_valid_app_store_badges(self):

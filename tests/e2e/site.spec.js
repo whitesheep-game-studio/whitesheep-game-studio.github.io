@@ -87,7 +87,7 @@ test('release candidates publish only draft policy and support content, with app
     await expect(body.locator('a[href="mailto:whitesheep0601@gmail.com"]')).toHaveCount(1);
     await body.locator(`a[href="/apps/${slug}/privacy/"]`).click();
     await expect(body).toContainText(packageName);
-    await expect(body).toContainText('출시 전 초안');
+    await expect(body).toContainText('출시 전 안내');
     await expect(body.getByRole('heading', { name: '선택적 인앱 결제' })).toHaveCount(acceptsTips ? 1 : 0);
     await page.locator('#language-trigger').click();
     await page.locator('[data-language="ja"]').click();
@@ -95,7 +95,7 @@ test('release candidates publish only draft policy and support content, with app
     await page.locator('#language-trigger').click();
     await page.locator('[data-language="en"]').click();
     await expect(body.locator('h1')).toHaveText(`${enName} Privacy Policy`);
-    await expect(body).toContainText('Pre-release draft');
+    await expect(body).toContainText('Pre-release notice');
     await expect(body.getByRole('heading', { name: 'Optional in-app purchases' })).toHaveCount(acceptsTips ? 1 : 0);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
     await page.reload();
@@ -132,7 +132,7 @@ test('in-development apps show draft pages in every language without claiming a 
     await page.locator('#language-trigger').click();
     await page.locator('[data-language="ko"]').click();
     await expect(body.locator('h1')).toHaveText(`${koName} 개인정보처리방침`);
-    await expect(body).toContainText('출시 전 초안');
+    await expect(body).toContainText('출시 전 안내');
     if (packageName) await expect(body).toContainText(packageName);
     else await expect(body).not.toContainText('앱 ID');
     await page.locator('#language-trigger').click();
@@ -141,7 +141,7 @@ test('in-development apps show draft pages in every language without claiming a 
     await page.locator('#language-trigger').click();
     await page.locator('[data-language="en"]').click();
     await expect(body.locator('h1')).toHaveText(`${enName} Privacy Policy`);
-    await expect(body).toContainText('Pre-release draft');
+    await expect(body).toContainText('Pre-release notice');
     const leftover = await body.evaluate((article) => article.innerText.replaceAll('초록지붕이층집', ''));
     expect(leftover).not.toMatch(/[가-힣]/);
     await page.goto(`/apps/${slug}/`);
@@ -250,9 +250,9 @@ test('released iOS study apps show iOS release status, App Store links, and tran
   ];
   await page.goto('/');
   for (const [index, locale, status, storefront, privacy, draft] of [
-    [1, 'ko', 'iOS 출시 · Android 출시 예정', 'kr', '개인정보처리방침', '이 방침은 출시 전 초안이며 앱 출시와 함께 확정됩니다.'],
-    [2, 'ja', 'iOS 公開済み · Android 公開予定', 'jp', 'プライバシーポリシー', '本ポリシーは公開前のドラフトであり、アプリの公開に合わせて確定します。'],
-    [3, 'en', 'iOS released · Android coming soon', 'us', 'Privacy Policy', 'This policy is a pre-release draft and will be finalized with the app release.']
+    [1, 'ko', 'iOS 출시 · Android 출시 예정', 'kr', '개인정보처리방침', '이 방침은 출시 전 안내이며 앱 출시와 함께 확정됩니다.'],
+    [2, 'ja', 'iOS 公開済み · Android 公開予定', 'jp', 'プライバシーポリシー', '本ポリシーは公開前のご案内であり、アプリの公開に合わせて確定します。'],
+    [3, 'en', 'iOS released · Android coming soon', 'us', 'Privacy Policy', 'This policy is a pre-release notice and will be finalized with the app release.']
   ]) {
     await page.locator('#language-trigger').click();
     await page.locator(`[data-language="${locale}"]`).click();
