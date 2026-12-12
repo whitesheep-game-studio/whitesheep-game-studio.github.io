@@ -131,7 +131,7 @@ def japanese_page(apps):
                 qr_html=f'<img class="download-qr" src="{codes["ko"]}"{sources} alt="" width="160" height="160">' if codes['ko'] else ''
                 downloads.append(f'<a class="download-option" href="{escape(url)}"{hrefs}>{qr_html}<img class="download-badge" src="/assets/badges/{badge}" alt="{label}" width="150" height="50"></a>')
             else:
-                pending='다운로드 준비 중' if slug=='jgrammar' else '출시 예정'
+                pending='다운로드 예정' if slug=='jgrammar' else '출시 예정'
                 downloads.append(f'<div class="download-option download-pending" aria-disabled="true"><div class="pending-platform">{"iOS" if store=="ios" else "Android"}<span>{pending}</span></div></div>')
         cards.append(f'<article class="japanese-app" data-japanese-app="{slug}"><div class="japanese-app-heading"><img src="{escape(app["icon"])}" alt="" width="64" height="64"><div><h2>{escape(app["name"])}</h2></div></div><p class="japanese-description">{escape(app["description"])}</p><div class="download-options">{"".join(downloads)}</div></article>')
     body='<section class="japanese-intro"><p class="eyebrow">WhiteSheep · Japanese</p><h1>일상을 채우는 작은 배움</h1><p class="lead">매일 한 장씩, 일본어에 가까워지는 시간.</p></section><div class="japanese-apps">'+''.join(cards)+'</div><p class="qr-hint">휴대폰에서는 배지를 누르고, PC에서는 QR을 스캔하세요.</p>'
@@ -243,7 +243,7 @@ def app_help_pages(registered_slugs):
         ads_note = ('현재 출시 준비 구성에서는 앱 광고를 표시하지 않습니다. 유료 기능은 없으며, 앱 안의 개발자 응원은 선택 사항입니다.' if app.get('tips') else '현재 출시 준비 구성에서는 앱 광고를 표시하지 않습니다. 초기 설정에서는 유료 기능과 개발자 응원 상품이 활성화되어 있지 않습니다.')
         store_purchases = '<p>앱은 시작하거나 다시 열 때 스토어 결제 상태를 확인할 수 있습니다. 스토어에 개발자 응원 상품이 제공되는 버전에서는 상품과 거래 상태를 스토어에서 받아 처리하고 응원 기록을 기기에 저장합니다. 결제수단과 스토어 계정은 Apple 또는 Google이 처리하며, 앱은 카드번호를 받지 않습니다.</p>' if app.get('tips') else ''
         # Live on the App Store but not in the catalog yet: released label and badge.
-        stage = 'iOS 출시' if app.get('app_store_url') else '출시 준비 중'
+        stage = 'iOS 출시' if app.get('app_store_url') else '출시 예정'
         support = f'''<article class="doc">
 <p class="eyebrow">{stage}</p>
 <h1><span>{name}</span> <span>지원</span></h1>
@@ -261,7 +261,7 @@ def app_help_pages(registered_slugs):
         else:
             # Placeholder until the app's verified source list is written.
             sources = f'''<article class="doc">
-<p class="eyebrow">출시 준비 중</p>
+<p class="eyebrow">출시 예정</p>
 <h1><span>{name}</span> <span>출처·이용 조건</span></h1>
 <p class="lead">앱에서 사용하는 자료와 콘텐츠의 출처와 이용 조건을 정리하고 있습니다.</p>
 <p>확인한 출처 목록과 이용 조건은 준비되는 대로 이 페이지에 공개합니다. 출처나 내용에 관한 문의는 아래 이메일로 보내 주세요.</p>
@@ -280,7 +280,7 @@ def app_help_pages(registered_slugs):
 <p class="lead">앱과 문의의 개인정보 처리 안내</p>
 <p class="meta">최종 갱신 {updated}</p>
 <h2>운영자와 적용 범위</h2>
-<p>초록지붕이층집(WhiteSheep Game Studio)이 운영합니다. 이 안내는 출시 준비 중인 앱과 문의에 적용됩니다. 출시판의 처리 방식이 달라지면 이 페이지를 갱신합니다.</p>
+<p>초록지붕이층집(WhiteSheep Game Studio)이 운영합니다. 이 안내는 출시 예정인 앱과 문의에 적용됩니다. 출시판의 처리 방식이 달라지면 이 페이지를 갱신합니다.</p>
 <h2>기기에 저장하는 정보</h2>
 <p>{local_data}</p>
 <p>이 기록은 기기의 앱 데이터에서 지울 수 있습니다. 기기 백업·복원 설정에 따라 앱을 다시 설치할 때 이전 기록이 복원될 수 있습니다.</p>

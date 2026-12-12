@@ -78,7 +78,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/itkcert/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17",
+    "policy_status": "개인정보처리방침 출시 전 안내 · 2026-11-17",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6841485079",
     "localized_store_urls": {
@@ -211,7 +211,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/safetyengineer/icon.png",
-    "policy_status": "개인정보처리방침 초안 · 2026-11-17",
+    "policy_status": "개인정보처리방침 출시 전 안내 · 2026-11-17",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6841486509",
     "localized_store_urls": {
@@ -228,7 +228,7 @@
     "description": "식사·투약·산책·예방접종·진료를 기기에 기록하는 반려견 생애 케어 일지. 회원가입 없음.",
     "category": "라이프스타일",
     "status": "출시 예정",
-    "status_label": "Android 출시 준비 중",
+    "status_label": "Android 출시 예정",
     "platforms": ["Android"],
     "icon": "/assets/pawcradle/icon.svg",
     "policy_status": "개인정보처리방침 · 2026-12-03"
@@ -242,7 +242,7 @@
     "status": "출시 예정",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/yarn/icon.png",
-    "policy_status": "출시 전 초안 · 2026-12-04"
+    "policy_status": "출시 전 안내 · 2026-12-04"
   },
   {
     "slug": "logis",
@@ -253,7 +253,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/logis/icon.png",
-    "policy_status": "출시 전 초안 · 2026-12-04",
+    "policy_status": "출시 전 안내 · 2026-12-04",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843583737",
     "localized_store_urls": {
@@ -272,7 +272,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/house/icon.png",
-    "policy_status": "출시 전 초안 · 2026-12-04",
+    "policy_status": "출시 전 안내 · 2026-12-04",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843583698",
     "localized_store_urls": {
@@ -292,7 +292,7 @@
     "status_label": "개발 중",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/soldier/icon.png",
-    "policy_status": "출시 전 초안 · 2026-12-04"
+    "policy_status": "출시 전 안내 · 2026-12-04"
   },
   {
     "slug": "design-study",
@@ -304,7 +304,7 @@
     "status_label": "개발 중",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/design-study/icon.png",
-    "policy_status": "출시 전 초안 · 2026-12-04"
+    "policy_status": "출시 전 안내 · 2026-12-04"
   },
   {
     "slug": "food-study",
@@ -316,7 +316,7 @@
     "status_label": "개발 중",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/food-study/icon.png",
-    "policy_status": "출시 전 초안 · 2026-12-04"
+    "policy_status": "출시 전 안내 · 2026-12-04"
   },
   {
     "slug": "gamedev-study",
@@ -328,7 +328,7 @@
     "status_label": "개발 중",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/gamedev-study/icon.png",
-    "policy_status": "출시 전 초안 · 2026-12-04"
+    "policy_status": "출시 전 안내 · 2026-12-04"
   },
   {
     "slug": "screw",
@@ -340,7 +340,7 @@
     "status_label": "개발 중",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/screw/icon.png",
-    "policy_status": "출시 전 초안 · 2026-12-04"
+    "policy_status": "출시 전 안내 · 2026-12-04"
   },
   {
     "slug": "chronicle",
@@ -352,7 +352,7 @@
     "status_label": "개발 중",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/chronicle/icon.png",
-    "policy_status": "출시 전 초안 · 2026-12-04"
+    "policy_status": "출시 전 안내 · 2026-12-04"
   },
   {
     "slug": "cpu-marine",
@@ -364,7 +364,7 @@
     "status_label": "개발 중",
     "platforms": ["Windows"],
     "icon": "/assets/cpu-marine/icon.png",
-    "policy_status": "출시 전 초안 · 2026-12-04"
+    "policy_status": "출시 전 안내 · 2026-12-04"
   },
   {
     "slug": "pocket-cpa-cta",
