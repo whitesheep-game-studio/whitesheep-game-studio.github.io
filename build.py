@@ -341,6 +341,8 @@ def main():
             content=ROOT/'content'/slug/(part+'.html')
             if not content.is_file():
                 raise ValueError(f'Missing page: {content}')
+            if 'data-skeleton' in content.read_text(encoding='utf-8'):
+                raise ValueError(f'Unfinished skeleton page: {content}')
             route='apps/'+slug+('/'+part if part!='index' else '')
             title=app['name']+({'index':'','support':' · 지원','privacy':' · 개인정보 안내','sources':' · 출처·이용 조건','terms':' · 서비스 이용약관'}[part])
             trail=f'<div class="app-nav"><a href="/apps/">게임과 앱</a><span>/</span><a href="/apps/{slug}/">{escape(app["name"])}</a><a href="/apps/{slug}/support/">지원</a><a href="/apps/{slug}/privacy/">개인정보</a><a href="/apps/{slug}/terms/">이용약관</a></div>'

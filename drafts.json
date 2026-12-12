@@ -1,0 +1,1375 @@
+[
+  {
+    "slug": "pocket-fire",
+    "app_id": "app-045",
+    "name": "포켓 소방설비기사",
+    "application_id": "com.whitesheep0601.pocketfire",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-civil",
+    "app_id": "app-046",
+    "name": "포켓 토목기사",
+    "application_id": "com.whitesheep0601.pocketcivil",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-survey",
+    "app_id": "app-047",
+    "name": "포켓 측량및지형공간정보기사",
+    "application_id": "com.whitesheep0601.pocketsurvey",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-diving",
+    "app_id": "app-048",
+    "name": "포켓 잠수기능장",
+    "application_id": "com.whitesheep0601.pocketdiving",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-mining",
+    "app_id": "app-049",
+    "name": "포켓 화약류관리기사",
+    "application_id": "com.whitesheep0601.pocketmining",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-mechanical",
+    "app_id": "app-050",
+    "name": "포켓 일반기계기사",
+    "application_id": "com.whitesheep0601.pocketmechanical",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-hvac",
+    "app_id": "app-051",
+    "name": "포켓 공조냉동기계기사",
+    "application_id": "com.whitesheep0601.pockethvac",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-railway",
+    "app_id": "app-052",
+    "name": "포켓 철도차량기사",
+    "application_id": "com.whitesheep0601.pocketrailway",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-maritime",
+    "app_id": "app-053",
+    "name": "포켓 항해사",
+    "application_id": "com.whitesheep0601.pocketmaritime",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-aviation",
+    "app_id": "app-054",
+    "name": "포켓 항공기사",
+    "application_id": "com.whitesheep0601.pocketaviation",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-automotive",
+    "app_id": "app-055",
+    "name": "포켓 자동차정비기사",
+    "application_id": "com.whitesheep0601.pocketautomotive",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-metallurgy",
+    "app_id": "app-056",
+    "name": "포켓 금속재료기사",
+    "application_id": "com.whitesheep0601.pocketmetallurgy",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-welding",
+    "app_id": "app-057",
+    "name": "포켓 용접기사",
+    "application_id": "com.whitesheep0601.pocketwelding",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-chemical",
+    "app_id": "app-058",
+    "name": "포켓 화공기사",
+    "application_id": "com.whitesheep0601.pocketchemical",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-textile",
+    "app_id": "app-059",
+    "name": "포켓 섬유기사",
+    "application_id": "com.whitesheep0601.pockettextile",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-jewelry",
+    "app_id": "app-060",
+    "name": "포켓 보석감정사",
+    "application_id": "com.whitesheep0601.pocketjewelry",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-woodworking",
+    "app_id": "app-061",
+    "name": "포켓 가구제작기능사",
+    "application_id": "com.whitesheep0601.pocketwoodworking",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-ceramics",
+    "app_id": "app-062",
+    "name": "포켓 도자공예기능사",
+    "application_id": "com.whitesheep0601.pocketceramics",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-piano",
+    "app_id": "app-063",
+    "name": "포켓 피아노조율기능사",
+    "application_id": "com.whitesheep0601.pocketpiano",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-agriculture",
+    "app_id": "app-064",
+    "name": "포켓 유기농업기사",
+    "application_id": "com.whitesheep0601.pocketagriculture",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-livestock",
+    "app_id": "app-065",
+    "name": "포켓 축산기사",
+    "application_id": "com.whitesheep0601.pocketlivestock",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-veterinary",
+    "app_id": "app-066",
+    "name": "포켓 수의사",
+    "application_id": "com.whitesheep0601.pocketveterinary",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-fisheries",
+    "app_id": "app-067",
+    "name": "포켓 수산양식기사",
+    "application_id": "com.whitesheep0601.pocketfisheries",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-nondestructive",
+    "app_id": "app-068",
+    "name": "포켓 초음파비파괴검사기사",
+    "application_id": "com.whitesheep0601.pocketnondestructive",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-environment",
+    "app_id": "app-069",
+    "name": "포켓 대기환경기사",
+    "application_id": "com.whitesheep0601.pocketenvironment",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-meteorology",
+    "app_id": "app-070",
+    "name": "포켓 기상기후기사",
+    "application_id": "com.whitesheep0601.pocketmeteorology",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-nuclear",
+    "app_id": "app-071",
+    "name": "포켓 원자력기사",
+    "application_id": "com.whitesheep0601.pocketnuclear",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-beauty",
+    "app_id": "app-072",
+    "name": "포켓 미용사",
+    "application_id": "com.whitesheep0601.pocketbeauty",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-research",
+    "app_id": "app-073",
+    "name": "포켓 사회조사분석사",
+    "application_id": "com.whitesheep0601.pocketresearch",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-tourism",
+    "app_id": "app-074",
+    "name": "포켓 관광통역안내사",
+    "application_id": "com.whitesheep0601.pockettourism",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-education",
+    "app_id": "app-075",
+    "name": "포켓 한국어교원",
+    "application_id": "com.whitesheep0601.pocketeducation",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-library",
+    "app_id": "app-076",
+    "name": "포켓 사서",
+    "application_id": "com.whitesheep0601.pocketlibrary",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-heritage",
+    "app_id": "app-077",
+    "name": "포켓 국가유산수리기술자",
+    "application_id": "com.whitesheep0601.pocketheritage",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-museum",
+    "app_id": "app-078",
+    "name": "포켓 박물관및미술관준학예사",
+    "application_id": "com.whitesheep0601.pocketmuseum",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-stage",
+    "app_id": "app-079",
+    "name": "포켓 무대예술전문인",
+    "application_id": "com.whitesheep0601.pocketstage",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-road-driving",
+    "app_id": "app-080",
+    "name": "포켓 자동차운전면허",
+    "application_id": "com.whitesheep0601.pocketroaddriving",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-medicine",
+    "app_id": "app-081",
+    "name": "포켓 의사",
+    "application_id": "com.whitesheep0601.pocketmedicine",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-dentistry",
+    "app_id": "app-082",
+    "name": "포켓 치과의사",
+    "application_id": "com.whitesheep0601.pocketdentistry",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-korean-medicine",
+    "app_id": "app-083",
+    "name": "포켓 한의사",
+    "application_id": "com.whitesheep0601.pocketkoreanmedicine",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-pharmacy",
+    "app_id": "app-084",
+    "name": "포켓 약사",
+    "application_id": "com.whitesheep0601.pocketpharmacy",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-nursing",
+    "app_id": "app-085",
+    "name": "포켓 간호사",
+    "application_id": "com.whitesheep0601.pocketnursing",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-clinical-laboratory",
+    "app_id": "app-086",
+    "name": "포켓 임상병리사",
+    "application_id": "com.whitesheep0601.pocketclinicallaboratory",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-radiology",
+    "app_id": "app-087",
+    "name": "포켓 방사선사",
+    "application_id": "com.whitesheep0601.pocketradiology",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-rehabilitation",
+    "app_id": "app-088",
+    "name": "포켓 물리치료사",
+    "application_id": "com.whitesheep0601.pocketrehabilitation",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-paramedic",
+    "app_id": "app-089",
+    "name": "포켓 응급구조사",
+    "application_id": "com.whitesheep0601.pocketparamedic",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-public-health",
+    "app_id": "app-090",
+    "name": "포켓 보건교육사",
+    "application_id": "com.whitesheep0601.pocketpublichealth",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-social-work",
+    "app_id": "app-091",
+    "name": "포켓 사회복지사",
+    "application_id": "com.whitesheep0601.pocketsocialwork",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-childcare",
+    "app_id": "app-092",
+    "name": "포켓 보육교사",
+    "application_id": "com.whitesheep0601.pocketchildcare",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-funeral",
+    "app_id": "app-093",
+    "name": "포켓 장례지도사",
+    "application_id": "com.whitesheep0601.pocketfuneral",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-procurement",
+    "app_id": "app-094",
+    "name": "포켓 공공조달관리사",
+    "application_id": "com.whitesheep0601.pocketprocurement",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-projectionist",
+    "app_id": "app-095",
+    "name": "포켓 영사산업기사",
+    "application_id": "com.whitesheep0601.pocketprojectionist",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-culture-arts-education",
+    "app_id": "app-096",
+    "name": "포켓 문화예술교육사",
+    "application_id": "com.whitesheep0601.pocketcultureartseducation",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-health-teacher",
+    "app_id": "app-097",
+    "name": "포켓 보건교사",
+    "application_id": "com.whitesheep0601.pockethealthteacher",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-school-librarian",
+    "app_id": "app-098",
+    "name": "포켓 사서교사",
+    "application_id": "com.whitesheep0601.pocketschoollibrarian",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-practical-teacher",
+    "app_id": "app-099",
+    "name": "포켓 실기교사",
+    "application_id": "com.whitesheep0601.pocketpracticalteacher",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-nutrition-teacher",
+    "app_id": "app-100",
+    "name": "포켓 영양교사",
+    "application_id": "com.whitesheep0601.pocketnutritionteacher",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-vocational-training-teacher",
+    "app_id": "app-101",
+    "name": "포켓 직업능력개발훈련교사",
+    "application_id": "com.whitesheep0601.pocketvocationaltrainingteacher",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-lifelong-educator",
+    "app_id": "app-102",
+    "name": "포켓 평생교육사",
+    "application_id": "com.whitesheep0601.pocketlifelongeducator",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-elearning-manager",
+    "app_id": "app-103",
+    "name": "포켓 이러닝운영관리사",
+    "application_id": "com.whitesheep0601.pocketelearningmanager",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-construction-materials",
+    "app_id": "app-104",
+    "name": "포켓 건설재료시험기사",
+    "application_id": "com.whitesheep0601.pocketconstructionmaterials",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-traffic",
+    "app_id": "app-105",
+    "name": "포켓 교통기사",
+    "application_id": "com.whitesheep0601.pockettraffic",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-concrete",
+    "app_id": "app-107",
+    "name": "포켓 콘크리트기사",
+    "application_id": "com.whitesheep0601.pocketconcrete",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-additive-manufacturing",
+    "app_id": "app-108",
+    "name": "포켓 3D프린터운용기능사",
+    "application_id": "com.whitesheep0601.pocketadditivemanufacturing",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-agri-fishery-auction-quality",
+    "app_id": "app-109",
+    "name": "포켓 농산물품질관리사",
+    "application_id": "com.whitesheep0601.pocketagrifisheryauctionquality",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-agricultural-machinery",
+    "app_id": "app-110",
+    "name": "포켓 농업기계기사",
+    "application_id": "com.whitesheep0601.pocketagriculturalmachinery",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-apparel-fashion",
+    "app_id": "app-111",
+    "name": "포켓 의류기사",
+    "application_id": "com.whitesheep0601.pocketapparelfashion",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-assistive-orthotics",
+    "app_id": "app-112",
+    "name": "포켓 의지보조기기사",
+    "application_id": "com.whitesheep0601.pocketassistiveorthotics",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-aviation-atc",
+    "app_id": "app-113",
+    "name": "포켓 항공교통관제사",
+    "application_id": "com.whitesheep0601.pocketaviationatc",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-aviation-flight-operations",
+    "app_id": "app-114",
+    "name": "포켓 사업용 조종사",
+    "application_id": "com.whitesheep0601.pocketaviationflightoperations",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-bio-process",
+    "app_id": "app-115",
+    "name": "포켓 바이오화학제품제조기사",
+    "application_id": "com.whitesheep0601.pocketbioprocess",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-care-worker",
+    "app_id": "app-116",
+    "name": "포켓 요양보호사",
+    "application_id": "com.whitesheep0601.pocketcareworker",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-commercial-transport-driving",
+    "app_id": "app-117",
+    "name": "포켓 화물운송종사자격",
+    "application_id": "com.whitesheep0601.pocketcommercialtransportdriving",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-construction-machinery-repair",
+    "app_id": "app-118",
+    "name": "포켓 건설기계정비기사",
+    "application_id": "com.whitesheep0601.pocketconstructionmachineryrepair",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-consumer-counseling",
+    "app_id": "app-119",
+    "name": "포켓 소비자전문상담사",
+    "application_id": "com.whitesheep0601.pocketconsumercounseling",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-convention-planner",
+    "app_id": "app-120",
+    "name": "포켓 컨벤션기획사",
+    "application_id": "com.whitesheep0601.pocketconventionplanner",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-crop-loss-adjuster",
+    "app_id": "app-121",
+    "name": "포켓 손해평가사",
+    "application_id": "com.whitesheep0601.pocketcroplossadjuster",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-custom-cosmetics",
+    "app_id": "app-122",
+    "name": "포켓 맞춤형화장품조제관리사",
+    "application_id": "com.whitesheep0601.pocketcustomcosmetics",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-dental-hygienist",
+    "app_id": "app-123",
+    "name": "포켓 치과위생사",
+    "application_id": "com.whitesheep0601.pocketdentalhygienist",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-dental-technician",
+    "app_id": "app-124",
+    "name": "포켓 치과기공사",
+    "application_id": "com.whitesheep0601.pocketdentaltechnician",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-drone-pilot",
+    "app_id": "app-125",
+    "name": "포켓 초경량비행장치 조종자",
+    "application_id": "com.whitesheep0601.pocketdronepilot",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-ecology-biodiversity",
+    "app_id": "app-126",
+    "name": "포켓 자연생태복원기사",
+    "application_id": "com.whitesheep0601.pocketecologybiodiversity",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-environmental-education",
+    "app_id": "app-127",
+    "name": "포켓 환경교육사",
+    "application_id": "com.whitesheep0601.pocketenvironmentaleducation",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-equestrian-horse",
+    "app_id": "app-128",
+    "name": "포켓 말조련사",
+    "application_id": "com.whitesheep0601.pocketequestrianhorse",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-facility-maintenance",
+    "app_id": "app-129",
+    "name": "포켓 설비보전기사",
+    "application_id": "com.whitesheep0601.pocketfacilitymaintenance",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-fire-investigation",
+    "app_id": "app-130",
+    "name": "포켓 화재감식평가기사",
+    "application_id": "com.whitesheep0601.pocketfireinvestigation",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-geology",
+    "app_id": "app-131",
+    "name": "포켓 응용지질기사",
+    "application_id": "com.whitesheep0601.pocketgeology",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-health-information-manager",
+    "app_id": "app-132",
+    "name": "포켓 보건의료정보관리사",
+    "application_id": "com.whitesheep0601.pockethealthinformationmanager",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-herbal-pharmacist",
+    "app_id": "app-133",
+    "name": "포켓 한약사",
+    "application_id": "com.whitesheep0601.pocketherbalpharmacist",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-hotel-management",
+    "app_id": "app-134",
+    "name": "포켓 호텔경영사",
+    "application_id": "com.whitesheep0601.pockethotelmanagement",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-lifeguard",
+    "app_id": "app-135",
+    "name": "포켓 수상구조사",
+    "application_id": "com.whitesheep0601.pocketlifeguard",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-machining-metrology",
+    "app_id": "app-136",
+    "name": "포켓 기계가공기능장",
+    "application_id": "com.whitesheep0601.pocketmachiningmetrology",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-marine-engineering",
+    "app_id": "app-137",
+    "name": "포켓 기관사",
+    "application_id": "com.whitesheep0601.pocketmarineengineering",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-massage-therapist",
+    "app_id": "app-138",
+    "name": "포켓 안마사",
+    "application_id": "com.whitesheep0601.pocketmassagetherapist",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-medical-tourism",
+    "app_id": "app-139",
+    "name": "포켓 국제의료관광코디네이터",
+    "application_id": "com.whitesheep0601.pocketmedicaltourism",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-mine-safety-reclamation",
+    "app_id": "app-140",
+    "name": "포켓 광산보안기사",
+    "application_id": "com.whitesheep0601.pocketminesafetyreclamation",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-mold-engineering",
+    "app_id": "app-141",
+    "name": "포켓 사출금형기사",
+    "application_id": "com.whitesheep0601.pocketmoldengineering",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-navigation-aids",
+    "app_id": "app-142",
+    "name": "포켓 항로표지기사",
+    "application_id": "com.whitesheep0601.pocketnavigationaids",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-nursing-assistant",
+    "app_id": "app-143",
+    "name": "포켓 간호조무사",
+    "application_id": "com.whitesheep0601.pocketnursingassistant",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-occupational-therapy",
+    "app_id": "app-144",
+    "name": "포켓 작업치료사",
+    "application_id": "com.whitesheep0601.pocketoccupationaltherapy",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-ocean-engineering",
+    "app_id": "app-145",
+    "name": "포켓 해양환경기사",
+    "application_id": "com.whitesheep0601.pocketoceanengineering",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-pet-behavior",
+    "app_id": "app-146",
+    "name": "포켓 반려동물행동지도사",
+    "application_id": "com.whitesheep0601.pocketpetbehavior",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-railway-civil",
+    "app_id": "app-147",
+    "name": "포켓 철도토목기사",
+    "application_id": "com.whitesheep0601.pocketrailwaycivil",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-railway-electric-signal",
+    "app_id": "app-148",
+    "name": "포켓 전기철도기사",
+    "application_id": "com.whitesheep0601.pocketrailwayelectricsignal",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-railway-operations",
+    "app_id": "app-149",
+    "name": "포켓 철도차량운전면허",
+    "application_id": "com.whitesheep0601.pocketrailwayoperations",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-shipbuilding",
+    "app_id": "app-150",
+    "name": "포켓 조선선체기사",
+    "application_id": "com.whitesheep0601.pocketshipbuilding",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-speech-language-pathologist",
+    "app_id": "app-151",
+    "name": "포켓 언어재활사",
+    "application_id": "com.whitesheep0601.pocketspeechlanguagepathologist",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-surface-treatment",
+    "app_id": "app-152",
+    "name": "포켓 표면처리기술사",
+    "application_id": "com.whitesheep0601.pocketsurfacetreatment",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-timber-construction",
+    "app_id": "app-153",
+    "name": "포켓 목구조시공기술자",
+    "application_id": "com.whitesheep0601.pockettimberconstruction",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-vet-technician",
+    "app_id": "app-154",
+    "name": "포켓 동물보건사",
+    "application_id": "com.whitesheep0601.pocketvettechnician",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-water-leisure-boat",
+    "app_id": "app-155",
+    "name": "포켓 동력수상레저기구조종면허",
+    "application_id": "com.whitesheep0601.pocketwaterleisureboat",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-floristry",
+    "app_id": "app-156",
+    "name": "포켓 화훼장식기사",
+    "application_id": "com.whitesheep0601.pocketfloristry",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-forest-healing",
+    "app_id": "app-157",
+    "name": "포켓 산림치유지도사",
+    "application_id": "com.whitesheep0601.pocketforesthealing",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-tree-doctor",
+    "app_id": "app-158",
+    "name": "포켓 나무의사",
+    "application_id": "com.whitesheep0601.pockettreedoctor",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-forest-products",
+    "app_id": "app-159",
+    "name": "포켓 임산가공기사",
+    "application_id": "com.whitesheep0601.pocketforestproducts",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-mushroom",
+    "app_id": "app-160",
+    "name": "포켓 버섯산업기사",
+    "application_id": "com.whitesheep0601.pocketmushroom",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-forest-education",
+    "app_id": "app-161",
+    "name": "포켓 산림교육전문가",
+    "application_id": "com.whitesheep0601.pocketforesteducation",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-wood-education",
+    "app_id": "app-162",
+    "name": "포켓 목재교육전문가",
+    "application_id": "com.whitesheep0601.pocketwoodeducation",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-wood-grading",
+    "app_id": "app-163",
+    "name": "포켓 목재등급평가사",
+    "application_id": "com.whitesheep0601.pocketwoodgrading",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-forest-seed",
+    "app_id": "app-164",
+    "name": "포켓 산림종묘기사",
+    "application_id": "com.whitesheep0601.pocketforestseed",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-forest-technician",
+    "app_id": "app-165",
+    "name": "포켓 산림기술자",
+    "application_id": "com.whitesheep0601.pocketforesttechnician",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-forest-recreation",
+    "app_id": "app-166",
+    "name": "포켓 산림레포츠지도사",
+    "application_id": "com.whitesheep0601.pocketforestrecreation",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-architect",
+    "app_id": "app-167",
+    "name": "포켓 건축사",
+    "application_id": "com.whitesheep0601.pocketarchitect",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-jp-bar-exam",
+    "app_id": "app-168",
+    "name": "포켓 일본사법시험",
+    "application_id": "com.whitesheep0601.pocketjpbarexam",
+    "lane": "japan_separate",
+    "status": "draft",
+    "localized_names": {
+      "ko": "포켓 일본사법시험",
+      "ja": "ポケット司法試験",
+      "en": "Pocket Japan Bar Exam"
+    }
+  },
+  {
+    "slug": "pocket-jp-judicial-scrivener",
+    "app_id": "app-169",
+    "name": "포켓 사법서사",
+    "application_id": "com.whitesheep0601.pocketjpjudicialscrivener",
+    "lane": "japan_separate",
+    "status": "draft",
+    "localized_names": {
+      "ko": "포켓 사법서사",
+      "ja": "ポケット司法書士",
+      "en": "Pocket Judicial Scrivener"
+    }
+  },
+  {
+    "slug": "pocket-jp-administrative-scrivener",
+    "app_id": "app-170",
+    "name": "포켓 행정서사",
+    "application_id": "com.whitesheep0601.pocketjpadministrativescrivener",
+    "lane": "japan_separate",
+    "status": "draft",
+    "localized_names": {
+      "ko": "포켓 행정서사",
+      "ja": "ポケット行政書士",
+      "en": "Pocket Administrative Scrivener"
+    }
+  },
+  {
+    "slug": "pocket-jp-patent-attorney",
+    "app_id": "app-171",
+    "name": "포켓 일본변리사",
+    "application_id": "com.whitesheep0601.pocketjppatentattorney",
+    "lane": "japan_separate",
+    "status": "draft",
+    "localized_names": {
+      "ko": "포켓 일본변리사",
+      "ja": "ポケット弁理士",
+      "en": "Pocket Japan Patent Attorney"
+    }
+  },
+  {
+    "slug": "pocket-jp-social-insurance-labor",
+    "app_id": "app-172",
+    "name": "포켓 사회보험노무사",
+    "application_id": "com.whitesheep0601.pocketjpsocialinsurancelabor",
+    "lane": "japan_separate",
+    "status": "draft",
+    "localized_names": {
+      "ko": "포켓 사회보험노무사",
+      "ja": "ポケット社会保険労務士",
+      "en": "Pocket Social Insurance and Labor Consultant"
+    }
+  },
+  {
+    "slug": "pocket-jp-sme-consultant",
+    "app_id": "app-173",
+    "name": "포켓 중소기업진단사",
+    "application_id": "com.whitesheep0601.pocketjpsmeconsultant",
+    "lane": "japan_separate",
+    "status": "draft",
+    "localized_names": {
+      "ko": "포켓 중소기업진단사",
+      "ja": "ポケット中小企業診断士",
+      "en": "Pocket SME Consultant"
+    }
+  },
+  {
+    "slug": "pocket-jp-real-estate-appraiser",
+    "app_id": "app-174",
+    "name": "포켓 일본부동산감정사",
+    "application_id": "com.whitesheep0601.pocketjprealestateappraiser",
+    "lane": "japan_separate",
+    "status": "draft",
+    "localized_names": {
+      "ko": "포켓 일본부동산감정사",
+      "ja": "ポケット不動産鑑定士",
+      "en": "Pocket Japan Real Estate Appraiser"
+    }
+  },
+  {
+    "slug": "pocket-jp-real-estate-transaction",
+    "app_id": "app-175",
+    "name": "포켓 택지건물거래사",
+    "application_id": "com.whitesheep0601.pocketjprealestatetransaction",
+    "lane": "japan_separate",
+    "status": "draft",
+    "localized_names": {
+      "ko": "포켓 택지건물거래사",
+      "ja": "ポケット宅地建物取引士",
+      "en": "Pocket Real Estate Transaction Specialist"
+    }
+  },
+  {
+    "slug": "pocket-jp-financial-planning",
+    "app_id": "app-176",
+    "name": "포켓 일본FP기능사",
+    "application_id": "com.whitesheep0601.pocketjpfinancialplanning",
+    "lane": "japan_separate",
+    "status": "draft",
+    "localized_names": {
+      "ko": "포켓 일본FP기능사",
+      "ja": "ポケットFP技能士",
+      "en": "Pocket Japan Financial Planning Skills"
+    }
+  },
+  {
+    "slug": "pocket-computerized-accounting",
+    "app_id": "app-177",
+    "name": "포켓 전산회계운용사",
+    "application_id": "com.whitesheep0601.pocketcomputerizedaccounting",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-food-safety",
+    "app_id": "app-178",
+    "name": "포켓 식품안전기사",
+    "application_id": "com.whitesheep0601.pocketfoodsafety",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-seafood-processing",
+    "app_id": "app-179",
+    "name": "포켓 수산제조기사",
+    "application_id": "com.whitesheep0601.pocketseafoodprocessing",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-meat-processing",
+    "app_id": "app-180",
+    "name": "포켓 식육가공기사",
+    "application_id": "com.whitesheep0601.pocketmeatprocessing",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-nutrition",
+    "app_id": "app-181",
+    "name": "포켓 영양사",
+    "application_id": "com.whitesheep0601.pocketnutrition",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-hygienist",
+    "app_id": "app-182",
+    "name": "포켓 위생사",
+    "application_id": "com.whitesheep0601.pockethygienist",
+    "lane": "deferred_by_owner",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-photography",
+    "app_id": "app-183",
+    "name": "포켓 사진기능사",
+    "application_id": "com.whitesheep0601.pocketphotography",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-printing",
+    "app_id": "app-184",
+    "name": "포켓 인쇄설계기사",
+    "application_id": "com.whitesheep0601.pocketprinting",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-publishing",
+    "app_id": "app-185",
+    "name": "포켓 전자출판기능사",
+    "application_id": "com.whitesheep0601.pocketpublishing",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-solar-energy",
+    "app_id": "app-186",
+    "name": "포켓 신재생에너지발전설비기사(태양광)",
+    "application_id": "com.whitesheep0601.pocketsolarenergy",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-elevator",
+    "app_id": "app-187",
+    "name": "포켓 승강기기사",
+    "application_id": "com.whitesheep0601.pocketelevator",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-automation-control",
+    "app_id": "app-188",
+    "name": "포켓 자동화설비산업기사",
+    "application_id": "com.whitesheep0601.pocketautomationcontrol",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-smart-factory",
+    "app_id": "app-189",
+    "name": "포켓 스마트공장산업기사",
+    "application_id": "com.whitesheep0601.pocketsmartfactory",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-semiconductor-maintenance",
+    "app_id": "app-190",
+    "name": "포켓 반도체설비보전기능사",
+    "application_id": "com.whitesheep0601.pocketsemiconductormaintenance",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-semiconductor-layout",
+    "app_id": "app-191",
+    "name": "포켓 반도체커스텀레이아웃산업기사",
+    "application_id": "com.whitesheep0601.pocketsemiconductorlayout",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-embedded-systems",
+    "app_id": "app-192",
+    "name": "포켓 임베디드기사",
+    "application_id": "com.whitesheep0601.pocketembeddedsystems",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-robot-development",
+    "app_id": "app-193",
+    "name": "포켓 로봇소프트웨어개발기사",
+    "application_id": "com.whitesheep0601.pocketrobotdevelopment",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-biomedical-engineering",
+    "app_id": "app-194",
+    "name": "포켓 의공기사",
+    "application_id": "com.whitesheep0601.pocketbiomedicalengineering",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-interior-architecture",
+    "app_id": "app-195",
+    "name": "포켓 실내건축기사",
+    "application_id": "com.whitesheep0601.pocketinteriorarchitecture",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-building-carpentry",
+    "app_id": "app-196",
+    "name": "포켓 건축목공산업기사",
+    "application_id": "com.whitesheep0601.pocketbuildingcarpentry",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-building-masonry",
+    "app_id": "app-197",
+    "name": "포켓 건축일반시공산업기사",
+    "application_id": "com.whitesheep0601.pocketbuildingmasonry",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-building-painting",
+    "app_id": "app-198",
+    "name": "포켓 건축도장기능사",
+    "application_id": "com.whitesheep0601.pocketbuildingpainting",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-waterproofing",
+    "app_id": "app-199",
+    "name": "포켓 방수산업기사",
+    "application_id": "com.whitesheep0601.pocketwaterproofing",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-piping",
+    "app_id": "app-200",
+    "name": "포켓 배관산업기사",
+    "application_id": "com.whitesheep0601.pocketpiping",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-windows-glazing",
+    "app_id": "app-201",
+    "name": "포켓 금속재창호기능사",
+    "application_id": "com.whitesheep0601.pocketwindowsglazing",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-concrete-formwork",
+    "app_id": "app-202",
+    "name": "포켓 거푸집기능사",
+    "application_id": "com.whitesheep0601.pocketconcreteformwork",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-building-services",
+    "app_id": "app-203",
+    "name": "포켓 건축설비기사",
+    "application_id": "com.whitesheep0601.pocketbuildingservices",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-building-energy",
+    "app_id": "app-204",
+    "name": "포켓 건축물에너지평가사",
+    "application_id": "com.whitesheep0601.pocketbuildingenergy",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-english",
+    "app_id": "app-206",
+    "name": "포켓 잉글리시 (가제)",
+    "application_id": "com.whitesheep0601.pocketenglish",
+    "lane": "additional_learning_product",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-cadastral",
+    "app_id": "app-207",
+    "name": "포켓 지적기사",
+    "application_id": "com.whitesheep0601.pocketcadastral",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-geospatial-convergence",
+    "app_id": "app-208",
+    "name": "포켓 공간정보융합산업기사",
+    "application_id": "com.whitesheep0601.pocketgeospatialconvergence",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-photogrammetry",
+    "app_id": "app-209",
+    "name": "포켓 도화기능사",
+    "application_id": "com.whitesheep0601.pocketphotogrammetry",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-cartography",
+    "app_id": "app-210",
+    "name": "포켓 지도제작기능사",
+    "application_id": "com.whitesheep0601.pocketcartography",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-aerial-photography",
+    "app_id": "app-211",
+    "name": "포켓 항공사진기능사",
+    "application_id": "com.whitesheep0601.pocketaerialphotography",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "pocket-land-readjustment",
+    "app_id": "app-212",
+    "name": "포켓 환지사",
+    "application_id": "com.whitesheep0601.pocketlandreadjustment",
+    "lane": "pending_official_schedule",
+    "status": "draft"
+  }
+]
