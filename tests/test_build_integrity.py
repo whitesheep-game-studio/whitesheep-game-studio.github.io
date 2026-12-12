@@ -158,5 +158,72 @@ class BuildIntegrityTests(unittest.TestCase):
                 self.assertEqual(old, new)
 
 
+class DraftSkeletonTests(unittest.TestCase):
+    PARTS = ("index", "support", "privacy", "sources", "terms")
+
+    def test_draft_apps_have_every_page_and_stay_out_of_apps_json(self):
+        drafts = json.loads((ROOT / "drafts.json").read_text(encoding="utf-8"))
+        registered = {app["slug"] for app in json.loads((ROOT / "apps.json").read_text(encoding="utf-8"))}
+        slugs = [draft["slug"] for draft in drafts]
+        self.assertEqual(len(slugs), len(set(slugs)))
+        for draft in drafts:
+            with self.subTest(slug=draft["slug"]):
+                self.assertNotIn(draft["slug"], registered)
+                for part in self.PARTS:
+                    page = ROOT / "content" / draft["slug"] / f"{part}.html"
+                    self.assertTrue(page.is_file(), page)
+                    self.assertIn("data-skeleton", page.read_text(encoding="utf-8"))
+
+    def test_draft_pages_are_built_with_noindex_but_not_linked_or_listed(self):
+        drafts = json.loads((ROOT / "drafts.json").read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as temporary:
+            output = Path(temporary) / "docs"
+            with patch.object(build, "OUT", output):
+                build.main()
+            listed = "".join(
+                (output / page).read_text(encoding="utf-8") for page in ("index.html", "apps/index.html", "sitemap.xml")
+            )
+            for draft in drafts:
+                with self.subTest(slug=draft["slug"]):
+                    self.assertNotIn(f"/apps/{draft['slug']}/", listed)
+                    for part in ("", "support/", "privacy/", "sources/", "terms/"):
+                        html = (output / "apps" / draft["slug"] / part / "index.html").read_text(encoding="utf-8")
+                        self.assertIn('<meta name="robots" content="noindex, follow">', html)
+                        self.assertNotIn("apps.apple.com", html)
+
+    def test_build_refuses_to_publish_a_registered_skeleton(self):
+        draft = json.loads((ROOT / "drafts.json").read_text(encoding="utf-8"))[0]
+        apps = json.loads((ROOT / "apps.json").read_text(encoding="utf-8"))
+        apps.append({**apps[-1], "slug": draft["slug"], "name": draft["name"]})
+        with tempfile.TemporaryDirectory() as temporary:
+            fakes = {build.ROOT / "apps.json": apps, build.ROOT / "drafts.json": []}
+            real_read = Path.read_text
+
+            def fake_read(path, *args, **kwargs):
+                if path in fakes:
+                    return json.dumps(fakes[path], ensure_ascii=False)
+                return real_read(path, *args, **kwargs)
+
+            with patch.object(build, "OUT", Path(temporary) / "docs"), patch.object(Path, "read_text", fake_read):
+                with self.assertRaisesRegex(ValueError, "Unfinished skeleton page"):
+                    build.main()
+
+    def test_build_rejects_a_slug_in_both_registries(self):
+        draft = json.loads((ROOT / "drafts.json").read_text(encoding="utf-8"))[0]
+        apps = json.loads((ROOT / "apps.json").read_text(encoding="utf-8"))
+        apps.append({**apps[-1], "slug": draft["slug"], "name": draft["name"]})
+        with tempfile.TemporaryDirectory() as temporary:
+            original = build.ROOT / "apps.json"
+            real_read = Path.read_text
+
+            def fake_read(path, *args, **kwargs):
+                if path == original:
+                    return json.dumps(apps, ensure_ascii=False)
+                return real_read(path, *args, **kwargs)
+
+            with patch.object(build, "OUT", Path(temporary) / "docs"), patch.object(Path, "read_text", fake_read):
+                with self.assertRaises(ValueError):
+                    build.main()
+
 if __name__ == "__main__":
     unittest.main()

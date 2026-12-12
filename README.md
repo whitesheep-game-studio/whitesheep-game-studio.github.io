@@ -69,6 +69,7 @@ node scripts/export-i18n.mjs    # 번역 사전과 알려진 누락 목록 대�
 
 - [사이트 운영](notes/site-operations.md): 사이트 경로, 카탈로그 편성, 일본어 SNS 랜딩, 앱 추가와 정책 페이지, `app-ads.txt`
 - [번역 현황과 검사 범위](notes/i18n-status.md)
+- [출시 전 앱 페이지 뼈대](notes/draft-app-pages.md): `drafts.json`, slug와 공개 주소 규칙, 공개 절차
 - [의존성 검증](notes/dependency-verification.md)
 - [배포](notes/deployment.md): 자동 배포와 수동 정적 배포
 - [개인정보 방침 검증 기록](notes/privacy-v1-verification.md) · [맥북 인수인계](notes/macbook-handoff-2026-12-05.md)
