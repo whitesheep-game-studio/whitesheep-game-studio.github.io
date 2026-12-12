@@ -52,7 +52,7 @@ def nav_links(route):
     return ''.join(f'<a href="/{k}/"{current(k)}>{label}</a>' for k,label in items)
 
 
-def write_page(route,title,body,landing=False,filename='index.html'):
+def write_page(route,title,body,landing=False,filename='index.html',noindex=False):
     dest=OUT/route;dest.mkdir(parents=True,exist_ok=True)
     canonical=ORIGIN+'/'+(route+'/' if route else '')+(filename if filename!='index.html' else '')
     css_url,css_integrity=asset_metadata('style.css')
@@ -67,6 +67,8 @@ def write_page(route,title,body,landing=False,filename='index.html'):
         doc=doc.replace('<a href="/apps/">게임과 앱</a><a href="/support/">문의</a>', '')
         doc=doc.replace('WhiteSheep Game Studio의 게임과 앱, 업데이트와 지원 안내를 한곳에서 확인하세요.', description)
         doc=doc.replace('</head>', f'<meta name="robots" content="noindex, follow"><meta property="og:description" content="{description}"><meta property="og:image" content="{ORIGIN}/assets/japanese/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"></head>')
+    if noindex:
+        doc=doc.replace('</head>','<meta name="robots" content="noindex, follow"></head>',1)
     (dest/filename).write_text(doc,encoding='utf-8',newline='\n')
 
 
@@ -313,8 +315,12 @@ def app_help_pages(registered_slugs):
 
 def main():
     apps=json.loads((ROOT/'apps.json').read_text(encoding='utf-8'))
+    # Pre-release skeletons: built at stable URLs but kept out of the home page,
+    # catalog and sitemap until they are completed and moved into apps.json.
+    drafts=json.loads((ROOT/'drafts.json').read_text(encoding='utf-8')) if (ROOT/'drafts.json').is_file() else []
     slugs=[a['slug'] for a in apps]
-    if len(set(slugs))!=len(slugs) or any(not re.fullmatch(r'[a-z][a-z0-9-]*',s) for s in slugs):
+    all_slugs=slugs+[d['slug'] for d in drafts]
+    if len(set(all_slugs))!=len(all_slugs) or any(not re.fullmatch(r'[a-z][a-z0-9-]*',s) for s in all_slugs):
         raise ValueError('App slugs must be unique stable ASCII identifiers')
     OUT.mkdir(exist_ok=True)
     shutil.copyfile(ROOT/'app-ads.txt',OUT/'app-ads.txt')
@@ -335,19 +341,23 @@ def main():
     routes=['','apps','about','support','privacy']
     # Deliberately absent from navigation, the registry directory and sitemap.
     japanese_page(apps)
-    for app in apps:
+    draft_slugs={d['slug'] for d in drafts}
+    for app in apps+drafts:
         slug=app['slug']
+        draft=slug in draft_slugs
         for part in ['index','support','privacy','sources','terms']:
             content=ROOT/'content'/slug/(part+'.html')
             if not content.is_file():
                 raise ValueError(f'Missing page: {content}')
-            if 'data-skeleton' in content.read_text(encoding='utf-8'):
+            if not draft and 'data-skeleton' in content.read_text(encoding='utf-8'):
                 raise ValueError(f'Unfinished skeleton page: {content}')
             route='apps/'+slug+('/'+part if part!='index' else '')
             title=app['name']+({'index':'','support':' · 지원','privacy':' · 개인정보 안내','sources':' · 출처·이용 조건','terms':' · 서비스 이용약관'}[part])
             trail=f'<div class="app-nav"><a href="/apps/">게임과 앱</a><span>/</span><a href="/apps/{slug}/">{escape(app["name"])}</a><a href="/apps/{slug}/support/">지원</a><a href="/apps/{slug}/privacy/">개인정보</a><a href="/apps/{slug}/terms/">이용약관</a></div>'
-            write_page(route,title,trail+content.read_text(encoding='utf-8').replace('<!-- app-store -->',app_store_badge(app)))
-            routes.append(route)
+            badge='' if draft else app_store_badge(app)
+            write_page(route,title,trail+content.read_text(encoding='utf-8').replace('<!-- app-store -->',badge),noindex=draft)
+            if not draft:
+                routes.append(route)
     routes.extend(app_help_pages(slugs))
     write_page('','페이지를 찾을 수 없습니다','<article class="doc"><h1>페이지를 찾을 수 없습니다</h1><p><a class="button" href="/apps/">게임과 앱 살펴보기 ↗</a></p></article>',filename='404.html')
     (OUT/'.nojekyll').write_text('',encoding='utf-8',newline='\n')
