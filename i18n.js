@@ -174,7 +174,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       '資格別学習の科目・項目は、公式の出題基準を確保する前にアプリの動作を確認するためのサンプル構造で、公式の出題基準ではありません。試験情報はQ-Netと韓国保健医療人国家試験院の最新の公告でご確認ください。このアプリは試験実施機関の公式サービスではありません。',
     '적을 만들기 위해 이 컴퓨터 전체의 CPU 사용률과 메모리 사용률을 몇 초마다 읽습니다. CPU 사용률은 Windows에 들어 있는 typeperf 도구로, 메모리 사용률은 운영체제 정보로 확인합니다. 어떤 프로그램을 쓰는지는 읽지 않으며, 읽은 값은 게임 안에서만 쓰고 저장하거나 전송하지 않습니다.':
       '敵を出現させるため、このパソコン全体のCPU使用率とメモリ使用率を数秒ごとに読み取ります。CPU使用率はWindowsに含まれるtypeperfツールで、メモリ使用率はOSの情報で確認します。どのプログラムを使っているかは読み取らず、読み取った値はゲーム内でのみ使い、保存も送信もしません。',
-    '전체 42개': '全42件',
+    '전체 45개': '全45件',
     '조립품을 돌려 보며 나사를 빼고, 정해진 이동 횟수 안에 부품을 모두 떨어뜨리는 3D 퍼즐 게임입니다.':
       '組み立て品を回しながらネジを外し、決められた手数以内に部品をすべて落とす3Dパズルゲームです。',
     '진행 중인 판의 자동 저장, 지금까지 본 결말 목록과 화면 언어 선택이 이 기기에 저장됩니다.':
@@ -1553,6 +1553,100 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 법률자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット弁護士 · 出典・利用条件 · WhiteSheep Game Studio',
     '포켓 노무사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット労務士 · 出典・利用条件 · WhiteSheep Game Studio',
     '포켓 변리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット弁理士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 운전기능사': 'ポケット運転技能士',
+    '한국 운전기능사 필기시험 학습': '韓国の運転技能士の筆記試験の学習',
+    '포켓 운전기능사 · 지원 · WhiteSheep Game Studio': 'ポケット運転技能士 · サポート · WhiteSheep Game Studio',
+    '포켓 운전기능사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット運転技能士 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 운전기능사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット運転技能士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 운전기능사 · WhiteSheep Game Studio': 'ポケット運転技能士 · WhiteSheep Game Studio',
+    '포켓 운전기능사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット運転技能士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 운전기능사 서비스 이용약관': 'ポケット運転技能士 サービス利用規約',
+    '포켓 도시계획기사': 'ポケット都市計画',
+    '한국 도시계획기사·기술사 시험 학습': '韓国の都市計画技師・技術士の試験の学習',
+    '포켓 도시계획기사 · 지원 · WhiteSheep Game Studio': 'ポケット都市計画 · サポート · WhiteSheep Game Studio',
+    '포켓 도시계획기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット都市計画 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 도시계획기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット都市計画 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 도시계획기사 · WhiteSheep Game Studio': 'ポケット都市計画 · WhiteSheep Game Studio',
+    '포켓 도시계획기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット都市計画 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 도시계획기사 서비스 이용약관': 'ポケット都市計画 サービス利用規約',
+    '포켓 사무자격(컴활)': 'ポケット事務資格',
+    '한국 사무 분야 국가기술자격 학습': '韓国の事務分野の国家技術資格の学習',
+    '포켓 사무자격(컴활) · 지원 · WhiteSheep Game Studio': 'ポケット事務資格 · サポート · WhiteSheep Game Studio',
+    '포켓 사무자격(컴활) · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット事務資格 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 사무자격(컴활) · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット事務資格 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 사무자격(컴활) · WhiteSheep Game Studio': 'ポケット事務資格 · WhiteSheep Game Studio',
+    '포켓 사무자격(컴활) · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット事務資格 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 사무자격(컴활) 서비스 이용약관': 'ポケット事務資格 サービス利用規約',
+    'Q-Net 굴착기운전기능사 출제기준': 'Q-Net 掘削機運転技能士 出題基準',
+    'Q-Net 지게차운전기능사 출제기준': 'Q-Net フォークリフト運転技能士 出題基準',
+    'Q-Net 기중기운전기능사 출제기준': 'Q-Net 移動式クレーン運転技能士 出題基準',
+    'Q-Net 로더운전기능사 출제기준': 'Q-Net ローダ運転技能士 出題基準',
+    'Q-Net 롤러운전기능사 출제기준': 'Q-Net ローラ運転技能士 出題基準',
+    'Q-Net 불도저운전기능사 출제기준': 'Q-Net ブルドーザ運転技能士 出題基準',
+    'Q-Net 천공기운전기능사 출제기준': 'Q-Net せん孔機運転技能士 出題基準',
+    'Q-Net 양화장치운전기능사 출제기준': 'Q-Net 揚貨装置運転技能士 出題基準',
+    'Q-Net 천장크레인운전기능사 출제기준': 'Q-Net 天井クレーン運転技能士 出題基準',
+    'Q-Net 컨테이너크레인운전기능사 출제기준': 'Q-Net コンテナクレーン運転技能士 出題基準',
+    'Q-Net 타워크레인운전기능사 출제기준': 'Q-Net タワークレーン運転技能士 出題基準',
+    'Q-Net 농기계운전기능사 출제기준': 'Q-Net 農業機械運転技能士 出題基準',
+    '최종 갱신 2026년 12월 12일': '最終更新 2026年12月12日',
+    '시행일: 스토어 공개일': '施行日：ストア公開日',
+    '앱의 개인정보 처리': 'アプリの個人情報の取り扱い',
+    '포켓 운전기능사는 회원가입이 없고 운영자의 서버가 없습니다. 앱은 이름, 이메일, 위치, 연락처, 광고 식별자 등 개인정보를 수집하지 않으며 기기 밖으로 보내지 않습니다.':
+      'ポケット運転技能士には会員登録がなく、運営者のサーバーもありません。氏名、メールアドレス、位置情報、連絡先、広告識別子などの個人情報を収集せず、端末の外へ送信しません。',
+    '응시 종목 선택, 학습 기록, 북마크, 오답 노트, 설정은 기기에만 저장됩니다. 앱을 지우면 함께 지워집니다.':
+      '受験種目の選択、学習記録、ブックマーク、間違いノート、設定は端末内にのみ保存され、アプリを削除すると一緒に消えます。',
+    '광고와 분석 도구를 쓰지 않습니다.': '広告と分析ツールは使用していません。',
+    "설정의 '개발자 응원하기'는 선택 사항이며 App Store 또는 Google Play의 인앱 결제로 처리됩니다. 결제 정보는 각 스토어가 처리하며 운영자는 카드 번호 등 결제 수단 정보를 받지 않습니다. 앱은 구매 내역을 운영자 서버로 보내지 않습니다.":
+      '設定の「開発者を応援」は任意で、App StoreまたはGoogle Playのアプリ内課金で処理されます。決済情報は各ストアが処理し、運営者はカード番号などの決済手段の情報を受け取りません。アプリは購入履歴を運営者のサーバーへ送信しません。',
+    '만 14세 미만 아동을 대상으로 하지 않습니다.': '14歳未満の児童を対象としていません。',
+    '방침이 바뀌면 이 페이지에 시행일과 함께 알립니다.': '方針を変更する場合は、施行日とともにこのページでお知らせします。',
+    '이용 안내': 'ご利用案内',
+    '응시 종목은 설정의 응시 종목에서 다시 고를 수 있습니다. 여러 종목을 함께 고를 수 있고 학습 기록은 그대로 남습니다.':
+      '受験種目は設定の受験種目で選び直せます。複数選択でき、学習記録は残ります。',
+    '굴착기·지게차·기중기·로더·롤러·불도저·천공기·양화장치·천장크레인·컨테이너크레인·타워크레인·농기계 운전기능사 12개 종목의 필기시험을 수록합니다. 실기시험 연습은 포함하지 않습니다.':
+      '韓国の運転技能士12種目(ショベル、フォークリフト、移動式クレーン、ローダ、ローラ、ブルドーザ、せん孔機、揚貨装置、天井クレーン、コンテナクレーン、タワークレーン、農業機械)の筆記試験を収録しています。実技試験の練習は含みません。',
+    '표시 언어는 설정의 언어에서 한국어·영어·일본어 중에 고를 수 있습니다.': '表示言語は設定の言語で韓国語・英語・日本語から選べます。',
+    '학습 기록은 기기에만 저장됩니다. 앱을 지우면 기록도 지워지며 다른 기기로 옮겨지지 않습니다.':
+      '学習記録は端末内にのみ保存されます。アプリを削除すると記録も消え、他の端末には引き継がれません。',
+    '개발자 응원하기는 선택 사항인 소모성 인앱 결제입니다. 학습 기능은 결제와 관계없이 모두 무료입니다. 환불은 App Store 또는 Google Play의 절차를 따릅니다.':
+      '開発者を応援は任意の消耗型アプリ内課金です。学習機能は課金に関係なくすべて無料です。返金はApp StoreまたはGoogle Playの手続きに従います。',
+    '내용 오류는 카드 제목과 문제 내용을 적어 이메일로 보내 주세요. 법령과 출제기준은 바뀔 수 있으니 시험 전에 Q-Net의 최신 공고와 현행 법령을 확인하세요.':
+      '内容の誤りは、カードのタイトルと問題の内容をメールでお送りください。法令と出題基準は変わることがあるため、受験前にQ-Netの最新の公告と現行法令を確認してください。',
+    '이 앱은 비공식 학습 앱이며 실제 장비 작업의 안전 교육이나 사업장 지침을 대신하지 않습니다.':
+      '本アプリは非公式の学習アプリであり、実際の機械作業の安全教育や事業場の指針に代わるものではありません。',
+    '건설기계·운반기계 운전기능사 12개 종목의 필기시험을 준비하는 수험생을 위한 비공식 학습 앱입니다. 타워크레인설치·해체기능사는 수록하지 않습니다.':
+      '韓国の建設機械・運搬機械の運転技能士12種目の筆記試験の受験者向けの非公式学習アプリです。タワークレーン設置・解体技能士は収録していません。',
+    '목차와 수록 범위는 한국산업인력공단이 Q-Net 자료실에 공개한 필기시험 출제기준의 세세항목을 따르며, 2027년 출제기준을 반영했습니다. 필기시험은 종목마다 객관식 60문항, 60분입니다.':
+      '目次と収録範囲は、韓国産業人力公団がQ-Netの資料室で公開している筆記試験の出題基準の細目に従い、2027年の出題基準を反映しています。筆記試験は種目ごとに択一式60問、60分です。',
+    '법령을 다루는 카드는 국가법령정보센터에 공개된 「건설기계관리법」, 「도로교통법」, 「산업안전보건법」과 「산업안전보건기준에 관한 규칙」 등 현행 법령을 바탕으로 합니다. 법령은 개정될 수 있으므로 시험 전에 현행 조문을 확인하세요.':
+      '法令を扱うカードは、国家法令情報センターで公開されている「建設機械管理法」「道路交通法」「産業安全保健法」「産業安全保健基準に関する規則」などの現行法令に基づいています。法令は改正されることがあるため、受験前に現行の条文を確認してください。',
+    '개념 설명, 시험 포인트, 풀이 예제, 연습문제와 해설은 출제기준과 공개 법령, 일반 기술 원리를 바탕으로 새로 구성한 학습 자료입니다. 기출문제와 수험서의 문장은 싣지 않았습니다. 실제 장비 작업은 사업장 지침과 제조사 설명서를 따르세요.':
+      '解説、試験のポイント、例題、練習問題と解答解説は、出題基準と公開された法令、一般的な技術原理をもとに新たに構成した学習資料です。過去問や受験書の文章は掲載していません。実際の機械作業は事業場の指針と製造元の取扱説明書に従ってください。',
+    '오류를 발견하면 지원 페이지의 이메일로 알려 주세요.': '誤りを見つけた場合は、サポートページのメールアドレスまでお知らせください。',
+    '도시계획기사(필기·실기)와 도시계획기술사(필기·면접)를 준비하는 수험생을 위한 비공식 학습 앱입니다.':
+      '韓国の都市計画技師(筆記・実技)と都市計画技術士(筆記・面接)の受験者向けの非公式学習アプリです。',
+    '목차는 한국산업인력공단이 Q-Net에 공개한 출제기준을 따르며, 2027년 출제기준을 반영했습니다. 도시계획기사는 필기 4과목과 실기 도시계획실무, 도시계획기술사는 필기와 면접입니다.':
+      '目次は韓国産業人力公団がQ-Netで公開している出題基準に従い、2027年の出題基準を反映しています。都市計画技師は筆記4科目と実技の都市計画実務、都市計画技術士は筆記と面接です。',
+    'Q-Net 도시계획기사 출제기준': 'Q-Net 都市計画技師 出題基準',
+    'Q-Net 도시계획기술사 출제기준': 'Q-Net 都市計画技術士 出題基準',
+    '개념 카드, 풀이 예제, 연습문제와 용어집은 출제기준을 바탕으로 새로 구성한 학습 자료이며, 기출문제나 수험서의 문장을 옮기지 않았습니다. 법령 설명은 2026년 12월 기준이므로 시험 전에 국가법령정보센터에서 현행 조문을 확인하세요. 도시계획기사 필기 모의고사는 앱의 연습문제로 구성한 비공식 참고용 모의고사입니다.':
+      '概念カード、例題、練習問題と用語集は出題基準をもとに新たに構成した学習資料で、過去問や受験書の文章は転載していません。法令の説明は2026年12月時点のものなので、受験前に国家法令情報センターで現行の条文を確認してください。都市計画技師の筆記模擬試験は、アプリの練習問題で構成した非公式の参考用模擬試験です。',
+    '기출문제 원문은 수록하지 않습니다.': '過去問の原文は収録していません。',
+    '컴퓨터활용능력 1급·워드프로세서·비서 1·2·3급·사무자동화산업기사 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다. 한글속기는 수록하지 않습니다.':
+      '韓国のコンピュータ活用能力1級・ワードプロセッサ・秘書1・2・3級・事務自動化産業技師の試験の受験者向けの非公式学習アプリです。ハングル速記は収録していません。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 대한상공회의소·한국산업인력공단(Q-Net)을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않습니다. Microsoft, Windows, Excel, Access는 Microsoft Corporation의 상표이며, 이 앱은 Microsoft와 관련이 없습니다. 상표는 시험 환경을 설명하기 위해서만 언급합니다.':
+      'WhiteSheep Game Studioが独自に制作しており、大韓商工会議所・韓国産業人力公団(Q-Net)をはじめとする政府機関や試験実施機関を代表するものではなく、これらと提携していません。合格を保証するものではありません。Microsoft、Windows、Excel、AccessはMicrosoft Corporationの商標であり、本アプリはMicrosoftと関係ありません。商標は試験環境を説明するためにのみ記載しています。',
+    '앱의 목차는 시행기관이 공개한 출제기준의 주요항목·세부항목·세세항목을 바탕으로 정리한 편집 분류이며, 2027년 출제기준을 반영했습니다.':
+      'アプリの目次は、実施機関が公開している出題基準の主要項目・細部項目・細目をもとに整理した編集上の分類で、2027年の出題基準を反映しています。',
+    '대한상공회의소 컴퓨터활용능력 관련자료': '大韓商工会議所 コンピュータ活用能力 関連資料',
+    '대한상공회의소 워드프로세서 관련자료': '大韓商工会議所 ワードプロセッサ 関連資料',
+    '대한상공회의소 비서 시험안내(출제기준)': '大韓商工会議所 秘書 試験案内(出題基準)',
+    '한국산업인력공단 Q-Net 자료실 출제기준(사무자동화산업기사)': '韓国産業人力公団 Q-Net 資料室 出題基準(事務自動化産業技師)',
+    '개념 카드와 연습문제는 출제기준을 바탕으로 새로 구성한 학습 자료입니다. 기출문제와 공개 문제의 지문·보기·정답은 수록하지 않습니다. 각 카드에 참고한 공개 자료의 주소를 기록해 두었습니다.':
+      '概念カードと練習問題は出題基準をもとに新たに構成した学習資料です。過去問と公開問題の本文・選択肢・正答は収録していません。各カードには参考にした公開資料のアドレスを記録しています。',
+    '학습 보조용 자료입니다. 시험 일정과 출제기준은 시행기관의 최신 공고를 확인하세요. 오류를 발견하면 지원 페이지의 이메일로 알려 주세요.':
+      '学習補助用の資料です。試験日程と出題基準は実施機関の最新の公告を確認してください。誤りを見つけた場合は、サポートページのメールアドレスまでお知らせください。',
     '포켓 기술지도사': 'ポケット技術指導士',
     '한국 기술지도사 시험 학습': '韓国の技術指導士試験の学習',
     '포켓 기술지도사 · 지원 · WhiteSheep Game Studio': 'ポケット技術指導士 · サポート · WhiteSheep Game Studio',
@@ -2231,7 +2325,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       'The subjects and items in qualification study are a sample structure for checking the app before the official exam criteria are secured; they are not the official criteria. Check the latest notices from Q-Net and the Korea Health Personnel Licensing Examination Institute for exam information. This app is not an official service of the exam bodies.',
     '적을 만들기 위해 이 컴퓨터 전체의 CPU 사용률과 메모리 사용률을 몇 초마다 읽습니다. CPU 사용률은 Windows에 들어 있는 typeperf 도구로, 메모리 사용률은 운영체제 정보로 확인합니다. 어떤 프로그램을 쓰는지는 읽지 않으며, 읽은 값은 게임 안에서만 쓰고 저장하거나 전송하지 않습니다.':
       'To spawn enemies, the game reads the total CPU and memory usage of this computer every few seconds. CPU usage comes from the typeperf tool built into Windows and memory usage from operating system information. It does not read which programs you use, and the values are used only inside the game and are neither stored nor transmitted.',
-    '전체 42개': '42 total',
+    '전체 45개': '45 total',
     '조립품을 돌려 보며 나사를 빼고, 정해진 이동 횟수 안에 부품을 모두 떨어뜨리는 3D 퍼즐 게임입니다.':
       'A 3D puzzle game: turn the assembly, pull out screws and drop every part within a set number of moves.',
     '진행 중인 판의 자동 저장, 지금까지 본 결말 목록과 화면 언어 선택이 이 기기에 저장됩니다.':
@@ -3618,6 +3712,100 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 법률자격증 공부 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Lawyer Study · Sources and Terms · WhiteSheep Game Studio',
     '포켓 노무사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Labor Attorney · Sources and Terms · WhiteSheep Game Studio',
     '포켓 변리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Patent Attorney · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 운전기능사': 'Pocket Equipment Operator',
+    '한국 운전기능사 필기시험 학습': 'Study for Korean machine operator written exams',
+    '포켓 운전기능사 · 지원 · WhiteSheep Game Studio': 'Pocket Equipment Operator · Support · WhiteSheep Game Studio',
+    '포켓 운전기능사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Equipment Operator · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 운전기능사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Equipment Operator · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 운전기능사 · WhiteSheep Game Studio': 'Pocket Equipment Operator · WhiteSheep Game Studio',
+    '포켓 운전기능사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Equipment Operator · Terms of Service · WhiteSheep Game Studio',
+    '포켓 운전기능사 서비스 이용약관': 'Pocket Equipment Operator Terms of Service',
+    '포켓 도시계획기사': 'Pocket Urban Planning',
+    '한국 도시계획기사·기술사 시험 학습': 'Study for the Korean urban planning engineer and professional engineer exams',
+    '포켓 도시계획기사 · 지원 · WhiteSheep Game Studio': 'Pocket Urban Planning · Support · WhiteSheep Game Studio',
+    '포켓 도시계획기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Urban Planning · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 도시계획기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Urban Planning · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 도시계획기사 · WhiteSheep Game Studio': 'Pocket Urban Planning · WhiteSheep Game Studio',
+    '포켓 도시계획기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Urban Planning · Terms of Service · WhiteSheep Game Studio',
+    '포켓 도시계획기사 서비스 이용약관': 'Pocket Urban Planning Terms of Service',
+    '포켓 사무자격(컴활)': 'Pocket Office Certs',
+    '한국 사무 분야 국가기술자격 학습': 'Study for Korean office skills qualifications',
+    '포켓 사무자격(컴활) · 지원 · WhiteSheep Game Studio': 'Pocket Office Certs · Support · WhiteSheep Game Studio',
+    '포켓 사무자격(컴활) · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Office Certs · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 사무자격(컴활) · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Office Certs · Sources and Terms · WhiteSheep Game Studio',
+    '포켓 사무자격(컴활) · WhiteSheep Game Studio': 'Pocket Office Certs · WhiteSheep Game Studio',
+    '포켓 사무자격(컴활) · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Office Certs · Terms of Service · WhiteSheep Game Studio',
+    '포켓 사무자격(컴활) 서비스 이용약관': 'Pocket Office Certs Terms of Service',
+    'Q-Net 굴착기운전기능사 출제기준': 'Q-Net Excavator Operator Craftsman: exam standards',
+    'Q-Net 지게차운전기능사 출제기준': 'Q-Net Forklift Operator Craftsman: exam standards',
+    'Q-Net 기중기운전기능사 출제기준': 'Q-Net Mobile Crane Operator Craftsman: exam standards',
+    'Q-Net 로더운전기능사 출제기준': 'Q-Net Loader Operator Craftsman: exam standards',
+    'Q-Net 롤러운전기능사 출제기준': 'Q-Net Roller Operator Craftsman: exam standards',
+    'Q-Net 불도저운전기능사 출제기준': 'Q-Net Bulldozer Operator Craftsman: exam standards',
+    'Q-Net 천공기운전기능사 출제기준': 'Q-Net Drilling Rig Operator Craftsman: exam standards',
+    'Q-Net 양화장치운전기능사 출제기준': 'Q-Net Cargo Gear Operator Craftsman: exam standards',
+    'Q-Net 천장크레인운전기능사 출제기준': 'Q-Net Overhead Crane Operator Craftsman: exam standards',
+    'Q-Net 컨테이너크레인운전기능사 출제기준': 'Q-Net Container Crane Operator Craftsman: exam standards',
+    'Q-Net 타워크레인운전기능사 출제기준': 'Q-Net Tower Crane Operator Craftsman: exam standards',
+    'Q-Net 농기계운전기능사 출제기준': 'Q-Net Farm Machinery Operator Craftsman: exam standards',
+    '최종 갱신 2026년 12월 12일': 'Last updated 12 December 2026',
+    '시행일: 스토어 공개일': 'Effective date: the date of store release',
+    '앱의 개인정보 처리': 'How the app handles personal data',
+    '포켓 운전기능사는 회원가입이 없고 운영자의 서버가 없습니다. 앱은 이름, 이메일, 위치, 연락처, 광고 식별자 등 개인정보를 수집하지 않으며 기기 밖으로 보내지 않습니다.':
+      'Pocket Equipment Operator has no account and no server operated by us. The app does not collect personal data such as name, email, location, contacts or advertising identifiers, and sends none off the device.',
+    '응시 종목 선택, 학습 기록, 북마크, 오답 노트, 설정은 기기에만 저장됩니다. 앱을 지우면 함께 지워집니다.':
+      'Your exam choice, study progress, bookmarks, wrong-answer notes and settings are stored on your device only and are removed when you delete the app.',
+    '광고와 분석 도구를 쓰지 않습니다.': 'The app has no advertising and no analytics.',
+    "설정의 '개발자 응원하기'는 선택 사항이며 App Store 또는 Google Play의 인앱 결제로 처리됩니다. 결제 정보는 각 스토어가 처리하며 운영자는 카드 번호 등 결제 수단 정보를 받지 않습니다. 앱은 구매 내역을 운영자 서버로 보내지 않습니다.":
+      '"Support the developer" in Settings is optional and is handled by App Store or Google Play in-app purchase. Payment details are processed by the store; we do not receive card numbers or other payment method data, and the app does not send purchase records to a server of ours.',
+    '만 14세 미만 아동을 대상으로 하지 않습니다.': 'The app is not directed at children under 14.',
+    '방침이 바뀌면 이 페이지에 시행일과 함께 알립니다.': 'Changes to this policy are posted on this page with the effective date.',
+    '이용 안내': 'Using the app',
+    '응시 종목은 설정의 응시 종목에서 다시 고를 수 있습니다. 여러 종목을 함께 고를 수 있고 학습 기록은 그대로 남습니다.':
+      'You can change your exams under Your exams in Settings. You can choose several, and your progress is kept.',
+    '굴착기·지게차·기중기·로더·롤러·불도저·천공기·양화장치·천장크레인·컨테이너크레인·타워크레인·농기계 운전기능사 12개 종목의 필기시험을 수록합니다. 실기시험 연습은 포함하지 않습니다.':
+      'The app covers the written exams of twelve Korean machine operator qualifications: excavator, forklift, mobile crane, loader, roller, bulldozer, drilling rig, cargo gear, overhead crane, container crane, tower crane and farm machinery. Practical tests are not covered.',
+    '표시 언어는 설정의 언어에서 한국어·영어·일본어 중에 고를 수 있습니다.': 'You can choose Korean, English or Japanese under Language in Settings.',
+    '학습 기록은 기기에만 저장됩니다. 앱을 지우면 기록도 지워지며 다른 기기로 옮겨지지 않습니다.':
+      'Your progress is stored on your device only. Deleting the app deletes it, and it is not transferred between devices.',
+    '개발자 응원하기는 선택 사항인 소모성 인앱 결제입니다. 학습 기능은 결제와 관계없이 모두 무료입니다. 환불은 App Store 또는 Google Play의 절차를 따릅니다.':
+      'Support the developer is an optional consumable in-app purchase. All study features are free regardless. Refunds follow the App Store or Google Play process.',
+    '내용 오류는 카드 제목과 문제 내용을 적어 이메일로 보내 주세요. 법령과 출제기준은 바뀔 수 있으니 시험 전에 Q-Net의 최신 공고와 현행 법령을 확인하세요.':
+      'To report an error, email the card title and the question. Laws and exam standards change, so check the latest Q-Net notices and current statutes before your exam.',
+    '이 앱은 비공식 학습 앱이며 실제 장비 작업의 안전 교육이나 사업장 지침을 대신하지 않습니다.':
+      'This is an unofficial study app and does not replace safety training or site rules for real machine work.',
+    '건설기계·운반기계 운전기능사 12개 종목의 필기시험을 준비하는 수험생을 위한 비공식 학습 앱입니다. 타워크레인설치·해체기능사는 수록하지 않습니다.':
+      'An unofficial study app for candidates preparing for the written exams of twelve Korean construction and handling machine operator qualifications. The Tower Crane Installation and Dismantling Craftsman exam is not included.',
+    '목차와 수록 범위는 한국산업인력공단이 Q-Net 자료실에 공개한 필기시험 출제기준의 세세항목을 따르며, 2027년 출제기준을 반영했습니다. 필기시험은 종목마다 객관식 60문항, 60분입니다.':
+      'The table of contents and scope follow the detailed items of the written exam standards that HRD Korea publishes in the Q-Net library, reflecting the 2027 standards. Each written exam has 60 multiple-choice questions in 60 minutes.',
+    '법령을 다루는 카드는 국가법령정보센터에 공개된 「건설기계관리법」, 「도로교통법」, 「산업안전보건법」과 「산업안전보건기준에 관한 규칙」 등 현행 법령을 바탕으로 합니다. 법령은 개정될 수 있으므로 시험 전에 현행 조문을 확인하세요.':
+      'Cards on laws are based on current Korean statutes published by the Korea Law Information Center, such as the Construction Machinery Management Act, the Road Traffic Act, the Occupational Safety and Health Act and the Rules on Occupational Safety and Health Standards. Laws change, so check the current text before your exam.',
+    '개념 설명, 시험 포인트, 풀이 예제, 연습문제와 해설은 출제기준과 공개 법령, 일반 기술 원리를 바탕으로 새로 구성한 학습 자료입니다. 기출문제와 수험서의 문장은 싣지 않았습니다. 실제 장비 작업은 사업장 지침과 제조사 설명서를 따르세요.':
+      'Explanations, exam points, worked examples, practice questions and answers are newly composed study material based on the exam standards, published laws and general engineering principles. No past exam or textbook text is included. For real machine work, follow site rules and the manufacturer’s manual.',
+    '오류를 발견하면 지원 페이지의 이메일로 알려 주세요.': 'If you find an error, please let us know at the email address on the support page.',
+    '도시계획기사(필기·실기)와 도시계획기술사(필기·면접)를 준비하는 수험생을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for candidates preparing for the Korean Urban Planning Engineer exam (written and practical) and the Urban Planning Professional Engineer exam (written and interview).',
+    '목차는 한국산업인력공단이 Q-Net에 공개한 출제기준을 따르며, 2027년 출제기준을 반영했습니다. 도시계획기사는 필기 4과목과 실기 도시계획실무, 도시계획기술사는 필기와 면접입니다.':
+      'The table of contents follows the exam standards HRD Korea publishes on Q-Net, reflecting the 2027 standards. The Urban Planning Engineer exam has four written subjects and a practical urban planning task; the Professional Engineer exam has a written exam and an interview.',
+    'Q-Net 도시계획기사 출제기준': 'Q-Net Urban Planning Engineer: exam standards',
+    'Q-Net 도시계획기술사 출제기준': 'Q-Net Urban Planning Professional Engineer: exam standards',
+    '개념 카드, 풀이 예제, 연습문제와 용어집은 출제기준을 바탕으로 새로 구성한 학습 자료이며, 기출문제나 수험서의 문장을 옮기지 않았습니다. 법령 설명은 2026년 12월 기준이므로 시험 전에 국가법령정보센터에서 현행 조문을 확인하세요. 도시계획기사 필기 모의고사는 앱의 연습문제로 구성한 비공식 참고용 모의고사입니다.':
+      'Concept cards, worked examples, practice questions and the glossary are newly composed study material based on the exam standards; no text from past exams or exam-prep books is copied. Legal explanations reflect the law as of December 2026, so check the current text at the Korea Law Information Center before your exam. The Urban Planning Engineer written mock exam is an unofficial practice exam built from the app’s practice questions.',
+    '기출문제 원문은 수록하지 않습니다.': 'Past exam questions are not reproduced.',
+    '컴퓨터활용능력 1급·워드프로세서·비서 1·2·3급·사무자동화산업기사 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다. 한글속기는 수록하지 않습니다.':
+      'An unofficial study app for candidates preparing for the Korean Computer Specialist in Spreadsheet & Database Level 1, Word Processor, Secretary Levels 1–3 and Office Automation Industrial Engineer exams. Korean stenography is not included.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 대한상공회의소·한국산업인력공단(Q-Net)을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않습니다. Microsoft, Windows, Excel, Access는 Microsoft Corporation의 상표이며, 이 앱은 Microsoft와 관련이 없습니다. 상표는 시험 환경을 설명하기 위해서만 언급합니다.':
+      'WhiteSheep Game Studio makes this app independently. It does not represent and is not affiliated with the Korea Chamber of Commerce and Industry, HRD Korea (Q-Net) or any other government agency or exam body. It does not guarantee a pass. Microsoft, Windows, Excel and Access are trademarks of Microsoft Corporation; this app is not affiliated with Microsoft, and the trademarks are mentioned only to describe the exam environment.',
+    '앱의 목차는 시행기관이 공개한 출제기준의 주요항목·세부항목·세세항목을 바탕으로 정리한 편집 분류이며, 2027년 출제기준을 반영했습니다.':
+      'The app’s table of contents is an editorial classification based on the main, detailed and sub-detailed items of the exam standards published by the exam bodies, reflecting the 2027 standards.',
+    '대한상공회의소 컴퓨터활용능력 관련자료': 'Korea Chamber of Commerce and Industry: Computer Specialist materials',
+    '대한상공회의소 워드프로세서 관련자료': 'Korea Chamber of Commerce and Industry: Word Processor materials',
+    '대한상공회의소 비서 시험안내(출제기준)': 'Korea Chamber of Commerce and Industry: Secretary exam guide (exam standards)',
+    '한국산업인력공단 Q-Net 자료실 출제기준(사무자동화산업기사)': 'HRDK Q-Net library: exam standards (Office Automation Industrial Engineer)',
+    '개념 카드와 연습문제는 출제기준을 바탕으로 새로 구성한 학습 자료입니다. 기출문제와 공개 문제의 지문·보기·정답은 수록하지 않습니다. 각 카드에 참고한 공개 자료의 주소를 기록해 두었습니다.':
+      'Concept cards and practice questions are newly composed study material based on the exam standards. Question text, choices and answers from past and published exams are not included. Each card records the address of the public material it refers to.',
+    '학습 보조용 자료입니다. 시험 일정과 출제기준은 시행기관의 최신 공고를 확인하세요. 오류를 발견하면 지원 페이지의 이메일로 알려 주세요.':
+      'This is supplementary study material. Check the exam bodies’ latest notices for exam dates and standards. If you find an error, please let us know at the email address on the support page.',
     '포켓 기술지도사': 'Pocket Technology Consultant',
     '한국 기술지도사 시험 학습': 'Study for Korea’s technology consultant exam',
     '포켓 기술지도사 · 지원 · WhiteSheep Game Studio': 'Pocket Technology Consultant · Support · WhiteSheep Game Studio',
