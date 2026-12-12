@@ -684,5 +684,41 @@
     "icon": "/assets/pocket-technology-consultant/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-10",
     "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-equipment-operator",
+    "name": "포켓 운전기능사",
+    "tagline": "한국 운전기능사 필기시험 학습",
+    "description": "한국 운전기능사 필기시험 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-equipment-operator/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-12",
+    "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-urban-planning",
+    "name": "포켓 도시계획기사",
+    "tagline": "한국 도시계획기사·기술사 시험 학습",
+    "description": "한국 도시계획기사·기술사 시험 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-urban-planning/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-12",
+    "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-office",
+    "name": "포켓 사무자격(컴활)",
+    "tagline": "한국 사무 분야 국가기술자격 학습",
+    "description": "한국 사무 분야 국가기술자격 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-office/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-12",
+    "status_label": "출시 예정"
   }
 ]
