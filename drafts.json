@@ -1080,27 +1080,6 @@
     }
   },
   {
-    "slug": "pocket-jp-financial-planning",
-    "app_id": "app-176",
-    "name": "포켓 일본FP기능사",
-    "application_id": "com.whitesheep0601.pocketjpfinancialplanning",
-    "lane": "japan_separate",
-    "status": "draft",
-    "localized_names": {
-      "ko": "포켓 일본FP기능사",
-      "ja": "ポケットFP技能士",
-      "en": "Pocket Japan Financial Planning Skills"
-    }
-  },
-  {
-    "slug": "pocket-computerized-accounting",
-    "app_id": "app-177",
-    "name": "포켓 전산회계운용사",
-    "application_id": "com.whitesheep0601.pocketcomputerizedaccounting",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
     "slug": "pocket-food-safety",
     "app_id": "app-178",
     "name": "포켓 식품안전기사",
