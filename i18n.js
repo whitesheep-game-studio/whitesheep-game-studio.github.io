@@ -1,5 +1,7 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '회원가입이 없고 학습 기록을 운영자의 서버로 보내지 않습니다. 앱은 광고와 분석 도구를 쓰지 않습니다. 학습 기능은 모두 무료이며, 선택형 개발자 응원 상품만 App Store 또는 Google Play의 인앱 결제로 제공합니다.':
+      '会員登録はなく、学習記録を運営者のサーバーに送信しません。アプリは広告や分析ツールを使いません。学習機能はすべて無料で、任意の開発者応援商品のみをApp StoreまたはGoogle Playのアプリ内課金で提供します。',
     '포켓 일본회계사, 세리사': 'ポケット公認会計士・税理士',
     '일본 공인회계사·세리사 시험 학습': '公認会計士・税理士試験の学習',
     '일본 FP기능사 1급·2급 시험 학습': 'FP技能士1級・2級試験の学習',
@@ -3250,6 +3252,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       '通読計画、画面の文言と案内文はWhiteSheep Game Studioの資料です。解説・黙想・クイズなど聖書内容の解釈は掲載していません。読書記録とメモは端末内にのみ保存されます。'
   },
   en: {
+    '회원가입이 없고 학습 기록을 운영자의 서버로 보내지 않습니다. 앱은 광고와 분석 도구를 쓰지 않습니다. 학습 기능은 모두 무료이며, 선택형 개발자 응원 상품만 App Store 또는 Google Play의 인앱 결제로 제공합니다.':
+      'There is no sign-up, and study records are not sent to the operator’s servers. The app uses no advertising or analytics tools. All study features are free; only optional developer tips are offered, through App Store or Google Play in-app purchase.',
     '포켓 일본회계사, 세리사': 'Pocket Japan CPA & Tax Accountant',
     '일본 공인회계사·세리사 시험 학습': 'Study for the Japanese CPA and Certified Tax Accountant exams',
     '일본 FP기능사 1급·2급 시험 학습': 'Study for the Japanese Grade 1 and 2 Financial Planning Skills exams',
