@@ -6,6 +6,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       '1.1.0から、学習画面の下部にGoogle AdMobのバナー広告を表示します。ホーム画面に広告はありません。アプリは非パーソナライズ広告をリクエストし、iOSでは広告識別子のトラッキング許可は求めません。AndroidではGoogleが広告IDを処理することがあります。必要な地域ではGoogleの同意案内が表示されることがあります。',
     'iOS 1.1.0부터 학습 화면 하단에 Google AdMob 배너 광고를 표시합니다. 홈 화면에는 광고가 없습니다. 앱은 비개인화 광고를 요청하며 광고 식별자 추적 권한을 요청하지 않습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다. Android 버전에는 광고가 없습니다.':
       'iOS 1.1.0から、学習画面の下部にGoogle AdMobのバナー広告を表示します。ホーム画面に広告はありません。アプリは非パーソナライズ広告をリクエストし、広告識別子のトラッキング許可は求めません。必要な地域ではGoogleの同意案内が表示されることがあります。Android版に広告はありません。',
+    'iOS·Android 1.1.0부터 학습 화면 하단에 Google AdMob 배너 광고를 표시합니다. 홈 화면에는 광고가 없습니다. 앱은 비개인화 광고를 요청하며 iOS에서는 광고 식별자 추적 권한을 요청하지 않습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다. Android에서는 Google 광고 SDK가 광고 ID와 기기 정보를 광고 제공·측정·부정 방지에 사용할 수 있습니다.':
+      'iOS・Android 1.1.0から、学習画面の下部にGoogle AdMobのバナー広告を表示します。ホーム画面に広告はありません。アプリは非パーソナライズ広告をリクエストし、iOSでは広告識別子のトラッキング許可を求めません。必要な地域ではGoogleの同意案内が表示されることがあります。AndroidではGoogle広告SDKが広告IDと端末情報を広告の配信・測定・不正防止に使うことがあります。',
     '광고를 요청하고 표시할 때 Google은 IP 주소와 이를 통한 대략적인 위치, 기기 정보와 식별자, 광고 노출·클릭 같은 상호작용, 진단 정보를 처리할 수 있습니다. 스튜디오는 학습 기록을 광고 서비스에 보내지 않습니다. 광고가 표시되지 않아도 모든 학습 기능을 이용할 수 있습니다.':
       '広告のリクエストと表示の際、GoogleはIPアドレスとそこから推定するおおよその位置情報、端末情報と識別子、広告の表示・クリックなどの操作、診断情報を処理することがあります。スタジオが学習記録を広告サービスに送ることはありません。広告が表示されなくても、すべての学習機能を利用できます。',
     '유료 기능은 없으며, 앱 안의 개발자 응원은 선택 사항입니다.': '有料機能はなく、アプリ内の開発者支援は任意です。',
@@ -3270,6 +3272,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       'From version 1.1.0, a Google AdMob banner ad appears at the bottom of study screens. The home screen has no ads. The app requests non-personalised ads and does not ask for tracking permission on iOS. On Android, Google may process the advertising ID. Where required, Google may show a consent message.',
     'iOS 1.1.0부터 학습 화면 하단에 Google AdMob 배너 광고를 표시합니다. 홈 화면에는 광고가 없습니다. 앱은 비개인화 광고를 요청하며 광고 식별자 추적 권한을 요청하지 않습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다. Android 버전에는 광고가 없습니다.':
       'From iOS 1.1.0, a Google AdMob banner ad appears at the bottom of study screens. The home screen has no ads. The app requests non-personalised ads and does not ask for permission to track the advertising identifier. Where required, Google may show a consent message. The Android version has no ads.',
+    'iOS·Android 1.1.0부터 학습 화면 하단에 Google AdMob 배너 광고를 표시합니다. 홈 화면에는 광고가 없습니다. 앱은 비개인화 광고를 요청하며 iOS에서는 광고 식별자 추적 권한을 요청하지 않습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다. Android에서는 Google 광고 SDK가 광고 ID와 기기 정보를 광고 제공·측정·부정 방지에 사용할 수 있습니다.':
+      'From iOS and Android 1.1.0, a Google AdMob banner ad appears at the bottom of study screens. The home screen has no ads. The app requests non-personalised ads and on iOS does not ask for permission to track the advertising identifier. Where required, Google may show a consent message. On Android, the Google ads SDK may use the advertising ID and device information to serve and measure ads and prevent fraud.',
     '광고를 요청하고 표시할 때 Google은 IP 주소와 이를 통한 대략적인 위치, 기기 정보와 식별자, 광고 노출·클릭 같은 상호작용, 진단 정보를 처리할 수 있습니다. 스튜디오는 학습 기록을 광고 서비스에 보내지 않습니다. 광고가 표시되지 않아도 모든 학습 기능을 이용할 수 있습니다.':
       'When an ad is requested and shown, Google may process the IP address and the approximate location derived from it, device information and identifiers, interactions such as ad views and taps, and diagnostic information. The studio does not send your study records to advertising services. All study features work even if no ad appears.',
     '유료 기능은 없으며, 앱 안의 개발자 응원은 선택 사항입니다.': 'There are no paid features, and the in-app developer tips are optional.',
