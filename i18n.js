@@ -1,5 +1,7 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '메뉴에서 보상형 광고를 보면 24시간 동안 배너를 숨길 수 있습니다. 광고 제거(평생) 상품은 한 번 구매하면 배너를 계속 숨기며 구매 복원을 지원합니다. 모든 학습 기능은 구매 없이 이용할 수 있고, 개발자 응원은 선택 사항입니다.':
+      'メニューからリワード広告を見ると24時間バナーを非表示にできます。広告削除（永久）は一度の購入でバナーを非表示にし続け、購入の復元に対応しています。すべての学習機能は購入しなくても利用でき、開発者支援は任意です。',
     'iOS 1.1.0부터 학습 화면 하단에 Google AdMob 배너 광고를 표시합니다. 홈 화면에는 광고가 없습니다. 앱은 비개인화 광고를 요청하며 광고 식별자 추적 권한을 요청하지 않습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다. Android 버전에는 광고가 없습니다.':
       'iOS 1.1.0から、学習画面の下部にGoogle AdMobのバナー広告を表示します。ホーム画面に広告はありません。アプリは非パーソナライズ広告をリクエストし、広告識別子のトラッキング許可は求めません。必要な地域ではGoogleの同意案内が表示されることがあります。Android版に広告はありません。',
     '광고를 요청하고 표시할 때 Google은 IP 주소와 이를 통한 대략적인 위치, 기기 정보와 식별자, 광고 노출·클릭 같은 상호작용, 진단 정보를 처리할 수 있습니다. 스튜디오는 학습 기록을 광고 서비스에 보내지 않습니다. 광고가 표시되지 않아도 모든 학습 기능을 이용할 수 있습니다.':
@@ -3258,6 +3260,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       '通読計画、画面の文言と案内文はWhiteSheep Game Studioの資料です。解説・黙想・クイズなど聖書内容の解釈は掲載していません。読書記録とメモは端末内にのみ保存されます。'
   },
   en: {
+    '메뉴에서 보상형 광고를 보면 24시간 동안 배너를 숨길 수 있습니다. 광고 제거(평생) 상품은 한 번 구매하면 배너를 계속 숨기며 구매 복원을 지원합니다. 모든 학습 기능은 구매 없이 이용할 수 있고, 개발자 응원은 선택 사항입니다.':
+      'You can hide the banner for 24 hours by watching a rewarded ad from the menu. Lifetime ad removal is a one-time purchase that keeps the banner hidden and can be restored. All study features are available without any purchase, and developer tips are optional.',
     'iOS 1.1.0부터 학습 화면 하단에 Google AdMob 배너 광고를 표시합니다. 홈 화면에는 광고가 없습니다. 앱은 비개인화 광고를 요청하며 광고 식별자 추적 권한을 요청하지 않습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다. Android 버전에는 광고가 없습니다.':
       'From iOS 1.1.0, a Google AdMob banner ad appears at the bottom of study screens. The home screen has no ads. The app requests non-personalised ads and does not ask for permission to track the advertising identifier. Where required, Google may show a consent message. The Android version has no ads.',
     '광고를 요청하고 표시할 때 Google은 IP 주소와 이를 통한 대략적인 위치, 기기 정보와 식별자, 광고 노출·클릭 같은 상호작용, 진단 정보를 처리할 수 있습니다. 스튜디오는 학습 기록을 광고 서비스에 보내지 않습니다. 광고가 표시되지 않아도 모든 학습 기능을 이용할 수 있습니다.':
