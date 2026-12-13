@@ -1,5 +1,81 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '포켓 일본회계사, 세리사': 'ポケット公認会計士・税理士',
+    '일본 공인회계사·세리사 시험 학습': '日本の公認会計士・税理士試験の学習',
+    '일본 FP기능사 1급·2급 시험 학습': 'FP技能士1級・2級試験の学習',
+    '전산회계운용사·전산세무·TAT·ERP정보관리사 시험 학습': '韓国の電算会計運用士・電算税務・TAT・ERP情報管理士試験の学習',
+    '포켓 일본FP기능사 서비스 이용약관': 'ポケットFP技能士 サービス利用規約',
+    '포켓 전산회계운용사 서비스 이용약관': 'ポケット電算会計運用士 サービス利用規約',
+    '포켓 일본회계사, 세리사 서비스 이용약관': 'ポケット公認会計士・税理士 サービス利用規約',
+    '포켓 일본회계사, 세리사 · WhiteSheep Game Studio': 'ポケット公認会計士・税理士 · WhiteSheep Game Studio',
+    '포켓 일본회계사, 세리사 · 지원 · WhiteSheep Game Studio': 'ポケット公認会計士・税理士 · サポート · WhiteSheep Game Studio',
+    '포켓 일본회계사, 세리사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット公認会計士・税理士 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 일본회계사, 세리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット公認会計士・税理士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 일본회계사, 세리사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット公認会計士・税理士 · サービス利用規約 · WhiteSheep Game Studio',
+    '최종 갱신 2026년 12월 13일': '最終更新 2026年12月13日',
+    '전체 48개': '全48件',
+    '법령과 회계기준': '法令と会計基準',
+    국세청: '国税庁（韓国）',
+    'Q-Net 전산회계운용사 1급': 'Q-Net 電算会計運用士1級',
+    'Q-Net 전산회계운용사 2급': 'Q-Net 電算会計運用士2級',
+    'Q-Net 전산회계운용사 3급': 'Q-Net 電算会計運用士3級',
+    '대한상공회의소 전산회계운용사 시험 안내': '大韓商工会議所 電算会計運用士 試験案内',
+    '한국세무사회 전산세무회계 자격시험': '韓国税理士会 電算税務会計資格試験',
+    '한국공인회계사회 AT 자격시험(TAT)': '韓国公認会計士会 AT資格試験（TAT）',
+    '한국생산성본부 ERP정보관리사': '韓国生産性本部 ERP情報管理士',
+    '1급·2급 파이낸셜 플래닝 기능사(FP技能士) 시험의 출제 범위를 기준으로 학습 내용을 구성합니다.':
+      '1級・2級ファイナンシャル・プランニング技能士試験の出題範囲に沿って学習内容を構成しています。',
+    '학습 내용은 일본어를 기준으로 하며, 표시 언어는 설정에서 한국어·영어·일본어 중에 고를 수 있습니다.':
+      '学習内容は日本語を基準としており、表示言語は設定で韓国語・英語・日本語から選べます。',
+    '시험 일정과 출제 범위, 세제와 사회보험 제도는 바뀔 수 있으니 시험 전에 일본FP협회와 금융재정사정연구회의 최신 안내를 확인하세요.':
+      '試験日程、出題範囲、税制や社会保険制度は変わることがあります。受験前に日本FP協会と金融財政事情研究会の最新の案内をご確認ください。',
+    '이 앱은 비공식 학습 앱이며 세무·투자·보험에 관한 개별 상담을 대신하지 않습니다.':
+      'このアプリは非公式の学習アプリであり、税務・投資・保険に関する個別の相談に代わるものではありません。',
+    '이 앱은 비공식 학습 앱이며 세무·회계 자문을 대신하지 않습니다.': 'このアプリは非公式の学習アプリであり、税務・会計の助言に代わるものではありません。',
+    '학습 기능은 모두 무료입니다. 개발자 응원이 제공되는 경우 선택 사항이며, 환불은 App Store 또는 Google Play의 절차를 따릅니다.':
+      '学習機能はすべて無料です。開発者への応援が用意されている場合は任意で、返金はApp StoreまたはGoogle Playの手続きに従います。',
+    '회원가입이 없고 학습 기록을 운영자의 서버로 보내지 않습니다. 앱은 광고와 분석 도구를 쓰지 않으며 학습 기능은 모두 무료입니다.':
+      '会員登録はなく、学習記録を運営者のサーバーに送信しません。アプリは広告や分析ツールを使わず、学習機能はすべて無料です。',
+    '응시할 자격은 자격 선택 화면에서 고를 수 있습니다. 전산회계운용사 1·2·3급, 전산세무 1급, TAT 1급, ERP정보관리사 회계 1급·인사 1급을 수록합니다.':
+      '受験する資格は資格選択画面で選べます。電算会計運用士1・2・3級、電算税務1級、TAT 1級、ERP情報管理士 会計1級・人事1級を収録しています。',
+    '실기 시험용 회계 프로그램은 앱에 포함되지 않습니다. 실기 연습은 시행기관이 안내하는 프로그램으로 하세요.':
+      '実技試験用の会計ソフトはアプリに含まれていません。実技の練習は実施機関が案内するソフトで行ってください。',
+    '시험 일정과 출제기준, 실기 프로그램은 바뀔 수 있으니 시험 전에 각 시행기관의 최신 공고를 확인하세요.':
+      '試験日程、出題基準、実技用ソフトは変わることがあります。受験前に各実施機関の最新の公告をご確認ください。',
+    '응시 종목에서 공인회계사 시험과 세리사 시험 중 공부할 시험과 과목을 고를 수 있습니다.': '受験種目で、公認会計士試験と税理士試験のうち学習する試験と科目を選べます。',
+    '학습 내용은 일본어로 표시됩니다. 일본어 학습 표시에서 후리가나, 한국어·영어 번역, 한글 발음과 로마자를 켜고 끌 수 있습니다.':
+      '学習内容は日本語で表示されます。日本語学習表示で、ふりがな、韓国語・英語の訳、ハングルの読みとローマ字をオン・オフできます。',
+    '시험 일정과 출제 범위, 세법은 바뀔 수 있으니 시험 전에 공인회계사·감사심사회와 국세청의 최신 안내를 확인하세요.':
+      '試験日程、出題範囲、税法は変わることがあります。受験前に公認会計士・監査審査会と国税庁の最新の案内をご確認ください。',
+    '일본 FP기능사(ファイナンシャル・プランニング技能士) 1급·2급 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.':
+      '1級・2級ファイナンシャル・プランニング技能士試験の受験者向けの非公式学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 일본 후생노동성, 일본FP협회, 금융재정사정연구회를 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 세무·투자·보험·법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、厚生労働省、日本FP協会、金融財政事情研究会をはじめとする政府機関や試験実施機関を代表するものではなく、これらと提携もしていません。合格を保証するものではなく、税務・投資・保険・法律の助言でもありません。',
+    'FP기능사는 일본의 국가 검정인 기능검정이며, 일본FP협회와 금융재정사정연구회가 지정 시험기관으로 시행합니다. 목차와 수록 범위는 두 기관이 공개한 시험 안내와 일본FP협회의 급수별 출제 범위를 따릅니다.':
+      'FP技能士は国家検定である技能検定で、日本FP協会と金融財政事情研究会が指定試験機関として実施しています。目次と収録範囲は、両機関が公開している試験案内と日本FP協会の級別の出題範囲に従います。',
+    '세제, 사회보험, 민법 등 법령에 관한 내용은 e-Gov 법령검색에 공개된 일본의 현행 법령을 바탕으로 합니다. 법령과 제도는 개정될 수 있으므로 시험 전에 현행 조문과 시행기관이 안내하는 법령 기준일을 확인하세요.':
+      '税制、社会保険、民法などの法令に関する内容は、e-Gov法令検索で公開されている日本の現行法令に基づいています。法令や制度は改正されることがあるため、受験前に現行の条文と実施機関が案内する法令基準日をご確認ください。',
+    '개념 설명, 연습문제와 해설은 공개된 출제 범위와 법령을 바탕으로 새로 구성한 학습 자료입니다. 기출문제와 수험서의 문장은 싣지 않습니다.':
+      '概念の説明、練習問題と解説は、公開されている出題範囲と法令をもとに新たに構成した学習資料です。過去問題や受験参考書の文章は収録していません。',
+    '전산회계운용사 1·2·3급과 전산세무 1급, TAT 1급, ERP정보관리사 회계·인사 1급 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.':
+      '電算会計運用士1・2・3級、電算税務1級、TAT 1級、ERP情報管理士 会計・人事1級の受験者向けの非公式学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 대한상공회의소, 한국산업인력공단(Q-Net), 한국세무사회, 한국공인회계사회, 한국생산성본부를 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 세무·회계 자문이 아닙니다. 각 자격과 회계 프로그램의 명칭은 해당 기관과 권리자의 것입니다.':
+      'WhiteSheep Game Studioが独自に制作しており、大韓商工会議所、韓国産業人力公団（Q-Net）、韓国税理士会、韓国公認会計士会、韓国生産性本部をはじめとする政府機関や試験実施機関を代表するものではなく、これらと提携もしていません。合格を保証するものではなく、税務・会計の助言でもありません。各資格と会計ソフトの名称は、それぞれの機関と権利者に帰属します。',
+    '전산회계운용사는 대한상공회의소가 시행하는 국가기술자격입니다. 전산세무, TAT, ERP정보관리사는 각 시행기관이 운영하는 국가공인 민간자격입니다. 시험 과목, 문항 수, 시험 시간과 실기 프로그램은 아래 시행기관의 공식 안내를 따릅니다.':
+      '電算会計運用士は大韓商工会議所が実施する国家技術資格です。電算税務、TAT、ERP情報管理士は、各実施機関が運営する国家公認の民間資格です。試験科目、問題数、試験時間、実技用ソフトは以下の実施機関の公式案内に従います。',
+    '세법에 관한 내용은 국세청과 국가법령정보센터에 공개된 현행 세법을 바탕으로 합니다. 세법은 매년 개정될 수 있으므로 시험 전에 시행기관이 안내하는 세법 적용 기준을 확인하세요.':
+      '税法に関する内容は、韓国の国税庁と国家法令情報センターで公開されている現行税法に基づいています。税法は毎年改正されることがあるため、受験前に実施機関が案内する税法の適用基準をご確認ください。',
+    '개념 설명, 풀이 예제, 연습문제와 해설은 공개된 출제기준, 시행기관 안내와 현행 세법을 바탕으로 새로 구성한 학습 자료입니다. 기출문제와 수험서의 문장은 싣지 않습니다.':
+      '概念の説明、例題、練習問題と解説は、公開されている出題基準、実施機関の案内と現行税法をもとに新たに構成した学習資料です。過去問題や受験参考書の文章は収録していません。',
+    '일본 공인회계사 시험과 세리사(税理士) 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.': '日本の公認会計士試験と税理士試験の受験者向けの非公式学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 일본 금융청, 공인회계사·감사심사회, 국세청, 국세심의회, 일본공인회계사협회, 일본세리사회연합회를 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 세무·회계·법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、金融庁、公認会計士・監査審査会、国税庁、国税審議会、日本公認会計士協会、日本税理士会連合会をはじめとする政府機関や試験実施機関を代表するものではなく、これらと提携もしていません。合格を保証するものではなく、税務・会計・法律の助言でもありません。',
+    '공인회계사 시험은 공인회계사·감사심사회가, 세리사 시험은 국세심의회가 시행합니다. 목차와 수록 범위는 공인회계사·감사심사회가 공표한 출제 범위의 요지와 국세청이 공개한 세리사 시험 안내를 따릅니다.':
+      '公認会計士試験は公認会計士・監査審査会が、税理士試験は国税審議会が実施します。目次と収録範囲は、公認会計士・監査審査会が公表した出題範囲の要旨と、国税庁が公開している税理士試験の案内に従います。',
+    '공인회계사법, 세리사법과 회계·세무 관련 법령은 e-Gov 법령검색에 공개된 현행 법령을, 회계기준은 기업회계기준위원회(ASBJ)가 공표한 기준을 바탕으로 합니다. 법령과 기준은 개정될 수 있으므로 시험 전에 시행기관이 안내하는 기준일을 확인하세요.':
+      '公認会計士法、税理士法、会計・税務関連の法令はe-Gov法令検索で公開されている現行法令に、会計基準は企業会計基準委員会（ASBJ）が公表した基準に基づいています。法令や基準は改正されることがあるため、受験前に実施機関が案内する基準日をご確認ください。',
+    '개념 설명, 연습문제와 해설은 공표된 출제 범위, 법령과 회계기준을 바탕으로 새로 구성한 학습 자료입니다. 기출문제와 수험서의 문장은 싣지 않습니다.':
+      '概念の説明、練習問題と解説は、公表された出題範囲、法令と会計基準をもとに新たに構成した学習資料です。過去問題や受験参考書の文章は収録していません。',
     '서비스 이용약관': 'サービス利用規約',
     '계정과 데이터 삭제': 'アカウントとデータの削除',
     '비제휴·면책 고지': '非提携・免責のお知らせ',
@@ -1208,7 +1284,6 @@ window.WHITESHEEP_TRANSLATIONS = {
       '資格別学習の科目・項目は、公式の出題基準を確保する前にアプリの動作を確認するためのサンプル構造で、公式の出題基準ではありません。試験情報はQ-Netと韓国保健医療人国家試験院の最新の公告でご確認ください。このアプリは試験実施機関の公式サービスではありません。',
     '적을 만들기 위해 이 컴퓨터 전체의 CPU 사용률과 메모리 사용률을 몇 초마다 읽습니다. CPU 사용률은 Windows에 들어 있는 typeperf 도구로, 메모리 사용률은 운영체제 정보로 확인합니다. 어떤 프로그램을 쓰는지는 읽지 않으며, 읽은 값은 게임 안에서만 쓰고 저장하거나 전송하지 않습니다.':
       '敵を出現させるため、このパソコン全体のCPU使用率とメモリ使用率を数秒ごとに読み取ります。CPU使用率はWindowsに含まれるtypeperfツールで、メモリ使用率はOSの情報で確認します。どのプログラムを使っているかは読み取らず、読み取った値はゲーム内でのみ使い、保存も送信もしません。',
-    '전체 45개': '全45件',
     '조립품을 돌려 보며 나사를 빼고, 정해진 이동 횟수 안에 부품을 모두 떨어뜨리는 3D 퍼즐 게임입니다.':
       '組み立て品を回しながらネジを外し、決められた手数以内に部品をすべて落とす3Dパズルゲームです。',
     '진행 중인 판의 자동 저장, 지금까지 본 결말 목록과 화면 언어 선택이 이 기기에 저장됩니다.':
@@ -3175,6 +3250,84 @@ window.WHITESHEEP_TRANSLATIONS = {
       '通読計画、画面の文言と案内文はWhiteSheep Game Studioの資料です。解説・黙想・クイズなど聖書内容の解釈は掲載していません。読書記録とメモは端末内にのみ保存されます。'
   },
   en: {
+    '포켓 일본회계사, 세리사': 'Pocket Japan CPA & Tax Accountant',
+    '일본 공인회계사·세리사 시험 학습': 'Study for the Japanese CPA and Certified Tax Accountant exams',
+    '일본 FP기능사 1급·2급 시험 학습': 'Study for the Japanese Grade 1 and 2 Financial Planning Skills exams',
+    '전산회계운용사·전산세무·TAT·ERP정보관리사 시험 학습': 'Study for the Korean Computerized Accounting, Computerized Tax, TAT and ERP Information Manager exams',
+    '포켓 일본FP기능사 서비스 이용약관': 'Pocket Japan Financial Planning Skills Terms of Service',
+    '포켓 전산회계운용사 서비스 이용약관': 'Pocket Computerized Accounting Specialist Terms of Service',
+    '포켓 일본회계사, 세리사 서비스 이용약관': 'Pocket Japan CPA & Tax Accountant Terms of Service',
+    '포켓 일본회계사, 세리사 · WhiteSheep Game Studio': 'Pocket Japan CPA & Tax Accountant · WhiteSheep Game Studio',
+    '포켓 일본회계사, 세리사 · 지원 · WhiteSheep Game Studio': 'Pocket Japan CPA & Tax Accountant · Support · WhiteSheep Game Studio',
+    '포켓 일본회계사, 세리사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Japan CPA & Tax Accountant · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 일본회계사, 세리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Japan CPA & Tax Accountant · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 일본회계사, 세리사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Japan CPA & Tax Accountant · Terms of Service · WhiteSheep Game Studio',
+    '최종 갱신 2026년 12월 13일': 'Last updated 13 December 2026',
+    '전체 48개': '48 total',
+    '법령과 회계기준': 'Laws and accounting standards',
+    국세청: 'National Tax Service (Korea)',
+    'Q-Net 전산회계운용사 1급': 'Q-Net Computerized Accounting Specialist Grade 1',
+    'Q-Net 전산회계운용사 2급': 'Q-Net Computerized Accounting Specialist Grade 2',
+    'Q-Net 전산회계운용사 3급': 'Q-Net Computerized Accounting Specialist Grade 3',
+    '대한상공회의소 전산회계운용사 시험 안내': 'Korea Chamber of Commerce and Industry: Computerized Accounting Specialist exam guide',
+    '한국세무사회 전산세무회계 자격시험': 'Korean Association of Certified Public Tax Accountants: Computerized Tax and Accounting exams',
+    '한국공인회계사회 AT 자격시험(TAT)': 'Korean Institute of Certified Public Accountants: AT exams (TAT)',
+    '한국생산성본부 ERP정보관리사': 'Korea Productivity Center: ERP Information Manager',
+    '1급·2급 파이낸셜 플래닝 기능사(FP技能士) 시험의 출제 범위를 기준으로 학습 내용을 구성합니다.':
+      'Study content is organized around the published scope of the Grade 1 and Grade 2 Financial Planning Skills (FP技能士) exams.',
+    '학습 내용은 일본어를 기준으로 하며, 표시 언어는 설정에서 한국어·영어·일본어 중에 고를 수 있습니다.':
+      'Study content is based on Japanese. You can choose Korean, English or Japanese as the display language in Settings.',
+    '시험 일정과 출제 범위, 세제와 사회보험 제도는 바뀔 수 있으니 시험 전에 일본FP협회와 금융재정사정연구회의 최신 안내를 확인하세요.':
+      'Exam dates, the exam scope, tax rules and social insurance systems can change. Check the latest guidance from the Japan Association for Financial Planners and the Kinzai Institute for Financial Affairs before your exam.',
+    '이 앱은 비공식 학습 앱이며 세무·투자·보험에 관한 개별 상담을 대신하지 않습니다.':
+      'This is an unofficial study app and does not replace individual advice on tax, investment or insurance.',
+    '이 앱은 비공식 학습 앱이며 세무·회계 자문을 대신하지 않습니다.': 'This is an unofficial study app and does not replace tax or accounting advice.',
+    '학습 기능은 모두 무료입니다. 개발자 응원이 제공되는 경우 선택 사항이며, 환불은 App Store 또는 Google Play의 절차를 따릅니다.':
+      'All study features are free. Where developer tips are offered they are optional, and refunds follow the App Store or Google Play procedures.',
+    '회원가입이 없고 학습 기록을 운영자의 서버로 보내지 않습니다. 앱은 광고와 분석 도구를 쓰지 않으며 학습 기능은 모두 무료입니다.':
+      'There is no sign-up, and study records are not sent to the operator’s servers. The app uses no advertising or analytics tools, and all study features are free.',
+    '응시할 자격은 자격 선택 화면에서 고를 수 있습니다. 전산회계운용사 1·2·3급, 전산세무 1급, TAT 1급, ERP정보관리사 회계 1급·인사 1급을 수록합니다.':
+      'Choose your exam on the qualification screen. The app covers Computerized Accounting Specialist Grades 1–3, Computerized Tax Grade 1, TAT Grade 1, and ERP Information Manager Accounting Grade 1 and HR Grade 1.',
+    '실기 시험용 회계 프로그램은 앱에 포함되지 않습니다. 실기 연습은 시행기관이 안내하는 프로그램으로 하세요.':
+      'The accounting software used in the practical exams is not included in the app. Practise with the software named by each exam body.',
+    '시험 일정과 출제기준, 실기 프로그램은 바뀔 수 있으니 시험 전에 각 시행기관의 최신 공고를 확인하세요.':
+      'Exam dates, exam standards and practical-exam software can change. Check each exam body’s latest notice before your exam.',
+    '응시 종목에서 공인회계사 시험과 세리사 시험 중 공부할 시험과 과목을 고를 수 있습니다.':
+      'Under Exam selection, choose whether to study for the CPA exam or the Certified Tax Accountant exam, and which subjects.',
+    '학습 내용은 일본어로 표시됩니다. 일본어 학습 표시에서 후리가나, 한국어·영어 번역, 한글 발음과 로마자를 켜고 끌 수 있습니다.':
+      'Study content is shown in Japanese. Japanese reading aids let you turn furigana, Korean or English translations, Hangul readings and romaji on or off.',
+    '시험 일정과 출제 범위, 세법은 바뀔 수 있으니 시험 전에 공인회계사·감사심사회와 국세청의 최신 안내를 확인하세요.':
+      'Exam dates, the exam scope and tax law can change. Check the latest guidance from the Certified Public Accountants and Auditing Oversight Board and the National Tax Agency before your exam.',
+    '일본 FP기능사(ファイナンシャル・プランニング技能士) 1급·2급 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for candidates preparing for the Japanese Grade 1 and Grade 2 Financial Planning Skills (ファイナンシャル・プランニング技能士) exams.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 일본 후생노동성, 일본FP협회, 금융재정사정연구회를 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 세무·투자·보험·법률 자문이 아닙니다.':
+      'Made independently by WhiteSheep Game Studio. It does not represent and is not affiliated with Japan’s Ministry of Health, Labour and Welfare, the Japan Association for Financial Planners, the Kinzai Institute for Financial Affairs or any other government body or exam body. It does not guarantee a pass and is not tax, investment, insurance or legal advice.',
+    'FP기능사는 일본의 국가 검정인 기능검정이며, 일본FP협회와 금융재정사정연구회가 지정 시험기관으로 시행합니다. 목차와 수록 범위는 두 기관이 공개한 시험 안내와 일본FP협회의 급수별 출제 범위를 따릅니다.':
+      'The Financial Planning Skills test is a national skills test (技能検定) in Japan, run by the Japan Association for Financial Planners and the Kinzai Institute for Financial Affairs as designated testing bodies. The outline and scope follow the exam guides both bodies publish and the Japan Association for Financial Planners’ scope for each grade.',
+    '세제, 사회보험, 민법 등 법령에 관한 내용은 e-Gov 법령검색에 공개된 일본의 현행 법령을 바탕으로 합니다. 법령과 제도는 개정될 수 있으므로 시험 전에 현행 조문과 시행기관이 안내하는 법령 기준일을 확인하세요.':
+      'Content on tax, social insurance, civil law and other legislation is based on current Japanese law published on e-Gov Law Search. Laws and systems can be amended, so check the current provisions and the law reference date announced by the exam bodies before your exam.',
+    '개념 설명, 연습문제와 해설은 공개된 출제 범위와 법령을 바탕으로 새로 구성한 학습 자료입니다. 기출문제와 수험서의 문장은 싣지 않습니다.':
+      'Concept explanations, practice questions and explanations are newly written study materials based on the published exam scope and legislation. They do not include text from past exam papers or exam-prep books.',
+    '전산회계운용사 1·2·3급과 전산세무 1급, TAT 1급, ERP정보관리사 회계·인사 1급 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for candidates preparing for the Korean Computerized Accounting Specialist Grades 1–3, Computerized Tax Grade 1, TAT Grade 1 and ERP Information Manager Accounting and HR Grade 1 exams.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 대한상공회의소, 한국산업인력공단(Q-Net), 한국세무사회, 한국공인회계사회, 한국생산성본부를 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 세무·회계 자문이 아닙니다. 각 자격과 회계 프로그램의 명칭은 해당 기관과 권리자의 것입니다.':
+      'Made independently by WhiteSheep Game Studio. It does not represent and is not affiliated with the Korea Chamber of Commerce and Industry, HRD Korea (Q-Net), the Korean Association of Certified Public Tax Accountants, the Korean Institute of Certified Public Accountants, the Korea Productivity Center or any other government body or exam body. It does not guarantee a pass and is not tax or accounting advice. Qualification and accounting software names belong to their respective bodies and rights holders.',
+    '전산회계운용사는 대한상공회의소가 시행하는 국가기술자격입니다. 전산세무, TAT, ERP정보관리사는 각 시행기관이 운영하는 국가공인 민간자격입니다. 시험 과목, 문항 수, 시험 시간과 실기 프로그램은 아래 시행기관의 공식 안내를 따릅니다.':
+      'The Computerized Accounting Specialist is a national technical qualification run by the Korea Chamber of Commerce and Industry. Computerized Tax, TAT and ERP Information Manager are state-accredited private qualifications run by their exam bodies. Subjects, question counts, exam times and practical-exam software follow the official guidance from the bodies below.',
+    '세법에 관한 내용은 국세청과 국가법령정보센터에 공개된 현행 세법을 바탕으로 합니다. 세법은 매년 개정될 수 있으므로 시험 전에 시행기관이 안내하는 세법 적용 기준을 확인하세요.':
+      'Tax content is based on current Korean tax law published by the National Tax Service and the Korea Law Information Center. Tax law can change every year, so check the tax law basis announced by each exam body before your exam.',
+    '개념 설명, 풀이 예제, 연습문제와 해설은 공개된 출제기준, 시행기관 안내와 현행 세법을 바탕으로 새로 구성한 학습 자료입니다. 기출문제와 수험서의 문장은 싣지 않습니다.':
+      'Concept explanations, worked examples, practice questions and explanations are newly written study materials based on the published exam standards, exam-body guidance and current tax law. They do not include text from past exam papers or exam-prep books.',
+    '일본 공인회계사 시험과 세리사(税理士) 시험을 준비하는 수험생을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for candidates preparing for Japan’s CPA exam and Certified Tax Accountant (税理士) exam.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 일본 금융청, 공인회계사·감사심사회, 국세청, 국세심의회, 일본공인회계사협회, 일본세리사회연합회를 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 세무·회계·법률 자문이 아닙니다.':
+      'Made independently by WhiteSheep Game Studio. It does not represent and is not affiliated with Japan’s Financial Services Agency, the Certified Public Accountants and Auditing Oversight Board, the National Tax Agency, the National Tax Council, the Japanese Institute of Certified Public Accountants, the Japan Federation of Certified Public Tax Accountants’ Associations or any other government body or exam body. It does not guarantee a pass and is not tax, accounting or legal advice.',
+    '공인회계사 시험은 공인회계사·감사심사회가, 세리사 시험은 국세심의회가 시행합니다. 목차와 수록 범위는 공인회계사·감사심사회가 공표한 출제 범위의 요지와 국세청이 공개한 세리사 시험 안내를 따릅니다.':
+      'The CPA exam is run by the Certified Public Accountants and Auditing Oversight Board and the Certified Tax Accountant exam by the National Tax Council. The outline and scope follow the Board’s published summary of the exam scope (出題範囲の要旨) and the National Tax Agency’s guide to the tax accountant exam.',
+    '공인회계사법, 세리사법과 회계·세무 관련 법령은 e-Gov 법령검색에 공개된 현행 법령을, 회계기준은 기업회계기준위원회(ASBJ)가 공표한 기준을 바탕으로 합니다. 법령과 기준은 개정될 수 있으므로 시험 전에 시행기관이 안내하는 기준일을 확인하세요.':
+      'The Certified Public Accountants Act, the Certified Public Tax Accountants Act and related accounting and tax laws are based on current law published on e-Gov Law Search, and accounting standards on those issued by the Accounting Standards Board of Japan (ASBJ). Laws and standards can be amended, so check the reference dates announced by the exam bodies before your exam.',
+    '개념 설명, 연습문제와 해설은 공표된 출제 범위, 법령과 회계기준을 바탕으로 새로 구성한 학습 자료입니다. 기출문제와 수험서의 문장은 싣지 않습니다.':
+      'Concept explanations, practice questions and explanations are newly written study materials based on the published exam scope, legislation and accounting standards. They do not include text from past exam papers or exam-prep books.',
     '서비스 이용약관': 'Terms of Service',
     '계정과 데이터 삭제': 'Account and data deletion',
     '비제휴·면책 고지': 'Non-affiliation and disclaimer',
@@ -4399,7 +4552,6 @@ window.WHITESHEEP_TRANSLATIONS = {
       'The subjects and items in qualification study are a sample structure for checking the app before the official exam criteria are secured; they are not the official criteria. Check the latest notices from Q-Net and the Korea Health Personnel Licensing Examination Institute for exam information. This app is not an official service of the exam bodies.',
     '적을 만들기 위해 이 컴퓨터 전체의 CPU 사용률과 메모리 사용률을 몇 초마다 읽습니다. CPU 사용률은 Windows에 들어 있는 typeperf 도구로, 메모리 사용률은 운영체제 정보로 확인합니다. 어떤 프로그램을 쓰는지는 읽지 않으며, 읽은 값은 게임 안에서만 쓰고 저장하거나 전송하지 않습니다.':
       'To spawn enemies, the game reads the total CPU and memory usage of this computer every few seconds. CPU usage comes from the typeperf tool built into Windows and memory usage from operating system information. It does not read which programs you use, and the values are used only inside the game and are neither stored nor transmitted.',
-    '전체 45개': '45 total',
     '조립품을 돌려 보며 나사를 빼고, 정해진 이동 횟수 안에 부품을 모두 떨어뜨리는 3D 퍼즐 게임입니다.':
       'A 3D puzzle game: turn the assembly, pull out screws and drop every part within a set number of moves.',
     '진행 중인 판의 자동 저장, 지금까지 본 결말 목록과 화면 언어 선택이 이 기기에 저장됩니다.':
