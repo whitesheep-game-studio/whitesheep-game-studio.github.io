@@ -1,5 +1,7 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '1.1.0부터 iOS와 Android의 학습 화면 하단에 Google AdMob 배너 광고를 표시합니다. 홈 화면에는 광고가 없습니다. 앱은 비개인화 광고를 요청합니다. iOS에서는 광고 식별자 추적 권한을 요청하지 않으며, Android에서는 광고 SDK가 광고 ID를 광고 게재와 측정, 부정행위 방지에 사용할 수 있습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다.':
+      '1.1.0から、iOSとAndroidの学習画面の下部にGoogle AdMobのバナー広告を表示します。ホーム画面に広告はありません。アプリは非パーソナライズ広告をリクエストします。iOSでは広告識別子のトラッキング許可を求めません。Androidでは広告SDKが広告の配信と測定、不正防止のために広告IDを使用することがあります。必要な地域ではGoogleの同意案内が表示されることがあります。',
     '메뉴에서 보상형 광고를 보면 24시간 동안 배너를 숨길 수 있습니다. 광고 제거(평생) 상품은 한 번 구매하면 배너를 계속 숨기며 구매 복원을 지원합니다. 모든 학습 기능은 구매 없이 이용할 수 있고, 개발자 응원은 선택 사항입니다.':
       'メニューからリワード広告を見ると24時間バナーを非表示にできます。広告削除（永久）は一度の購入でバナーを非表示にし続け、購入の復元に対応しています。すべての学習機能は購入しなくても利用でき、開発者支援は任意です。',
     '1.1.0부터 학습 화면 하단에 Google AdMob 배너 광고를 표시합니다. 홈 화면에는 광고가 없습니다. 앱은 비개인화 광고를 요청하며 iOS에서는 광고 식별자 추적 권한을 요청하지 않습니다. Android에서는 Google이 광고 ID를 처리할 수 있습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다.':
@@ -3266,6 +3268,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       '通読計画、画面の文言と案内文はWhiteSheep Game Studioの資料です。解説・黙想・クイズなど聖書内容の解釈は掲載していません。読書記録とメモは端末内にのみ保存されます。'
   },
   en: {
+    '1.1.0부터 iOS와 Android의 학습 화면 하단에 Google AdMob 배너 광고를 표시합니다. 홈 화면에는 광고가 없습니다. 앱은 비개인화 광고를 요청합니다. iOS에서는 광고 식별자 추적 권한을 요청하지 않으며, Android에서는 광고 SDK가 광고 ID를 광고 게재와 측정, 부정행위 방지에 사용할 수 있습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다.':
+      'From version 1.1.0, a Google AdMob banner ad appears at the bottom of study screens on iOS and Android. The home screen has no ads. The app requests non-personalised ads. On iOS it does not ask for permission to track the advertising identifier; on Android the ads SDK may use the advertising ID to serve and measure ads and to prevent fraud. Where required, Google may show a consent message.',
     '메뉴에서 보상형 광고를 보면 24시간 동안 배너를 숨길 수 있습니다. 광고 제거(평생) 상품은 한 번 구매하면 배너를 계속 숨기며 구매 복원을 지원합니다. 모든 학습 기능은 구매 없이 이용할 수 있고, 개발자 응원은 선택 사항입니다.':
       'You can hide the banner for 24 hours by watching a rewarded ad from the menu. Lifetime ad removal is a one-time purchase that keeps the banner hidden and can be restored. All study features are available without any purchase, and developer tips are optional.',
     '1.1.0부터 학습 화면 하단에 Google AdMob 배너 광고를 표시합니다. 홈 화면에는 광고가 없습니다. 앱은 비개인화 광고를 요청하며 iOS에서는 광고 식별자 추적 권한을 요청하지 않습니다. Android에서는 Google이 광고 ID를 처리할 수 있습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다.':
