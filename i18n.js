@@ -1,14 +1,14 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
-    '메뉴에서 원할 때 보상형 광고를 끝까지 보면 24시간 동안 배너를 표시하지 않으며, 그 종료 시각은 기기에 저장됩니다. 광고 제거(평생)를 한 번 구매하면 배너를 계속 표시하지 않고, 개발자 응원하기 화면에서 구매를 복원할 수 있습니다.':
-      'メニューから希望するときにリワード広告を最後まで見ると、24時間バナーを表示しません。終了時刻は端末に保存されます。広告の削除(買い切り)を一度購入するとバナーは表示されなくなり、「開発者を応援」画面で購入を復元できます。',
-    '유료 상품은 선택 사항인 광고 제거와 개발자 응원이며, 구매하지 않아도 모든 학습 기능을 이용할 수 있습니다.':
-      '有料の商品は任意の広告削除と開発者支援で、購入しなくてもすべての学習機能を利用できます。',
+    '메뉴에서 보상형 광고를 보면 24시간 동안 배너를 숨길 수 있습니다. 광고 제거(평생) 상품은 한 번 구매하면 배너를 계속 숨기며 구매 복원을 지원합니다. 모든 학습 기능은 구매 없이 이용할 수 있고, 개발자 응원은 선택 사항입니다.':
+      'メニューからリワード広告を見ると24時間バナーを非表示にできます。広告削除（永久）は一度の購入でバナーを非表示にし続け、購入の復元に対応しています。すべての学習機能は購入しなくても利用でき、開発者支援は任意です。',
     'iOS 1.1.0부터 학습 화면 하단에 Google AdMob 배너 광고를 표시합니다. 홈 화면에는 광고가 없습니다. 앱은 비개인화 광고를 요청하며 광고 식별자 추적 권한을 요청하지 않습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다. Android 버전에는 광고가 없습니다.':
       'iOS 1.1.0から、学習画面の下部にGoogle AdMobのバナー広告を表示します。ホーム画面に広告はありません。アプリは非パーソナライズ広告をリクエストし、広告識別子のトラッキング許可は求めません。必要な地域ではGoogleの同意案内が表示されることがあります。Android版に広告はありません。',
     '광고를 요청하고 표시할 때 Google은 IP 주소와 이를 통한 대략적인 위치, 기기 정보와 식별자, 광고 노출·클릭 같은 상호작용, 진단 정보를 처리할 수 있습니다. 스튜디오는 학습 기록을 광고 서비스에 보내지 않습니다. 광고가 표시되지 않아도 모든 학습 기능을 이용할 수 있습니다.':
       '広告のリクエストと表示の際、GoogleはIPアドレスとそこから推定するおおよその位置情報、端末情報と識別子、広告の表示・クリックなどの操作、診断情報を処理することがあります。スタジオが学習記録を広告サービスに送ることはありません。広告が表示されなくても、すべての学習機能を利用できます。',
     '유료 기능은 없으며, 앱 안의 개발자 응원은 선택 사항입니다.': '有料機能はなく、アプリ内の開発者支援は任意です。',
+    '학습 기능은 모두 무료입니다. 선택 상품인 「광고 제거 (평생)」는 한 번 결제로 배너 광고를 없애며 구매를 복원할 수 있습니다. 메뉴의 「광고 보고 24시간 광고 제거」를 직접 선택하면 보상형 광고를 본 뒤 24시간 동안 배너를 숨기며, 종료 시각은 기기에만 저장합니다. 개발자 응원은 선택 사항입니다.':
+      '学習機能はすべて無料です。任意の商品「広告削除(永久)」は一度の支払いでバナー広告をなくし、購入の復元にも対応します。メニューの「広告を見て24時間バナーを非表示」を選んだ場合に限りリワード広告を表示し、視聴後24時間はバナーを表示しません。終了時刻は端末内にのみ保存します。開発者支援は任意です。',
     'Google의 파트너 사이트·앱 정보 사용 안내': 'パートナーのサイトやアプリでのGoogleによる情報の使用',
     '회원가입이 없고 학습 기록을 운영자의 서버로 보내지 않습니다. 앱은 광고와 분석 도구를 쓰지 않습니다. 학습 기능은 모두 무료이며, 선택형 개발자 응원 상품만 App Store 또는 Google Play의 인앱 결제로 제공합니다.':
       '会員登録はなく、学習記録を運営者のサーバーに送信しません。アプリは広告や分析ツールを使いません。学習機能はすべて無料で、任意の開発者応援商品のみをApp StoreまたはGoogle Playのアプリ内課金で提供します。',
@@ -3262,15 +3262,15 @@ window.WHITESHEEP_TRANSLATIONS = {
       '通読計画、画面の文言と案内文はWhiteSheep Game Studioの資料です。解説・黙想・クイズなど聖書内容の解釈は掲載していません。読書記録とメモは端末内にのみ保存されます。'
   },
   en: {
-    '메뉴에서 원할 때 보상형 광고를 끝까지 보면 24시간 동안 배너를 표시하지 않으며, 그 종료 시각은 기기에 저장됩니다. 광고 제거(평생)를 한 번 구매하면 배너를 계속 표시하지 않고, 개발자 응원하기 화면에서 구매를 복원할 수 있습니다.':
-      'If you choose to watch a rewarded ad from the menu to the end, no banner is shown for 24 hours; the end time is stored on the device. A one-time lifetime ad removal purchase hides the banner permanently, and you can restore it on the developer support screen.',
-    '유료 상품은 선택 사항인 광고 제거와 개발자 응원이며, 구매하지 않아도 모든 학습 기능을 이용할 수 있습니다.':
-      'The paid items are the optional ad removal and developer tips; all study features work without buying anything.',
+    '메뉴에서 보상형 광고를 보면 24시간 동안 배너를 숨길 수 있습니다. 광고 제거(평생) 상품은 한 번 구매하면 배너를 계속 숨기며 구매 복원을 지원합니다. 모든 학습 기능은 구매 없이 이용할 수 있고, 개발자 응원은 선택 사항입니다.':
+      'You can hide the banner for 24 hours by watching a rewarded ad from the menu. Lifetime ad removal is a one-time purchase that keeps the banner hidden and can be restored. All study features are available without any purchase, and developer tips are optional.',
     'iOS 1.1.0부터 학습 화면 하단에 Google AdMob 배너 광고를 표시합니다. 홈 화면에는 광고가 없습니다. 앱은 비개인화 광고를 요청하며 광고 식별자 추적 권한을 요청하지 않습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다. Android 버전에는 광고가 없습니다.':
       'From iOS 1.1.0, a Google AdMob banner ad appears at the bottom of study screens. The home screen has no ads. The app requests non-personalised ads and does not ask for permission to track the advertising identifier. Where required, Google may show a consent message. The Android version has no ads.',
     '광고를 요청하고 표시할 때 Google은 IP 주소와 이를 통한 대략적인 위치, 기기 정보와 식별자, 광고 노출·클릭 같은 상호작용, 진단 정보를 처리할 수 있습니다. 스튜디오는 학습 기록을 광고 서비스에 보내지 않습니다. 광고가 표시되지 않아도 모든 학습 기능을 이용할 수 있습니다.':
       'When an ad is requested and shown, Google may process the IP address and the approximate location derived from it, device information and identifiers, interactions such as ad views and taps, and diagnostic information. The studio does not send your study records to advertising services. All study features work even if no ad appears.',
     '유료 기능은 없으며, 앱 안의 개발자 응원은 선택 사항입니다.': 'There are no paid features, and the in-app developer tips are optional.',
+    '학습 기능은 모두 무료입니다. 선택 상품인 「광고 제거 (평생)」는 한 번 결제로 배너 광고를 없애며 구매를 복원할 수 있습니다. 메뉴의 「광고 보고 24시간 광고 제거」를 직접 선택하면 보상형 광고를 본 뒤 24시간 동안 배너를 숨기며, 종료 시각은 기기에만 저장합니다. 개발자 응원은 선택 사항입니다.':
+      'All study features are free. The optional “Remove ads (lifetime)” purchase removes the banner with a single payment and can be restored. Only when you choose “Watch an ad: no banner for 24 hours” in the menu, a rewarded ad is shown and the banner stays hidden for 24 hours; the end time is stored on your device only. Developer tips are optional.',
     'Google의 파트너 사이트·앱 정보 사용 안내': 'How Google uses information from sites or apps that use its services',
     '회원가입이 없고 학습 기록을 운영자의 서버로 보내지 않습니다. 앱은 광고와 분석 도구를 쓰지 않습니다. 학습 기능은 모두 무료이며, 선택형 개발자 응원 상품만 App Store 또는 Google Play의 인앱 결제로 제공합니다.':
       'There is no sign-up, and study records are not sent to the operator’s servers. The app uses no advertising or analytics tools. All study features are free; only optional developer tips are offered, through App Store or Google Play in-app purchase.',
