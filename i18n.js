@@ -2437,6 +2437,31 @@ window.WHITESHEEP_TRANSLATIONS = {
       'このアプリは、韓国・日本の労働安全・労働衛生分野の資格の主要な概念と用語の学習を支援する非公式の教育用アプリです。この規約は、このアプリと関連するサポートにのみ適用されます。',
 
     // PawCradle (pawcradle)
+    '2026년 12월 15일 개정안 · 1.1.0 적용 예정': '2026年12月15日改定案・1.1.0から適用予定',
+    '1.1.0은 계정, 가족 서버 동기화, 광고, 분석 SDK, 결제 기능을 사용하지 않습니다. 반려동물 기록과 사진, 산책 경로는 기기에 저장하며 운영자 서버에 보내지 않습니다. 외부 지도 서비스와 이전 공유 버전의 처리는 아래에서 설명합니다.':
+      '1.1.0ではアカウント、家族間のサーバー同期、広告、分析SDK、決済機能を使用しません。ペットの記録、写真、散歩ルートは端末に保存し、運営者のサーバーには送りません。外部の地図サービスと旧共有版での取り扱いは以下のとおりです。',
+    '프로필에는 카메라로 찍거나 보관함에서 선택한 사진을, 배변 기록에는 선택한 사진을 첨부할 수 있습니다. 첨부한 사진을 앱 저장 공간에 복사합니다. 사진은 선택 사항입니다.':
+      'プロフィールには撮影した写真やライブラリで選んだ写真を、排せつ記録には選んだ写真を添付できます。添付した写真はアプリ内にコピーします。写真の添付は任意です。',
+    '위치 사용에 동의하고 GPS 산책을 시작하면 경로와 거리를 기록합니다. 1.1.0에서는 화면을 잠그거나 다른 앱을 이용해도 기록이 이어지며 산책을 종료하면 위치 수집을 중단합니다. 경로 좌표, 거리와 시간은 기기에 저장합니다. 잠금 화면이나 알림에 산책 시간이 표시될 수 있습니다. 위치 권한 없이 직접 입력할 수도 있습니다.':
+      '位置情報の利用に同意しGPS散歩を開始すると、ルートと距離を記録します。1.1.0では画面ロック中や他のアプリの使用中も記録を続け、散歩の終了時に位置情報の取得を停止します。座標、距離、時間は端末に保存します。ロック画面や通知に散歩時間が表示されることがあります。位置情報を許可せず手入力もできます。',
+    'iOS는 Apple 지도(MapKit)를 사용합니다. Android는 기본적으로 OpenStreetMap 재단의 지도 타일을 요청하며 이때 앱 식별 정보와 타일 좌표를 보냅니다. 지도 제공자는 IP 주소와 표시 지역 등의 정보를 자체 방침에 따라 처리할 수 있습니다.':
+      'iOSではAppleマップ（MapKit）を使用します。Androidでは標準でOpenStreetMap財団に地図タイルを要求し、アプリ識別情報とタイル座標を送信します。地図提供者はIPアドレスや表示地域などを各社の方針に従って処理する場合があります。',
+    '백업과 상담 리포트는 직접 클립보드에 복사합니다. 앱이 대신 전송하지 않습니다. 백업에는 건강 기록, GPS 좌표, 산책 친구와 만남 기록이 포함될 수 있습니다. 마이크로칩 번호와 사진은 선택한 경우에만 포함됩니다. 상담 리포트에는 마이크로칩 번호와 위치 좌표 항목이 없습니다. 복사한 내용의 보관과 공유에 주의하고 별도 사본은 직접 삭제하세요.':
+      'バックアップと相談用レポートはご自身でクリップボードにコピーします。アプリは送信しません。バックアップには健康記録、GPS座標、散歩仲間と出会いの記録が含まれる場合があります。マイクロチップ番号と写真は選択した場合のみ含まれます。相談用レポートにチップ番号と座標の項目はありません。保管と共有に注意し、別途保存したコピーはご自身で削除してください。',
+    '6. 기기 내 가족 목록과 이전 공유 버전': '6. 端末内の家族リストと旧共有版',
+    '1.1.0의 가족 이름, 구성원 표시 이름과 초대 코드는 이 기기에서만 사용합니다. 다른 기기와 공유하지 않습니다. 아래 내용은 이전 가족 공유 버전에만 해당합니다. 가입 또는 로그인 시 계정 정보를 처리하고, 공유 기록은 항목별 동의 후에만 전송합니다.':
+      '1.1.0の家族名、メンバーの表示名、招待コードはこの端末だけで使い、他の端末と共有しません。以下は旧共有版に限ります。登録またはログイン時にアカウント情報を処理し、共有記録は項目ごとの同意後にのみ送信します。',
+    '문의 이메일은 Gmail, 웹페이지는 GitHub Pages, 지도는 Apple 또는 OpenStreetMap 재단을 이용합니다. Supabase는 6항의 이전 공유 버전에만 해당합니다. 제공자는 미국과 일본 등 여러 국가에서 정보를 처리할 수 있습니다.':
+      '問い合わせメールにはGmail、ウェブページにはGitHub Pages、地図にはAppleまたはOpenStreetMap財団を利用します。Supabaseは第6項の旧共有版に限ります。各提供者は米国や日本など複数の国で情報を処理する場合があります。',
+    '운영자가 보유한 문의 정보와 6항의 이전 계정·공유 기록에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 기기 기록은 앱 데이터 삭제나 앱 제거로 지울 수 있습니다. 보유 기간이 끝난 메일과 첨부는 복구가 어렵도록 삭제합니다. Google, GitHub, Apple과 OpenStreetMap 재단이 독립적으로 보유하는 정보는 각 제공자의 절차를 따릅니다.':
+      '運営者が保有する問い合わせ情報と第6項の旧アカウント・共有記録について、開示、訂正、削除、利用停止を請求できます。端末の記録はアプリデータまたはアプリの削除で消去できます。保有期間を過ぎたメールと添付は復元が困難な方法で削除します。Google、GitHub、Apple、OpenStreetMap財団が独自に保有する情報は各社の手続きに従います。',
+    '기록은 기기에 저장되며 앱 삭제나 기기 변경으로 사라질 수 있습니다. 필요한 기록은 백업하세요. 1.1.0의 가족 목록은 다른 기기와 동기화되지 않습니다. 자세한 내용은':
+      '記録は端末に保存され、アプリ削除や機種変更で失われる場合があります。必要な記録はバックアップしてください。1.1.0の家族リストは他の端末と同期しません。詳しくは',
+    '앱 디자인, 설명과 소프트웨어의 권리는 운영자 또는 정당한 권리자에게 있습니다. 지도와 데이터의 권리는 Apple과 데이터 제공자, OpenStreetMap 기여자 등 각 권리자에게 있습니다. 기관 명칭과 상표는 각 권리자에게 귀속됩니다.':
+      'アプリのデザイン、説明、ソフトウェアの権利は運営者または正当な権利者に帰属します。地図とデータの権利はApple、データ提供者、OpenStreetMapの貢献者などに帰属します。機関名と商標は各権利者に帰属します。',
+    'iOS 산책 지도는 Apple 지도(MapKit)를 사용합니다. 지도에서 Apple과 데이터 제공자 표시를 확인할 수 있습니다. Android 기본 지도는 © OpenStreetMap contributors의 데이터를 사용합니다. OpenStreetMap 데이터는 Open Database License(ODbL)에 따라 제공됩니다.':
+      'iOSの散歩地図にはAppleマップ（MapKit）を使用し、地図上でAppleとデータ提供者の表示を確認できます。Androidの標準地図には© OpenStreetMap contributorsのデータを使用します。OpenStreetMapのデータはOpen Database License（ODbL）で提供されます。',
+    'Apple 개인정보 보호 정책': 'Appleのプライバシーポリシー',
     '반려견의 하루와 평생을, 한 곳에.': '愛犬の毎日と一生を、ひとつの場所に。',
     '식사·투약·산책·예방접종·진료를 기기에 기록하는 반려견 생애 케어 일지. 회원가입 없음.': '食事・投薬・散歩・ワクチン・通院を端末に記録する愛犬の生涯ケア日記。会員登録不要。',
     라이프스타일: 'ライフスタイル',
@@ -5730,6 +5755,31 @@ window.WHITESHEEP_TRANSLATIONS = {
       'This is an unofficial educational app that helps you learn the core concepts and terms behind occupational safety and health qualifications in Korea and Japan. These terms apply only to this app and its related support.',
 
     // PawCradle (pawcradle)
+    '2026년 12월 15일 개정안 · 1.1.0 적용 예정': 'Draft revision dated December 15, 2026 for version 1.1.0',
+    '1.1.0은 계정, 가족 서버 동기화, 광고, 분석 SDK, 결제 기능을 사용하지 않습니다. 반려동물 기록과 사진, 산책 경로는 기기에 저장하며 운영자 서버에 보내지 않습니다. 외부 지도 서비스와 이전 공유 버전의 처리는 아래에서 설명합니다.':
+      'Version 1.1.0 has no accounts, family server sync, ads, analytics SDKs or payments. Pet records, photos and walk routes stay on the device and are not sent to the operator’s server. Map services and older sharing versions are described below.',
+    '프로필에는 카메라로 찍거나 보관함에서 선택한 사진을, 배변 기록에는 선택한 사진을 첨부할 수 있습니다. 첨부한 사진을 앱 저장 공간에 복사합니다. 사진은 선택 사항입니다.':
+      'You can take or choose a profile photo and select a photo for a toilet record. Attached photos are copied to app storage. Photos are optional.',
+    '위치 사용에 동의하고 GPS 산책을 시작하면 경로와 거리를 기록합니다. 1.1.0에서는 화면을 잠그거나 다른 앱을 이용해도 기록이 이어지며 산책을 종료하면 위치 수집을 중단합니다. 경로 좌표, 거리와 시간은 기기에 저장합니다. 잠금 화면이나 알림에 산책 시간이 표시될 수 있습니다. 위치 권한 없이 직접 입력할 수도 있습니다.':
+      'With your permission, starting a GPS walk records the route and distance. In 1.1.0, recording continues with the screen locked or another app open. Ending the walk stops location collection. Coordinates, distance and time are stored on the device. Walk duration may appear on the lock screen or in notifications. Manual entry works without location access.',
+    'iOS는 Apple 지도(MapKit)를 사용합니다. Android는 기본적으로 OpenStreetMap 재단의 지도 타일을 요청하며 이때 앱 식별 정보와 타일 좌표를 보냅니다. 지도 제공자는 IP 주소와 표시 지역 등의 정보를 자체 방침에 따라 처리할 수 있습니다.':
+      'iOS uses Apple Maps (MapKit). Android requests map tiles from the OpenStreetMap Foundation by default, sending the app identifier and tile coordinates. Map providers may process IP addresses and the area in view under their own policies.',
+    '백업과 상담 리포트는 직접 클립보드에 복사합니다. 앱이 대신 전송하지 않습니다. 백업에는 건강 기록, GPS 좌표, 산책 친구와 만남 기록이 포함될 수 있습니다. 마이크로칩 번호와 사진은 선택한 경우에만 포함됩니다. 상담 리포트에는 마이크로칩 번호와 위치 좌표 항목이 없습니다. 복사한 내용의 보관과 공유에 주의하고 별도 사본은 직접 삭제하세요.':
+      'You can copy backups and consultation reports to the clipboard. The app does not send them for you. Backups may contain health records, GPS coordinates, walking friends and encounters. Microchip numbers and photos are included only if selected. Reports omit the microchip number and coordinate fields. Store and share copies carefully and delete exported copies separately.',
+    '6. 기기 내 가족 목록과 이전 공유 버전': '6. Local family lists and earlier sharing versions',
+    '1.1.0의 가족 이름, 구성원 표시 이름과 초대 코드는 이 기기에서만 사용합니다. 다른 기기와 공유하지 않습니다. 아래 내용은 이전 가족 공유 버전에만 해당합니다. 가입 또는 로그인 시 계정 정보를 처리하고, 공유 기록은 항목별 동의 후에만 전송합니다.':
+      'In 1.1.0, family names, member display names and invitation codes are used only on this device. They are not shared across devices. The details below apply only to earlier versions with sharing. Account information is processed at registration or sign-in. Records are sent only after consent for each category.',
+    '문의 이메일은 Gmail, 웹페이지는 GitHub Pages, 지도는 Apple 또는 OpenStreetMap 재단을 이용합니다. Supabase는 6항의 이전 공유 버전에만 해당합니다. 제공자는 미국과 일본 등 여러 국가에서 정보를 처리할 수 있습니다.':
+      'We use Gmail for inquiries, GitHub Pages for this site, and Apple or the OpenStreetMap Foundation for maps. Supabase applies only to earlier sharing versions described in section 6. Providers may process information in multiple countries including the US and Japan.',
+    '운영자가 보유한 문의 정보와 6항의 이전 계정·공유 기록에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 기기 기록은 앱 데이터 삭제나 앱 제거로 지울 수 있습니다. 보유 기간이 끝난 메일과 첨부는 복구가 어렵도록 삭제합니다. Google, GitHub, Apple과 OpenStreetMap 재단이 독립적으로 보유하는 정보는 각 제공자의 절차를 따릅니다.':
+      'You may request access, correction, deletion or restricted processing of support inquiries and the earlier account and shared records in section 6. Clear app data or uninstall to delete local records. Expired emails and attachments are deleted to make recovery difficult. Google, GitHub, Apple and the OpenStreetMap Foundation have their own procedures for information they hold independently.',
+    '기록은 기기에 저장되며 앱 삭제나 기기 변경으로 사라질 수 있습니다. 필요한 기록은 백업하세요. 1.1.0의 가족 목록은 다른 기기와 동기화되지 않습니다. 자세한 내용은':
+      'Records are local and can be lost when you remove the app or change devices. Back up important records. In 1.1.0, family lists do not sync across devices. See the',
+    '앱 디자인, 설명과 소프트웨어의 권리는 운영자 또는 정당한 권리자에게 있습니다. 지도와 데이터의 권리는 Apple과 데이터 제공자, OpenStreetMap 기여자 등 각 권리자에게 있습니다. 기관 명칭과 상표는 각 권리자에게 귀속됩니다.':
+      'App design, descriptions and software belong to the operator or their respective rights holders. Maps and data belong to their respective rights holders, including Apple, its data providers and OpenStreetMap contributors. Names and trademarks belong to their respective owners.',
+    'iOS 산책 지도는 Apple 지도(MapKit)를 사용합니다. 지도에서 Apple과 데이터 제공자 표시를 확인할 수 있습니다. Android 기본 지도는 © OpenStreetMap contributors의 데이터를 사용합니다. OpenStreetMap 데이터는 Open Database License(ODbL)에 따라 제공됩니다.':
+      'Walk maps on iOS use Apple Maps (MapKit) with attribution to Apple and its providers on the map. The default Android map uses data © OpenStreetMap contributors. OpenStreetMap data is available under the Open Database License (ODbL).',
+    'Apple 개인정보 보호 정책': 'Apple Privacy Policy',
     '반려견의 하루와 평생을, 한 곳에.': "Your dog's days and lifetime, in one place.",
     '식사·투약·산책·예방접종·진료를 기기에 기록하는 반려견 생애 케어 일지. 회원가입 없음.':
       'A lifelong care journal for your dog: meals, medication, walks, vaccinations and vet visits, saved on your device. No sign-up.',
