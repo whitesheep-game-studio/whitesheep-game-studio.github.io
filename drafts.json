@@ -1350,5 +1350,109 @@
     "application_id": "com.whitesheep0601.pocketlandreadjustment",
     "lane": "pending_official_schedule",
     "status": "draft"
+  },
+  {
+    "slug": "daily-math",
+    "app_id": "app-213",
+    "name": "매일매일 수학",
+    "application_id": "com.whitesheep0601.dailymath",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "daily-physics",
+    "app_id": "app-214",
+    "name": "매일매일 물리",
+    "application_id": "com.whitesheep0601.dailyphysics",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "daily-chemistry",
+    "app_id": "app-215",
+    "name": "매일매일 화학",
+    "application_id": "com.whitesheep0601.dailychemistry",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "daily-biology",
+    "app_id": "app-216",
+    "name": "매일매일 생물",
+    "application_id": "com.whitesheep0601.dailybiology",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "daily-earth-science",
+    "app_id": "app-217",
+    "name": "매일매일 지구과학",
+    "application_id": "com.whitesheep0601.dailyearthscience",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "daily-statistics",
+    "app_id": "app-218",
+    "name": "매일매일 통계학",
+    "application_id": "com.whitesheep0601.dailystatistics",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "daily-philosophy",
+    "app_id": "app-219",
+    "name": "매일매일 철학",
+    "application_id": "com.whitesheep0601.dailyphilosophy",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "daily-world-history",
+    "app_id": "app-220",
+    "name": "매일매일 세계사",
+    "application_id": "com.whitesheep0601.dailyworldhistory",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "daily-literature",
+    "app_id": "app-221",
+    "name": "매일매일 문학",
+    "application_id": "com.whitesheep0601.dailyliterature",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "daily-linguistics",
+    "app_id": "app-222",
+    "name": "매일매일 언어학",
+    "application_id": "com.whitesheep0601.dailylinguistics",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "daily-art-history",
+    "app_id": "app-223",
+    "name": "매일매일 예술사",
+    "application_id": "com.whitesheep0601.dailyarthistory",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "daily-religious-studies",
+    "app_id": "app-224",
+    "name": "매일매일 종교학",
+    "application_id": "com.whitesheep0601.dailyreligiousstudies",
+    "lane": "new_release",
+    "status": "draft"
+  },
+  {
+    "slug": "daily-archaeology",
+    "app_id": "app-225",
+    "name": "매일매일 고고학",
+    "application_id": "com.whitesheep0601.dailyarchaeology",
+    "lane": "new_release",
+    "status": "draft"
   }
 ]
