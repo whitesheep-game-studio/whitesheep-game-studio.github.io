@@ -211,7 +211,7 @@ for (const [locale, status, label, playLabel] of [
       expect(await badge.locator('img').evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
       expect(await playBadge.locator('img').evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-      await expect(page.locator('a[href*="play.google.com"]')).toHaveCount(1);
+      await expect(app.locator('a[href*="play.google.com"]')).toHaveCount(1);
     }
     await page.goto('/apps/kanjigyeol/');
     await expect(page.locator('.store-links')).toHaveCount(1);
