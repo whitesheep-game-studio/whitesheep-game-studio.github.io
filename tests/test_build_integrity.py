@@ -41,18 +41,19 @@ class BuildIntegrityTests(unittest.TestCase):
         self.addCleanup(patcher.stop)
         build.main()
 
-    def test_only_kanjigyeol_gets_a_google_play_badge_next_to_app_store(self):
-        play = "https://play.google.com/store/apps/details?id=com.whitesheep0601.kanji"
-        for page in ("apps/kanjigyeol", "apps", ""):
-            html = (self.output / page / "index.html").read_text(encoding="utf-8")
-            self.assertEqual(html.count(play), 1, page)
-            self.assertIn('src="/assets/badges/google-play-official.png"', html)
-            self.assertIn('alt="Google Play에서 다운로드"', html)
-            self.assertLess(html.index("apps.apple.com"), html.index(play), page)
-        detail = (self.output / "apps/kanjigyeol/index.html").read_text(encoding="utf-8")
-        self.assertEqual(detail.count('class="store-links"'), 1)
-        self.assertEqual(detail.count('class="store-badge"'), 2)
-        for slug in ("jgrammar", "itcert"):
+    def test_each_released_android_app_gets_a_google_play_badge_next_to_app_store(self):
+        for slug, package in (("kanjigyeol", "kanji"), ("jgrammar", "jgrammar")):
+            play = f"https://play.google.com/store/apps/details?id=com.whitesheep0601.{package}"
+            for page in (f"apps/{slug}", "apps", ""):
+                html = (self.output / page / "index.html").read_text(encoding="utf-8")
+                self.assertEqual(html.count(play), 1, page)
+                self.assertIn('src="/assets/badges/google-play-official.png"', html)
+                self.assertIn('alt="Google Play에서 다운로드"', html)
+                self.assertLess(html.index("apps.apple.com"), html.index(play), page)
+            detail = (self.output / f"apps/{slug}/index.html").read_text(encoding="utf-8")
+            self.assertEqual(detail.count('class="store-links"'), 1)
+            self.assertEqual(detail.count('class="store-badge"'), 2)
+        for slug in ("itcert",):
             html = (self.output / "apps" / slug / "index.html").read_text(encoding="utf-8")
             self.assertEqual(html.count("play.google.com"), 0, slug)
             self.assertEqual(html.count('class="store-badge"'), 1, slug)

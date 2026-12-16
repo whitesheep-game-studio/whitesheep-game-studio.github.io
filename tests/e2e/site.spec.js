@@ -225,14 +225,14 @@ async function playBadgeFocus(page, playLabel) {
   await expect(playBadge).toBeFocused();
 }
 
-test('only the released Android app links to Google Play; other apps keep their App Store badge only', async ({ page }) => {
+test('only released Android apps link to Google Play', async ({ page }) => {
   await page.goto('/apps/');
   for (const slug of ['jgrammar', 'itcert']) {
     const card = page.locator(`article.app:has(a.app-main[href="/apps/${slug}/"])`);
     await expect(card.locator('a[href*="apps.apple.com"]')).toHaveCount(1);
-    await expect(card.locator('a[href*="play.google.com"]')).toHaveCount(0);
+    await expect(card.locator('a[href*="play.google.com"]')).toHaveCount(slug === 'jgrammar' ? 1 : 0);
   }
-  await expect(page.locator('a[href*="play.google.com"]')).toHaveCount(1);
+  await expect(page.locator('a[href*="play.google.com"]')).toHaveCount(2);
 });
 
 const IOS_AD_POLICIES = { ac: '1.3.0', fi: '1.1.0', tax: '1.3.0', claw: '1.3.0', audit: '1.2.0' };

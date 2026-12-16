@@ -47,9 +47,9 @@ test('SNS landing keeps exactly two apps, public downloads, QR and no global nav
   await expect(page.locator('.japanese-release')).toHaveCount(0);
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, follow');
   await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', 'https://whitesheep-game-studio.github.io/assets/japanese/share.png');
-  await expect(page.locator('.download-option[href]')).toHaveCount(3);
-  await expect(page.locator('.download-pending')).toHaveAttribute('aria-disabled', 'true');
-  await expect(page.locator('.download-pending a')).toHaveCount(0);
+  await expect(page.locator('.download-option[href]')).toHaveCount(4);
+  await expect(page.locator('.download-pending')).toHaveCount(0);
+  await expect(page.locator('[data-japanese-app="jgrammar"] a[href*="com.whitesheep0601.jgrammar"] .download-qr')).toHaveCount(1);
   for (const image of await page.locator('img').all()) {
     // Mobile engines may defer decoding QR images hidden by the responsive CSS.
     if (!(await image.isVisible())) continue;
@@ -146,7 +146,7 @@ test('Instagram user agent and blocked storage preserve direct store downloads',
   await page.goto('/japanese/');
   await expect(page.locator('#language-trigger')).toBeEnabled();
   await expect(page.locator('a[href^="https://apps.apple.com/"]')).toHaveCount(2);
-  await expect(page.locator('a[href^="https://play.google.com/store/apps/details?"]')).toHaveCount(1);
+  await expect(page.locator('a[href^="https://play.google.com/store/apps/details?"]')).toHaveCount(2);
   await context.close();
 });
 
@@ -155,6 +155,6 @@ test('without JavaScript the authored content and downloads remain usable', asyn
   const page = await context.newPage();
   await page.goto('/japanese/');
   await expect(page.locator('h1')).toHaveText('일상을 채우는 작은 배움');
-  await expect(page.locator('.download-option[href]')).toHaveCount(3);
+  await expect(page.locator('.download-option[href]')).toHaveCount(4);
   await context.close();
 });
