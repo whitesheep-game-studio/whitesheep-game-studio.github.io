@@ -1989,8 +1989,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '접속형별로 문형을.': '接続形ごとに文型を。',
     '동사 세 그룹, い형용사, な형용사, 명사의 보통체·공손체 활용을 현재·과거, 긍정·부정으로 한 장의 표에 모았습니다. 바뀌는 어미는 굵게, 한자의 읽기는 한자 위에 작게 보여 줍니다.':
       '動詞3グループ、い形容詞、な形容詞、名詞の普通体・丁寧体の活用を、現在・過去、肯定・否定の1枚の表にまとめました。変わる語尾は太字で、漢字の読みは漢字の上に小さく表示します。',
-    'JLPT N5·N4 단어 1,252개와 문형 144개, 숫자 읽기 공부로 시작합니다. iOS는 App Store에서 만나실 수 있고, Android는 출시 예정입니다.':
-      'JLPT N5・N4の単語1,252語と文型144個、数字の読み方の勉強から始めます。iOSはApp Storeでご利用いただけます。Androidは公開予定です。',
+    'JLPT N5·N4 단어 1,252개와 문형 144개, 숫자 읽기 공부로 시작합니다. App Store와 Google Play에서 다운로드할 수 있습니다.':
+      'JLPT N5・N4の単語1,252語と文型144個、数字の読み方の勉強から始めます。App StoreとGoogle Playからダウンロードできます。',
     '한눈에 보는 활용표': 'ひと目でわかる活用表',
     '분류를 고르면 보통체·공손체와 현재·과거, 긍정·부정이 한 카드에 나옵니다.': '品詞を選ぶと、普通体・丁寧体と現在・過去、肯定・否定が1枚のカードに表示されます。',
     '문형에 붙여 보기': '文型に付けてみる',
@@ -5515,8 +5515,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '접속형별로 문형을.': 'patterns by connection form.',
     '동사 세 그룹, い형용사, な형용사, 명사의 보통체·공손체 활용을 현재·과거, 긍정·부정으로 한 장의 표에 모았습니다. 바뀌는 어미는 굵게, 한자의 읽기는 한자 위에 작게 보여 줍니다.':
       'Plain and polite conjugations of the three verb groups, i-adjectives, na-adjectives, and nouns are gathered in one table by present/past and affirmative/negative. Changing endings are bold, and readings appear small above the kanji.',
-    'JLPT N5·N4 단어 1,252개와 문형 144개, 숫자 읽기 공부로 시작합니다. iOS는 App Store에서 만나실 수 있고, Android는 출시 예정입니다.':
-      'It starts with 1,252 JLPT N5 and N4 words, 144 sentence patterns and number reading practice. The iOS app is available on the App Store; Android is coming soon.',
+    'JLPT N5·N4 단어 1,252개와 문형 144개, 숫자 읽기 공부로 시작합니다. App Store와 Google Play에서 다운로드할 수 있습니다.':
+      'It starts with 1,252 JLPT N5 and N4 words, 144 sentence patterns and number reading practice. Download the app on the App Store or Google Play.',
     '한눈에 보는 활용표': 'Conjugation tables at a glance',
     '분류를 고르면 보통체·공손체와 현재·과거, 긍정·부정이 한 카드에 나옵니다.':
       'Choose a word type to see plain and polite forms, present and past, affirmative and negative on one card.',

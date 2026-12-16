@@ -28,7 +28,8 @@
     "platforms": ["Android", "iOS"],
     "icon": "/assets/jgrammar/icon.svg",
     "policy_status": "개인정보처리방침 · 2026-11-08",
-    "status_label": "iOS 출시 · Android 출시 예정",
+    "status_label": "iOS · Android 출시",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.whitesheep0601.jgrammar",
     "app_store_url": "https://apps.apple.com/kr/app/%EC%9D%BC%EB%B3%B8%EB%AC%B8%EB%B2%95%EA%B2%B0/id6833926694",
     "localized_store_urls": {
       "app_store_url": {
