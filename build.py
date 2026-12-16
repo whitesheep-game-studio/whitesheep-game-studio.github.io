@@ -58,15 +58,16 @@ def write_page(route,title,body,landing=False,filename='index.html',noindex=Fals
     css_url,css_integrity=asset_metadata('style.css')
     directory_url,directory_integrity=asset_metadata('directory.js')
     i18n_url,i18n_integrity=asset_metadata('i18n.js')
-    footer_social=social_links() if landing else ''
+    footer_social=social_links() if route=='japanese' else ''
     doc=f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>{escape(title)} · WhiteSheep Game Studio</title><meta name="description" content="WhiteSheep Game Studio의 게임과 앱, 업데이트와 지원 안내를 한곳에서 확인하세요."><meta property="og:title" content="{escape(title)} · WhiteSheep Game Studio"><meta property="og:type" content="website"><meta property="og:url" content="{canonical}"><link rel="canonical" href="{canonical}"><link rel="icon" href="/assets/studio.svg"><link rel="stylesheet" href="{css_url}" integrity="{css_integrity}"></head><body><a class="skip" href="#main">본문 바로가기</a><header><a class="brand" href="/"><img src="/assets/studio.svg" alt="" width="38" height="38"><span>WhiteSheep<br><small>Game Studio</small></span></a><nav aria-label="주 메뉴">{nav_links(route)}</nav><div class="language-picker"><button class="language-trigger" id="language-trigger" type="button" disabled aria-haspopup="true" aria-expanded="false" aria-controls="language-menu"><svg class="language-globe" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><ellipse cx="12" cy="12" rx="4" ry="9"></ellipse><path d="M3 12h18"></path></svg><span data-i18n="lang.label">언어 변경</span><span class="current-language">한국어</span><span class="language-chevron" aria-hidden="true"></span></button><div class="language-menu" id="language-menu" role="menu" hidden><button type="button" role="menuitemradio" aria-checked="true" data-language="ko">한국어 <small data-i18n="lang.name.ko">· 한국어</small><span class="language-check">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-language="ja">日本語 <small data-i18n="lang.name.ja">· 일본어</small><span class="language-check"></span></button><button type="button" role="menuitemradio" aria-checked="false" data-language="en">English <small data-i18n="lang.name.en">· 영어</small><span class="language-check"></span></button></div></div></header><main id="main">{body}</main><footer><div>WhiteSheep Game Studio<br>운영자 초록지붕이층집 · © 2026{footer_social}</div><div class="links"><a href="/apps/">게임과 앱</a><a href="/support/">문의</a><a href="/privacy/">웹사이트 개인정보 안내</a></div></footer><script src="{directory_url}" integrity="{directory_integrity}" defer></script><script src="{i18n_url}" integrity="{i18n_integrity}" defer></script></body></html>'''
     if landing:
-        description='매일 한 장씩, 일본어에 가까워지는 시간.'
-        doc=doc.replace('<body>', '<body class="japanese-landing">')
+        description, image, card = landing
+        doc=doc.replace('<body>', '<body class="study-landing">')
         doc=doc.replace(f'<nav aria-label="주 메뉴">{nav_links(route)}</nav>', '')
         doc=doc.replace('<a href="/apps/">게임과 앱</a><a href="/support/">문의</a>', '')
         doc=doc.replace('WhiteSheep Game Studio의 게임과 앱, 업데이트와 지원 안내를 한곳에서 확인하세요.', description)
-        doc=doc.replace('</head>', f'<meta name="robots" content="noindex, follow"><meta property="og:description" content="{description}"><meta property="og:image" content="{ORIGIN}/assets/japanese/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"></head>')
+        dimensions='<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' if card=='summary_large_image' else ''
+        doc=doc.replace('</head>', f'<meta name="robots" content="noindex, follow"><meta property="og:description" content="{description}"><meta property="og:image" content="{ORIGIN}{image}">{dimensions}<meta name="twitter:card" content="{card}"></head>')
     if noindex:
         doc=doc.replace('</head>','<meta name="robots" content="noindex, follow"></head>',1)
     (dest/filename).write_text(doc,encoding='utf-8',newline='\n')
@@ -107,10 +108,55 @@ def localized_store_urls(app,store,key,url):
     return {language:public_store_url(listed.get(language,url),store) for language in LOCALIZED_LANGUAGES}
 
 
-def qr_asset(url):
+def qr_asset(url, folder='japanese'):
     """QR filenames bind the artwork to its exact destination."""
-    name=f'assets/japanese/{hashlib.sha256(url.encode()).hexdigest()[:16]}.svg'
+    name=f'assets/{folder}/{hashlib.sha256(url.encode()).hexdigest()[:16]}.svg'
     return '/'+name if (OUT/name).is_file() else ''
+
+
+ACCOUNTING_SUBJECTS = {
+    'ac': '재무회계 · 원가관리회계',
+    'tax': '세무회계 · 세법 · 세법학',
+    'claw': '회사법 · 상법총칙 · 상행위',
+    'fi': 'CPA 재무관리 · CFA Level 1–3',
+    'ec': '경제학 · 재정학 · 일반경영학',
+    'audit': 'CPA 회계감사 · USCPA AUD',
+}
+
+
+def accounting_page(apps):
+    registry = {app['slug']: app for app in apps}
+
+    def card(slug, summary, heading):
+        app = registry[slug]
+        url = public_store_url(app['app_store_url'], 'ios')
+        urls = {'ko': url, **localized_store_urls(app, 'ios', 'app_store_url', url)}
+        codes = {lang: qr_asset(target, 'cpa-cta') for lang, target in urls.items()}
+        if not all(codes.values()):
+            raise ValueError(f'Missing {slug} QR artwork. Run scripts/generate-accounting-qr.py')
+        hrefs = ''.join(f' data-href-{lang}="{escape(target)}"' for lang, target in urls.items())
+        sources = ''.join(f' data-src-{lang}="{path}"' for lang, path in codes.items())
+        name = '포켓 CPA · CTA' if slug == 'pocket-cpa-cta' else app['name']
+        return f"""<article class="exam-card" id="{slug}">
+<img class="exam-icon" src="{escape(app['icon'])}" width="64" height="64" alt="">
+<div><{heading} id="{slug}-title">{escape(name)}</{heading}><p>{summary}</p></div>
+<a href="{escape(url)}"{hrefs} aria-labelledby="{slug}-title {slug}-badge">
+<img class="download-qr" src="{codes['ko']}"{sources} alt="" width="120" height="120">
+<img id="{slug}-badge" class="download-badge" src="/assets/badges/app-store.svg" width="132" height="44" alt="App Store에서 다운로드"></a>
+</article>"""
+
+    description = '포켓으로 시험을 준비하고, 매일매일 시리즈로 필요한 과목을 복습하세요.'
+    pocket = card('pocket-cpa-cta', '한국 공인회계사·세무사 시험 학습', 'h2')
+    subjects = ''.join(card(slug, summary, 'h3') for slug, summary in ACCOUNTING_SUBJECTS.items())
+    body = f"""<div class="exam">
+<section class="japanese-intro"><p class="eyebrow">WhiteSheep · CPA &amp; CTA</p>
+<h1>회계사·세무사 시험 준비</h1><p class="lead">{description}</p></section>
+{pocket}
+<section><h2>과목별로 복습하기</h2><div class="exam-grid">{subjects}</div></section>
+<p class="qr-hint">휴대폰에서는 배지를 누르고, PC에서는 QR을 스캔하세요.</p>
+<p class="exam-status">iOS 출시 · Android 출시 예정</p></div>"""
+    write_page('cpa-cta', '포켓 CPA · CTA와 매일매일 시리즈', body,
+               landing=(description, registry['pocket-cpa-cta']['icon'], 'summary'))
 
 
 def japanese_page(apps):
@@ -137,7 +183,7 @@ def japanese_page(apps):
                 downloads.append(f'<div class="download-option download-pending" aria-disabled="true"><div class="pending-platform">{"iOS" if store=="ios" else "Android"}<span>{pending}</span></div></div>')
         cards.append(f'<article class="japanese-app" data-japanese-app="{slug}"><div class="japanese-app-heading"><img src="{escape(app["icon"])}" alt="" width="64" height="64"><div><h2>{escape(app["name"])}</h2></div></div><p class="japanese-description">{escape(app["description"])}</p><div class="download-options">{"".join(downloads)}</div></article>')
     body='<section class="japanese-intro"><p class="eyebrow">WhiteSheep · Japanese</p><h1>일상을 채우는 작은 배움</h1><p class="lead">매일 한 장씩, 일본어에 가까워지는 시간.</p></section><div class="japanese-apps">'+''.join(cards)+'</div><p class="qr-hint">휴대폰에서는 배지를 누르고, PC에서는 QR을 스캔하세요.</p>'
-    write_page('japanese','칸지결·문법결 다운로드',body,landing=True)
+    write_page('japanese','칸지결·문법결 다운로드',body,landing=('매일 한 장씩, 일본어에 가까워지는 시간.', '/assets/japanese/share.png', 'summary_large_image'))
 
 
 def store_badge(url,image,label,localized=None):
@@ -341,6 +387,7 @@ def main():
     routes=['','apps','about','support','privacy']
     # Deliberately absent from navigation, the registry directory and sitemap.
     japanese_page(apps)
+    accounting_page(apps)
     draft_slugs={d['slug'] for d in drafts}
     for app in apps+drafts:
         slug=app['slug']
