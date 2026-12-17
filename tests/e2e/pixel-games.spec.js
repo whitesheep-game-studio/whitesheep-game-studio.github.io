@@ -1,0 +1,29 @@
+import { test, expect } from '@playwright/test';
+
+const games = {
+  'memory-forest': { ko: '기억의 숲', ja: '記憶の森', en: 'Memory Forest' },
+  'tiny-train-station': { ko: '꼬마 기차역', ja: '小さな駅', en: 'Tiny Train Station' },
+  'number-vault': { ko: '숫자 금고', ja: '数字の金庫', en: 'Number Vault' },
+  'sock-pairs': { ko: '양말 짝꿍', ja: 'くつしたペア', en: 'Sock Pairs' },
+  'color-signal': { ko: '컬러 신호등', ja: 'カラー信号', en: 'Color Signal' }
+};
+
+for (const [slug, names] of Object.entries(games)) {
+  test(`${slug} privacy and support pages are fully translated and fit the screen`, async ({ page }) => {
+    for (const part of ['', 'privacy/', 'support/', 'sources/', 'terms/']) {
+      await page.goto(`/apps/${slug}/${part}`);
+      for (const language of ['ja', 'en', 'ko']) {
+        await page.locator('#language-trigger').click();
+        await page.locator(`[data-language="${language}"]`).click();
+        await expect(page.locator('h1')).toContainText(names[language]);
+        if (language !== 'ko') {
+          // The operator's registered name stays in Korean.
+          const text = (await page.locator('main').innerText()).replaceAll('초록지붕이층집', '');
+          expect(text).not.toMatch(/[가-힣]/u);
+        }
+        expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
+      }
+      await expect(page.locator('main a[href*="apps.apple.com"], main a[href*="play.google.com"]')).toHaveCount(0);
+    }
+  });
+}

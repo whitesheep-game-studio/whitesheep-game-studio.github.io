@@ -757,5 +757,60 @@
     "icon": "/assets/pocket-jp-cpa-cta/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-13",
     "status_label": "출시 예정"
+  },
+  {
+    "slug": "memory-forest",
+    "name": "기억의 숲",
+    "tagline": "빛나는 순서를 기억해요.",
+    "description": "반딧불이가 밝히는 순서를 기억해 따라 누르는 픽셀 기억력 게임.",
+    "category": "게임",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/memory-forest/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-17"
+  },
+  {
+    "slug": "tiny-train-station",
+    "name": "꼬마 기차역",
+    "tagline": "선로를 바꿔 깃발로 가요.",
+    "description": "분기점의 선로를 바꿔 기차를 깃발이 있는 역으로 보내는 픽셀 퍼즐 게임.",
+    "category": "게임",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/tiny-train-station/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-17"
+  },
+  {
+    "slug": "number-vault",
+    "name": "숫자 금고",
+    "tagline": "덧셈 단서로 세 자리 번호를 찾아요.",
+    "description": "도형마다 숨은 숫자를 단서로 찾아 금고를 여는 픽셀 숫자 퍼즐 게임.",
+    "category": "게임",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/number-vault/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-17"
+  },
+  {
+    "slug": "sock-pairs",
+    "name": "양말 짝꿍",
+    "tagline": "같은 양말을 찾아요.",
+    "description": "같은 무늬의 양말 다섯 쌍을 짝지어 빨랫줄에 거는 픽셀 짝 맞추기 게임.",
+    "category": "게임",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/sock-pairs/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-17"
+  },
+  {
+    "slug": "color-signal",
+    "name": "컬러 신호등",
+    "tagline": "초록불에 한 번만 탭!",
+    "description": "빨간불에는 기다리고 초록불이 켜지면 빠르게 누르는 픽셀 반응 게임.",
+    "category": "게임",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/color-signal/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-17"
   }
 ]
