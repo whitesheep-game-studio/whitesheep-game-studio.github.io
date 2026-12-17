@@ -37,7 +37,7 @@ test('language switching translates homepage and persists', async ({ page }) => 
 });
 test('app search and mobile layout', async ({ page }) => {
   await page.goto('/apps/');
-  await expect(page.locator('[data-app]')).toHaveCount(48);
+  await expect(page.locator('[data-app]')).toHaveCount(53);
   await page.locator('#app-search').fill('nothing-found-123');
   await expect(page.locator('[data-app]:visible')).toHaveCount(0);
   await page.locator('#app-search').fill('');
@@ -56,20 +56,20 @@ test('localized counts preserve filters and update in all three languages', asyn
   await page.locator('[data-language="en"]').click();
   await page.locator('#app-status').selectOption('출시 예정');
   await expect(page.locator('[data-app]:visible')).toHaveCount(12);
-  await expect(page.locator('#app-count')).toHaveText('21 / 48 total');
+  await expect(page.locator('#app-count')).toHaveText('26 / 53 total');
   await page.locator('#app-search').fill('no-match-ci');
-  await expect(page.locator('#app-count')).toHaveText('0 / 48 total');
+  await expect(page.locator('#app-count')).toHaveText('0 / 53 total');
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ja"]').click();
-  await expect(page.locator('#app-count')).toHaveText('全48件中0件');
+  await expect(page.locator('#app-count')).toHaveText('全53件中0件');
   await expect(page.locator('#app-search')).toHaveValue('no-match-ci');
   await page.locator('#app-search').fill('');
-  await expect(page.locator('#app-count')).toHaveText('全48件中21件');
+  await expect(page.locator('#app-count')).toHaveText('全53件中26件');
   await page.locator('#app-status').selectOption('출시');
   await expect(page.locator('[data-app]:visible')).toHaveCount(12);
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ko"]').click();
-  await expect(page.locator('#app-count')).toHaveText('27개 / 전체 48개');
+  await expect(page.locator('#app-count')).toHaveText('27개 / 전체 53개');
 });
 
 test('release candidates publish only draft policy and support content, with app-specific purchase handling', async ({ page }) => {
