@@ -1,5 +1,23 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '개인정보처리방침 · 2026-12-17': 'プライバシーポリシー · 2026-12-17',
+    '개인정보처리방침 · 최종 갱신 2026년 12월 17일': 'プライバシーポリシー · 最終更新 2026年12月17日',
+    '시행일: 2026년 12월 17일': '施行日：2026年12月17日',
+    'WhiteSheep Game Studio(이하 "개발자")는 Solitaire Duo(이하 "앱") 이용자의 개인정보를 중요하게 생각하며, 앱이 정보를 어떻게 처리하는지 아래와 같이 안내합니다.':
+      'WhiteSheep Game Studio（以下「開発者」）は、Solitaire Duo（以下「アプリ」）の利用者のプライバシーを大切にし、アプリが情報をどのように扱うかを以下のとおり説明します。',
+    '1. 광고와 결제에서 처리하는 정보': '1. 広告と購入で処理される情報',
+    '개발자는 계정을 만들거나 게임 기록을 서버로 보내지 않습니다. 앱 1.0에는 광고와 결제가 없습니다.':
+      '開発者はアカウントを作成せず、プレイ記録をサーバーに送信しません。バージョン1.0には広告と購入はありません。',
+    'iOS 버전 1.0.1부터 광고를 표시하기 위해 Google AdMob SDK가 기기 ID(추적을 허용한 경우 광고 식별자), IP 주소로 추정한 대략적 위치, 광고 노출·클릭, 앱 상호작용, 성능·오류 정보를 처리합니다. 이 정보는 Google에 전송되며 Google의 개인정보처리방침(https://policies.google.com/privacy)이 적용되고 국외에서 처리될 수 있습니다.':
+      'iOS版1.0.1から、広告を表示するためにGoogle AdMob SDKが端末ID（トラッキングを許可した場合は広告識別子）、IPアドレスから推定したおおよその位置、広告の表示・クリック、アプリの操作、性能・エラー情報を処理します。これらの情報はGoogleに送信され、Googleのプライバシーポリシー（https://policies.google.com/privacy）が適用され、国外で処理される場合があります。',
+    '추적은 iOS의 추적 허용 창과 설정 > 개인정보 보호 및 보안 > 추적에서, 동의 선택은 앱의 「광고 개인정보 설정」(해당 지역)에서 바꿀 수 있습니다.':
+      'トラッキングはiOSの許可画面や「設定」>「プライバシーとセキュリティ」>「トラッキング」で、同意の選択はアプリ内の「広告のプライバシー設定」（対象地域）で変更できます。',
+    '광고 제거와 응원 팁의 결제는 Apple이 처리합니다. 개발자는 카드 번호 등 결제 정보를 받지 않으며 광고 제거 여부만 기기에 저장합니다. 안드로이드 버전에는 아직 광고와 결제가 켜져 있지 않습니다.':
+      '広告削除と応援チップの決済はAppleが処理します。開発者はカード番号などの決済情報を受け取らず、広告削除の状態のみを端末に保存します。Android版では広告と購入はまだ有効になっていません。',
+    '앱은 13세 이상 이용자를 대상으로 하며, 아동을 대상으로 하지 않습니다. 개발자는 아동의 개인정보를 알면서 수집하지 않습니다.':
+      'アプリは13歳以上の利用者を対象としており、子ども向けではありません。開発者は子どもの個人情報を故意に収集しません。',
+    '데이터 처리 방식이 바뀌면 해당 기능이 활성화되기 전에 본 개인정보처리방침을 개정합니다.':
+      'データの取り扱いが変わる場合は、その機能が有効になる前に本プライバシーポリシーを改定します。',
     '매일매일 언어학 학습 자료와 출처': '毎日の言語学 教材と出典',
     '매일매일 철학 학습 자료와 출처': '毎日の哲学 教材と出典',
     '매일매일 문학 소개': '毎日の文学 概要',
@@ -3692,6 +3710,24 @@ window.WHITESHEEP_TRANSLATIONS = {
     '전체 53개': '全53件'
   },
   en: {
+    '개인정보처리방침 · 2026-12-17': 'Privacy policy · 2026-12-17',
+    '개인정보처리방침 · 최종 갱신 2026년 12월 17일': 'Privacy policy · Last updated December 17, 2026',
+    '시행일: 2026년 12월 17일': 'Effective Date: December 17, 2026',
+    'WhiteSheep Game Studio(이하 "개발자")는 Solitaire Duo(이하 "앱") 이용자의 개인정보를 중요하게 생각하며, 앱이 정보를 어떻게 처리하는지 아래와 같이 안내합니다.':
+      'WhiteSheep Game Studio (the "Developer") respects the privacy of Solitaire Duo (the "App") users and explains below how the App handles information.',
+    '1. 광고와 결제에서 처리하는 정보': '1. Information Processed for Ads and Purchases',
+    '개발자는 계정을 만들거나 게임 기록을 서버로 보내지 않습니다. 앱 1.0에는 광고와 결제가 없습니다.':
+      'The Developer creates no accounts and does not send your game records to a server. Version 1.0 of the App has no ads or purchases.',
+    'iOS 버전 1.0.1부터 광고를 표시하기 위해 Google AdMob SDK가 기기 ID(추적을 허용한 경우 광고 식별자), IP 주소로 추정한 대략적 위치, 광고 노출·클릭, 앱 상호작용, 성능·오류 정보를 처리합니다. 이 정보는 Google에 전송되며 Google의 개인정보처리방침(https://policies.google.com/privacy)이 적용되고 국외에서 처리될 수 있습니다.':
+      "From iOS version 1.0.1, the Google AdMob SDK processes a device ID (the advertising identifier if you allow tracking), approximate location derived from your IP address, ad views and clicks, app interactions, and performance and error information in order to show ads. This information is sent to Google, is subject to Google's Privacy Policy (https://policies.google.com/privacy), and may be processed outside your country.",
+    '추적은 iOS의 추적 허용 창과 설정 > 개인정보 보호 및 보안 > 추적에서, 동의 선택은 앱의 「광고 개인정보 설정」(해당 지역)에서 바꿀 수 있습니다.':
+      "You can change tracking in the iOS prompt or under Settings > Privacy & Security > Tracking, and your consent choice in the app's ad privacy choices (where offered).",
+    '광고 제거와 응원 팁의 결제는 Apple이 처리합니다. 개발자는 카드 번호 등 결제 정보를 받지 않으며 광고 제거 여부만 기기에 저장합니다. 안드로이드 버전에는 아직 광고와 결제가 켜져 있지 않습니다.':
+      'Apple processes the remove-ads purchase and tips. The Developer receives no card numbers or other payment details and stores only whether ads are removed, on your device. Ads and purchases are not yet enabled in the Android version.',
+    '앱은 13세 이상 이용자를 대상으로 하며, 아동을 대상으로 하지 않습니다. 개발자는 아동의 개인정보를 알면서 수집하지 않습니다.':
+      'The App is intended for users aged 13 and over and is not directed to children. The Developer does not knowingly collect personal information from children.',
+    '데이터 처리 방식이 바뀌면 해당 기능이 활성화되기 전에 본 개인정보처리방침을 개정합니다.':
+      'If how data is handled changes, we will revise this Privacy Policy before the feature becomes active.',
     '매일매일 언어학 학습 자료와 출처': 'Daily Linguistics in Korean Study materials and sources',
     '매일매일 철학 학습 자료와 출처': 'Daily Philosophy in Korean Study materials and sources',
     '매일매일 문학 소개': 'Daily Literature in Korean Overview',
