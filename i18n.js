@@ -1,5 +1,7 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    'iOS 버전 1.0.1부터 앱에는 배너 광고와 선택형 보상형 광고가 있습니다. 보상형 광고를 끝까지 보면 24시간 동안 광고가 없고, 영구 광고 제거를 한 번 구매하면 광고가 계속 표시되지 않으며 같은 스토어 계정으로 구매를 복원할 수 있습니다. 개발자 응원 팁은 선택 사항이며 여러 번 구매할 수 있고 추가 기능을 열거나 광고를 제거하지 않습니다. 버전 1.0에는 광고와 앱 내 결제가 없고, 안드로이드 버전에는 아직 켜져 있지 않습니다. 결제와 환불에는 해당 스토어의 규정과 관련 법령이 적용됩니다.':
+      'iOS版1.0.1から、アプリにはバナー広告と任意のリワード広告があります。リワード広告を最後まで視聴すると24時間広告が表示されません。広告削除を一度購入すると広告は表示されなくなり、同じストアアカウントで購入を復元できます。開発者への応援チップは任意で何度でも購入でき、追加機能を開いたり広告を削除したりするものではありません。バージョン1.0には広告とアプリ内購入はなく、Android版ではまだ有効になっていません。決済と返金には各ストアの規定と関連法令が適用されます。',
     '개인정보처리방침 · 2026-12-17': 'プライバシーポリシー · 2026-12-17',
     '개인정보처리방침 · 최종 갱신 2026년 12월 17일': 'プライバシーポリシー · 最終更新 2026年12月17日',
     '시행일: 2026년 12월 17일': '施行日：2026年12月17日',
@@ -3710,6 +3712,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '전체 53개': '全53件'
   },
   en: {
+    'iOS 버전 1.0.1부터 앱에는 배너 광고와 선택형 보상형 광고가 있습니다. 보상형 광고를 끝까지 보면 24시간 동안 광고가 없고, 영구 광고 제거를 한 번 구매하면 광고가 계속 표시되지 않으며 같은 스토어 계정으로 구매를 복원할 수 있습니다. 개발자 응원 팁은 선택 사항이며 여러 번 구매할 수 있고 추가 기능을 열거나 광고를 제거하지 않습니다. 버전 1.0에는 광고와 앱 내 결제가 없고, 안드로이드 버전에는 아직 켜져 있지 않습니다. 결제와 환불에는 해당 스토어의 규정과 관련 법령이 적용됩니다.':
+      'From iOS version 1.0.1, the app shows a banner ad and offers an optional rewarded ad. Watching a rewarded ad to the end removes ads for 24 hours. A one-time remove-ads purchase keeps ads hidden and can be restored with the same store account. Tips for the developer are optional, can be bought more than once, unlock no features and do not remove ads. Version 1.0 has no ads or in-app purchases, and they are not yet enabled in the Android version. Purchases and refunds are subject to the rules of the relevant store and applicable law.',
     '개인정보처리방침 · 2026-12-17': 'Privacy policy · 2026-12-17',
     '개인정보처리방침 · 최종 갱신 2026년 12월 17일': 'Privacy policy · Last updated December 17, 2026',
     '시행일: 2026년 12월 17일': 'Effective Date: December 17, 2026',
