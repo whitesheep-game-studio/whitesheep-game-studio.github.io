@@ -3,6 +3,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     'iOS 버전 1.0.1부터 앱에는 배너 광고와 선택형 보상형 광고가 있습니다. 보상형 광고를 끝까지 보면 24시간 동안 광고가 없고, 영구 광고 제거를 한 번 구매하면 광고가 계속 표시되지 않으며 같은 스토어 계정으로 구매를 복원할 수 있습니다. 개발자 응원 팁은 선택 사항이며 여러 번 구매할 수 있고 추가 기능을 열거나 광고를 제거하지 않습니다. 버전 1.0에는 광고와 앱 내 결제가 없고, 안드로이드 버전에는 아직 켜져 있지 않습니다. 결제와 환불에는 해당 스토어의 규정과 관련 법령이 적용됩니다.':
       'iOS版1.0.1から、アプリにはバナー広告と任意のリワード広告があります。リワード広告を最後まで視聴すると24時間広告が表示されません。広告削除を一度購入すると広告は表示されなくなり、同じストアアカウントで購入を復元できます。開発者への応援チップは任意で何度でも購入でき、追加機能を開いたり広告を削除したりするものではありません。バージョン1.0には広告とアプリ内購入はなく、Android版ではまだ有効になっていません。決済と返金には各ストアの規定と関連法令が適用されます。',
     '개인정보처리방침 · 2026-12-17': 'プライバシーポリシー · 2026-12-17',
+    '개인정보처리방침 · 2026-12-18': 'プライバシーポリシー · 2026-12-18',
     '개인정보처리방침 · 최종 갱신 2026년 12월 17일': 'プライバシーポリシー · 最終更新 2026年12月17日',
     '시행일: 2026년 12월 17일': '施行日：2026年12月17日',
     'WhiteSheep Game Studio(이하 "개발자")는 Solitaire Duo(이하 "앱") 이용자의 개인정보를 중요하게 생각하며, 앱이 정보를 어떻게 처리하는지 아래와 같이 안내합니다.':
@@ -3657,6 +3658,30 @@ window.WHITESHEEP_TRANSLATIONS = {
       'アプリのバージョン1.0.0（パッケージID: com.whitesheep0601.numbervault）に適用します。運営者は초록지붕이층집（WhiteSheep Game Studio）です。',
     '숫자 금고 지원': '数字の金庫 サポート',
     '숫자 금고 출처와 이용 조건': '数字の金庫 出典・利用条件',
+    '최종 갱신 2026년 12월 18일': '最終更新 2026年12月18日',
+    '운영자는 이 게임으로 개인정보를 수집하지 않습니다. 이용자가 iOS에서 Game Center를 선택한 경우에만 아래 안내처럼 Apple과 통신합니다.':
+      '運営者は本ゲームで個人情報を収集しません。iOSで利用者がGame Centerを選んだ場合にかぎり、下記のとおりAppleと通信します。',
+    '게임 자체의 회원가입이나 로그인이 없습니다.': 'ゲーム独自の会員登録やログインはありません。',
+    'Game Center를 쓰지 않으면 네트워크 통신 없이 실행됩니다.': 'Game Centerを使わない場合は、ネットワーク通信なしで動作します。',
+    'Game Center 순위표(iOS, 선택 사항)': 'Game Centerのランキング（iOS、任意）',
+    '설정에서 Game Center를 누르면 Apple의 로그인 화면이나 순위표가 열립니다. 누르지 않으면 로그인을 요청하지 않으며, 게임은 그대로 즐길 수 있습니다.':
+      '設定でGame Centerをタップすると、Appleのログイン画面またはランキングが開きます。タップしなければログインは求められず、ゲームはそのまま遊べます。',
+    '‘기록 제출’을 선택할 때만 일반 모드 최고 기록이 로그인한 Game Center 계정으로 Apple에 전송됩니다. 자동으로 보내지 않으며 오늘의 도전 기록은 보내지 않습니다.':
+      '「記録を送信」を選んだときだけ、通常モードのベスト記録が、ログイン中のGame CenterアカウントでAppleに送信されます。自動では送信せず、今日のチャレンジの記録も送信しません。',
+    '제출한 기록은 Game Center 설정에 따라 닉네임과 함께 다른 이용자에게 보일 수 있고, 운영자도 순위표에서 볼 수 있습니다. 운영자는 이를 따로 저장하거나 다른 목적으로 사용하지 않습니다.':
+      '送信した記録は、Game Centerの設定に応じてニックネームとともに他の利用者に表示されることがあり、運営者もランキングで見ることができます。運営者がこれを別途保存したり、他の目的に使ったりすることはありません。',
+    '순위표의 기록은 Apple이 관리하며 앱을 삭제해도 남을 수 있습니다. 프로필과 공개 범위는 기기의 Game Center 설정에서 바꿀 수 있습니다.':
+      'ランキングの記録はAppleが管理し、アプリを削除しても残ることがあります。プロフィールと公開範囲は、端末のGame Center設定で変更できます。',
+    'Apple의 Game Center 및 개인정보 보호 안내 →': 'AppleのGame Centerとプライバシーに関する案内 →',
+    '운영자는 연령과 관계없이 게임에서 개인정보를 수집하지 않습니다. Game Center 이용에는 Apple 계정과 자녀 보호 설정이 적용됩니다.':
+      '運営者は、年齢にかかわらずゲーム内で個人情報を収集しません。Game Centerの利用には、Appleアカウントとペアレンタルコントロールの設定が適用されます。',
+    '기록과 설정은 기기에 저장됩니다. 앱을 삭제하면 사라질 수 있으며 운영자가 복구할 수 없습니다. iOS에서 Game Center에 직접 제출한 최고 기록은 Apple 순위표에도 남습니다.':
+      '記録と設定は端末に保存されます。アプリを削除すると消えることがあり、運営者は復元できません。iOSでGame Centerに自分で送信したベスト記録は、Appleのランキングにも残ります。',
+    'Game Center 순위표가 열리지 않아요': 'Game Centerのランキングが開きません',
+    'iOS 설정에서 Game Center에 로그인했는지, 인터넷에 연결되어 있는지 확인한 뒤 다시 시도해 주세요. 순위표가 열리지 않아도 게임과 기기의 기록은 그대로 쓸 수 있습니다.':
+      'iOSの設定でGame Centerにログインしているか、インターネットに接続しているかを確認して、もう一度お試しください。ランキングが開かなくても、ゲームと端末の記録はそのまま使えます。',
+    '인터넷 연결 없이 즐길 수 있습니다. 회원가입이 필요 없고 광고와 앱 내 결제가 없습니다. iOS의 Game Center 순위표는 선택 사항이며 인터넷 연결이 필요합니다.':
+      'インターネットに接続せずに遊べます。会員登録は不要で、広告とアプリ内課金はありません。iOSのGame Centerランキングは任意で、インターネット接続が必要です。',
     '숫자 금고 서비스 이용약관': '数字の金庫 利用規約',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘숫자 금고’의 이용 조건을 안내합니다.':
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「数字の金庫」の利用条件を説明します。',
@@ -3715,6 +3740,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     'iOS 버전 1.0.1부터 앱에는 배너 광고와 선택형 보상형 광고가 있습니다. 보상형 광고를 끝까지 보면 24시간 동안 광고가 없고, 영구 광고 제거를 한 번 구매하면 광고가 계속 표시되지 않으며 같은 스토어 계정으로 구매를 복원할 수 있습니다. 개발자 응원 팁은 선택 사항이며 여러 번 구매할 수 있고 추가 기능을 열거나 광고를 제거하지 않습니다. 버전 1.0에는 광고와 앱 내 결제가 없고, 안드로이드 버전에는 아직 켜져 있지 않습니다. 결제와 환불에는 해당 스토어의 규정과 관련 법령이 적용됩니다.':
       'From iOS version 1.0.1, the app shows a banner ad and offers an optional rewarded ad. Watching a rewarded ad to the end removes ads for 24 hours. A one-time remove-ads purchase keeps ads hidden and can be restored with the same store account. Tips for the developer are optional, can be bought more than once, unlock no features and do not remove ads. Version 1.0 has no ads or in-app purchases, and they are not yet enabled in the Android version. Purchases and refunds are subject to the rules of the relevant store and applicable law.',
     '개인정보처리방침 · 2026-12-17': 'Privacy policy · 2026-12-17',
+    '개인정보처리방침 · 2026-12-18': 'Privacy policy · 2026-12-18',
     '개인정보처리방침 · 최종 갱신 2026년 12월 17일': 'Privacy policy · Last updated December 17, 2026',
     '시행일: 2026년 12월 17일': 'Effective Date: December 17, 2026',
     'WhiteSheep Game Studio(이하 "개발자")는 Solitaire Duo(이하 "앱") 이용자의 개인정보를 중요하게 생각하며, 앱이 정보를 어떻게 처리하는지 아래와 같이 안내합니다.':
@@ -7412,6 +7438,30 @@ window.WHITESHEEP_TRANSLATIONS = {
       'This policy applies to app version 1.0.0 (package ID: com.whitesheep0601.numbervault). The operator is 초록지붕이층집 (WhiteSheep Game Studio).',
     '숫자 금고 지원': 'Number Vault Support',
     '숫자 금고 출처와 이용 조건': 'Number Vault Sources and credits',
+    '최종 갱신 2026년 12월 18일': 'Last updated December 18, 2026',
+    '운영자는 이 게임으로 개인정보를 수집하지 않습니다. 이용자가 iOS에서 Game Center를 선택한 경우에만 아래 안내처럼 Apple과 통신합니다.':
+      'We do not collect personal data through this game. On iOS, the game communicates with Apple only if you choose Game Center, as described below.',
+    '게임 자체의 회원가입이나 로그인이 없습니다.': 'The game has no sign-up or login of its own.',
+    'Game Center를 쓰지 않으면 네트워크 통신 없이 실행됩니다.': 'Without Game Center, the game runs with no network communication.',
+    'Game Center 순위표(iOS, 선택 사항)': 'Game Center leaderboard (iOS, optional)',
+    '설정에서 Game Center를 누르면 Apple의 로그인 화면이나 순위표가 열립니다. 누르지 않으면 로그인을 요청하지 않으며, 게임은 그대로 즐길 수 있습니다.':
+      'Tapping Game Center in Settings opens Apple’s sign-in screen or the leaderboard. If you never tap it, you are not asked to sign in and can play as usual.',
+    '‘기록 제출’을 선택할 때만 일반 모드 최고 기록이 로그인한 Game Center 계정으로 Apple에 전송됩니다. 자동으로 보내지 않으며 오늘의 도전 기록은 보내지 않습니다.':
+      'Your classic mode best is sent to Apple under the signed-in Game Center account only when you choose “Submit score”. Nothing is sent automatically, and daily challenge records are never sent.',
+    '제출한 기록은 Game Center 설정에 따라 닉네임과 함께 다른 이용자에게 보일 수 있고, 운영자도 순위표에서 볼 수 있습니다. 운영자는 이를 따로 저장하거나 다른 목적으로 사용하지 않습니다.':
+      'Depending on your Game Center settings, a submitted score may be shown to other players with your nickname, and we can also see it on the leaderboard. We do not store it separately or use it for any other purpose.',
+    '순위표의 기록은 Apple이 관리하며 앱을 삭제해도 남을 수 있습니다. 프로필과 공개 범위는 기기의 Game Center 설정에서 바꿀 수 있습니다.':
+      'Apple manages leaderboard records, and they may remain after you delete the app. You can change your profile and visibility in your device’s Game Center settings.',
+    'Apple의 Game Center 및 개인정보 보호 안내 →': 'Apple’s Game Center & Privacy information →',
+    '운영자는 연령과 관계없이 게임에서 개인정보를 수집하지 않습니다. Game Center 이용에는 Apple 계정과 자녀 보호 설정이 적용됩니다.':
+      'We collect no personal data in the game from users of any age. Use of Game Center is subject to Apple Account and parental control settings.',
+    '기록과 설정은 기기에 저장됩니다. 앱을 삭제하면 사라질 수 있으며 운영자가 복구할 수 없습니다. iOS에서 Game Center에 직접 제출한 최고 기록은 Apple 순위표에도 남습니다.':
+      'Records and settings are stored on your device. They may be lost if you delete the app, and we cannot restore them. A best score you submit to Game Center on iOS also stays on Apple’s leaderboard.',
+    'Game Center 순위표가 열리지 않아요': 'The Game Center leaderboard does not open',
+    'iOS 설정에서 Game Center에 로그인했는지, 인터넷에 연결되어 있는지 확인한 뒤 다시 시도해 주세요. 순위표가 열리지 않아도 게임과 기기의 기록은 그대로 쓸 수 있습니다.':
+      'Check that you are signed in to Game Center in iOS Settings and connected to the internet, then try again. The game and the records on your device keep working even if the leaderboard does not open.',
+    '인터넷 연결 없이 즐길 수 있습니다. 회원가입이 필요 없고 광고와 앱 내 결제가 없습니다. iOS의 Game Center 순위표는 선택 사항이며 인터넷 연결이 필요합니다.':
+      'Play without an internet connection. No sign-up is needed, and there are no ads or in-app purchases. The Game Center leaderboard on iOS is optional and needs an internet connection.',
     '숫자 금고 서비스 이용약관': 'Number Vault Terms of Service',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘숫자 금고’의 이용 조건을 안내합니다.':
       'These terms describe the conditions for using Number Vault, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
