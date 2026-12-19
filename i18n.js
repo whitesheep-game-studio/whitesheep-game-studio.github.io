@@ -1680,7 +1680,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '재무회계 · 원가관리회계': '財務会計・原価管理会計',
     '세무회계 · 세법 · 세법학': '税務会計・税法・税法学',
     '회사법 · 상법총칙 · 상행위': '会社法・商法総則・商行為',
-    'CPA 재무관리 · CFA Level 1–3': 'CPA 財務管理・CFA レベル1〜3',
+    'CPA 재무관리 · 투자분석': 'CPA 財務管理・投資分析',
     '경제학 · 재정학 · 일반경영학': '経済学・財政学・経営学',
     'CPA 회계감사 · USCPA AUD': '韓国CPA 会計監査・USCPA AUD',
     '포켓 CPA · CTA와 매일매일 시리즈 · WhiteSheep Game Studio': 'ポケット CPA・CTA と毎日シリーズ · WhiteSheep Game Studio',
@@ -2202,6 +2202,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     'iOS 앱은 Google UMP가 광고 요청을 허용하는 경우 학습 화면 아래쪽에 비개인 맞춤 AdMob 배너를 요청합니다. Google UMP가 동의가 필요하다고 판단하면 동의 양식이 표시될 수 있습니다. ‘광고 보고 24시간 광고 제거’ 화면에서 보상형 광고를 끝까지 보면 24시간 동안 배너가 표시되지 않으며, 그 종료 시각은 기기에 저장됩니다. Google은 광고 제공, 측정 및 보안을 위해 IP 주소와 대략적 위치, 기기 식별자, 광고 및 앱 상호작용, 진단 정보와 동의 상태를 처리할 수 있습니다. 앱은 앱 추적 투명성(ATT) 권한을 요청하지 않으며 광고 식별자(IDFA)를 사용하지 않습니다. Android 앱은 광고를 표시하지 않습니다. 문의 이메일은 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 제공자는 미국 등 여러 국가에서 정보를 처리할 수 있습니다.':
       'iOS版は、Google UMPで広告リクエストが許可された場合に、学習画面の下部にパーソナライズされていないAdMobバナーをリクエストします。Google UMPが同意を必要と判断した場合は、同意フォームが表示されることがあります。「広告を見て24時間バナーを非表示」の画面でリワード広告を最後まで視聴すると、24時間バナーが表示されなくなり、その終了時刻は端末に保存されます。Googleは広告配信、測定、セキュリティのため、IPアドレスとおおよその位置、端末識別子、広告やアプリの操作、診断情報、同意状況を処理する場合があります。アプリはApp Tracking Transparency（ATT）の許可を求めず、広告識別子（IDFA）を使用しません。Android版は広告を表示しません。問い合わせメールはGmail、本ページはGitHub Pagesが処理し、提供者は米国などで情報を処理する場合があります。',
     '최종 갱신 2026년 12월 11일 · 출시 전 안내': '最終更新 2026年12月11日・公開前のご案内',
+    '최종 갱신 2026년 12월 19일 · 출시 전 안내': '最終更新 2026年12月19日・公開前のご案内',
     '세무회계·세법·세법학의 핵심 개념을 카드, 용어집, 퀴즈로 공부하는 오프라인 학습 앱.':
       '韓国の税務会計・税法・税法学の重要概念を、カード・用語集・クイズで学習するオフライン学習アプリ。',
     '개인정보처리방침 · 2026-12-11': 'プライバシーポリシー・2026-12-11',
@@ -2536,14 +2537,14 @@ window.WHITESHEEP_TRANSLATIONS = {
       'このアプリは、財務会計（K-IFRS・IFRS、US-GAAP、J-GAAP、K-GAAP）と原価管理会計の概念と用語の学習を支援する非公式の教育用アプリです。この規約は、このアプリと関連するサポートにのみ適用されます。',
     '재무관리 핵심 개념,': '財務管理の重要概念を、',
     '카드와 퀴즈로 매일.': 'カードとクイズで毎日。',
-    '재무관리(CPA 1·2차)와 CFA Level 1~3 핵심 개념을 카드·용어집·퀴즈로 공부하는 오프라인 학습 앱.':
-      '韓国CPAの財務管理とCFA Level 1〜3の重要概念を、カード・用語集・クイズで学べるオフライン学習アプリ。',
-    '한국 공인회계사(CPA) 1·2차 시험의 재무관리와 CFA Level 1~3에서 다루는 핵심 개념을 4개 과목, 12개 영역으로 나누어 공부합니다. 개념 카드 32개와 용어 22개를 담았고, 재무관리는 한국어, CFA 과목은 영어를 원문으로 합니다.':
-      '韓国公認会計士（CPA）1次・2次試験の財務管理と、CFA Level 1〜3で扱う重要概念を、4科目・12分野に分けて学びます。概念カード32枚と用語22語を収録し、財務管理は韓国語、CFAの科目は英語が原文です。',
-    '이 앱은 금융감독원, 그리고 CFA Institute와 무관한 비공식 학습 앱이며 합격을 보장하지 않습니다. CFA Institute는 이 앱을 보증하거나 홍보하지 않으며, 내용의 정확성이나 품질을 보증하지 않습니다. CFA®와 Chartered Financial Analyst®는 CFA Institute의 등록 상표입니다.':
-      '本アプリは、韓国の金融監督院、およびCFA Instituteとは関係のない非公式の学習アプリで、合格を保証するものではありません。CFA Instituteは本アプリを保証・推奨しておらず、内容の正確性や品質を保証するものでもありません。CFA®およびChartered Financial Analyst®はCFA Instituteの登録商標です。',
-    '개념 카드와 용어집은 한국 CPA 1·2차 재무관리 출제범위와 CFA Level I~III 커리큘럼 토픽을 참고해 새로 구성한 학습 자료입니다. 시험 문제 본문은 앱에 담지 않았습니다.':
-      '概念カードと用語集は、韓国CPA 1次・2次の財務管理の出題範囲とCFA Level I〜IIIのカリキュラムのトピックを参考に新たに構成した学習資料です。試験問題の本文はアプリに含めていません。',
+    '재무관리(CPA 1·2차)와 투자분석 핵심 개념을 카드·용어집·퀴즈로 공부하는 오프라인 학습 앱.':
+      '韓国CPAの財務管理と投資分析の重要概念を、カード・用語集・クイズで学べるオフライン学習アプリ。',
+    '한국 공인회계사(CPA) 1·2차 시험의 재무관리와 투자분석에서 다루는 핵심 개념을 4개 과목, 12개 영역으로 나누어 공부합니다. 개념 카드 32개와 용어 22개를 담았고, 재무관리는 한국어, 투자분석 과목은 영어를 원문으로 합니다.':
+      '韓国公認会計士（CPA）1次・2次試験の財務管理と、投資分析で扱う重要概念を、4科目・12分野に分けて学びます。概念カード32枚と用語22語を収録し、財務管理は韓国語、投資分析の科目は英語が原文です。',
+    '이 앱은 금융감독원을 비롯한 시험 주관 기관과 무관한 비공식 학습 앱이며 합격을 보장하지 않습니다. 어떤 시험 주관 기관도 이 앱을 보증하거나 홍보하지 않습니다.':
+      '本アプリは、韓国の金融監督院をはじめとする試験の主管機関とは関係のない非公式の学習アプリで、合格を保証するものではありません。いずれの試験の主管機関も本アプリを保証・推奨していません。',
+    '개념 카드와 용어집은 한국 CPA 1·2차 재무관리 출제범위와 투자분석 분야의 일반 주제를 참고해 새로 구성한 학습 자료입니다. 시험 문제 본문은 앱에 담지 않았습니다.':
+      '概念カードと用語集は、韓国CPA 1次・2次の財務管理の出題範囲と投資分析分野の一般的なトピックを参考に新たに構成した学習資料です。試験問題の本文はアプリに含めていません。',
     '매일매일 재무관리': '毎日財務管理',
     '매일매일 재무관리 · WhiteSheep Game Studio': '毎日財務管理 · WhiteSheep Game Studio',
     '매일매일 재무관리 · 지원 · WhiteSheep Game Studio': '毎日財務管理 · サポート · WhiteSheep Game Studio',
@@ -2558,8 +2559,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       '초록지붕이층집は、学習アプリ「毎日財務管理」の個人情報の取扱いを説明します。開発者ブランドはWhiteSheep Game Studioです。本方針はアプリ、お問い合わせ対応、本方針を掲載するウェブページに適用されます。',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 학습 앱 ‘매일매일 재무관리’의 이용 조건을 안내합니다.':
       'この規約は、초록지붕이층집（開発者ブランドWhiteSheep Game Studio）が提供する学習アプリ「毎日財務管理」の利用条件を説明します。',
-    '이 앱은 한국 CPA 1·2차 재무관리와 CFA Level 1~3의 개념과 용어를 학습하도록 돕는 비공식 교육용 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
-      'このアプリは、韓国CPA 1次・2次の財務管理とCFA Level 1〜3の概念と用語の学習を支援する非公式の教育用アプリです。この規約は、このアプリと関連するサポートにのみ適用されます。',
+    '이 앱은 한국 CPA 1·2차 재무관리와 투자분석의 개념과 용어를 학습하도록 돕는 비공식 교육용 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
+      'このアプリは、韓国CPA 1次・2次の財務管理と投資分析の概念と用語の学習を支援する非公式の教育用アプリです。この規約は、このアプリと関連するサポートにのみ適用されます。',
     '경제학·재정학·경영학,': '経済学・財政学・経営学を、',
     '개념 카드로 매일.': '概念カードで毎日。',
     '경제학·재정학·일반경영학을 개념 카드 213장, 용어집, 연습문제와 퀴즈로 공부하는 오프라인 학습 앱.':
@@ -5440,7 +5441,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '재무회계 · 원가관리회계': 'Financial, cost and management accounting',
     '세무회계 · 세법 · 세법학': 'Tax accounting, law and theory',
     '회사법 · 상법총칙 · 상행위': 'Company law, commercial law principles and transactions',
-    'CPA 재무관리 · CFA Level 1–3': 'CPA financial management and CFA Levels 1–3',
+    'CPA 재무관리 · 투자분석': 'CPA financial management and investment analysis',
     '경제학 · 재정학 · 일반경영학': 'Economics, public finance and management',
     'CPA 회계감사 · USCPA AUD': 'Korean CPA auditing and USCPA AUD',
     '포켓 CPA · CTA와 매일매일 시리즈 · WhiteSheep Game Studio': 'Pocket CPA & CTA and the Daily Series · WhiteSheep Game Studio',
@@ -5969,6 +5970,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     'iOS 앱은 Google UMP가 광고 요청을 허용하는 경우 학습 화면 아래쪽에 비개인 맞춤 AdMob 배너를 요청합니다. Google UMP가 동의가 필요하다고 판단하면 동의 양식이 표시될 수 있습니다. ‘광고 보고 24시간 광고 제거’ 화면에서 보상형 광고를 끝까지 보면 24시간 동안 배너가 표시되지 않으며, 그 종료 시각은 기기에 저장됩니다. Google은 광고 제공, 측정 및 보안을 위해 IP 주소와 대략적 위치, 기기 식별자, 광고 및 앱 상호작용, 진단 정보와 동의 상태를 처리할 수 있습니다. 앱은 앱 추적 투명성(ATT) 권한을 요청하지 않으며 광고 식별자(IDFA)를 사용하지 않습니다. Android 앱은 광고를 표시하지 않습니다. 문의 이메일은 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 제공자는 미국 등 여러 국가에서 정보를 처리할 수 있습니다.':
       'When Google UMP allows ad requests, the iOS app requests non-personalized AdMob banners at the bottom of study screens. If Google UMP determines that consent is needed, a consent form may appear. If you watch a rewarded ad to the end on the “Watch an ad: no banner for 24 hours” screen, banners are hidden for 24 hours, and the end time is stored on your device. Google may process IP addresses and approximate location, device identifiers, ad and app interactions, diagnostics and consent status for ad delivery, measurement and security. The app does not request App Tracking Transparency (ATT) permission and does not use the advertising identifier (IDFA). The Android app shows no ads. Gmail handles support email and GitHub Pages handles this page. These providers may process data in the United States and other countries.',
     '최종 갱신 2026년 12월 11일 · 출시 전 안내': 'Last updated December 11, 2026 · Pre-release notice',
+    '최종 갱신 2026년 12월 19일 · 출시 전 안내': 'Last updated December 19, 2026 · Pre-release notice',
     '세무회계·세법·세법학의 핵심 개념을 카드, 용어집, 퀴즈로 공부하는 오프라인 학습 앱.': 'Korean tax accounting and tax law concepts in cards, a glossary and quizzes.',
     '개인정보처리방침 · 2026-12-11': 'Privacy policy · 2026-12-11',
     '2026년 12월 11일 갱신 · 광고 및 영구 광고 제거는 iOS 1.1.1부터 적용': 'Updated December 11, 2026 · Ads and lifetime ad removal apply from iOS 1.1.1',
@@ -6304,14 +6306,14 @@ window.WHITESHEEP_TRANSLATIONS = {
       'This is an unofficial educational app that helps you learn the concepts and terms of financial accounting (K-IFRS/IFRS, US GAAP, J-GAAP, K-GAAP) and cost & management accounting. These terms apply only to this app and its related support.',
     '재무관리 핵심 개념,': 'Key finance concepts,',
     '카드와 퀴즈로 매일.': 'in daily cards and quizzes.',
-    '재무관리(CPA 1·2차)와 CFA Level 1~3 핵심 개념을 카드·용어집·퀴즈로 공부하는 오프라인 학습 앱.':
-      'Key finance concepts for Korean CPA and CFA Levels I–III: cards, glossary, quiz.',
-    '한국 공인회계사(CPA) 1·2차 시험의 재무관리와 CFA Level 1~3에서 다루는 핵심 개념을 4개 과목, 12개 영역으로 나누어 공부합니다. 개념 카드 32개와 용어 22개를 담았고, 재무관리는 한국어, CFA 과목은 영어를 원문으로 합니다.':
-      'Study the key concepts of Financial Management for the Korean CPA exam (1st and 2nd stages) and of CFA Levels I–III in four subjects and 12 areas. The app holds 32 concept cards and 22 glossary terms; Financial Management is written in Korean and the CFA subjects in English.',
-    '이 앱은 금융감독원, 그리고 CFA Institute와 무관한 비공식 학습 앱이며 합격을 보장하지 않습니다. CFA Institute는 이 앱을 보증하거나 홍보하지 않으며, 내용의 정확성이나 품질을 보증하지 않습니다. CFA®와 Chartered Financial Analyst®는 CFA Institute의 등록 상표입니다.':
-      'This is an unofficial study app. It is not affiliated with the Financial Supervisory Service of Korea or with CFA Institute, and it does not guarantee a pass. CFA Institute does not endorse, promote or warrant the accuracy or quality of this app. CFA® and Chartered Financial Analyst® are registered trademarks owned by CFA Institute.',
-    '개념 카드와 용어집은 한국 CPA 1·2차 재무관리 출제범위와 CFA Level I~III 커리큘럼 토픽을 참고해 새로 구성한 학습 자료입니다. 시험 문제 본문은 앱에 담지 않았습니다.':
-      'Concept cards and the glossary are newly composed study material based on the scope of Financial Management in the Korean CPA exam (1st and 2nd stages) and the curriculum topics of CFA Levels I–III. The app does not include the text of exam questions.',
+    '재무관리(CPA 1·2차)와 투자분석 핵심 개념을 카드·용어집·퀴즈로 공부하는 오프라인 학습 앱.':
+      'Key finance concepts for Korean CPA and investment analysis: cards, glossary, quiz.',
+    '한국 공인회계사(CPA) 1·2차 시험의 재무관리와 투자분석에서 다루는 핵심 개념을 4개 과목, 12개 영역으로 나누어 공부합니다. 개념 카드 32개와 용어 22개를 담았고, 재무관리는 한국어, 투자분석 과목은 영어를 원문으로 합니다.':
+      'Study the key concepts of Financial Management for the Korean CPA exam (1st and 2nd stages) and of investment analysis in four subjects and 12 areas. The app holds 32 concept cards and 22 glossary terms; Financial Management is written in Korean and the investment analysis subjects in English.',
+    '이 앱은 금융감독원을 비롯한 시험 주관 기관과 무관한 비공식 학습 앱이며 합격을 보장하지 않습니다. 어떤 시험 주관 기관도 이 앱을 보증하거나 홍보하지 않습니다.':
+      'This is an unofficial study app. It is not affiliated with the Financial Supervisory Service of Korea or any other exam body, and it does not guarantee a pass. No exam body endorses or promotes this app.',
+    '개념 카드와 용어집은 한국 CPA 1·2차 재무관리 출제범위와 투자분석 분야의 일반 주제를 참고해 새로 구성한 학습 자료입니다. 시험 문제 본문은 앱에 담지 않았습니다.':
+      'Concept cards and the glossary are newly composed study material based on the scope of Financial Management in the Korean CPA exam (1st and 2nd stages) and general topics in investment analysis. The app does not include the text of exam questions.',
     '매일매일 재무관리': 'Daily Finance',
     '매일매일 재무관리 · WhiteSheep Game Studio': 'Daily Finance · WhiteSheep Game Studio',
     '매일매일 재무관리 · 지원 · WhiteSheep Game Studio': 'Daily Finance · Support · WhiteSheep Game Studio',
@@ -6326,8 +6328,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       '초록지붕이층집 explains how personal information is handled for the study app “Daily Finance”. The developer brand is WhiteSheep Game Studio. This policy applies to the app, support correspondence, and the web page that provides this policy.',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 학습 앱 ‘매일매일 재무관리’의 이용 조건을 안내합니다.':
       'These terms describe the conditions of use for “Daily Finance”, a study app provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
-    '이 앱은 한국 CPA 1·2차 재무관리와 CFA Level 1~3의 개념과 용어를 학습하도록 돕는 비공식 교육용 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
-      'This is an unofficial educational app that helps you learn the concepts and terms of Financial Management for the Korean CPA exam (1st and 2nd stages) and of CFA Levels I–III. These terms apply only to this app and its related support.',
+    '이 앱은 한국 CPA 1·2차 재무관리와 투자분석의 개념과 용어를 학습하도록 돕는 비공식 교육용 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
+      'This is an unofficial educational app that helps you learn the concepts and terms of Financial Management for the Korean CPA exam (1st and 2nd stages) and of investment analysis. These terms apply only to this app and its related support.',
     '경제학·재정학·경영학,': 'Economics, public finance and business,',
     '개념 카드로 매일.': 'one concept card at a time.',
     '경제학·재정학·일반경영학을 개념 카드 213장, 용어집, 연습문제와 퀴즈로 공부하는 오프라인 학습 앱.':

@@ -112,7 +112,7 @@
     "slug": "fi",
     "name": "매일매일 재무관리",
     "tagline": "재무관리 핵심 개념, 카드와 퀴즈로 매일.",
-    "description": "재무관리(CPA 1·2차)와 CFA Level 1~3 핵심 개념을 카드·용어집·퀴즈로 공부하는 오프라인 학습 앱.",
+    "description": "재무관리(CPA 1·2차)와 투자분석 핵심 개념을 카드·용어집·퀴즈로 공부하는 오프라인 학습 앱.",
     "category": "학습",
     "status": "출시",
     "platforms": ["Android", "iOS"],

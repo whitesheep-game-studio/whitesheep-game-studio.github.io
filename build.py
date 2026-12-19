@@ -118,7 +118,7 @@ ACCOUNTING_SUBJECTS = {
     'ac': '재무회계 · 원가관리회계',
     'tax': '세무회계 · 세법 · 세법학',
     'claw': '회사법 · 상법총칙 · 상행위',
-    'fi': 'CPA 재무관리 · CFA Level 1–3',
+    'fi': 'CPA 재무관리 · 투자분석',
     'ec': '경제학 · 재정학 · 일반경영학',
     'audit': 'CPA 회계감사 · USCPA AUD',
 }
