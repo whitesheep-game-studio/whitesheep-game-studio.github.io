@@ -1,5 +1,28 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    광고: '広告',
+    '개발자 응원은 선택 상품이며, 구매 여부와 관계없이 학습 기능을 이용할 수 있습니다. Apple App Store 또는 Google Play가 스토어 계정과 결제 수단을 처리합니다. 앱은 상품 정보, 구매 상태와 거래 식별 정보를 받아 구매를 처리하고 응원 기록을 기기에 저장합니다. 앱 시작 시 미완료 구매를 확인할 수 있습니다. 카드번호나 결제 수단 정보는 받지 않으며, 앱이 구매 정보를 자체 서버로 전송하지 않습니다. 운영자는 스토어가 판매자에게 제공하는 주문·판매 기록을 확인할 수 있습니다. 환불은 해당 스토어 절차를 따릅니다.':
+      '開発者の応援は任意の商品です。購入の有無にかかわらず学習機能を利用できます。ストアアカウントと支払い方法はApple App StoreまたはGoogle Playが処理します。アプリは商品情報、購入状態、取引識別情報を受け取って購入を処理し、応援の記録を端末内に保存します。アプリの起動時に未完了の購入を確認することがあります。カード番号や支払い方法の情報は受け取らず、アプリが購入情報を独自のサーバーに送信することもありません。運営者はストアから販売者に提供される注文・販売記録を確認できます。返金は各ストアの手続きに従います。',
+    '보상형 광고를 직접 선택해 끝까지 보면 24시간 동안 배너를 숨기며, 종료 시각은 기기에만 저장합니다. App Store 버전에서는 선택 상품인 「광고 제거 (평생)」를 한 번 구매해 배너를 계속 숨길 수 있고 구매를 복원할 수 있습니다. 모든 기능은 구매 없이 이용할 수 있으며, 개발자 응원은 선택 사항입니다.':
+      'リワード広告を自分で選んで最後まで見ると、24時間バナーを非表示にします。終了時刻は端末内にのみ保存します。App Store版では、任意の商品「広告削除（永久）」を一度購入するとバナーを非表示にし続けることができ、購入の復元にも対応しています。すべての機能は購入しなくても利用でき、開発者への応援は任意です。',
+    'iOS 1.1.0부터 화면 하단에 Google AdMob 배너 광고를 표시합니다. 앱은 비개인화 광고를 요청하며 광고 식별자 추적 권한을 요청하지 않습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다. Android 버전에는 광고가 없습니다.':
+      'iOS 1.1.0から、画面の下部にGoogle AdMobのバナー広告を表示します。アプリは非パーソナライズ広告をリクエストし、広告識別子のトラッキング許可は求めません。必要な地域ではGoogleの同意案内が表示されることがあります。Android版に広告はありません。',
+    '광고를 요청하고 표시할 때 Google은 IP 주소와 이를 통한 대략적인 위치, 기기 정보와 식별자, 광고 노출·클릭 같은 상호작용, 진단 정보를 처리할 수 있습니다. 스튜디오는 앱에 저장한 기록을 광고 서비스에 보내지 않습니다. 광고가 표시되지 않아도 모든 기능을 이용할 수 있습니다.':
+      '広告のリクエストと表示の際、GoogleはIPアドレスとそこから推定するおおよその位置情報、端末情報と識別子、広告の表示・クリックなどの操作、診断情報を処理することがあります。スタジオがアプリに保存した記録を広告サービスに送ることはありません。広告が表示されなくても、すべての機能を利用できます。',
+    '1.1.0부터 읽기 화면 하단에 Google AdMob 배너 광고를 표시합니다. 앱은 비개인화 광고를 요청하며 iOS에서는 광고 식별자 추적 권한을 요청하지 않습니다. Android에서는 Google이 광고 ID를 처리할 수 있습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다.':
+      '1.1.0から、読書画面の下部にGoogle AdMobのバナー広告を表示します。アプリは非パーソナライズ広告をリクエストし、iOSでは広告識別子のトラッキング許可は求めません。AndroidではGoogleが広告IDを処理することがあります。必要な地域ではGoogleの同意案内が表示されることがあります。',
+    '회원가입이 없고 학습 기록을 운영자의 서버로 보내지 않습니다. 분석 도구를 쓰지 않습니다.': '会員登録はなく、学習記録を運営者のサーバーに送信しません。分析ツールは使いません。',
+    '계정, 자체 학습 서버와 별도 분석 도구를 사용하지 않습니다. 학습 기록은 운영자에게 전송하지 않습니다. 광고, 선택적 스토어 결제와 이메일 문의에는 아래 처리가 적용됩니다.':
+      'アカウント、独自の学習サーバー、別途の分析ツールは使用しません。学習記録を運営者に送信することはありません。広告、任意のストア決済、メールでのお問い合わせには、以下の取り扱いが適用されます。',
+    '포켓 운전기능사는 회원가입이 없고 운영자의 서버가 없습니다. 운영자는 앱에서 이름, 이메일, 위치, 연락처를 수집하지 않습니다.':
+      'ポケット運転技能士には会員登録も運営者のサーバーもありません。運営者がアプリから氏名、メールアドレス、位置情報、連絡先を収集することはありません。',
+    '분석 도구를 쓰지 않습니다.': '分析ツールは使いません。',
+    '앱에는 회원가입, 자체 서버, 분석 SDK가 없습니다. 학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다. 1.1.0부터 Google AdMob 광고를 표시합니다. 광고와 선택적 인앱 결제의 처리는 아래에서 설명합니다.':
+      '会員登録、独自サーバー、分析用SDKはありません。学習記録は端末に保存し、アプリが外部に送信することはありません。1.1.0からGoogle AdMob広告を表示します。広告と任意のアプリ内購入の扱いは以下のとおりです。',
+    '문의 이메일은 Google의 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 두 제공자는 미국을 포함한 여러 국가에서 정보를 처리할 수 있습니다.':
+      'お問い合わせメールはGoogleのGmail、このウェブページはGitHub Pagesが処理します。両社は米国を含む複数の国で情報を処理することがあります。',
+    '1.1.0부터 학습 화면 하단에 광고를 표시합니다. 광고 제거와 개인정보 처리는 개인정보처리방침에서 설명합니다. 앱 설정의 ‘개발자 응원하기’에서 개발자 응원을 선택해 구매할 수 있습니다. 모든 학습 기능은 구매 없이 이용할 수 있습니다. 개발자 응원은 여러 번 구매할 수 있으며, 추가 기능을 열거나 광고를 제거하지 않습니다. 결제와 환불에는 해당 스토어의 규정과 관련 법령이 적용됩니다.':
+      '1.1.0から、学習画面の下部に広告を表示します。広告削除と個人情報の扱いはプライバシーポリシーで説明しています。アプリの設定の「開発者を応援する」から、任意で応援を購入できます。すべての学習機能は購入しなくても利用できます。開発者への応援は何度でも購入でき、機能の追加や広告の削除はありません。決済と返金には、各ストアの規定と関連法令が適用されます。',
     'iOS 버전 1.0.1부터 앱에는 배너 광고와 선택형 보상형 광고가 있습니다. 보상형 광고를 끝까지 보면 24시간 동안 광고가 없고, 영구 광고 제거를 한 번 구매하면 광고가 계속 표시되지 않으며 같은 스토어 계정으로 구매를 복원할 수 있습니다. 개발자 응원 팁은 선택 사항이며 여러 번 구매할 수 있고 추가 기능을 열거나 광고를 제거하지 않습니다. 버전 1.0에는 광고와 앱 내 결제가 없고, 안드로이드 버전에는 아직 켜져 있지 않습니다. 결제와 환불에는 해당 스토어의 규정과 관련 법령이 적용됩니다.':
       'iOS版1.0.1から、アプリにはバナー広告と任意のリワード広告があります。リワード広告を最後まで視聴すると24時間広告が表示されません。広告削除を一度購入すると広告は表示されなくなり、同じストアアカウントで購入を復元できます。開発者への応援チップは任意で何度でも購入でき、追加機能を開いたり広告を削除したりするものではありません。バージョン1.0には広告とアプリ内購入はなく、Android版ではまだ有効になっていません。決済と返金には各ストアの規定と関連法令が適用されます。',
     '개인정보처리방침 · 2026-12-17': 'プライバシーポリシー · 2026-12-17',
@@ -3742,6 +3765,30 @@ window.WHITESHEEP_TRANSLATIONS = {
     '전체 53개': '全53件'
   },
   en: {
+    광고: 'Ads',
+    '개발자 응원은 선택 상품이며, 구매 여부와 관계없이 학습 기능을 이용할 수 있습니다. Apple App Store 또는 Google Play가 스토어 계정과 결제 수단을 처리합니다. 앱은 상품 정보, 구매 상태와 거래 식별 정보를 받아 구매를 처리하고 응원 기록을 기기에 저장합니다. 앱 시작 시 미완료 구매를 확인할 수 있습니다. 카드번호나 결제 수단 정보는 받지 않으며, 앱이 구매 정보를 자체 서버로 전송하지 않습니다. 운영자는 스토어가 판매자에게 제공하는 주문·판매 기록을 확인할 수 있습니다. 환불은 해당 스토어 절차를 따릅니다.':
+      'Developer tips are optional, and all study features are available without a purchase. The Apple App Store or Google Play handles store accounts and payment methods. The app receives product details, purchase status and transaction identifiers to process purchases and saves tip records on the device. It may check for unfinished purchases at startup. The app does not receive card numbers or payment method details, or send purchase information to its own servers. The operator may view the order and sales records the store makes available to sellers. Refunds follow the store’s procedures.',
+    '보상형 광고를 직접 선택해 끝까지 보면 24시간 동안 배너를 숨기며, 종료 시각은 기기에만 저장합니다. App Store 버전에서는 선택 상품인 「광고 제거 (평생)」를 한 번 구매해 배너를 계속 숨길 수 있고 구매를 복원할 수 있습니다. 모든 기능은 구매 없이 이용할 수 있으며, 개발자 응원은 선택 사항입니다.':
+      'If you choose to watch a rewarded ad to the end, banners are hidden for 24 hours; the end time is stored only on your device. In the App Store version, the optional “Remove ads (lifetime)” purchase hides banners permanently with a single payment and can be restored. Every feature is available without a purchase, and supporting the developer is optional.',
+    'iOS 1.1.0부터 화면 하단에 Google AdMob 배너 광고를 표시합니다. 앱은 비개인화 광고를 요청하며 광고 식별자 추적 권한을 요청하지 않습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다. Android 버전에는 광고가 없습니다.':
+      'From iOS 1.1.0, a Google AdMob banner ad appears at the bottom of the screen. The app requests non-personalised ads and does not ask for permission to track the advertising identifier. Where required, Google may show a consent message. The Android version has no ads.',
+    '광고를 요청하고 표시할 때 Google은 IP 주소와 이를 통한 대략적인 위치, 기기 정보와 식별자, 광고 노출·클릭 같은 상호작용, 진단 정보를 처리할 수 있습니다. 스튜디오는 앱에 저장한 기록을 광고 서비스에 보내지 않습니다. 광고가 표시되지 않아도 모든 기능을 이용할 수 있습니다.':
+      'When ads are requested and shown, Google may process your IP address and the approximate location it suggests, device information and identifiers, interactions such as ad views and clicks, and diagnostic information. The studio does not send the records you keep in the app to the ad service. Every feature works even if no ad is shown.',
+    '1.1.0부터 읽기 화면 하단에 Google AdMob 배너 광고를 표시합니다. 앱은 비개인화 광고를 요청하며 iOS에서는 광고 식별자 추적 권한을 요청하지 않습니다. Android에서는 Google이 광고 ID를 처리할 수 있습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다.':
+      'From version 1.1.0, a Google AdMob banner ad appears at the bottom of reading screens. The app requests non-personalised ads and does not ask for tracking permission on iOS. On Android, Google may process the advertising ID. Where required, Google may show a consent message.',
+    '회원가입이 없고 학습 기록을 운영자의 서버로 보내지 않습니다. 분석 도구를 쓰지 않습니다.':
+      'There is no sign-up, and your study records are not sent to a server run by the operator. The app does not use analytics tools.',
+    '계정, 자체 학습 서버와 별도 분석 도구를 사용하지 않습니다. 학습 기록은 운영자에게 전송하지 않습니다. 광고, 선택적 스토어 결제와 이메일 문의에는 아래 처리가 적용됩니다.':
+      'The app uses no accounts, no study server of its own and no separate analytics tools. Study records are not sent to the operator. Ads, optional store purchases and email enquiries are handled as described below.',
+    '포켓 운전기능사는 회원가입이 없고 운영자의 서버가 없습니다. 운영자는 앱에서 이름, 이메일, 위치, 연락처를 수집하지 않습니다.':
+      'Pocket Equipment Operator has no sign-up and no server run by the operator. The operator does not collect your name, email, location or contacts through the app.',
+    '분석 도구를 쓰지 않습니다.': 'The app does not use analytics tools.',
+    '앱에는 회원가입, 자체 서버, 분석 SDK가 없습니다. 학습 기록은 기기에 저장되며 앱이 외부로 전송하지 않습니다. 1.1.0부터 Google AdMob 광고를 표시합니다. 광고와 선택적 인앱 결제의 처리는 아래에서 설명합니다.':
+      'The app has no sign-up, no server of its own and no analytics SDK. Study records are stored on your device and are not sent anywhere by the app. From version 1.1.0 the app shows Google AdMob ads. Ads and optional in-app purchases are explained below.',
+    '문의 이메일은 Google의 Gmail, 이 웹페이지는 GitHub Pages가 처리하며 두 제공자는 미국을 포함한 여러 국가에서 정보를 처리할 수 있습니다.':
+      'Enquiry emails are handled by Google’s Gmail and this web page by GitHub Pages. Both providers may process information in several countries, including the United States.',
+    '1.1.0부터 학습 화면 하단에 광고를 표시합니다. 광고 제거와 개인정보 처리는 개인정보처리방침에서 설명합니다. 앱 설정의 ‘개발자 응원하기’에서 개발자 응원을 선택해 구매할 수 있습니다. 모든 학습 기능은 구매 없이 이용할 수 있습니다. 개발자 응원은 여러 번 구매할 수 있으며, 추가 기능을 열거나 광고를 제거하지 않습니다. 결제와 환불에는 해당 스토어의 규정과 관련 법령이 적용됩니다.':
+      'From version 1.1.0, ads appear at the bottom of study screens. The privacy policy explains ad removal and how information is handled. You can choose to buy a developer tip in Settings under “Support the Developer”. All study features are available without a purchase. Developer tips can be bought more than once and do not unlock features or remove ads. Payments and refunds follow the rules of the store concerned and applicable law.',
     'iOS 버전 1.0.1부터 앱에는 배너 광고와 선택형 보상형 광고가 있습니다. 보상형 광고를 끝까지 보면 24시간 동안 광고가 없고, 영구 광고 제거를 한 번 구매하면 광고가 계속 표시되지 않으며 같은 스토어 계정으로 구매를 복원할 수 있습니다. 개발자 응원 팁은 선택 사항이며 여러 번 구매할 수 있고 추가 기능을 열거나 광고를 제거하지 않습니다. 버전 1.0에는 광고와 앱 내 결제가 없고, 안드로이드 버전에는 아직 켜져 있지 않습니다. 결제와 환불에는 해당 스토어의 규정과 관련 법령이 적용됩니다.':
       'From iOS version 1.0.1, the app shows a banner ad and offers an optional rewarded ad. Watching a rewarded ad to the end removes ads for 24 hours. A one-time remove-ads purchase keeps ads hidden and can be restored with the same store account. Tips for the developer are optional, can be bought more than once, unlock no features and do not remove ads. Version 1.0 has no ads or in-app purchases, and they are not yet enabled in the Android version. Purchases and refunds are subject to the rules of the relevant store and applicable law.',
     '개인정보처리방침 · 2026-12-17': 'Privacy policy · 2026-12-17',
