@@ -3557,6 +3557,10 @@ window.WHITESHEEP_TRANSLATIONS = {
     '한국어·일본어·영어를 지원하며 게임 안에서 언어와 소리를 바꿀 수 있습니다.': '韓国語・日本語・英語に対応し、ゲーム内で言語と音を切り替えられます。',
     '기억의 숲 개인정보처리방침': '記憶の森 プライバシーポリシー',
     '최종 갱신 2026년 12월 17일': '最終更新 2026年12月17日',
+    '앱 버전 1.0.0 이상 (패키지 ID: com.whitesheep0601.memoryforest)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
+      'アプリのバージョン1.0.0以降（パッケージID: com.whitesheep0601.memoryforest）に適用します。運営者は초록지붕이층집（WhiteSheep Game Studio）です。',
+    '최종 갱신 2026년 12월 19일': '最終更新 2026年12月19日',
+    '개인정보처리방침 · 2026-12-19': 'プライバシーポリシー · 2026-12-19',
     '앱 버전 1.0.0 (패키지 ID: com.whitesheep0601.memoryforest)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
       'アプリのバージョン1.0.0（パッケージID: com.whitesheep0601.memoryforest）に適用します。運営者は초록지붕이층집（WhiteSheep Game Studio）です。',
     '수집하는 개인정보': '収集する個人情報',
@@ -7334,6 +7338,10 @@ window.WHITESHEEP_TRANSLATIONS = {
       'Korean, Japanese and English are supported, and you can change the language and sound in the game.',
     '기억의 숲 개인정보처리방침': 'Memory Forest Privacy Policy',
     '최종 갱신 2026년 12월 17일': 'Last updated December 17, 2026',
+    '앱 버전 1.0.0 이상 (패키지 ID: com.whitesheep0601.memoryforest)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
+      'This policy applies to app version 1.0.0 and later (package ID: com.whitesheep0601.memoryforest). The operator is 초록지붕이층집 (WhiteSheep Game Studio).',
+    '최종 갱신 2026년 12월 19일': 'Last updated December 19, 2026',
+    '개인정보처리방침 · 2026-12-19': 'Privacy policy · 2026-12-19',
     '앱 버전 1.0.0 (패키지 ID: com.whitesheep0601.memoryforest)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
       'This policy applies to app version 1.0.0 (package ID: com.whitesheep0601.memoryforest). The operator is 초록지붕이층집 (WhiteSheep Game Studio).',
     '수집하는 개인정보': 'Personal data we collect',
