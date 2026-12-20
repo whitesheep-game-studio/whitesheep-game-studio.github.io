@@ -1,5 +1,75 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '포켓 안전기술사·지도사': 'ポケット安全技術士・指導士',
+    '포켓 안전기술사·지도사 서비스 이용약관': 'ポケット安全技術士・指導士 サービス利用規約',
+    '포켓 안전기술사·지도사 · WhiteSheep Game Studio': 'ポケット安全技術士・指導士 · WhiteSheep Game Studio',
+    '포켓 안전기술사·지도사 · 지원 · WhiteSheep Game Studio': 'ポケット安全技術士・指導士 · サポート · WhiteSheep Game Studio',
+    '포켓 안전기술사·지도사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット安全技術士・指導士 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 안전기술사·지도사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット安全技術士・指導士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 안전기술사·지도사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット安全技術士・指導士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 노동안전위생컨설턴트': 'ポケット労働安全衛生コンサルタント',
+    '포켓 노동안전위생컨설턴트 서비스 이용약관': 'ポケット労働安全衛生コンサルタント サービス利用規約',
+    '포켓 노동안전위생컨설턴트 · WhiteSheep Game Studio': 'ポケット労働安全衛生コンサルタント · WhiteSheep Game Studio',
+    '포켓 노동안전위생컨설턴트 · 지원 · WhiteSheep Game Studio': 'ポケット労働安全衛生コンサルタント · サポート · WhiteSheep Game Studio',
+    '포켓 노동안전위생컨설턴트 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット労働安全衛生コンサルタント · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 노동안전위생컨설턴트 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット労働安全衛生コンサルタント · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 노동안전위생컨설턴트 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット労働安全衛生コンサルタント · サービス利用規約 · WhiteSheep Game Studio',
+    '지원 자격증': '対応資格',
+    '한국산업인력공단 Q-Net': '韓国産業人力公団 Q-Net',
+    '공식 시험지와 정답': '公式の試験問題と正答',
+    '안전기술사·산업안전지도사 개념 학습': '韓国の安全技術士・産業安全指導士の概念学習',
+    '안전기술사·산업안전지도사 개념 학습을 위한 비공식 학습 앱입니다.': '韓国の安全技術士・産業安全指導士の概念を学ぶ非公式の学習アプリです。',
+    '일본 노동안전·노동위생 컨설턴트 기초 학습': '労働安全・労働衛生コンサルタントの基礎学習',
+    '일본 노동안전·노동위생 컨설턴트 기초 학습을 위한 비공식 학습 앱입니다.': '労働安全・労働衛生コンサルタントの基礎を学ぶ非公式の学習アプリです。',
+    '기계안전기술사 · 전기안전기술사 · 화공안전기술사 · 건설안전기술사 (필기와 면접 출제기준의 개념. 답안 작성과 모의 면접은 없음)':
+      '機械安全技術士・電気安全技術士・化工安全技術士・建設安全技術士（筆記と面接の出題基準の概念。答案作成と模擬面接はありません）',
+    '산업안전지도사 기계안전 · 전기안전 · 화공안전 · 건설안전 (1차 공통필수 3과목과 2차 전공필수의 개념. 3차 면접 연습은 없음)':
+      '産業安全指導士 機械安全・電気安全・化工安全・建設安全（1次共通必須3科目と2次専攻必須の概念。3次面接の練習はありません）',
+    '노동안전컨설턴트 / 労働安全コンサルタント (필기: 산업안전 일반, 산업안전 관계 법령, 전문과목 기계·전기·화학·토목·건축)':
+      '労働安全コンサルタント（筆記：産業安全一般、産業安全関係法令、専門科目の機械・電気・化学・土木・建築）',
+    '노동위생컨설턴트 / 労働衛生コンサルタント (필기: 노동위생 일반, 노동위생 관계 법령, 전문과목 건강관리·노동위생공학)':
+      '労働衛生コンサルタント（筆記：労働衛生一般、労働衛生関係法令、専門科目の健康管理・労働衛生工学）',
+    '기계·전기·화공·건설안전기술사와 산업안전지도사 4분야의 개념을 다룹니다. 답안 작성과 면접 연습은 들어 있지 않습니다.':
+      '機械・電気・化工・建設安全技術士と産業安全指導士4分野の概念を扱います。答案作成と面接の練習は含まれていません。',
+    '학습 내용은 한국어를 기준으로 하며 표시 언어는 설정에서 한국어·영어·일본어 중에 고를 수 있습니다. 공식 시험지는 한국어 원문입니다.':
+      '学習内容は韓国語を基準としており、表示言語は設定で韓国語・英語・日本語から選べます。公式の試験問題は韓国語の原文です。',
+    '시험 일정과 출제기준, 법령은 바뀔 수 있으니 시험 전에 한국산업인력공단 Q-Net과 국가법령정보센터를 확인하세요.':
+      '試験日程、出題基準、法令は変わることがあります。受験前に韓国産業人力公団 Q-Netと国家法令情報センターを確認してください。',
+    '일본 노동안전컨설턴트와 노동위생컨설턴트의 개념을 다룹니다. 기술식 답안 작성과 구술시험 연습은 들어 있지 않습니다.':
+      '労働安全コンサルタントと労働衛生コンサルタントの概念を扱います。記述式の答案作成と口述試験の練習は含まれていません。',
+    '학습 내용은 일본어를 기준으로 하며 표시 언어는 설정에서 한국어·영어·일본어 중에 고를 수 있습니다.':
+      '学習内容は日本語を基準としており、表示言語は設定で韓国語・英語・日本語から選べます。',
+    '시험 일정과 과목, 법령은 바뀔 수 있으니 시험 전에 안전위생기술시험협회와 후생노동성의 안내를 확인하세요.':
+      '試験日程、科目、法令は変わることがあります。受験前に安全衛生技術試験協会と厚生労働省の案内を確認してください。',
+    '비공식 학습 앱이며 현장의 안전 진단이나 법률 자문을 대신하지 않습니다.': '非公式の学習アプリであり、現場の安全診断や法律相談に代わるものではありません。',
+    '학습 기록은 기기에 저장되며 스튜디오 서버와 동기화하지 않습니다. 앱을 지우면 기록도 지워지지만, 기기의 백업·복원 설정에 따라 이전 기록이 복원될 수 있습니다.':
+      '学習記録は端末に保存し、スタジオのサーバーとは同期しません。アプリを削除すると記録も消えますが、端末のバックアップ・復元設定によっては以前の記録が復元されることがあります。',
+    '학습 기능은 모두 무료입니다. 광고 제거와 개발자 응원은 선택 사항입니다.': '学習機能はすべて無料です。広告の削除と開発者の応援は任意です。',
+    '「광고 제거 (평생)」를 구매한 뒤 앱을 다시 설치했다면 설정의 개발자 응원 화면에서 구매 복원을 누르세요. 환불은 App Store 또는 Google Play의 절차를 따릅니다.':
+      '「広告を削除（永久）」を購入した後にアプリを再インストールした場合は、設定の開発者応援画面で購入の復元を押してください。返金はApp StoreまたはGoogle Playの手続きに従います。',
+    '학습 진도와 풀이 기록, 북마크, 마지막 학습 위치, 표시 언어와 화면 설정, 학습 알림 시간은 해당 기능을 사용할 때 기기에 저장됩니다. 계정 없이 이용하며 스튜디오는 기기의 학습 기록을 원격으로 조회하거나 복구할 수 없습니다.':
+      '学習の進み具合と解答記録、ブックマーク、最後の学習位置、表示言語と画面設定、学習通知の時刻は、該当機能を使うときに端末に保存されます。アカウントなしで利用でき、スタジオが端末の学習記録を遠隔で閲覧・復旧することはできません。',
+    'iOS에서는 선택한 과목의 카드 제목과 용어를 기기의 시스템 검색에 등록합니다. 이 색인은 기기 안에서만 쓰이며 설정에서 끌 수 있습니다.':
+      'iOSでは、選んだ科目のカードのタイトルと用語を端末のシステム検索に登録します。この索引は端末内でのみ使われ、設定でオフにできます。',
+    '학습 화면 하단에 Google AdMob 배너 광고를 표시합니다. 홈 화면에는 광고가 없습니다. 앱은 비개인화 광고를 요청하며 iOS에서는 광고 식별자 추적 권한을 요청하지 않습니다. Android에서는 Google이 광고 ID를 처리할 수 있습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다.':
+      '学習画面の下部にGoogle AdMobのバナー広告を表示します。ホーム画面に広告はありません。アプリは非パーソナライズ広告をリクエストし、iOSでは広告識別子のトラッキング許可を求めません。AndroidではGoogleが広告IDを処理することがあります。必要な地域ではGoogleの同意案内が表示されることがあります。',
+    '보상형 광고를 직접 선택해 끝까지 보면 24시간 동안 배너를 숨기며, 종료 시각은 기기에만 저장합니다. 선택 상품인 「광고 제거 (평생)」를 한 번 구매해 배너를 계속 숨길 수 있고 구매를 복원할 수 있습니다. 개발자 응원은 선택 사항입니다.':
+      'リワード広告を自分で選んで最後まで見ると、24時間バナーを非表示にします。終了時刻は端末内にのみ保存します。任意の商品「広告を削除（永久）」を一度購入するとバナーを継続して非表示にでき、購入を復元できます。開発者の応援は任意です。',
+    '앱은 시작하거나 다시 열 때 스토어 결제 상태를 확인할 수 있습니다. 상품과 거래 상태를 스토어에서 받아 처리하고 구매 기록을 기기에 저장합니다. 결제수단과 스토어 계정은 Apple 또는 Google이 처리하며, 앱은 카드번호를 받지 않습니다.':
+      'アプリは起動時や再開時にストアの決済状態を確認することがあります。商品と取引の状態をストアから受け取って処理し、購入記録を端末に保存します。支払い方法とストアアカウントはAppleまたはGoogleが処理し、アプリがカード番号を受け取ることはありません。',
+    '안전기술사의 목차는 한국산업인력공단 Q-Net에 공개된 종목별 출제기준을 바탕으로 정리한 편집 분류입니다.':
+      '安全技術士の目次は、韓国産業人力公団 Q-Netが公開する種目別の出題基準をもとに整理した編集上の分類です。',
+    '산업안전지도사 1차 문항과 최종정답(2020~2026년), 2차 시험지(2020~2026년), 제140회 전기·화공·건설안전기술사 문제지는 한국산업인력공단이 Q-Net에 공개한 자료이며 공공누리 제1유형(출처표시)에 따라 이용합니다. 문제 원문은 한국어이고 정답은 시험 당시 법령을 따릅니다.':
+      '産業安全指導士1次の問題と最終正答（2020～2026年）、2次の試験問題（2020～2026年）、第140回の電気・化工・建設安全技術士の問題は、韓国産業人力公団がQ-Netで公開した資料で、公共ヌリ第1類型（出典表示）に従って利用しています。問題は韓国語の原文で、正答は試験当時の法令に基づきます。',
+    '개념 설명과 연습문제는 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 공식 기출문제와 구분해 표시합니다. 일반 원리를 확인할 때 다음 공개 자료를 참고했습니다. 해외 자료는 한국 법령을 대체하지 않습니다.':
+      '概念の説明と練習問題は、出題基準と公開資料をもとに新しく構成した学習資料で、公式の過去問題と区別して表示します。一般的な原理の確認には次の公開資料を参考にしました。海外の資料は韓国の法令に代わるものではありません。',
+    '목차는 시험기관이 공개한 시험 과목 안내를 바탕으로 정리한 편집 분류입니다.': '目次は、試験機関が公開する試験科目の案内をもとに整理した編集上の分類です。',
+    '개념 설명, 연습문제와 해설은 시험 과목 안내와 공개 자료를 바탕으로 새로 구성한 학습 자료입니다. 기출문제 본문은 싣지 않습니다. 일반 원리를 확인할 때 다음 공개 자료를 참고했습니다. 해외 자료는 일본 법령을 대체하지 않습니다.':
+      '概念の説明、練習問題と解説は、試験科目の案内と公開資料をもとに新しく構成した学習資料です。過去問題の本文は掲載していません。一般的な原理の確認には次の公開資料を参考にしました。海外の資料は国内法令に代わるものではありません。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 안전 진단이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独立して制作しており、韓国産業人力公団をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、安全診断や法律相談でもありません。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 일본 후생노동성, 안전위생기술시험협회를 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 안전 진단이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独立して制作しており、厚生労働省、安全衛生技術試験協会をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、安全診断や法律相談でもありません。',
     광고: '広告',
     '개발자 응원은 선택 상품이며, 구매 여부와 관계없이 학습 기능을 이용할 수 있습니다. Apple App Store 또는 Google Play가 스토어 계정과 결제 수단을 처리합니다. 앱은 상품 정보, 구매 상태와 거래 식별 정보를 받아 구매를 처리하고 응원 기록을 기기에 저장합니다. 앱 시작 시 미완료 구매를 확인할 수 있습니다. 카드번호나 결제 수단 정보는 받지 않으며, 앱이 구매 정보를 자체 서버로 전송하지 않습니다. 운영자는 스토어가 판매자에게 제공하는 주문·판매 기록을 확인할 수 있습니다. 환불은 해당 스토어 절차를 따릅니다.':
       '開発者の応援は任意の商品です。購入の有無にかかわらず学習機能を利用できます。ストアアカウントと支払い方法はApple App StoreまたはGoogle Playが処理します。アプリは商品情報、購入状態、取引識別情報を受け取って購入を処理し、応援の記録を端末内に保存します。アプリの起動時に未完了の購入を確認することがあります。カード番号や支払い方法の情報は受け取らず、アプリが購入情報を独自のサーバーに送信することもありません。運営者はストアから販売者に提供される注文・販売記録を確認できます。返金は各ストアの手続きに従います。',
@@ -3784,9 +3854,82 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'カラー信号 利用規約',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「カラー信号」の利用条件を説明します。',
-    '전체 53개': '全53件'
+    '전체 55개': '全55件'
   },
   en: {
+    '포켓 안전기술사·지도사': 'Pocket Safety Professionals',
+    '포켓 안전기술사·지도사 서비스 이용약관': 'Pocket Safety Professionals Terms of Service',
+    '포켓 안전기술사·지도사 · WhiteSheep Game Studio': 'Pocket Safety Professionals · WhiteSheep Game Studio',
+    '포켓 안전기술사·지도사 · 지원 · WhiteSheep Game Studio': 'Pocket Safety Professionals · Support · WhiteSheep Game Studio',
+    '포켓 안전기술사·지도사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Safety Professionals · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 안전기술사·지도사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Safety Professionals · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 안전기술사·지도사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Safety Professionals · Terms of Service · WhiteSheep Game Studio',
+    '포켓 노동안전위생컨설턴트': 'Pocket JP Safety Consultants',
+    '포켓 노동안전위생컨설턴트 서비스 이용약관': 'Pocket JP Safety Consultants Terms of Service',
+    '포켓 노동안전위생컨설턴트 · WhiteSheep Game Studio': 'Pocket JP Safety Consultants · WhiteSheep Game Studio',
+    '포켓 노동안전위생컨설턴트 · 지원 · WhiteSheep Game Studio': 'Pocket JP Safety Consultants · Support · WhiteSheep Game Studio',
+    '포켓 노동안전위생컨설턴트 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket JP Safety Consultants · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 노동안전위생컨설턴트 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket JP Safety Consultants · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 노동안전위생컨설턴트 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket JP Safety Consultants · Terms of Service · WhiteSheep Game Studio',
+    '지원 자격증': 'Supported certifications',
+    '한국산업인력공단 Q-Net': 'HRD Korea Q-Net',
+    '공식 시험지와 정답': 'Official papers and answers',
+    '안전기술사·산업안전지도사 개념 학습': 'Concept study for the Korean Professional Engineer (safety) and Industrial Safety Consultant exams',
+    '안전기술사·산업안전지도사 개념 학습을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for the concepts of the Korean Professional Engineer (safety) and Industrial Safety Consultant exams.',
+    '일본 노동안전·노동위생 컨설턴트 기초 학습': 'Core study for Japan’s Occupational Safety and Occupational Health Consultant exams',
+    '일본 노동안전·노동위생 컨설턴트 기초 학습을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for the basics of Japan’s Occupational Safety and Occupational Health Consultant exams.',
+    '기계안전기술사 · 전기안전기술사 · 화공안전기술사 · 건설안전기술사 (필기와 면접 출제기준의 개념. 답안 작성과 모의 면접은 없음)':
+      'Professional Engineer in Machinery, Electrical, Chemical and Construction Safety (concepts in the written and interview exam standards; no answer-writing or mock interview practice)',
+    '산업안전지도사 기계안전 · 전기안전 · 화공안전 · 건설안전 (1차 공통필수 3과목과 2차 전공필수의 개념. 3차 면접 연습은 없음)':
+      'Industrial Safety Consultant in Machinery, Electrical, Chemical and Construction Safety (concepts in the three common stage 1 subjects and the stage 2 major subject; no stage 3 interview practice)',
+    '노동안전컨설턴트 / 労働安全コンサルタント (필기: 산업안전 일반, 산업안전 관계 법령, 전문과목 기계·전기·화학·토목·건축)':
+      'Occupational Safety Consultant / 労働安全コンサルタント (written exam: general industrial safety, industrial safety law, and the machinery, electrical, chemical, civil engineering and building specialties)',
+    '노동위생컨설턴트 / 労働衛生コンサルタント (필기: 노동위생 일반, 노동위생 관계 법령, 전문과목 건강관리·노동위생공학)':
+      'Occupational Health Consultant / 労働衛生コンサルタント (written exam: general occupational health, occupational health law, and the health management and occupational hygiene engineering specialties)',
+    '기계·전기·화공·건설안전기술사와 산업안전지도사 4분야의 개념을 다룹니다. 답안 작성과 면접 연습은 들어 있지 않습니다.':
+      'Covers concepts for the Professional Engineer exams in machinery, electrical, chemical and construction safety and the four fields of the Industrial Safety Consultant exam. Answer-writing and interview practice are not included.',
+    '학습 내용은 한국어를 기준으로 하며 표시 언어는 설정에서 한국어·영어·일본어 중에 고를 수 있습니다. 공식 시험지는 한국어 원문입니다.':
+      'Study content is based on Korean, and you can choose Korean, English or Japanese as the display language in Settings. The official papers are in the original Korean.',
+    '시험 일정과 출제기준, 법령은 바뀔 수 있으니 시험 전에 한국산업인력공단 Q-Net과 국가법령정보센터를 확인하세요.':
+      'Exam schedules, exam standards and laws can change. Check HRD Korea Q-Net and the Korean Law Information Center before your exam.',
+    '일본 노동안전컨설턴트와 노동위생컨설턴트의 개념을 다룹니다. 기술식 답안 작성과 구술시험 연습은 들어 있지 않습니다.':
+      'Covers concepts for Japan’s Occupational Safety Consultant and Occupational Health Consultant exams. Practice for written-answer questions and the oral exam is not included.',
+    '학습 내용은 일본어를 기준으로 하며 표시 언어는 설정에서 한국어·영어·일본어 중에 고를 수 있습니다.':
+      'Study content is based on Japanese, and you can choose Korean, English or Japanese as the display language in Settings.',
+    '시험 일정과 과목, 법령은 바뀔 수 있으니 시험 전에 안전위생기술시험협회와 후생노동성의 안내를 확인하세요.':
+      'Exam schedules, subjects and laws can change. Check the Institute of Safety and Health Examination and the Ministry of Health, Labour and Welfare before your exam.',
+    '비공식 학습 앱이며 현장의 안전 진단이나 법률 자문을 대신하지 않습니다.': 'This is an unofficial study app and does not replace on-site safety assessment or legal advice.',
+    '학습 기록은 기기에 저장되며 스튜디오 서버와 동기화하지 않습니다. 앱을 지우면 기록도 지워지지만, 기기의 백업·복원 설정에 따라 이전 기록이 복원될 수 있습니다.':
+      'Study records are stored on your device and are not synced with a studio server. Deleting the app deletes them, but earlier records may be restored depending on your device backup and restore settings.',
+    '학습 기능은 모두 무료입니다. 광고 제거와 개발자 응원은 선택 사항입니다.': 'All study features are free. Removing ads and supporting the developer are optional.',
+    '「광고 제거 (평생)」를 구매한 뒤 앱을 다시 설치했다면 설정의 개발자 응원 화면에서 구매 복원을 누르세요. 환불은 App Store 또는 Google Play의 절차를 따릅니다.':
+      'If you reinstalled the app after buying “Remove Ads (Lifetime)”, tap Restore Purchases on the support-the-developer screen in Settings. Refunds follow App Store or Google Play procedures.',
+    '학습 진도와 풀이 기록, 북마크, 마지막 학습 위치, 표시 언어와 화면 설정, 학습 알림 시간은 해당 기능을 사용할 때 기기에 저장됩니다. 계정 없이 이용하며 스튜디오는 기기의 학습 기록을 원격으로 조회하거나 복구할 수 없습니다.':
+      'Study progress and answer records, bookmarks, your last study position, display language and screen settings, and the study reminder time are stored on your device when you use those features. No account is needed, and the studio cannot remotely view or recover the study records on your device.',
+    'iOS에서는 선택한 과목의 카드 제목과 용어를 기기의 시스템 검색에 등록합니다. 이 색인은 기기 안에서만 쓰이며 설정에서 끌 수 있습니다.':
+      'On iOS, card titles and terms of the selected subject are added to the system search on your device. This index is used only on the device and can be turned off in Settings.',
+    '학습 화면 하단에 Google AdMob 배너 광고를 표시합니다. 홈 화면에는 광고가 없습니다. 앱은 비개인화 광고를 요청하며 iOS에서는 광고 식별자 추적 권한을 요청하지 않습니다. Android에서는 Google이 광고 ID를 처리할 수 있습니다. 필요한 지역에서는 Google의 동의 안내가 표시될 수 있습니다.':
+      'Google AdMob banner ads appear at the bottom of study screens. The home screen has no ads. The app requests non-personalized ads and does not ask for permission to track with the advertising identifier on iOS. On Android, Google may process the advertising ID. A Google consent message may appear in regions where it is required.',
+    '보상형 광고를 직접 선택해 끝까지 보면 24시간 동안 배너를 숨기며, 종료 시각은 기기에만 저장합니다. 선택 상품인 「광고 제거 (평생)」를 한 번 구매해 배너를 계속 숨길 수 있고 구매를 복원할 수 있습니다. 개발자 응원은 선택 사항입니다.':
+      'If you choose to watch a rewarded ad to the end, the banner is hidden for 24 hours, and the end time is stored only on your device. You can buy the optional “Remove Ads (Lifetime)” product once to keep the banner hidden, and you can restore the purchase. Supporting the developer is optional.',
+    '앱은 시작하거나 다시 열 때 스토어 결제 상태를 확인할 수 있습니다. 상품과 거래 상태를 스토어에서 받아 처리하고 구매 기록을 기기에 저장합니다. 결제수단과 스토어 계정은 Apple 또는 Google이 처리하며, 앱은 카드번호를 받지 않습니다.':
+      'The app may check the store payment status when it starts or is reopened. It receives product and transaction status from the store and saves purchase records on your device. Apple or Google handles payment methods and store accounts, and the app never receives card numbers.',
+    '안전기술사의 목차는 한국산업인력공단 Q-Net에 공개된 종목별 출제기준을 바탕으로 정리한 편집 분류입니다.':
+      'The Professional Engineer table of contents is an editorial arrangement based on the exam standards for each field published on HRD Korea Q-Net.',
+    '산업안전지도사 1차 문항과 최종정답(2020~2026년), 2차 시험지(2020~2026년), 제140회 전기·화공·건설안전기술사 문제지는 한국산업인력공단이 Q-Net에 공개한 자료이며 공공누리 제1유형(출처표시)에 따라 이용합니다. 문제 원문은 한국어이고 정답은 시험 당시 법령을 따릅니다.':
+      'The Industrial Safety Consultant stage 1 questions and final answers (2020–2026), the stage 2 papers (2020–2026) and the exam 140 papers for Professional Engineer Electrical, Chemical and Construction Safety were published by HRD Korea on Q-Net and are used under KOGL Type 1 (attribution). Questions are in the original Korean, and answers follow the law at the time of each exam.',
+    '개념 설명과 연습문제는 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 공식 기출문제와 구분해 표시합니다. 일반 원리를 확인할 때 다음 공개 자료를 참고했습니다. 해외 자료는 한국 법령을 대체하지 않습니다.':
+      'Concept explanations and practice questions are study material newly composed from the exam standards and public sources, and are shown separately from official past questions. The following public sources were consulted for general principles. Overseas sources do not replace Korean law.',
+    '목차는 시험기관이 공개한 시험 과목 안내를 바탕으로 정리한 편집 분류입니다.':
+      'The table of contents is an editorial arrangement based on the exam subjects published by the testing body.',
+    '개념 설명, 연습문제와 해설은 시험 과목 안내와 공개 자료를 바탕으로 새로 구성한 학습 자료입니다. 기출문제 본문은 싣지 않습니다. 일반 원리를 확인할 때 다음 공개 자료를 참고했습니다. 해외 자료는 일본 법령을 대체하지 않습니다.':
+      'Concept explanations, practice questions and answer explanations are study material newly composed from the published exam subjects and public sources. The text of past exam questions is not included. The following public sources were consulted for general principles. Overseas sources do not replace Japanese law.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 안전 진단이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio makes this app independently. It does not represent and is not affiliated with HRD Korea or any other government or exam body. It does not guarantee a pass and is not a safety assessment or legal advice.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 일본 후생노동성, 안전위생기술시험협회를 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 안전 진단이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio makes this app independently. It does not represent and is not affiliated with Japan’s Ministry of Health, Labour and Welfare, the Institute of Safety and Health Examination or any other government or exam body. It does not guarantee a pass and is not a safety assessment or legal advice.',
     광고: 'Ads',
     '개발자 응원은 선택 상품이며, 구매 여부와 관계없이 학습 기능을 이용할 수 있습니다. Apple App Store 또는 Google Play가 스토어 계정과 결제 수단을 처리합니다. 앱은 상품 정보, 구매 상태와 거래 식별 정보를 받아 구매를 처리하고 응원 기록을 기기에 저장합니다. 앱 시작 시 미완료 구매를 확인할 수 있습니다. 카드번호나 결제 수단 정보는 받지 않으며, 앱이 구매 정보를 자체 서버로 전송하지 않습니다. 운영자는 스토어가 판매자에게 제공하는 주문·판매 기록을 확인할 수 있습니다. 환불은 해당 스토어 절차를 따릅니다.':
       'Developer tips are optional, and all study features are available without a purchase. The Apple App Store or Google Play handles store accounts and payment methods. The app receives product details, purchase status and transaction identifiers to process purchases and saves tip records on the device. It may check for unfinished purchases at startup. The app does not receive card numbers or payment method details, or send purchase information to its own servers. The operator may view the order and sales records the store makes available to sellers. Refunds follow the store’s procedures.',
@@ -7614,7 +7757,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'Color Signal Terms of Service',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       'These terms describe the conditions for using Color Signal, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
-    '전체 53개': '53 total'
+    '전체 55개': '55 total'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
