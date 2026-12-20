@@ -3601,9 +3601,11 @@ window.WHITESHEEP_TRANSLATIONS = {
     '최고 기록(완료한 가장 높은 단계)': 'ベスト記録（クリアした一番上のステージ）',
     '최고 기록(일반 모드 최고 점수)': 'ベスト記録（通常モードの最高スコア）',
     '선로를 바꿔 같은 색 역으로 보내요': '線路を切り替えて同じ色の駅へ',
-    '기차가 계속 들어옵니다. 기차가 분기점에 닿기 전에 위쪽과 아래쪽 선로를 바꿔 같은 색·기호의 역으로 보냅니다.': '列車が次々にやって来ます。分岐に着く前に上と下の線路を切り替えて、同じ色・記号の駅へ送ります。',
+    '기차가 계속 들어옵니다. 기차가 분기점에 닿기 전에 위쪽과 아래쪽 선로를 바꿔 같은 색·기호의 역으로 보냅니다.':
+      '列車が次々にやって来ます。分岐に着く前に上と下の線路を切り替えて、同じ色・記号の駅へ送ります。',
     '점점 어려워져요': 'だんだん難しく',
-    '점수가 오르면 기차가 빨라지고 황금 열차, 급행열차, 안개 열차가 나타납니다. 다른 역으로 세 번 보내면 끝납니다.': 'スコアが上がると列車が速くなり、金の列車、急行列車、霧の列車が現れます。違う駅へ3回送ると終了です。',
+    '점수가 오르면 기차가 빨라지고 황금 열차, 급행열차, 안개 열차가 나타납니다. 다른 역으로 세 번 보내면 끝납니다.':
+      'スコアが上がると列車が速くなり、金の列車、急行列車、霧の列車が現れます。違う駅へ3回送ると終了です。',
     '날짜마다 새 문제가 나옵니다. 초급·중급·고급의 목표 점수를 채우면 별을 모읍니다.': '日付ごとに新しい問題が出ます。初級・中級・上級の目標点を達成すると星が集まります。',
     '선로를 바꿔 같은 색 역으로 보내요.': '線路を切り替えて同じ色の駅へ。',
     '달리는 기차의 선로를 바꿔 같은 색 역으로 보내는 픽셀 게임.': '走る列車の線路を切り替えて同じ色の駅へ送るドット絵ゲーム。',
@@ -7417,9 +7419,11 @@ window.WHITESHEEP_TRANSLATIONS = {
     '최고 기록(완료한 가장 높은 단계)': 'Best record (highest stage cleared)',
     '최고 기록(일반 모드 최고 점수)': 'Best record (highest score in classic mode)',
     '선로를 바꿔 같은 색 역으로 보내요': 'Switch tracks to the matching station',
-    '기차가 계속 들어옵니다. 기차가 분기점에 닿기 전에 위쪽과 아래쪽 선로를 바꿔 같은 색·기호의 역으로 보냅니다.': 'Trains keep coming. Flip the upper and lower switches before a train reaches them and send it to the station with the same color and sign.',
+    '기차가 계속 들어옵니다. 기차가 분기점에 닿기 전에 위쪽과 아래쪽 선로를 바꿔 같은 색·기호의 역으로 보냅니다.':
+      'Trains keep coming. Flip the upper and lower switches before a train reaches them and send it to the station with the same color and sign.',
     '점점 어려워져요': 'It gets harder',
-    '점수가 오르면 기차가 빨라지고 황금 열차, 급행열차, 안개 열차가 나타납니다. 다른 역으로 세 번 보내면 끝납니다.': 'As your score grows, trains speed up and golden, express and fog trains appear. Three wrong stations end the run.',
+    '점수가 오르면 기차가 빨라지고 황금 열차, 급행열차, 안개 열차가 나타납니다. 다른 역으로 세 번 보내면 끝납니다.':
+      'As your score grows, trains speed up and golden, express and fog trains appear. Three wrong stations end the run.',
     '날짜마다 새 문제가 나옵니다. 초급·중급·고급의 목표 점수를 채우면 별을 모읍니다.': 'A new puzzle every day. Reach the Easy, Normal or Hard target score to collect stars.',
     '선로를 바꿔 같은 색 역으로 보내요.': 'Switch tracks to the matching station.',
     '달리는 기차의 선로를 바꿔 같은 색 역으로 보내는 픽셀 게임.': 'A pixel game about switching tracks to send moving trains to the station of their color.',
