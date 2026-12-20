@@ -735,6 +735,30 @@
     "status_label": "출시 예정"
   },
   {
+    "slug": "pocket-safety-professional",
+    "name": "포켓 안전기술사·지도사",
+    "tagline": "안전기술사·산업안전지도사 개념 학습",
+    "description": "안전기술사·산업안전지도사 개념 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-safety-professional/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-20",
+    "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-jp-safety-health-consultant",
+    "name": "포켓 노동안전위생컨설턴트",
+    "tagline": "일본 노동안전·노동위생 컨설턴트 기초 학습",
+    "description": "일본 노동안전·노동위생 컨설턴트 기초 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-jp-safety-health-consultant/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-20",
+    "status_label": "출시 예정"
+  },
+  {
     "slug": "pocket-computerized-accounting",
     "name": "포켓 전산회계운용사",
     "tagline": "전산회계운용사·전산세무·TAT·ERP정보관리사 시험 학습",
