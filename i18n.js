@@ -3600,6 +3600,17 @@ window.WHITESHEEP_TRANSLATIONS = {
     '표시 언어와 소리 켜기·끄기 설정': '表示言語と音のオン・オフ設定',
     '최고 기록(완료한 가장 높은 단계)': 'ベスト記録（クリアした一番上のステージ）',
     '최고 기록(일반 모드 최고 점수)': 'ベスト記録（通常モードの最高スコア）',
+    '양말 자리를 외워 짝을 찾아요': '靴下の場所を覚えてペアを探そう',
+    '외우고 고르기': '覚えて選ぶ',
+    '양말 자리를 잠깐 보고 외운 뒤, 뒤집힌 양말에서 같은 무늬 두 개를 차례로 누릅니다.': '靴下の場所を少しの間見て覚え、裏返った靴下から同じ柄の2枚を順にタップします。',
+    '단계가 오르면 쌍이 늘고 보는 시간이 줄며, 닮은 색 양말과 자리 바꾸기가 더해집니다.':
+      'ステージが進むとペアが増え、見る時間が短くなり、色違いの似た靴下や場所の入れ替えが加わります。',
+    '날짜마다 새 문제가 나옵니다. 양말 다섯 쌍을 13번·10번·8번 안에 모두 찾으면 별을 모읍니다.':
+      '日付ごとに新しい問題が出ます。靴下5組を13手・10手・8手以内にすべて見つけると星が集まります。',
+    '최고 기록(일반 모드 최고 단계)': 'ベスト記録（通常モードの最高ステージ）',
+    문의처: 'お問い合わせ先',
+    '양말 자리를 외워 짝을 찾아요.': '靴下の場所を覚えてペアを探そう。',
+    '양말 자리를 외워 같은 무늬를 짝지어 빨랫줄에 거는 픽셀 기억력 게임.': '靴下の場所を覚えて同じ柄をそろえ、物干しに干すドット絵の記憶ゲーム。',
     '선로를 바꿔 같은 색 역으로 보내요': '線路を切り替えて同じ色の駅へ',
     '기차가 계속 들어옵니다. 기차가 분기점에 닿기 전에 위쪽과 아래쪽 선로를 바꿔 같은 색·기호의 역으로 보냅니다.':
       '列車が次々にやって来ます。分岐に着く前に上と下の線路を切り替えて、同じ色・記号の駅へ送ります。',
@@ -3623,7 +3634,6 @@ window.WHITESHEEP_TRANSLATIONS = {
     '방침의 변경': 'ポリシーの変更',
     '광고나 결제 등 데이터 처리 방식이 달라지는 기능을 넣으면 적용 전에 이 페이지를 고칩니다.':
       '広告や課金など、データの取り扱いが変わる機能を追加する場合は、適用前にこのページを改定します。',
-    문의처: 'お問い合わせ先',
     '지원 페이지 보기 →': 'サポートページを見る →',
     '기억의 숲 지원': '記憶の森 サポート',
     '사용 문의, 오류 제보, 개인정보 관련 요청을 이메일로 보내 주세요.': '使い方のご質問、不具合の報告、個人情報に関するご依頼はメールでお送りください。',
@@ -7418,6 +7428,17 @@ window.WHITESHEEP_TRANSLATIONS = {
     '표시 언어와 소리 켜기·끄기 설정': 'Display language and sound on/off setting',
     '최고 기록(완료한 가장 높은 단계)': 'Best record (highest stage cleared)',
     '최고 기록(일반 모드 최고 점수)': 'Best record (highest score in classic mode)',
+    '양말 자리를 외워 짝을 찾아요': 'Remember where the socks are and match them',
+    '외우고 고르기': 'Remember, then pick',
+    '양말 자리를 잠깐 보고 외운 뒤, 뒤집힌 양말에서 같은 무늬 두 개를 차례로 누릅니다.': 'Take a short look at the socks, then tap two with the same pattern once they turn over.',
+    '단계가 오르면 쌍이 늘고 보는 시간이 줄며, 닮은 색 양말과 자리 바꾸기가 더해집니다.':
+      'Later stages add pairs, shorten the look, and bring look-alike colors and socks that trade places.',
+    '날짜마다 새 문제가 나옵니다. 양말 다섯 쌍을 13번·10번·8번 안에 모두 찾으면 별을 모읍니다.':
+      'A new puzzle every day. Find all five pairs within 13, 10 or 8 turns to collect stars.',
+    '최고 기록(일반 모드 최고 단계)': 'Best record (highest stage in classic mode)',
+    문의처: 'Contact',
+    '양말 자리를 외워 짝을 찾아요.': 'Remember where the socks are and match them.',
+    '양말 자리를 외워 같은 무늬를 짝지어 빨랫줄에 거는 픽셀 기억력 게임.': 'A pixel memory game: remember the socks, match the patterns and hang them up.',
     '선로를 바꿔 같은 색 역으로 보내요': 'Switch tracks to the matching station',
     '기차가 계속 들어옵니다. 기차가 분기점에 닿기 전에 위쪽과 아래쪽 선로를 바꿔 같은 색·기호의 역으로 보냅니다.':
       'Trains keep coming. Flip the upper and lower switches before a train reaches them and send it to the station with the same color and sign.',
@@ -7441,7 +7462,6 @@ window.WHITESHEEP_TRANSLATIONS = {
     '방침의 변경': 'Changes to this policy',
     '광고나 결제 등 데이터 처리 방식이 달라지는 기능을 넣으면 적용 전에 이 페이지를 고칩니다.':
       'If we add features that change how data is handled, such as ads or purchases, we will update this page before they take effect.',
-    문의처: 'Contact',
     '지원 페이지 보기 →': 'Go to support →',
     '기억의 숲 지원': 'Memory Forest Support',
     '사용 문의, 오류 제보, 개인정보 관련 요청을 이메일로 보내 주세요.': 'Email us with questions, bug reports and privacy requests.',
