@@ -27,6 +27,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       'iOS版1.0.1から、アプリにはバナー広告と任意のリワード広告があります。リワード広告を最後まで視聴すると24時間広告が表示されません。広告削除を一度購入すると広告は表示されなくなり、同じストアアカウントで購入を復元できます。開発者への応援チップは任意で何度でも購入でき、追加機能を開いたり広告を削除したりするものではありません。バージョン1.0には広告とアプリ内購入はなく、Android版ではまだ有効になっていません。決済と返金には各ストアの規定と関連法令が適用されます。',
     '개인정보처리방침 · 2026-12-17': 'プライバシーポリシー · 2026-12-17',
     '개인정보처리방침 · 2026-12-18': 'プライバシーポリシー · 2026-12-18',
+    '개인정보처리방침 · 2026-12-20': 'プライバシーポリシー · 2026-12-20',
     '개인정보처리방침 · 최종 갱신 2026년 12월 17일': 'プライバシーポリシー · 最終更新 2026年12月17日',
     '시행일: 2026년 12월 17일': '施行日：2026年12月17日',
     'WhiteSheep Game Studio(이하 "개발자")는 Solitaire Duo(이하 "앱") 이용자의 개인정보를 중요하게 생각하며, 앱이 정보를 어떻게 처리하는지 아래와 같이 안내합니다.':
@@ -3598,6 +3599,16 @@ window.WHITESHEEP_TRANSLATIONS = {
       '次の記録だけをアプリの保存領域に保管します。保存の失敗に備えた控えも同じ場所に置きます。',
     '표시 언어와 소리 켜기·끄기 설정': '表示言語と音のオン・オフ設定',
     '최고 기록(완료한 가장 높은 단계)': 'ベスト記録（クリアした一番上のステージ）',
+    '최고 기록(일반 모드 최고 점수)': 'ベスト記録（通常モードの最高スコア）',
+    '선로를 바꿔 같은 색 역으로 보내요': '線路を切り替えて同じ色の駅へ',
+    '기차가 계속 들어옵니다. 기차가 분기점에 닿기 전에 위쪽과 아래쪽 선로를 바꿔 같은 색·기호의 역으로 보냅니다.':
+      '列車が次々にやって来ます。分岐に着く前に上と下の線路を切り替えて、同じ色・記号の駅へ送ります。',
+    '점점 어려워져요': 'だんだん難しく',
+    '점수가 오르면 기차가 빨라지고 황금 열차, 급행열차, 안개 열차가 나타납니다. 다른 역으로 세 번 보내면 끝납니다.':
+      'スコアが上がると列車が速くなり、金の列車、急行列車、霧の列車が現れます。違う駅へ3回送ると終了です。',
+    '날짜마다 새 문제가 나옵니다. 초급·중급·고급의 목표 점수를 채우면 별을 모읍니다.': '日付ごとに新しい問題が出ます。初級・中級・上級の目標点を達成すると星が集まります。',
+    '선로를 바꿔 같은 색 역으로 보내요.': '線路を切り替えて同じ色の駅へ。',
+    '달리는 기차의 선로를 바꿔 같은 색 역으로 보내는 픽셀 게임.': '走る列車の線路を切り替えて同じ色の駅へ送るドット絵ゲーム。',
     '오늘의 도전 기록(도전 횟수, 성공 횟수, 별 개수, 날짜별로 성공한 난이도)': '今日のチャレンジの記録（挑戦回数、成功回数、星の数、日付ごとにクリアした難易度）',
     '보관과 삭제': '保管と削除',
     '기록은 앱을 삭제하거나 운영체제에서 앱 데이터를 지우면 삭제됩니다. 기기의 백업 설정에 따라 iCloud 등 운영체제 백업에 포함되거나 다시 설치할 때 복원될 수 있습니다. 운영자는 기기의 기록을 조회하거나 복구할 수 없습니다.':
@@ -3687,6 +3698,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '숫자 금고 지원': '数字の金庫 サポート',
     '숫자 금고 출처와 이용 조건': '数字の金庫 出典・利用条件',
     '최종 갱신 2026년 12월 18일': '最終更新 2026年12月18日',
+    '최종 갱신 2026년 12월 20일': '最終更新 2026年12月20日',
     '운영자는 이 게임으로 개인정보를 수집하지 않습니다. 이용자가 iOS에서 Game Center를 선택한 경우에만 아래 안내처럼 Apple과 통신합니다.':
       '運営者は本ゲームで個人情報を収集しません。iOSで利用者がGame Centerを選んだ場合にかぎり、下記のとおりAppleと通信します。',
     '게임 자체의 회원가입이나 로그인이 없습니다.': 'ゲーム独自の会員登録やログインはありません。',
@@ -3793,6 +3805,7 @@ window.WHITESHEEP_TRANSLATIONS = {
       'From iOS version 1.0.1, the app shows a banner ad and offers an optional rewarded ad. Watching a rewarded ad to the end removes ads for 24 hours. A one-time remove-ads purchase keeps ads hidden and can be restored with the same store account. Tips for the developer are optional, can be bought more than once, unlock no features and do not remove ads. Version 1.0 has no ads or in-app purchases, and they are not yet enabled in the Android version. Purchases and refunds are subject to the rules of the relevant store and applicable law.',
     '개인정보처리방침 · 2026-12-17': 'Privacy policy · 2026-12-17',
     '개인정보처리방침 · 2026-12-18': 'Privacy policy · 2026-12-18',
+    '개인정보처리방침 · 2026-12-20': 'Privacy policy · 2026-12-20',
     '개인정보처리방침 · 최종 갱신 2026년 12월 17일': 'Privacy policy · Last updated December 17, 2026',
     '시행일: 2026년 12월 17일': 'Effective Date: December 17, 2026',
     'WhiteSheep Game Studio(이하 "개발자")는 Solitaire Duo(이하 "앱") 이용자의 개인정보를 중요하게 생각하며, 앱이 정보를 어떻게 처리하는지 아래와 같이 안내합니다.':
@@ -7404,6 +7417,16 @@ window.WHITESHEEP_TRANSLATIONS = {
       'Only the following is kept in the app’s own storage, together with a backup copy in case saving fails.',
     '표시 언어와 소리 켜기·끄기 설정': 'Display language and sound on/off setting',
     '최고 기록(완료한 가장 높은 단계)': 'Best record (highest stage cleared)',
+    '최고 기록(일반 모드 최고 점수)': 'Best record (highest score in classic mode)',
+    '선로를 바꿔 같은 색 역으로 보내요': 'Switch tracks to the matching station',
+    '기차가 계속 들어옵니다. 기차가 분기점에 닿기 전에 위쪽과 아래쪽 선로를 바꿔 같은 색·기호의 역으로 보냅니다.':
+      'Trains keep coming. Flip the upper and lower switches before a train reaches them and send it to the station with the same color and sign.',
+    '점점 어려워져요': 'It gets harder',
+    '점수가 오르면 기차가 빨라지고 황금 열차, 급행열차, 안개 열차가 나타납니다. 다른 역으로 세 번 보내면 끝납니다.':
+      'As your score grows, trains speed up and golden, express and fog trains appear. Three wrong stations end the run.',
+    '날짜마다 새 문제가 나옵니다. 초급·중급·고급의 목표 점수를 채우면 별을 모읍니다.': 'A new puzzle every day. Reach the Easy, Normal or Hard target score to collect stars.',
+    '선로를 바꿔 같은 색 역으로 보내요.': 'Switch tracks to the matching station.',
+    '달리는 기차의 선로를 바꿔 같은 색 역으로 보내는 픽셀 게임.': 'A pixel game about switching tracks to send moving trains to the station of their color.',
     '오늘의 도전 기록(도전 횟수, 성공 횟수, 별 개수, 날짜별로 성공한 난이도)': 'Daily challenge record (number of plays and wins, stars, and the levels cleared on each date)',
     '보관과 삭제': 'Retention and deletion',
     '기록은 앱을 삭제하거나 운영체제에서 앱 데이터를 지우면 삭제됩니다. 기기의 백업 설정에 따라 iCloud 등 운영체제 백업에 포함되거나 다시 설치할 때 복원될 수 있습니다. 운영자는 기기의 기록을 조회하거나 복구할 수 없습니다.':
@@ -7496,6 +7519,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '숫자 금고 지원': 'Number Vault Support',
     '숫자 금고 출처와 이용 조건': 'Number Vault Sources and credits',
     '최종 갱신 2026년 12월 18일': 'Last updated December 18, 2026',
+    '최종 갱신 2026년 12월 20일': 'Last updated December 20, 2026',
     '운영자는 이 게임으로 개인정보를 수집하지 않습니다. 이용자가 iOS에서 Game Center를 선택한 경우에만 아래 안내처럼 Apple과 통신합니다.':
       'We do not collect personal data through this game. On iOS, the game communicates with Apple only if you choose Game Center, as described below.',
     '게임 자체의 회원가입이나 로그인이 없습니다.': 'The game has no sign-up or login of its own.',

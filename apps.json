@@ -772,13 +772,13 @@
   {
     "slug": "tiny-train-station",
     "name": "꼬마 기차역",
-    "tagline": "선로를 바꿔 깃발로 가요.",
-    "description": "분기점의 선로를 바꿔 기차를 깃발이 있는 역으로 보내는 픽셀 퍼즐 게임.",
+    "tagline": "선로를 바꿔 같은 색 역으로 보내요.",
+    "description": "달리는 기차의 선로를 바꿔 같은 색 역으로 보내는 픽셀 게임.",
     "category": "게임",
     "status": "출시 예정",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/tiny-train-station/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-18"
+    "policy_status": "개인정보처리방침 · 2026-12-20"
   },
   {
     "slug": "number-vault",
