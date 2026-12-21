@@ -1,5 +1,25 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    'IT패스포트 시험(ITパスポート試験) — 실라버스 전 분야 개념': '・ITパスポート試験（シラバス全分野の概念）',
+    '정보보안관리 시험(情報セキュリティマネジメント試験) — 실라버스 전 분야 개념': '・情報セキュリティマネジメント試験（シラバス全分野の概念）',
+    '기본정보기술자 시험(基本情報技術者試験) — 실라버스 전 분야 개념': '・基本情報技術者試験（シラバス全分野の概念）',
+    '응용정보기술자 시험(応用情報技術者試験) — 실라버스 전 분야 개념': '・応用情報技術者試験（シラバス全分野の概念）',
+    'IT 스트래티지스트 시험(ITストラテジスト試験) — 오전 II 출제 분야 개념': '・ITストラテジスト試験（午前IIの出題分野の概念）',
+    '시스템 아키텍트 시험(システムアーキテクト試験) — 오전 II 출제 분야 개념': '・システムアーキテクト試験（午前IIの出題分野の概念）',
+    '프로젝트 매니저 시험(プロジェクトマネージャ試験) — 오전 II 출제 분야 개념': '・プロジェクトマネージャ試験（午前IIの出題分野の概念）',
+    '네트워크 스페셜리스트 시험(ネットワークスペシャリスト試験) — 오전 II 출제 분야 개념': '・ネットワークスペシャリスト試験（午前IIの出題分野の概念）',
+    '데이터베이스 스페셜리스트 시험(データベーススペシャリスト試験) — 오전 II 출제 분야 개념': '・データベーススペシャリスト試験（午前IIの出題分野の概念）',
+    '임베디드 시스템 스페셜리스트 시험(エンベデッドシステムスペシャリスト試験) — 오전 II 출제 분야 개념': '・エンベデッドシステムスペシャリスト試験（午前IIの出題分野の概念）',
+    'IT 서비스 매니저 시험(ITサービスマネージャ試験) — 오전 II 출제 분야 개념': '・ITサービスマネージャ試験（午前IIの出題分野の概念）',
+    '시스템 감사 기술자 시험(システム監査技術者試験) — 오전 II 출제 분야 개념': '・システム監査技術者試験（午前IIの出題分野の概念）',
+    '정보처리안전확보지원사 시험(情報処理安全確保支援士試験) — 오전 II 출제 분야 개념': '・情報処理安全確保支援士試験（午前IIの出題分野の概念）',
+    '웹디자인 기능검정(ウェブデザイン技能検定) — 1·2·3급 학과시험 분야 개념': '・ウェブデザイン技能検定（1・2・3級 学科試験分野の概念）',
+    '1.3.0부터 Android에서도 같은 방식으로 학습 화면 하단에 비개인 맞춤 배너 광고를 요청합니다. 홈 화면에는 광고가 없습니다. 설정의 ‘광고 보고 24시간 광고 제거’에서 보상형 광고를 끝까지 보면 24시간 동안 배너 광고를 숨기며, 그 종료 시각을 기기에 저장합니다.':
+      '1.3.0からはAndroidでも同じ方法で、学習画面の下部に非パーソナライズのバナー広告をリクエストします。ホーム画面には広告がありません。設定の「広告を見て24時間広告を削除」でリワード広告を最後まで見ると24時間バナー広告を非表示にし、その終了時刻を端末に保存します。',
+    '1.3.0부터 ‘광고 없이 집중하기’의 ‘광고 제거 (평생)’를 구매하면 배너 광고를 표시하지 않습니다. 결제와 결제 정보 처리는 위 개발자 응원과 같습니다. 구매 상태는 기기에 저장하며, 재설치하거나 다른 기기에서 사용할 때는 구매 복원으로 스토어의 구매 내역을 다시 확인합니다.':
+      '1.3.0から「広告なしで集中する」の「広告を削除（永久）」を購入すると、バナー広告を表示しません。決済と決済情報の取り扱いは上記の開発者応援と同じです。購入状態は端末に保存し、再インストールや別の端末で使うときは購入の復元でストアの購入履歴を再確認します。',
+    '1.3.0부터 학습 도구의 ‘학습 백업’에서 내보내기를 고르면 열람·이해 표시와 북마크·오답 표시를 담은 파일을 만들며, 저장 위치는 기기의 파일 선택 화면에서 이용자가 정합니다. 복원도 이용자가 고른 파일만 읽습니다. 이 파일은 운영자에게 전송되지 않습니다. iOS에서는 카드 제목을 기기의 검색(Spotlight)에 등록해 기기 안에서 검색할 수 있게 하며, 홈 화면 위젯도 기기에 저장된 정보만 사용합니다.':
+      '1.3.0から学習ツールの「学習バックアップ」でエクスポートを選ぶと、閲覧・理解の記録とブックマーク・誤答の記録を含むファイルを作成し、保存先は端末のファイル選択画面で利用者が決めます。復元も利用者が選んだファイルだけを読み込みます。このファイルは運営者に送信されません。iOSではカードの題名を端末の検索（Spotlight）に登録して端末内で検索できるようにし、ホーム画面ウィジェットも端末に保存された情報だけを使います。',
     '포켓 안전기술사·지도사': 'ポケット安全技術士・指導士',
     '포켓 안전기술사·지도사 서비스 이용약관': 'ポケット安全技術士・指導士 サービス利用規約',
     '포켓 안전기술사·지도사 · WhiteSheep Game Studio': 'ポケット安全技術士・指導士 · WhiteSheep Game Studio',
@@ -1757,7 +1777,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       '公認仲介士・住宅管理士補の過去問題と最終解答はQ-Netで、韓国の民法全文は国家法令情報センターで確認できます。このアプリは試験実施機関の公式サービスではありません。',
     '포켓 공인중개사, 주택관리사보 서비스 이용약관': 'ポケット公認仲介士・住宅管理士補 サービス利用規約',
     '전체 16개': '全16件',
-    '2026년 12월 1일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': '2026年12月1日更新・iOS広告の変更はアプリ1.1.0から適用',
+    '2026년 12월 21일 갱신 · Android 광고, 보상형 광고, 광고 제거 구매, 학습 백업은 앱 1.3.0부터 적용':
+      '2026年12月21日更新 · Androidの広告、リワード広告、広告削除の購入、学習バックアップはアプリ1.3.0から適用',
     '뜻과 독음, 사용단어와 암기 팁을 함께 읽는 일본어 한자 학습 앱.': '意味と読み、使用単語と暗記のヒントを一緒に学ぶ日本語漢字学習アプリ。',
     '칸지결 Instagram': '漢字結 Instagram',
     '칸지결 Facebook': '漢字結 Facebook',
@@ -2403,12 +2424,12 @@ window.WHITESHEEP_TRANSLATIONS = {
       '学習位置や閲覧履歴などは端末に保存されます。アプリの削除、データの初期化、端末の変更、OSの動作により、記録が消えたり復元されたりすることがあります。個人情報と外部SDKに関する事項は',
     '현재 앱에는 운영 광고 및 앱 내 결제 기능이 활성화되어 있지 않습니다. 향후 광고나 유료 기능이 도입되면 앱 내 안내와 관련 정책을 갱신합니다. 스토어를 통한 구매가 도입되는 경우 해당 스토어의 결제·환불 규정과 관련 법령이 적용됩니다.':
       '現在、アプリでは運用広告とアプリ内決済機能は有効になっていません。今後広告や有料機能を導入する場合は、アプリ内の案内と関連ポリシーを更新します。ストアでの購入を導入する場合は、そのストアの決済・返金規定と関連法令が適用されます。',
-    'IT 패스포트·SG·FE·AP 출제 영역별로, 기출에 나온 개념을 일본어로 설명하는 학습 앱, 포켓 IT 자격증 공부(일본).':
-      'ITパスポート・SG・FE・APの出題分野ごとに、過去問に出た概念を日本語で解説する学習アプリ、IT国家資格 勉強。',
+    'IT 패스포트부터 고도 시험·정보처리안전확보지원사·웹디자인 기능검정까지, 출제된 개념을 일본어로 설명하는 학습 앱, 포켓 IT 자격증 공부(일본).':
+      'ITパスポートから高度試験・情報処理安全確保支援士・ウェブデザイン技能検定まで、出題された概念を日本語で解説する学習アプリ、ポケットIT資格の勉強。',
     '기출을 푸는 대신,': '過去問を解く代わりに、',
     '나온 개념을 이해하세요.': '出題された概念を理解しよう。',
-    'IT 패스포트(IP)·정보보안관리(SG)·기본정보기술자(FE)·응용정보기술자(AP)의 IPA 실라버스 중분류별로 공개 문제 684문항을 분석해, 실제로 출제된 개념 258개를 설명합니다. 번역은 숨김·눌러서 표시·항상 표시 중에서 고르고, 일본어 문장 아래에 한글 발음이나 로마자를 켤 수 있습니다.':
-      'ITパスポート試験（IP）・情報セキュリティマネジメント試験（SG）・基本情報技術者試験（FE）・応用情報技術者試験（AP）のIPAシラバスの中分類ごとに、公開問題684問を分析し、実際に出題された概念258個を解説します。翻訳は非表示・タップで表示・常に表示から選べ、日本語の文の下に、読みをハングルやローマ字で表示できます。',
+    '시험과 IPA 실라버스 분야별로 출제된 개념을 일본어로 설명합니다. 번역은 숨김·눌러서 표시·항상 표시 중에서 고르고, 일본어 문장에 후리가나, 한글 발음이나 로마자를 켤 수 있습니다.':
+      '試験とIPAシラバスの分野ごとに、出題された概念を日本語で解説します。翻訳は非表示・タップで表示・常に表示から選べ、日本語の文にふりがな、ハングル読みやローマ字を表示できます。',
     '영역별로 개념 학습': '分野ごとに概念を学ぶ',
     '중분류마다 출제 경향과 소분류별 문항 수, 개념 카드를 확인합니다.': '中分類ごとに、出題の傾向、小分類別の問題数、概念カードを確認します。',
     '출제 포인트와 함정': '出題のポイントと落とし穴',
@@ -2430,8 +2451,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       '「理解した」の表示、ブックマーク、最後に見た概念、表示言語、翻訳・読み補助・画面テーマの設定は端末に保存されます。運営者がサーバーから記録を閲覧・復旧することはできません。アプリの削除・データ削除・バックアップ設定により、記録が消えたり復元されたりすることがあります。',
     '이 앱은 IT 패스포트·정보보안관리·기본정보기술자·응용정보기술자 시험의 실라버스 영역별 개념 설명과 IT 용어를 학습하도록 돕는 비공식 교육용 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
       'このアプリは、ITパスポート・情報セキュリティマネジメント・基本情報技術者・応用情報技術者の各試験について、シラバスの分野ごとの概念解説とIT用語の学習を支援する非公式の教育用アプリです。この規約は、このアプリと関連するサポートにのみ適用されます。',
-    'IT 패스포트·SG·FE·AP 실라버스 영역별로 기출에 나온 개념을 일본어로 설명하고, IT 용어 500개를 함께 익히는 일본 IT 자격시험 학습 앱.':
-      'ITパスポート・SG・FE・APのシラバス分野ごとに、過去問に出た概念を日本語で解説し、IT用語500語もあわせて学べる日本のIT資格試験学習アプリ。',
+    'IT 패스포트부터 고도 시험 10종·정보처리안전확보지원사·웹디자인 기능검정까지 14개 시험의 출제 개념을 일본어로 설명하고, IT 용어 500개를 함께 익히는 일본 IT 자격시험 학습 앱.':
+      'ITパスポートから高度試験10区分・情報処理安全確保支援士・ウェブデザイン技能検定まで、14試験の出題概念を日本語で解説し、IT用語500語もあわせて学べるIT資格試験の学習アプリ。',
     '익숙한 한 판,': 'なじみの一局、',
     '새로운 여유.': '新しいくつろぎ。',
     '프리셀과 스파이더 솔리테어를 한 앱에서 즐기는 1인용 카드 게임, Solitaire Duo.': 'フリーセルとスパイダーソリティアを1つのアプリで楽しめる1人用カードゲーム、Solitaire Duo。',
@@ -3872,6 +3893,34 @@ window.WHITESHEEP_TRANSLATIONS = {
     '전체 55개': '全55件'
   },
   en: {
+    'IT패스포트 시험(ITパスポート試験) — 실라버스 전 분야 개념': 'IT Passport Examination (ITパスポート試験) (concepts across all syllabus areas)',
+    '정보보안관리 시험(情報セキュリティマネジメント試験) — 실라버스 전 분야 개념':
+      'Information Security Management Examination (情報セキュリティマネジメント試験) (concepts across all syllabus areas)',
+    '기본정보기술자 시험(基本情報技術者試験) — 실라버스 전 분야 개념':
+      'Fundamental Information Technology Engineer Examination (基本情報技術者試験) (concepts across all syllabus areas)',
+    '응용정보기술자 시험(応用情報技術者試験) — 실라버스 전 분야 개념':
+      'Applied Information Technology Engineer Examination (応用情報技術者試験) (concepts across all syllabus areas)',
+    'IT 스트래티지스트 시험(ITストラテジスト試験) — 오전 II 출제 분야 개념': 'IT Strategist Examination (ITストラテジスト試験) (concepts in the Morning II areas)',
+    '시스템 아키텍트 시험(システムアーキテクト試験) — 오전 II 출제 분야 개념': 'Systems Architect Examination (システムアーキテクト試験) (concepts in the Morning II areas)',
+    '프로젝트 매니저 시험(プロジェクトマネージャ試験) — 오전 II 출제 분야 개념': 'Project Manager Examination (プロジェクトマネージャ試験) (concepts in the Morning II areas)',
+    '네트워크 스페셜리스트 시험(ネットワークスペシャリスト試験) — 오전 II 출제 분야 개념':
+      'Network Specialist Examination (ネットワークスペシャリスト試験) (concepts in the Morning II areas)',
+    '데이터베이스 스페셜리스트 시험(データベーススペシャリスト試験) — 오전 II 출제 분야 개념':
+      'Database Specialist Examination (データベーススペシャリスト試験) (concepts in the Morning II areas)',
+    '임베디드 시스템 스페셜리스트 시험(エンベデッドシステムスペシャリスト試験) — 오전 II 출제 분야 개념':
+      'Embedded Systems Specialist Examination (エンベデッドシステムスペシャリスト試験) (concepts in the Morning II areas)',
+    'IT 서비스 매니저 시험(ITサービスマネージャ試験) — 오전 II 출제 분야 개념': 'IT Service Manager Examination (ITサービスマネージャ試験) (concepts in the Morning II areas)',
+    '시스템 감사 기술자 시험(システム監査技術者試験) — 오전 II 출제 분야 개념': 'Systems Auditor Examination (システム監査技術者試験) (concepts in the Morning II areas)',
+    '정보처리안전확보지원사 시험(情報処理安全確保支援士試験) — 오전 II 출제 분야 개념':
+      'Registered Information Security Specialist Examination (情報処理安全確保支援士試験) (concepts in the Morning II areas)',
+    '웹디자인 기능검정(ウェブデザイン技能検定) — 1·2·3급 학과시험 분야 개념':
+      'Web Design Skill Test (ウェブデザイン技能検定) (concepts in the Grade 1, 2 and 3 written test areas)',
+    '1.3.0부터 Android에서도 같은 방식으로 학습 화면 하단에 비개인 맞춤 배너 광고를 요청합니다. 홈 화면에는 광고가 없습니다. 설정의 ‘광고 보고 24시간 광고 제거’에서 보상형 광고를 끝까지 보면 24시간 동안 배너 광고를 숨기며, 그 종료 시각을 기기에 저장합니다.':
+      'From 1.3.0, Android also requests non-personalized banner ads at the bottom of study screens in the same way. The home screen has no ads. Watching a rewarded ad to the end from "Watch an ad to remove ads for 24 hours" in Settings hides banner ads for 24 hours, and the end time is stored on the device.',
+    '1.3.0부터 ‘광고 없이 집중하기’의 ‘광고 제거 (평생)’를 구매하면 배너 광고를 표시하지 않습니다. 결제와 결제 정보 처리는 위 개발자 응원과 같습니다. 구매 상태는 기기에 저장하며, 재설치하거나 다른 기기에서 사용할 때는 구매 복원으로 스토어의 구매 내역을 다시 확인합니다.':
+      'From 1.3.0, buying "Remove Ads (Lifetime)" under "Focus without ads" stops banner ads from showing. Payment and payment information are handled the same way as the developer support purchases above. The purchase status is stored on the device; after reinstalling or on another device, Restore Purchases checks the store purchase history again.',
+    '1.3.0부터 학습 도구의 ‘학습 백업’에서 내보내기를 고르면 열람·이해 표시와 북마크·오답 표시를 담은 파일을 만들며, 저장 위치는 기기의 파일 선택 화면에서 이용자가 정합니다. 복원도 이용자가 고른 파일만 읽습니다. 이 파일은 운영자에게 전송되지 않습니다. iOS에서는 카드 제목을 기기의 검색(Spotlight)에 등록해 기기 안에서 검색할 수 있게 하며, 홈 화면 위젯도 기기에 저장된 정보만 사용합니다.':
+      'From 1.3.0, choosing Export under Progress backup in Study tools creates a file with your reading and understanding marks and bookmark and mistake marks; you choose where to save it in the device file picker. Restoring reads only the file you choose. This file is not sent to the operator. On iOS, card titles are added to the device search (Spotlight) so you can find them on the device, and the Home Screen widget uses only information stored on the device.',
     '포켓 안전기술사·지도사': 'Pocket Safety Professionals',
     '포켓 안전기술사·지도사 서비스 이용약관': 'Pocket Safety Professionals Terms of Service',
     '포켓 안전기술사·지도사 · WhiteSheep Game Studio': 'Pocket Safety Professionals · WhiteSheep Game Studio',
@@ -5652,7 +5701,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       'Q-Net provides past papers and final answer keys for Korea’s real estate agent and assistant housing manager exams. The Korean Law Information Center provides the Civil Act. This app is independent of the exam authorities.',
     '포켓 공인중개사, 주택관리사보 서비스 이용약관': 'Pocket Real Estate Agent & Housing Manager Terms of Service',
     '전체 16개': '16 total',
-    '2026년 12월 1일 갱신 · iOS 광고 변경은 앱 1.1.0부터 적용': 'Updated December 1, 2026 · iOS ad changes apply from app version 1.1.0',
+    '2026년 12월 21일 갱신 · Android 광고, 보상형 광고, 광고 제거 구매, 학습 백업은 앱 1.3.0부터 적용':
+      'Updated December 21, 2026 · Android ads, rewarded ads, the ad removal purchase and progress backup apply from app 1.3.0',
     '뜻과 독음, 사용단어와 암기 팁을 함께 읽는 일본어 한자 학습 앱.': 'Learn Japanese kanji with meanings, readings, vocabulary and memory tips.',
     '칸지결 Instagram': 'KanjiGyeol Instagram',
     '칸지결 Facebook': 'KanjiGyeol Facebook',
@@ -6304,12 +6354,12 @@ window.WHITESHEEP_TRANSLATIONS = {
       'Your study position and viewing history are stored on your device. Depending on app removal, data reset, device changes or operating system behavior, records may disappear or be restored. For personal information and external SDKs, see',
     '현재 앱에는 운영 광고 및 앱 내 결제 기능이 활성화되어 있지 않습니다. 향후 광고나 유료 기능이 도입되면 앱 내 안내와 관련 정책을 갱신합니다. 스토어를 통한 구매가 도입되는 경우 해당 스토어의 결제·환불 규정과 관련 법령이 적용됩니다.':
       'Live advertising and in-app payment features are not currently enabled in the app. If ads or paid features are introduced, we will update in-app notices and related policies. If purchases through a store are introduced, that store’s payment and refund rules and applicable laws will apply.',
-    'IT 패스포트·SG·FE·AP 출제 영역별로, 기출에 나온 개념을 일본어로 설명하는 학습 앱, 포켓 IT 자격증 공부(일본).':
-      'A study app that explains, in Japanese, the concepts that appeared in past questions, organized by exam area for IT Passport, SG, FE and AP: Japanese IT Cert Study.',
+    'IT 패스포트부터 고도 시험·정보처리안전확보지원사·웹디자인 기능검정까지, 출제된 개념을 일본어로 설명하는 학습 앱, 포켓 IT 자격증 공부(일본).':
+      'From IT Passport to the advanced exams, Registered Information Security Specialist and the Web Design Skill Test: a study app that explains tested concepts in Japanese, Pocket Japanese IT Cert Study.',
     '기출을 푸는 대신,': 'Instead of solving past papers,',
     '나온 개념을 이해하세요.': 'understand the concepts they test.',
-    'IT 패스포트(IP)·정보보안관리(SG)·기본정보기술자(FE)·응용정보기술자(AP)의 IPA 실라버스 중분류별로 공개 문제 684문항을 분석해, 실제로 출제된 개념 258개를 설명합니다. 번역은 숨김·눌러서 표시·항상 표시 중에서 고르고, 일본어 문장 아래에 한글 발음이나 로마자를 켤 수 있습니다.':
-      'We analyzed a total of 684 public questions across the IPA syllabus categories of IT Passport (IP), Information Security Management (SG), Fundamental Information Technology Engineer (FE) and Applied Information Technology Engineer (AP), and explain the 258 concepts tested in them. Choose hidden, show on tap or always show for translations, and turn on Korean-script pronunciation or romaji under the Japanese text.',
+    '시험과 IPA 실라버스 분야별로 출제된 개념을 일본어로 설명합니다. 번역은 숨김·눌러서 표시·항상 표시 중에서 고르고, 일본어 문장에 후리가나, 한글 발음이나 로마자를 켤 수 있습니다.':
+      'Explains tested concepts in Japanese by exam and IPA syllabus area. Choose to hide translations, show them on tap or always show them, and turn on furigana, Hangul readings or romaji for Japanese sentences.',
     '영역별로 개념 학습': 'Learn concepts by area',
     '중분류마다 출제 경향과 소분류별 문항 수, 개념 카드를 확인합니다.': 'For each category, check how it is tested, the number of questions per subcategory and the concept cards.',
     '출제 포인트와 함정': 'Exam points and pitfalls',
@@ -6331,8 +6381,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       'Understood marks, bookmarks, the last concept viewed, and your display language, translation, reading aid and theme settings are saved on your device. The operator cannot view or recover them from a server. Records may be lost or restored depending on app deletion, data deletion and backup settings.',
     '이 앱은 IT 패스포트·정보보안관리·기본정보기술자·응용정보기술자 시험의 실라버스 영역별 개념 설명과 IT 용어를 학습하도록 돕는 비공식 교육용 앱입니다. 이 약관은 이 앱과 관련 지원 서비스에만 적용됩니다.':
       'This is an unofficial educational app that helps you learn concepts and IT terminology by syllabus area for the IT Passport, Information Security Management, Fundamental Information Technology Engineer and Applied Information Technology Engineer exams. These terms apply only to this app and its related support.',
-    'IT 패스포트·SG·FE·AP 실라버스 영역별로 기출에 나온 개념을 일본어로 설명하고, IT 용어 500개를 함께 익히는 일본 IT 자격시험 학습 앱.':
-      'A study app for Japanese IT exams that explains, in Japanese, concepts that appeared in past questions by syllabus area for IT Passport, SG, FE and AP, together with 500 IT terms.',
+    'IT 패스포트부터 고도 시험 10종·정보처리안전확보지원사·웹디자인 기능검정까지 14개 시험의 출제 개념을 일본어로 설명하고, IT 용어 500개를 함께 익히는 일본 IT 자격시험 학습 앱.':
+      'A Japanese IT certification study app that explains tested concepts for 14 exams, from IT Passport to the 10 advanced exams, Registered Information Security Specialist and the Web Design Skill Test, in Japanese, with a 500-term IT glossary.',
     '익숙한 한 판,': 'A familiar game.',
     '새로운 여유.': 'A fresh moment.',
     '프리셀과 스파이더 솔리테어를 한 앱에서 즐기는 1인용 카드 게임, Solitaire Duo.': 'Solitaire Duo is a single-player card game with FreeCell and Spider Solitaire in one app.',
