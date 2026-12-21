@@ -1802,16 +1802,13 @@ window.WHITESHEEP_TRANSLATIONS = {
       'バージョン1.4・施行日：2026年12月7日・アプリ内課金はアプリ1.1.1から、パーソナライズ広告とiOSのトラッキング許可のリクエストはこの変更を反映したアプリのアップデートから適用します。以前のバージョンとの違いは第12項の変更履歴でご確認いただけます。',
     '버전 1.5 · 시행일 2026년 12월 21일 · 인앱 결제는 앱 1.1.1부터, 맞춤형 광고와 iOS 앱 추적 허용 요청은 이 변경을 반영한 앱 업데이트부터, 쓰기·발음 연습과 사진 속 한자 찾기 등 학습 도구는 앱 1.5.0부터 적용합니다. 이전 버전과의 차이는 12항의 변경 이력에서 확인할 수 있습니다.':
       'バージョン1.5・施行日：2026年12月21日・アプリ内課金はアプリ1.1.1から、パーソナライズ広告とiOSのトラッキング許可のリクエストはこの変更を反映したアプリのアップデートから、書き取り・発音の練習や写真の中の漢字検索などの学習ツールはアプリ1.5.0から適用します。以前のバージョンとの違いは第12項の変更履歴でご確認いただけます。',
-    '학습 도구(앱 1.5.0부터)':
-      '学習ツール（アプリ1.5.0から）',
+    '학습 도구(앱 1.5.0부터)': '学習ツール（アプリ1.5.0から）',
     '발음 녹음을 선택하면 마이크 접근을 요청합니다. 녹음은 통상 5초(자동 정지 지연 시 최대 7초)이며 재생용 메모리에서만 처리합니다. 삭제, 연습 종료, 앱 비활성화 또는 녹음 종료 후 1분 이내에 지웁니다. 손글씨는 연습 화면에서만 유지합니다.':
       '発音の録音を選んだときのみマイクの許可を求めます。音声は通常5秒間（自動停止が遅れた場合は最長7秒間）録音し、再生用のメモリ内でのみ処理します。削除、練習終了、アプリの非アクティブ化、または録音終了後1分以内に消去します。手書きは練習画面内でのみ保持します。',
     '시스템 선택기로 고른 사진 한 장의 문자를 기기에서 인식합니다. 앱이 사진이나 녹음을 서버로 보내지 않습니다. Android의 Google ML Kit는 진단·사용량 분석을 위해 기기·앱 정보, 설치별 식별자, 성능, 이미지 형식·해상도, 입출력 크기와 기능 사용 이벤트 등을 Google에 전송할 수 있습니다.':
       'システムの選択画面で選んだ写真1枚の文字を端末内で認識します。写真や録音をアプリからサーバーに送信しません。AndroidのGoogle ML Kitは診断・利用分析のため、端末・アプリ情報、インストールごとの識別子、性能、画像形式・解像度、入出力サイズ、機能の利用イベント等をGoogleに送信する場合があります。',
-    'Google 처리 안내':
-      'Googleの説明',
-    '를 참고하세요.':
-      'をご覧ください。',
+    'Google 처리 안내': 'Googleの説明',
+    '를 참고하세요.': 'をご覧ください。',
     '공유로 받은 문장과 인식 결과는 검색 기록에 넣지 않습니다. iOS에서는 전송을 누르면 추린 한자와 시각 한 건을 보호된 공유 파일에 보관합니다. 2분 이내에만 열 수 있고, 앱의 다음 확인 또는 다음 전송 시 삭제하거나 덮어씁니다. 직접 연 카드의 열람과 확인한 북마크는 기존 방식으로 기록합니다. 시스템 색인 등록·삭제, 공유 대상 선택, 오늘의 한자 알림은 선택 사항입니다. 공개 학습 내용이 시스템 검색, 선택한 앱 또는 연결된 시계에 표시될 수 있습니다.':
       '共有で受け取った文や認識結果は検索履歴に残しません。iOSでは送信を押すと、抽出した漢字と時刻1件を保護された共有ファイルに保存します。開けるのは2分以内で、アプリの次の確認時または次の送信時に削除するか上書きします。直接開いたカードの閲覧や確認したブックマークは従来通り記録します。システム検索への登録・削除、共有先の選択、今日の漢字の通知は任意です。公開されている学習内容がシステム検索、選択したアプリ、または連携したウォッチに表示される場合があります。',
     '앱은 위치 권한·주소록·카메라·사진 보관함 전체 접근·생년월일·신분증을 요구하지 않습니다. 마이크는 발음 녹음을 선택할 때만 요청합니다. 안드로이드에서는 인터넷 연결, 부팅 후 알림 복원, 알림 표시, 마이크(발음 녹음) 권한을 사용하며 Google 광고 SDK가 광고 ID 사용 권한을 추가할 수 있습니다. 별도의 사용 통계·충돌 수집 SDK는 사용하지 않습니다.':
@@ -5700,16 +5697,13 @@ window.WHITESHEEP_TRANSLATIONS = {
       'Version 1.4 · Effective December 7, 2026 · In-app purchases apply from app version 1.1.1; personalized ads and the iOS tracking-permission request apply from the app update that includes this change. Differences from the previous version are listed in the change history in section 12.',
     '버전 1.5 · 시행일 2026년 12월 21일 · 인앱 결제는 앱 1.1.1부터, 맞춤형 광고와 iOS 앱 추적 허용 요청은 이 변경을 반영한 앱 업데이트부터, 쓰기·발음 연습과 사진 속 한자 찾기 등 학습 도구는 앱 1.5.0부터 적용합니다. 이전 버전과의 차이는 12항의 변경 이력에서 확인할 수 있습니다.':
       'Version 1.5 · Effective December 21, 2026 · In-app purchases apply from app version 1.1.1; personalized ads and the iOS tracking-permission request apply from the app update that includes this change; learning tools such as writing and pronunciation practice and finding kanji in photos apply from app version 1.5.0. Differences from the previous version are listed in the change history in section 12.',
-    '학습 도구(앱 1.5.0부터)':
-      'Learning tools (from app version 1.5.0)',
+    '학습 도구(앱 1.5.0부터)': 'Learning tools (from app version 1.5.0)',
     '발음 녹음을 선택하면 마이크 접근을 요청합니다. 녹음은 통상 5초(자동 정지 지연 시 최대 7초)이며 재생용 메모리에서만 처리합니다. 삭제, 연습 종료, 앱 비활성화 또는 녹음 종료 후 1분 이내에 지웁니다. 손글씨는 연습 화면에서만 유지합니다.':
       'The app asks for microphone access only when you choose to record your pronunciation. A recording normally lasts 5 seconds (up to 7 seconds if the automatic stop is delayed) and is processed only in memory for playback. It is deleted when you delete it, end the practice, or the app becomes inactive, or within 1 minute after recording ends. Handwriting is kept only on the practice screen.',
     '시스템 선택기로 고른 사진 한 장의 문자를 기기에서 인식합니다. 앱이 사진이나 녹음을 서버로 보내지 않습니다. Android의 Google ML Kit는 진단·사용량 분석을 위해 기기·앱 정보, 설치별 식별자, 성능, 이미지 형식·해상도, 입출력 크기와 기능 사용 이벤트 등을 Google에 전송할 수 있습니다.':
       'The app recognizes the text in one photo you pick in the system picker on your device. The app does not send photos or recordings to a server. On Android, Google ML Kit may send device and app information, a per-installation identifier, performance data, image format and resolution, input and output sizes, and feature usage events to Google for diagnostics and usage analytics.',
-    'Google 처리 안내':
-      'Google’s ML Kit data disclosure',
-    '를 참고하세요.':
-      'explains this processing.',
+    'Google 처리 안내': 'Google’s ML Kit data disclosure',
+    '를 참고하세요.': 'explains this processing.',
     '공유로 받은 문장과 인식 결과는 검색 기록에 넣지 않습니다. iOS에서는 전송을 누르면 추린 한자와 시각 한 건을 보호된 공유 파일에 보관합니다. 2분 이내에만 열 수 있고, 앱의 다음 확인 또는 다음 전송 시 삭제하거나 덮어씁니다. 직접 연 카드의 열람과 확인한 북마크는 기존 방식으로 기록합니다. 시스템 색인 등록·삭제, 공유 대상 선택, 오늘의 한자 알림은 선택 사항입니다. 공개 학습 내용이 시스템 검색, 선택한 앱 또는 연결된 시계에 표시될 수 있습니다.':
       'Shared text and recognition results are not added to your search history. On iOS, when you tap send, the extracted kanji and one timestamp are stored in a protected shared file. It can be opened only within 2 minutes and is deleted or overwritten the next time the app checks it or the next time you send. Cards you open and bookmarks you confirm are recorded as before. Adding entries to or removing them from system search, choosing a share target, and the kanji-of-the-day notification are optional. Public study content may appear in system search, in an app you choose, or on a connected watch.',
     '앱은 위치 권한·주소록·카메라·사진 보관함 전체 접근·생년월일·신분증을 요구하지 않습니다. 마이크는 발음 녹음을 선택할 때만 요청합니다. 안드로이드에서는 인터넷 연결, 부팅 후 알림 복원, 알림 표시, 마이크(발음 녹음) 권한을 사용하며 Google 광고 SDK가 광고 ID 사용 권한을 추가할 수 있습니다. 별도의 사용 통계·충돌 수집 SDK는 사용하지 않습니다.':
