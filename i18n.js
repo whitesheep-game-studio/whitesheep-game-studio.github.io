@@ -1,5 +1,29 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '포켓 소방설비기사 서비스 이용약관': 'ポケット消防設備士(韓国) サービス利用規約',
+    '소방설비기사·산업기사 필기와 실기 학습': '韓国の消防設備技士・産業技士の筆記・実技学習',
+    '소방설비기사·산업기사 필기와 실기 학습을 위한 비공식 학습 앱입니다.': '韓国の消防設備技士・産業技士の筆記と実技を学ぶ非公式の学習アプリです。',
+    '소방설비기사(기계분야): 필기 · 실기': '消防設備技士・機械分野（소방설비기사 기계분야）：筆記・実技',
+    '소방설비기사(전기분야): 필기 · 실기': '消防設備技士・電気分野（소방설비기사 전기분야）：筆記・実技',
+    '소방설비산업기사(기계분야): 필기 · 실기': '消防設備産業技士・機械分野（소방설비산업기사 기계분야）：筆記・実技',
+    '소방설비산업기사(전기분야): 필기 · 실기': '消防設備産業技士・電気分野（소방설비산업기사 전기분야）：筆記・実技',
+    '다루는 범위': '扱う範囲',
+    '필기: 소방원론, 소방관계법규, 소방유체역학, 소방기계시설의 구조 및 원리, 소방전기일반, 소방전기시설의 구조 및 원리':
+      '筆記：消防原論、消防関係法規、消防流体力学、消防機械設備の構造と原理、消防電気一般、消防電気設備の構造と原理',
+    '실기: 소방기계시설 설계 및 시공실무, 소방전기시설 설계 및 시공실무. 종이에 풀고 모범 답안과 비교하는 문제가 있으며 앱이 답안을 채점하지는 않습니다.':
+      '実技：消防機械設備の設計・施工実務、消防電気設備の設計・施工実務。紙に解いて模範解答と見比べる問題があり、アプリは答案を採点しません。',
+    '소방설비기사와 소방설비산업기사의 기계·전기분야 필기와 실기를 다룹니다. 응시할 자격과 필기·실기는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '消防設備技士と消防設備産業技士の機械・電気分野の筆記と実技を扱います。受験する資格と筆記・実技は、設定の学習範囲で変更できます。',
+    '학습 내용은 한국어를 기준으로 하며 표시 언어는 설정에서 한국어·영어·일본어 중에 고를 수 있습니다. 실제 시험은 한국어로 치릅니다.':
+      '学習内容は韓国語を基準とし、表示言語は設定で韓国語・英語・日本語から選べます。実際の試験は韓国語で行われます。',
+    '비공식 학습 앱이며 소방시설의 설계·점검이나 법률 자문을 대신하지 않습니다.': '非公式の学習アプリであり、消防設備の設計・点検や法律相談の代わりにはなりません。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 소방시설의 설계·점검이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国産業人力公団をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、消防設備の設計・点検や法律相談でもありません。',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 소방설비기사·산업기사 필기·실기 출제기준(2026.1.1~2027.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国産業人力公団Q-Netで公開されている消防設備技士・産業技士の筆記・実技の出題基準（2026.1.1～2027.12.31）をもとに整理した編集上の分類です。',
+    소방청: '韓国消防庁',
+    '개념 설명과 연습문제, 해설은 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 법령과 화재안전기준은 국가법령정보센터의 원문을 바탕으로 하며, 시험일 기준 현행 원문을 함께 확인하세요.':
+      '概念の説明、練習問題、解説は、出題基準と公開資料をもとに新たに構成した学習資料で、過去問の本文は掲載していません。法令と火災安全基準は国家法令情報センターの原文に基づいています。試験日時点の現行原文も確認してください。',
     'IT패스포트 시험(ITパスポート試験) — 실라버스 전 분야 개념': '・ITパスポート試験（シラバス全分野の概念）',
     '정보보안관리 시험(情報セキュリティマネジメント試験) — 실라버스 전 분야 개념': '・情報セキュリティマネジメント試験（シラバス全分野の概念）',
     '기본정보기술자 시험(基本情報技術者試験) — 실라버스 전 분야 개념': '・基本情報技術者試験（シラバス全分野の概念）',
@@ -498,12 +522,12 @@ window.WHITESHEEP_TRANSLATIONS = {
       '［要作成］学習記録の保存・削除、言語切り替え、購入・復元など、このアプリの実際の機能に基づくFAQ',
     '[작성 필요] 카드·문제의 작성 방식, 기출 지문 수록 여부, 참고 자료 기록 방식, 오류 제보 방법':
       '［要作成］カード・問題の作成方法、過去問の本文を収録するか、参考資料の記録方法、誤りの報告方法',
-    '포켓 소방설비기사': 'ポケット消防設備技師',
-    '포켓 소방설비기사 · WhiteSheep Game Studio': 'ポケット消防設備技師 · WhiteSheep Game Studio',
-    '포켓 소방설비기사 · 지원 · WhiteSheep Game Studio': 'ポケット消防設備技師 · サポート · WhiteSheep Game Studio',
-    '포켓 소방설비기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット消防設備技師 · プライバシーポリシー · WhiteSheep Game Studio',
-    '포켓 소방설비기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット消防設備技師 · 出典・利用条件 · WhiteSheep Game Studio',
-    '포켓 소방설비기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット消防設備技師 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 소방설비기사': 'ポケット消防設備士(韓国)',
+    '포켓 소방설비기사 · WhiteSheep Game Studio': 'ポケット消防設備士(韓国) · WhiteSheep Game Studio',
+    '포켓 소방설비기사 · 지원 · WhiteSheep Game Studio': 'ポケット消防設備士(韓国) · サポート · WhiteSheep Game Studio',
+    '포켓 소방설비기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット消防設備士(韓国) · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 소방설비기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット消防設備士(韓国) · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 소방설비기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット消防設備士(韓国) · サービス利用規約 · WhiteSheep Game Studio',
     '포켓 토목기사': 'ポケット土木技師',
     '포켓 토목기사 · WhiteSheep Game Studio': 'ポケット土木技師 · WhiteSheep Game Studio',
     '포켓 토목기사 · 지원 · WhiteSheep Game Studio': 'ポケット土木技師 · サポート · WhiteSheep Game Studio',
@@ -3822,6 +3846,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '숫자 금고 출처와 이용 조건': '数字の金庫 出典・利用条件',
     '최종 갱신 2026년 12월 18일': '最終更新 2026年12月18日',
     '최종 갱신 2026년 12월 20일': '最終更新 2026年12月20日',
+    '최종 갱신 2026년 12월 22일': '最終更新 2026年12月22日',
     '운영자는 이 게임으로 개인정보를 수집하지 않습니다. 이용자가 iOS에서 Game Center를 선택한 경우에만 아래 안내처럼 Apple과 통신합니다.':
       '運営者は本ゲームで個人情報を収集しません。iOSで利用者がGame Centerを選んだ場合にかぎり、下記のとおりAppleと通信します。',
     '게임 자체의 회원가입이나 로그인이 없습니다.': 'ゲーム独自の会員登録やログインはありません。',
@@ -3897,9 +3922,35 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'カラー信号 利用規約',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「カラー信号」の利用条件を説明します。',
-    '전체 55개': '全55件'
+    '전체 56개': '全56件'
   },
   en: {
+    '포켓 소방설비기사 서비스 이용약관': 'Pocket Fire Protection Terms of Service',
+    '소방설비기사·산업기사 필기와 실기 학습': 'Written and practical exam study for the Korean Fire Protection Engineer qualifications',
+    '소방설비기사·산업기사 필기와 실기 학습을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for the written and practical exams of the Korean Fire Protection Engineer and Industrial Engineer qualifications.',
+    '소방설비기사(기계분야): 필기 · 실기': 'Fire Protection Engineer, Mechanical (소방설비기사 기계분야): written and practical',
+    '소방설비기사(전기분야): 필기 · 실기': 'Fire Protection Engineer, Electrical (소방설비기사 전기분야): written and practical',
+    '소방설비산업기사(기계분야): 필기 · 실기': 'Fire Protection Industrial Engineer, Mechanical (소방설비산업기사 기계분야): written and practical',
+    '소방설비산업기사(전기분야): 필기 · 실기': 'Fire Protection Industrial Engineer, Electrical (소방설비산업기사 전기분야): written and practical',
+    '다루는 범위': 'What is covered',
+    '필기: 소방원론, 소방관계법규, 소방유체역학, 소방기계시설의 구조 및 원리, 소방전기일반, 소방전기시설의 구조 및 원리':
+      'Written: fire protection fundamentals, fire protection laws and regulations, fluid mechanics, mechanical fire protection systems, electrical fundamentals and electrical fire protection systems',
+    '실기: 소방기계시설 설계 및 시공실무, 소방전기시설 설계 및 시공실무. 종이에 풀고 모범 답안과 비교하는 문제가 있으며 앱이 답안을 채점하지는 않습니다.':
+      'Practical: design and installation of mechanical and electrical systems. Some questions are solved on paper and compared with a model answer; the app does not grade the answer.',
+    '소방설비기사와 소방설비산업기사의 기계·전기분야 필기와 실기를 다룹니다. 응시할 자격과 필기·실기는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers the written and practical exams for the mechanical and electrical fields of both qualifications. You can change your qualification and stage under Learning scope in Settings.',
+    '학습 내용은 한국어를 기준으로 하며 표시 언어는 설정에서 한국어·영어·일본어 중에 고를 수 있습니다. 실제 시험은 한국어로 치릅니다.':
+      'Study content is based on Korean, and you can choose Korean, English or Japanese as the display language in Settings. The actual exams are held in Korean.',
+    '비공식 학습 앱이며 소방시설의 설계·점검이나 법률 자문을 대신하지 않습니다.':
+      'This is an unofficial study app and does not replace the design or inspection of fire protection systems or legal advice.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 소방시설의 설계·점검이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with HRD Korea or any other government agency or exam body. It does not guarantee a pass and is not a design or inspection service for fire protection systems or legal advice.',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 소방설비기사·산업기사 필기·실기 출제기준(2026.1.1~2027.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the written and practical exam standards for these qualifications published on HRD Korea Q-Net (2026.1.1 to 2027.12.31).',
+    소방청: 'National Fire Agency',
+    '개념 설명과 연습문제, 해설은 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 법령과 화재안전기준은 국가법령정보센터의 원문을 바탕으로 하며, 시험일 기준 현행 원문을 함께 확인하세요.':
+      'Explanations, practice questions and answers are study material newly composed from the exam standards and public sources; past exam questions are not included. Laws and fire safety standards are based on the texts in the Korean Law Information Center. Check the texts in force on your exam date as well.',
     'IT패스포트 시험(ITパスポート試験) — 실라버스 전 분야 개념': 'IT Passport Examination (ITパスポート試験) (concepts across all syllabus areas)',
     '정보보안관리 시험(情報セキュリティマネジメント試験) — 실라버스 전 분야 개념':
       'Information Security Management Examination (情報セキュリティマネジメント試験) (concepts across all syllabus areas)',
@@ -4418,12 +4469,12 @@ window.WHITESHEEP_TRANSLATIONS = {
       "[To be written] FAQ based on this app's actual features: saving and deleting study records, switching languages, purchases and restores",
     '[작성 필요] 카드·문제의 작성 방식, 기출 지문 수록 여부, 참고 자료 기록 방식, 오류 제보 방법':
       '[To be written] How cards and questions are written, whether past exam text is included, how references are recorded, and how to report errors',
-    '포켓 소방설비기사': 'Pocket Fire Protection Engineer',
-    '포켓 소방설비기사 · WhiteSheep Game Studio': 'Pocket Fire Protection Engineer · WhiteSheep Game Studio',
-    '포켓 소방설비기사 · 지원 · WhiteSheep Game Studio': 'Pocket Fire Protection Engineer · Support · WhiteSheep Game Studio',
-    '포켓 소방설비기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Fire Protection Engineer · Privacy Policy · WhiteSheep Game Studio',
-    '포켓 소방설비기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Fire Protection Engineer · Sources and Terms of Use · WhiteSheep Game Studio',
-    '포켓 소방설비기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Fire Protection Engineer · Terms of Service · WhiteSheep Game Studio',
+    '포켓 소방설비기사': 'Pocket Fire Protection',
+    '포켓 소방설비기사 · WhiteSheep Game Studio': 'Pocket Fire Protection · WhiteSheep Game Studio',
+    '포켓 소방설비기사 · 지원 · WhiteSheep Game Studio': 'Pocket Fire Protection · Support · WhiteSheep Game Studio',
+    '포켓 소방설비기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Fire Protection · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 소방설비기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Fire Protection · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 소방설비기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Fire Protection · Terms of Service · WhiteSheep Game Studio',
     '포켓 토목기사': 'Pocket Civil Engineer',
     '포켓 토목기사 · WhiteSheep Game Studio': 'Pocket Civil Engineer · WhiteSheep Game Studio',
     '포켓 토목기사 · 지원 · WhiteSheep Game Studio': 'Pocket Civil Engineer · Support · WhiteSheep Game Studio',
@@ -7777,6 +7828,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '숫자 금고 출처와 이용 조건': 'Number Vault Sources and credits',
     '최종 갱신 2026년 12월 18일': 'Last updated December 18, 2026',
     '최종 갱신 2026년 12월 20일': 'Last updated December 20, 2026',
+    '최종 갱신 2026년 12월 22일': 'Last updated December 22, 2026',
     '운영자는 이 게임으로 개인정보를 수집하지 않습니다. 이용자가 iOS에서 Game Center를 선택한 경우에만 아래 안내처럼 Apple과 통신합니다.':
       'We do not collect personal data through this game. On iOS, the game communicates with Apple only if you choose Game Center, as described below.',
     '게임 자체의 회원가입이나 로그인이 없습니다.': 'The game has no sign-up or login of its own.',
@@ -7851,7 +7903,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'Color Signal Terms of Service',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       'These terms describe the conditions for using Color Signal, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
-    '전체 55개': '55 total'
+    '전체 56개': '56 total'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */

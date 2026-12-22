@@ -836,5 +836,17 @@
     "platforms": ["Android", "iOS"],
     "icon": "/assets/color-signal/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-17"
+  },
+  {
+    "slug": "pocket-fire",
+    "name": "포켓 소방설비기사",
+    "tagline": "소방설비기사·산업기사 필기와 실기 학습",
+    "description": "소방설비기사·산업기사 필기와 실기 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["Android", "iOS"],
+    "icon": "/assets/pocket-fire/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-22",
+    "status_label": "출시 예정"
   }
 ]
