@@ -1,13 +1,5 @@
 [
   {
-    "slug": "pocket-fire",
-    "app_id": "app-045",
-    "name": "포켓 소방설비기사",
-    "application_id": "com.whitesheep0601.pocketfire",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
     "slug": "pocket-civil",
     "app_id": "app-046",
     "name": "포켓 토목기사",
