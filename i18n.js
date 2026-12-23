@@ -2865,13 +2865,47 @@ window.WHITESHEEP_TRANSLATIONS = {
       'このアプリは、韓国・日本の労働安全・労働衛生分野の資格の主要な概念と用語の学習を支援する非公式の教育用アプリです。この規約は、このアプリと関連するサポートにのみ適用されます。',
 
     // PawCradle (pawcradle)
+    '멍멍요람 가족 초대 · WhiteSheep Game Studio': 'わんわんゆりかご 家族への招待 · WhiteSheep Game Studio',
+    '멍멍요람 가족 초대': 'わんわんゆりかご 家族への招待',
+    '멍멍요람이 설치된 휴대폰에서 아래 버튼을 누르면 앱에서 초대를 수락하거나 거절할 수 있습니다.':
+      'わんわんゆりかごが入っているスマートフォンで下のボタンを押すと、アプリで招待を承認または辞退できます。',
+    '앱에서 초대 열기': 'アプリで招待を開く',
+    '앱이 열리지 않으면 앱의 가족 탭에서 초대 코드를 직접 입력하세요. 초대는 24시간 안에 한 번만 쓸 수 있습니다.':
+      'アプリが開かない場合は、アプリの家族タブで招待コードを入力してください。招待は24時間以内に1回だけ使えます。',
+    '아는 가족이 보낸 초대일 때만 수락하세요.': '知っている家族からの招待の場合のみ承認してください。',
+    'Family invitation': 'Family invitation',
+    '2026년 12월 23일 개정 · 1.1.0부터 적용': '2026年12月23日改定・1.1.0から適用',
+    '광고와 분석 SDK는 없습니다. iOS 앱의 선택 후원은 Apple이 결제를 처리하며, 운영자는 결제 수단 정보를 받지 않습니다. 후원 횟수와 중복 확인용 거래 번호는 기기에만 저장합니다. 반려동물 기록과 사진, 산책 경로는 기기에 저장합니다. 선택 기능인 가족 연동에 로그인하고 항목별로 동의한 경우에만 6항의 정보를 서버에 저장해 가족과 공유합니다.':
+      '広告と分析SDKはありません。iOSアプリの任意の応援はAppleが決済を処理し、運営者は支払い方法の情報を受け取りません。応援の回数と重複確認用の取引番号は端末内にのみ保存します。ペットの記録、写真、散歩ルートは端末に保存します。任意機能の家族共有にログインし、項目ごとに同意した場合にのみ、第6項の情報をサーバーに保存して家族と共有します。',
+    '프로필에는 카메라로 찍거나 보관함에서 선택한 사진을, 배변 기록에는 선택한 사진을 첨부할 수 있습니다. 첨부한 사진을 앱 저장 공간에 복사합니다. 사진은 선택 사항입니다.':
+      'プロフィールには撮影した写真やライブラリで選んだ写真を、排せつ記録には選んだ写真を添付できます。添付した写真はアプリ内にコピーします。写真の添付は任意です。',
+    '위치 사용에 동의하고 GPS 산책을 시작하면 경로와 거리를 기록합니다. 1.1.0에서는 화면을 잠그거나 다른 앱을 이용해도 기록이 이어지며 산책을 종료하면 위치 수집을 중단합니다. 경로 좌표, 거리와 시간은 기기에 저장합니다. 잠금 화면이나 알림에 산책 시간이 표시될 수 있습니다. 위치 권한 없이 직접 입력할 수도 있습니다.':
+      '位置情報の利用に同意しGPS散歩を開始すると、ルートと距離を記録します。1.1.0では画面ロック中や他のアプリの使用中も記録を続け、散歩の終了時に位置情報の取得を停止します。座標、距離、時間は端末に保存します。ロック画面や通知に散歩時間が表示されることがあります。位置情報を許可せず手入力もできます。',
+    'iOS는 Apple 지도(MapKit)를 사용합니다. Android는 기본적으로 OpenStreetMap 재단의 지도 타일을 요청하며 이때 앱 식별 정보와 타일 좌표를 보냅니다. 지도 제공자는 IP 주소와 표시 지역 등의 정보를 자체 방침에 따라 처리할 수 있습니다.':
+      'iOSではAppleマップ（MapKit）を使用します。Androidでは標準でOpenStreetMap財団に地図タイルを要求し、アプリ識別情報とタイル座標を送信します。地図提供者はIPアドレスや表示地域などを各社の方針に従って処理する場合があります。',
+    '백업과 상담 리포트는 직접 클립보드에 복사하거나, 공유 화면에서 고른 앱으로 보냅니다. 앱이 대신 전송하지 않습니다. 백업에는 건강 기록, GPS 좌표, 산책 친구와 만남 기록이 포함될 수 있습니다. 마이크로칩 번호와 사진은 선택한 경우에만 포함됩니다. 상담 리포트에는 마이크로칩 번호와 위치 좌표 항목이 없습니다. 복사하거나 공유한 내용의 보관에 주의하고 별도 사본은 직접 삭제하세요.':
+      'バックアップと相談レポートは、ご自身でクリップボードにコピーするか、共有画面で選んだアプリに送ります。アプリが代わりに送信することはありません。バックアップには健康記録、GPS座標、散歩仲間や出会いの記録が含まれることがあります。マイクロチップ番号と写真は選択した場合にのみ含まれます。相談レポートにマイクロチップ番号と位置座標の項目はありません。コピーまたは共有した内容の保管に注意し、別のコピーはご自身で削除してください。',
+    '6. 가족 연동 (선택 기능)': '6. 家族共有（任意機能）',
+    '가족 연동은 1.1.0부터 쓸 수 있습니다. 로그인할 때 계정 정보를 처리하고, 기록은 항목별로 동의한 뒤에만 전송합니다. 초대 링크는 이용자가 고른 메신저로 직접 보냅니다. 링크의 초대 코드는 주소의 # 뒤에 있어 웹 서버로 전송되지 않으며, 24시간 동안 한 번만 쓸 수 있습니다.':
+      '家族共有は1.1.0から利用できます。ログイン時にアカウント情報を処理し、記録は項目ごとの同意後にのみ送信します。招待リンクは、利用者が選んだメッセージアプリからご自身で送ります。リンクの招待コードはURLの # の後ろにあるためウェブサーバーには送信されず、24時間以内に1回だけ使えます。',
+    '문의 이메일은 Gmail, 웹페이지는 GitHub Pages, 지도는 Apple 또는 OpenStreetMap 재단, 가족 연동의 로그인은 Apple, 저장은 Supabase를 이용합니다. 제공자는 미국과 일본 등 여러 국가에서 정보를 처리할 수 있습니다.':
+      '問い合わせメールはGmail、ウェブページはGitHub Pages、地図はAppleまたはOpenStreetMap財団、家族共有のログインはApple、保存はSupabaseを利用します。提供者は米国や日本など複数の国で情報を処理することがあります。',
+    '운영자가 보유한 문의 정보와 6항의 계정·공유 기록에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 기기 기록은 앱 데이터 삭제나 앱 제거로 지울 수 있습니다. 보유 기간이 끝난 메일과 첨부는 복구가 어렵도록 삭제합니다. Google, GitHub, Apple과 OpenStreetMap 재단이 독립적으로 보유하는 정보는 각 제공자의 절차를 따릅니다.':
+      '運営者が保有する問い合わせ情報と、第6項のアカウント・共有記録について、閲覧、訂正、削除、処理停止を依頼できます。端末の記録はアプリデータの削除またはアプリの削除で消去できます。保有期間が終わったメールと添付は、復元が困難な方法で削除します。Google、GitHub、Apple、OpenStreetMap財団が独自に保有する情報は、各提供者の手続きに従います。',
+    '기록은 기기에 저장되며 앱 삭제나 기기 변경으로 사라질 수 있습니다. 필요한 기록은 백업하세요. 가족 연동은 선택 기능이며 동의한 기록만 가족과 공유합니다. 아는 가족만 초대하고, 연동 해제와 계정 삭제는 앱의 가족 탭에서 할 수 있습니다. 자세한 내용은':
+      '記録は端末に保存され、アプリの削除や機種変更で失われることがあります。必要な記録はバックアップしてください。家族共有は任意機能で、同意した記録だけを家族と共有します。知っている家族だけを招待してください。連携の解除とアカウントの削除はアプリの家族タブでできます。詳しくは',
+    '앱 디자인, 설명과 소프트웨어의 권리는 운영자 또는 정당한 권리자에게 있습니다. 지도와 데이터의 권리는 Apple과 데이터 제공자, OpenStreetMap 기여자 등 각 권리자에게 있습니다. 기관 명칭과 상표는 각 권리자에게 귀속됩니다.':
+      'アプリのデザイン、説明、ソフトウェアの権利は運営者または正当な権利者に帰属します。地図とデータの権利はApple、データ提供者、OpenStreetMapの貢献者などに帰属します。機関名と商標は各権利者に帰属します。',
+    'iOS 산책 지도는 Apple 지도(MapKit)를 사용합니다. 지도에서 Apple과 데이터 제공자 표시를 확인할 수 있습니다. Android 기본 지도는 © OpenStreetMap contributors의 데이터를 사용합니다. OpenStreetMap 데이터는 Open Database License(ODbL)에 따라 제공됩니다.':
+      'iOSの散歩地図にはAppleマップ（MapKit）を使用し、地図上でAppleとデータ提供者の表示を確認できます。Androidの標準地図には© OpenStreetMap contributorsのデータを使用します。OpenStreetMapのデータはOpen Database License（ODbL）で提供されます。',
+    'Apple 개인정보 보호 정책': 'Appleのプライバシーポリシー',
     '반려견의 하루와 평생을, 한 곳에.': '愛犬の毎日と一生を、ひとつの場所に。',
     '식사·투약·산책·예방접종·진료를 기기에 기록하는 반려견 생애 케어 일지. 회원가입 없음.': '食事・投薬・散歩・ワクチン・通院を端末に記録する愛犬の生涯ケア日記。会員登録不要。',
     라이프스타일: 'ライフスタイル',
     '라이프스타일 · Android': 'ライフスタイル · Android',
     '전체 13개': '全13件',
     멍멍요람: 'わんわんゆりかご',
-    '펼친 책에 발자국과 하트, 실타래를 그린 멍멍요람 아이콘': '開いた本に足あととハート、毛糸玉を描いたわんわんゆりかごのアイコン',
+    '요람에서 자는 강아지를 그린 멍멍요람 아이콘': 'ゆりかごで眠る子犬を描いたわんわんゆりかごのアイコン',
     '멍멍요람 · WhiteSheep Game Studio': 'わんわんゆりかご · WhiteSheep Game Studio',
     '멍멍요람 · 지원 · WhiteSheep Game Studio': 'わんわんゆりかご · サポート · WhiteSheep Game Studio',
     '멍멍요람 · 개인정보 안내 · WhiteSheep Game Studio': 'わんわんゆりかご · プライバシーポリシー · WhiteSheep Game Studio',
@@ -2883,7 +2917,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '돌봄은 차곡차곡.': 'お世話はこつこつと。',
     '식사·배변·투약 같은 일상부터 예방접종과 동물병원 진료까지 한곳에 남기고 날짜별로 돌아볼 수 있습니다. 여러 마리를 등록할 수 있고, 한국어·영어·일본어 화면을 지원합니다.':
       '食事・トイレ・投薬といった日常からワクチンや動物病院の受診まで一か所に残し、日付ごとに振り返れます。複数の犬を登録でき、韓国語・英語・日本語の画面に対応しています。',
-    '회원가입과 광고가 없고, 반려견 기록·사진·산책 경로는 기기에만 저장됩니다.': '会員登録と広告はなく、愛犬の記録・写真・散歩ルートは端末にのみ保存されます。',
+    '회원가입 없이 쓸 수 있고 광고가 없습니다. 기록·사진·산책 경로는 기기에 저장하며, 가족 연동에 동의한 기본 프로필과 일상 기록만 가족과 공유합니다.':
+      '会員登録なしで使え、広告はありません。記録・写真・散歩ルートは端末に保存し、家族共有に同意した基本プロフィールと日々の記録だけを家族と共有します。',
     '일상과 건강 기록': '日常と健康の記録',
     '식사·물·배변을 빠르게 남기고 그날 일지에 자리비움, 투약, 행동, 컨디션을 적습니다. 예방접종, 투약 루틴, 진료와 처방도 기록합니다.':
       '食事・水・トイレをすばやく記録し、その日の日誌に留守番、投薬、行動、体調を書き込みます。ワクチン、投薬ルーティン、受診と処方も記録します。',
@@ -2897,8 +2932,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       'わんわんゆりかごは記録と一般情報のためのアプリであり、診断・治療は行わず、獣医師の診療に代わるものではありません。',
     'Care journal': 'Care journal',
     '기록은 어디에 저장되나요?': '記録はどこに保存されますか？',
-    '반려견 기록, 사진, 산책 경로와 설정은 기기에 저장됩니다. 운영자가 서버에서 기록을 조회하거나 복구할 수 없습니다. 기기를 바꾸기 전에는 앱의 백업 기능으로 기록을 복사해 두세요. 앱 삭제·데이터 삭제·백업 설정에 따라 기록이 사라지거나 복원될 수 있습니다.':
-      '愛犬の記録、写真、散歩ルートと設定は端末に保存されます。運営者がサーバーで記録を閲覧したり復旧したりすることはできません。機種変更の前にはアプリのバックアップ機能で記録をコピーしてください。アプリの削除・データ削除・バックアップ設定によって記録が消えたり復元されたりすることがあります。',
+    '반려견 기록, 사진, 산책 경로와 설정은 기기에 저장됩니다. 가족 연동에 동의한 기본 프로필과 일상 기록만 서버에도 저장됩니다. 기기를 바꾸기 전에는 앱의 백업 기능으로 기록을 보관해 두세요. 앱 삭제·데이터 삭제·백업 설정에 따라 기록이 사라지거나 복원될 수 있습니다.':
+      '愛犬の記録、写真、散歩ルートと設定は端末に保存されます。家族共有に同意した基本プロフィールと日々の記録だけがサーバーにも保存されます。機種変更の前にはアプリのバックアップ機能で記録を保管してください。アプリの削除・データ削除・バックアップ設定によって記録が消えたり復元されたりすることがあります。',
     '반려견의 건강이 걱정된다면': '愛犬の健康が心配なときは',
     '앱의 기록과 가이드는 일반 정보입니다. 증상이 있거나 건강이 걱정되면 동물병원에 문의해 주세요.':
       'アプリの記録とガイドは一般的な情報です。症状があるときや健康が心配なときは動物病院にご相談ください。',
@@ -2927,14 +2962,14 @@ window.WHITESHEEP_TRANSLATIONS = {
     '6. 가족 공유(선택 기능)': '6. 家族共有（任意機能）',
     '가족 공유는 앱에 가족 공유 화면이 표시되는 버전에서만 이용할 수 있습니다. 이용자가 로그인하고 공유 항목에 동의한 경우에만 아래 정보를 처리하며, 이용하지 않으면 처리하지 않습니다.':
       '家族共有は、アプリに家族共有の画面が表示されるバージョンでのみ利用できます。利用者がログインし、共有する項目に同意した場合にのみ以下の情報を取り扱い、利用しない場合は取り扱いません。',
-    '계정: Google 계정으로 로그인하면 Google이 확인한 이메일 주소, 이름, 프로필 사진 주소 등 기본 프로필 정보와 계정 식별자를 받습니다. 이메일로 가입하면 이메일 주소와 비밀번호(복원할 수 없는 형태로 저장)를 처리합니다. 가족 그룹에서 보일 표시 이름도 저장합니다. 로그인 정보는 기기의 보안 저장소에 보관합니다.':
-      'アカウント：Googleアカウントでログインすると、Googleが確認したメールアドレス、名前、プロフィール写真のURLなどの基本プロフィール情報とアカウント識別子を受け取ります。メールアドレスで登録すると、メールアドレスとパスワード（復元できない形式で保存）を取り扱います。家族グループに表示される表示名も保存します。ログイン情報は端末の安全な保存領域に保管します。',
+    '계정: Apple로 로그인하면 Apple이 제공하는 계정 식별자와 이메일 주소(이메일 가리기를 고르면 전달용 주소), 이용자가 허용한 이름을 받습니다. 이메일 계정을 쓰면 이메일 주소와 비밀번호(복원할 수 없는 형태로 저장)를 처리합니다. 가족 그룹 이름과 그룹에서 보일 표시 이름도 저장합니다. 로그인 정보는 기기의 보안 저장소에 보관합니다.':
+      'アカウント: Appleでログインすると、Appleが提供するアカウント識別子とメールアドレス（「メールを非公開」を選ぶと転送用アドレス）、利用者が許可した名前を受け取ります。メールアカウントを使う場合は、メールアドレスとパスワード（復元できない形で保存）を処理します。家族グループの名前と、グループで表示される名前も保存します。ログイン情報は端末の安全な保存領域に保管します。',
     '공유 기록: 동의한 항목만 서버로 보냅니다. 반려견 기본 프로필(이름, 종, 견종, 성별, 생일, 중성화 여부)과 일상 체크 기록(식사·간식·물·배변·양치·목욕의 시각과 양 등 세부 값)입니다. 사진, 위치, 마이크로칩 번호, 체중, 알레르기·질환, 메모, 투약·예방접종·진료 기록은 보내지 않습니다. 보낸 기록은 같은 가족 그룹의 구성원이 볼 수 있습니다.':
       '共有記録：同意した項目だけをサーバーに送ります。愛犬の基本プロフィール（名前、種、犬種、性別、誕生日、避妊・去勢の有無）と日常チェックの記録（食事・おやつ・水・トイレ・歯みがき・お風呂の時刻と量などの詳細）です。写真、位置情報、マイクロチップ番号、体重、アレルギー・疾患、メモ、投薬・ワクチン・受診の記録は送りません。送った記録は同じ家族グループのメンバーが見ることができます。',
     '처리 제공자: 계정과 공유 기록은 Supabase(Supabase, Inc.)가 운영자를 대신해 저장·처리하며, 서버는 일본(도쿄)에 있습니다.':
       '委託先：アカウントと共有記録は、運営者に代わって Supabase（Supabase, Inc.）が保存・処理し、サーバーは日本（東京）にあります。',
-    '보유와 삭제: 공유 동의를 끄면 아직 보내지 않은 항목은 보내지 않습니다. 서버에 저장된 계정과 공유 기록은 이메일로 삭제를 요청하면 확인 후 삭제합니다. 가족 그룹의 소유자가 구성원을 제외하면 그 구성원은 이후 그룹의 기록을 받을 수 없습니다.':
-      '保存と削除：共有の同意をオフにすると、まだ送信していない項目は送信しません。サーバーに保存されたアカウントと共有記録は、メールで削除を依頼いただければ確認のうえ削除します。家族グループのオーナーがメンバーを外すと、そのメンバーはそれ以降グループの記録を受け取れなくなります。',
+    '보유와 삭제: 공유 동의를 끄면 아직 보내지 않은 항목은 보내지 않습니다. 가족 탭의 ‘가족 연동 해제’로 그룹에서 나가면 이후 기록을 주고받지 않으며, 이미 공유한 기록은 그룹에 남습니다. 마지막 구성원이 나가면 그룹과 공유 기록을 서버에서 삭제합니다. ‘계정 삭제’를 누르면 계정과 내가 서버에 공유한 기록을 삭제합니다. 가족이 이미 받은 기록은 가족의 기기에 남습니다. 앱을 쓸 수 없으면 이메일로 삭제를 요청할 수 있습니다. 관리자가 구성원을 제외하면 그 구성원은 이후 그룹의 기록을 받을 수 없습니다.':
+      '保有と削除: 共有の同意をオフにすると、まだ送っていない項目は送信しません。家族タブの「家族連携を解除」でグループから抜けると、以後の記録は送受信されず、すでに共有した記録はグループに残ります。最後のメンバーが抜けると、グループと共有記録をサーバーから削除します。「アカウント削除」を押すと、アカウントと自分がサーバーに共有した記録を削除します。家族がすでに受け取った記録は家族の端末に残ります。アプリを使えない場合は、メールで削除を依頼できます。管理者がメンバーを外すと、そのメンバーは以後グループの記録を受け取れません。',
     '7. 문의와 오류 제보': '7. お問い合わせと不具合報告',
     '8. 외부 서비스': '8. 外部サービス',
     '문의 이메일은 Google의 Gmail, 이 웹페이지는 GitHub Pages, 지도 이미지는 OpenStreetMap 재단, 가족 공유는 Supabase가 처리합니다. 이들 제공자는 미국과 일본을 포함한 여러 국가에서 정보를 처리할 수 있습니다.':
@@ -2971,8 +3006,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '4. 기록과 개인정보': '4. 記録と個人情報',
     '기록은 기기에 저장되며 앱 삭제나 기기 변경에 따라 사라질 수 있으니 백업 기능을 이용해 주세요. 가족 공유를 이용하면 동의한 기록을 같은 가족 그룹의 구성원이 볼 수 있습니다. 자세한 내용은':
       '記録は端末に保存され、アプリの削除や機種変更によって消えることがあるため、バックアップ機能をご利用ください。家族共有を利用すると、同意した記録を同じ家族グループのメンバーが見ることができます。詳しくは',
-    '현재 앱에는 광고와 유료 기능이 없습니다. 광고나 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
-      '現在、アプリに広告や有料機能はありません。広告や有料機能を導入する場合は、アプリ内のご案内と関連ポリシーを先に更新します。',
+    '현재 앱에는 광고와 유료 기능이 없습니다. iOS 앱에서는 원하는 사용자가 개발자를 후원할 수 있습니다. 후원은 1회 결제이고 자동으로 갱신되지 않으며, 추가되는 기능은 없습니다. 결제와 환불은 Apple의 정책에 따라 처리됩니다. 광고나 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
+      '現在、アプリに広告と有料機能はありません。iOSアプリでは、希望する方が開発者を応援できます。応援は1回限りのお支払いで自動更新はなく、追加される機能もありません。お支払いと返金はAppleのポリシーに従って処理されます。広告や有料機能を導入する場合は、事前にアプリ内の案内と関連ポリシーを更新します。',
     '앱의 디자인, 설명과 소프트웨어에 관한 권리는 운영자 또는 정당한 권리자에게 있습니다. 지도 데이터에 관한 권리는 OpenStreetMap 기여자에게, 각 기관의 명칭·상표에 관한 권리는 해당 권리자에게 있습니다.':
       'アプリのデザイン、説明文およびソフトウェアに関する権利は、運営者または正当な権利者に帰属します。地図データに関する権利はOpenStreetMap寄稿者に、各機関の名称・商標に関する権利は各権利者に帰属します。',
     '문의할 때 알려 주세요': 'お問い合わせに添えていただきたい情報',
@@ -6829,6 +6864,40 @@ window.WHITESHEEP_TRANSLATIONS = {
       'This is an unofficial educational app that helps you learn the core concepts and terms behind occupational safety and health qualifications in Korea and Japan. These terms apply only to this app and its related support.',
 
     // PawCradle (pawcradle)
+    '멍멍요람 가족 초대 · WhiteSheep Game Studio': 'PawCradle family invitation · WhiteSheep Game Studio',
+    '멍멍요람 가족 초대': 'PawCradle family invitation',
+    '멍멍요람이 설치된 휴대폰에서 아래 버튼을 누르면 앱에서 초대를 수락하거나 거절할 수 있습니다.':
+      'On a phone with PawCradle installed, tap the button below to accept or decline the invitation in the app.',
+    '앱에서 초대 열기': 'Open invitation in the app',
+    '앱이 열리지 않으면 앱의 가족 탭에서 초대 코드를 직접 입력하세요. 초대는 24시간 안에 한 번만 쓸 수 있습니다.':
+      'If the app does not open, enter the invitation code in the app’s Family tab. An invitation works once within 24 hours.',
+    '아는 가족이 보낸 초대일 때만 수락하세요.': 'Accept only if the invitation came from family you know.',
+    'Family invitation': 'Family invitation',
+    '2026년 12월 23일 개정 · 1.1.0부터 적용': 'Revised December 23, 2026. Applies from version 1.1.0',
+    '광고와 분석 SDK는 없습니다. iOS 앱의 선택 후원은 Apple이 결제를 처리하며, 운영자는 결제 수단 정보를 받지 않습니다. 후원 횟수와 중복 확인용 거래 번호는 기기에만 저장합니다. 반려동물 기록과 사진, 산책 경로는 기기에 저장합니다. 선택 기능인 가족 연동에 로그인하고 항목별로 동의한 경우에만 6항의 정보를 서버에 저장해 가족과 공유합니다.':
+      'There are no ads or analytics SDKs. Apple processes the optional tips in the iOS app, and the operator receives no payment details. The number of tips and the transaction numbers used to avoid counting one twice are stored only on the device. Pet records, photos and walk routes are stored on the device. Only if you sign in to the optional family sharing and agree to each category is the information in section 6 stored on a server and shared with your family.',
+    '프로필에는 카메라로 찍거나 보관함에서 선택한 사진을, 배변 기록에는 선택한 사진을 첨부할 수 있습니다. 첨부한 사진을 앱 저장 공간에 복사합니다. 사진은 선택 사항입니다.':
+      'You can take or choose a profile photo and select a photo for a toilet record. Attached photos are copied to app storage. Photos are optional.',
+    '위치 사용에 동의하고 GPS 산책을 시작하면 경로와 거리를 기록합니다. 1.1.0에서는 화면을 잠그거나 다른 앱을 이용해도 기록이 이어지며 산책을 종료하면 위치 수집을 중단합니다. 경로 좌표, 거리와 시간은 기기에 저장합니다. 잠금 화면이나 알림에 산책 시간이 표시될 수 있습니다. 위치 권한 없이 직접 입력할 수도 있습니다.':
+      'With your permission, starting a GPS walk records the route and distance. In 1.1.0, recording continues with the screen locked or another app open. Ending the walk stops location collection. Coordinates, distance and time are stored on the device. Walk duration may appear on the lock screen or in notifications. Manual entry works without location access.',
+    'iOS는 Apple 지도(MapKit)를 사용합니다. Android는 기본적으로 OpenStreetMap 재단의 지도 타일을 요청하며 이때 앱 식별 정보와 타일 좌표를 보냅니다. 지도 제공자는 IP 주소와 표시 지역 등의 정보를 자체 방침에 따라 처리할 수 있습니다.':
+      'iOS uses Apple Maps (MapKit). Android requests map tiles from the OpenStreetMap Foundation by default, sending the app identifier and tile coordinates. Map providers may process IP addresses and the area in view under their own policies.',
+    '백업과 상담 리포트는 직접 클립보드에 복사하거나, 공유 화면에서 고른 앱으로 보냅니다. 앱이 대신 전송하지 않습니다. 백업에는 건강 기록, GPS 좌표, 산책 친구와 만남 기록이 포함될 수 있습니다. 마이크로칩 번호와 사진은 선택한 경우에만 포함됩니다. 상담 리포트에는 마이크로칩 번호와 위치 좌표 항목이 없습니다. 복사하거나 공유한 내용의 보관에 주의하고 별도 사본은 직접 삭제하세요.':
+      'You copy backups and consultation reports to the clipboard yourself, or send them to an app you choose in the share sheet. The app does not send them for you. Backups can contain health records, GPS coordinates, and walking friends and encounters. Microchip numbers and photos are included only if you choose them. Reports have no fields for microchip numbers or coordinates. Take care with anything you copy or share, and delete separate copies yourself.',
+    '6. 가족 연동 (선택 기능)': '6. Family sharing (optional)',
+    '가족 연동은 1.1.0부터 쓸 수 있습니다. 로그인할 때 계정 정보를 처리하고, 기록은 항목별로 동의한 뒤에만 전송합니다. 초대 링크는 이용자가 고른 메신저로 직접 보냅니다. 링크의 초대 코드는 주소의 # 뒤에 있어 웹 서버로 전송되지 않으며, 24시간 동안 한 번만 쓸 수 있습니다.':
+      'Family sharing is available from version 1.1.0. Account information is processed when you sign in, and records are sent only after you agree to each category. You send the invitation link yourself in a messaging app you choose. The invitation code comes after # in the address, so it is not sent to the web server, and it works once within 24 hours.',
+    '문의 이메일은 Gmail, 웹페이지는 GitHub Pages, 지도는 Apple 또는 OpenStreetMap 재단, 가족 연동의 로그인은 Apple, 저장은 Supabase를 이용합니다. 제공자는 미국과 일본 등 여러 국가에서 정보를 처리할 수 있습니다.':
+      'We use Gmail for inquiries, GitHub Pages for this website, Apple or the OpenStreetMap Foundation for maps, Apple for family sharing sign-in and Supabase for its storage. Providers may process information in several countries, including the United States and Japan.',
+    '운영자가 보유한 문의 정보와 6항의 계정·공유 기록에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 기기 기록은 앱 데이터 삭제나 앱 제거로 지울 수 있습니다. 보유 기간이 끝난 메일과 첨부는 복구가 어렵도록 삭제합니다. Google, GitHub, Apple과 OpenStreetMap 재단이 독립적으로 보유하는 정보는 각 제공자의 절차를 따릅니다.':
+      'You can ask to access, correct, delete or stop processing inquiry information and the account and shared records in section 6. Device records can be removed by deleting the app’s data or the app. Expired emails and attachments are deleted so that recovery is difficult. Information held independently by Google, GitHub, Apple and the OpenStreetMap Foundation follows each provider’s process.',
+    '기록은 기기에 저장되며 앱 삭제나 기기 변경으로 사라질 수 있습니다. 필요한 기록은 백업하세요. 가족 연동은 선택 기능이며 동의한 기록만 가족과 공유합니다. 아는 가족만 초대하고, 연동 해제와 계정 삭제는 앱의 가족 탭에서 할 수 있습니다. 자세한 내용은':
+      'Records are stored on your device and can be lost when you delete the app or change devices. Back up what you need. Family sharing is optional and shares only the records you agree to. Invite only family you know. You can leave the group or delete your account in the Family tab. For details, see the',
+    '앱 디자인, 설명과 소프트웨어의 권리는 운영자 또는 정당한 권리자에게 있습니다. 지도와 데이터의 권리는 Apple과 데이터 제공자, OpenStreetMap 기여자 등 각 권리자에게 있습니다. 기관 명칭과 상표는 각 권리자에게 귀속됩니다.':
+      'App design, descriptions and software belong to the operator or their respective rights holders. Maps and data belong to their respective rights holders, including Apple, its data providers and OpenStreetMap contributors. Names and trademarks belong to their respective owners.',
+    'iOS 산책 지도는 Apple 지도(MapKit)를 사용합니다. 지도에서 Apple과 데이터 제공자 표시를 확인할 수 있습니다. Android 기본 지도는 © OpenStreetMap contributors의 데이터를 사용합니다. OpenStreetMap 데이터는 Open Database License(ODbL)에 따라 제공됩니다.':
+      'Walk maps on iOS use Apple Maps (MapKit) with attribution to Apple and its providers on the map. The default Android map uses data © OpenStreetMap contributors. OpenStreetMap data is available under the Open Database License (ODbL).',
+    'Apple 개인정보 보호 정책': 'Apple Privacy Policy',
     '반려견의 하루와 평생을, 한 곳에.': "Your dog's days and lifetime, in one place.",
     '식사·투약·산책·예방접종·진료를 기기에 기록하는 반려견 생애 케어 일지. 회원가입 없음.':
       'A lifelong care journal for your dog: meals, medication, walks, vaccinations and vet visits, saved on your device. No sign-up.',
@@ -6836,7 +6905,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '라이프스타일 · Android': 'Lifestyle · Android',
     '전체 13개': '13 total',
     멍멍요람: 'PawCradle',
-    '펼친 책에 발자국과 하트, 실타래를 그린 멍멍요람 아이콘': 'PawCradle icon showing an open book with a paw print, a heart and a ball of yarn',
+    '요람에서 자는 강아지를 그린 멍멍요람 아이콘': 'PawCradle icon showing a puppy asleep in a cradle',
     '멍멍요람 · WhiteSheep Game Studio': 'PawCradle · WhiteSheep Game Studio',
     '멍멍요람 · 지원 · WhiteSheep Game Studio': 'PawCradle · Support · WhiteSheep Game Studio',
     '멍멍요람 · 개인정보 안내 · WhiteSheep Game Studio': 'PawCradle · Privacy Policy · WhiteSheep Game Studio',
@@ -6848,7 +6917,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '돌봄은 차곡차곡.': 'care adds up day by day.',
     '식사·배변·투약 같은 일상부터 예방접종과 동물병원 진료까지 한곳에 남기고 날짜별로 돌아볼 수 있습니다. 여러 마리를 등록할 수 있고, 한국어·영어·일본어 화면을 지원합니다.':
       'Keep everything from meals, potty and medication to vaccinations and vet visits in one place and look back by date. You can register several dogs, and the app supports Korean, English and Japanese.',
-    '회원가입과 광고가 없고, 반려견 기록·사진·산책 경로는 기기에만 저장됩니다.': 'No sign-up and no ads. Dog records, photos and walk routes are stored only on your device.',
+    '회원가입 없이 쓸 수 있고 광고가 없습니다. 기록·사진·산책 경로는 기기에 저장하며, 가족 연동에 동의한 기본 프로필과 일상 기록만 가족과 공유합니다.':
+      'No sign-up is needed and there are no ads. Records, photos and walk routes are stored on your device. Only the basic profile and daily entries you agree to are shared with your family.',
     '일상과 건강 기록': 'Daily and health records',
     '식사·물·배변을 빠르게 남기고 그날 일지에 자리비움, 투약, 행동, 컨디션을 적습니다. 예방접종, 투약 루틴, 진료와 처방도 기록합니다.':
       "Log meals, water and potty in a tap, and add time alone, medication, behavior and condition to the day's journal. Vaccinations, medication routines, vet visits and prescriptions are recorded too.",
@@ -6862,8 +6932,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       'PawCradle is for records and general information. It does not diagnose or treat and does not replace care from a veterinarian.',
     'Care journal': 'Care journal',
     '기록은 어디에 저장되나요?': 'Where are my records stored?',
-    '반려견 기록, 사진, 산책 경로와 설정은 기기에 저장됩니다. 운영자가 서버에서 기록을 조회하거나 복구할 수 없습니다. 기기를 바꾸기 전에는 앱의 백업 기능으로 기록을 복사해 두세요. 앱 삭제·데이터 삭제·백업 설정에 따라 기록이 사라지거나 복원될 수 있습니다.':
-      'Dog records, photos, walk routes and settings are stored on your device. The operator cannot view or recover them from a server. Before changing devices, copy your records with the in-app backup. Deleting the app or its data, and your backup settings, can remove or restore records.',
+    '반려견 기록, 사진, 산책 경로와 설정은 기기에 저장됩니다. 가족 연동에 동의한 기본 프로필과 일상 기록만 서버에도 저장됩니다. 기기를 바꾸기 전에는 앱의 백업 기능으로 기록을 보관해 두세요. 앱 삭제·데이터 삭제·백업 설정에 따라 기록이 사라지거나 복원될 수 있습니다.':
+      'Dog records, photos, walk routes and settings are stored on your device. Only the basic profile and daily entries you agree to share with family are also stored on a server. Before changing devices, save your records with the in-app backup. Deleting the app or its data, and your backup settings, can remove or restore records.',
     '반려견의 건강이 걱정된다면': "If you are worried about your dog's health",
     '앱의 기록과 가이드는 일반 정보입니다. 증상이 있거나 건강이 걱정되면 동물병원에 문의해 주세요.':
       "The app's records and guides are general information. If your dog has symptoms or you are worried, please contact a veterinary clinic.",
@@ -6892,14 +6962,14 @@ window.WHITESHEEP_TRANSLATIONS = {
     '6. 가족 공유(선택 기능)': '6. Family sharing (optional)',
     '가족 공유는 앱에 가족 공유 화면이 표시되는 버전에서만 이용할 수 있습니다. 이용자가 로그인하고 공유 항목에 동의한 경우에만 아래 정보를 처리하며, 이용하지 않으면 처리하지 않습니다.':
       'Family sharing is available only in app versions that show the family sharing screen. The information below is processed only if you sign in and agree to the shared items; if you do not use the feature, it is not processed.',
-    '계정: Google 계정으로 로그인하면 Google이 확인한 이메일 주소, 이름, 프로필 사진 주소 등 기본 프로필 정보와 계정 식별자를 받습니다. 이메일로 가입하면 이메일 주소와 비밀번호(복원할 수 없는 형태로 저장)를 처리합니다. 가족 그룹에서 보일 표시 이름도 저장합니다. 로그인 정보는 기기의 보안 저장소에 보관합니다.':
-      "Account: if you sign in with Google, we receive your Google-verified email address, basic profile information such as your name and profile picture URL, and an account identifier. If you register with email, we process your email address and password (stored in a form that cannot be reversed). We also store the display name shown in your family group. Sign-in data is kept in your device's secure storage.",
+    '계정: Apple로 로그인하면 Apple이 제공하는 계정 식별자와 이메일 주소(이메일 가리기를 고르면 전달용 주소), 이용자가 허용한 이름을 받습니다. 이메일 계정을 쓰면 이메일 주소와 비밀번호(복원할 수 없는 형태로 저장)를 처리합니다. 가족 그룹 이름과 그룹에서 보일 표시 이름도 저장합니다. 로그인 정보는 기기의 보안 저장소에 보관합니다.':
+      'Account: when you sign in with Apple, we receive the account identifier and email address Apple provides (a relay address if you choose Hide My Email) and the name you allow. For an email account we process the email address and password (stored in a form that cannot be recovered). We also store the family group name and the display name shown in the group. Sign-in information is kept in the device’s secure storage.',
     '공유 기록: 동의한 항목만 서버로 보냅니다. 반려견 기본 프로필(이름, 종, 견종, 성별, 생일, 중성화 여부)과 일상 체크 기록(식사·간식·물·배변·양치·목욕의 시각과 양 등 세부 값)입니다. 사진, 위치, 마이크로칩 번호, 체중, 알레르기·질환, 메모, 투약·예방접종·진료 기록은 보내지 않습니다. 보낸 기록은 같은 가족 그룹의 구성원이 볼 수 있습니다.':
       'Shared records: only the items you agree to are sent to the server, namely basic dog profiles (name, species, breed, sex, birthday, neutered status) and daily check records (time and amounts for meals, snacks, water, potty, tooth brushing and baths). Photos, location, microchip numbers, weight, allergies and conditions, notes, and medication, vaccination and vet records are not sent. Records you send can be seen by members of the same family group.',
     '처리 제공자: 계정과 공유 기록은 Supabase(Supabase, Inc.)가 운영자를 대신해 저장·처리하며, 서버는 일본(도쿄)에 있습니다.':
       'Service provider: accounts and shared records are stored and processed by Supabase (Supabase, Inc.) on behalf of the operator, on servers in Japan (Tokyo).',
-    '보유와 삭제: 공유 동의를 끄면 아직 보내지 않은 항목은 보내지 않습니다. 서버에 저장된 계정과 공유 기록은 이메일로 삭제를 요청하면 확인 후 삭제합니다. 가족 그룹의 소유자가 구성원을 제외하면 그 구성원은 이후 그룹의 기록을 받을 수 없습니다.':
-      "Retention and deletion: if you turn sharing consent off, items not yet sent are not sent. Accounts and shared records stored on the server are deleted after verification when you request deletion by email. When a family group owner removes a member, that member can no longer receive the group's records.",
+    '보유와 삭제: 공유 동의를 끄면 아직 보내지 않은 항목은 보내지 않습니다. 가족 탭의 ‘가족 연동 해제’로 그룹에서 나가면 이후 기록을 주고받지 않으며, 이미 공유한 기록은 그룹에 남습니다. 마지막 구성원이 나가면 그룹과 공유 기록을 서버에서 삭제합니다. ‘계정 삭제’를 누르면 계정과 내가 서버에 공유한 기록을 삭제합니다. 가족이 이미 받은 기록은 가족의 기기에 남습니다. 앱을 쓸 수 없으면 이메일로 삭제를 요청할 수 있습니다. 관리자가 구성원을 제외하면 그 구성원은 이후 그룹의 기록을 받을 수 없습니다.':
+      'Retention and deletion: turning consent off stops items that have not been sent yet. If you leave with “Leave family group” in the Family tab, no further records are exchanged and records already shared stay with the group. When the last member leaves, the group and its shared records are deleted from the server. “Delete account” deletes your account and the records you shared on the server. Records your family already received stay on their devices. If you cannot use the app, you can request deletion by email. A member removed by the group’s manager no longer receives the group’s records.',
     '7. 문의와 오류 제보': '7. Inquiries and bug reports',
     '8. 외부 서비스': '8. Third-party services',
     '문의 이메일은 Google의 Gmail, 이 웹페이지는 GitHub Pages, 지도 이미지는 OpenStreetMap 재단, 가족 공유는 Supabase가 처리합니다. 이들 제공자는 미국과 일본을 포함한 여러 국가에서 정보를 처리할 수 있습니다.':
@@ -6936,8 +7006,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '4. 기록과 개인정보': '4. Records and personal information',
     '기록은 기기에 저장되며 앱 삭제나 기기 변경에 따라 사라질 수 있으니 백업 기능을 이용해 주세요. 가족 공유를 이용하면 동의한 기록을 같은 가족 그룹의 구성원이 볼 수 있습니다. 자세한 내용은':
       'Records are stored on your device and can be lost if you delete the app or change devices, so please use the backup feature. If you use family sharing, members of the same family group can see the records you agreed to share. For details, see',
-    '현재 앱에는 광고와 유료 기능이 없습니다. 광고나 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
-      'The app currently has no ads and no paid features. If ads or paid features are introduced, we will update the in-app notice and related policies first.',
+    '현재 앱에는 광고와 유료 기능이 없습니다. iOS 앱에서는 원하는 사용자가 개발자를 후원할 수 있습니다. 후원은 1회 결제이고 자동으로 갱신되지 않으며, 추가되는 기능은 없습니다. 결제와 환불은 Apple의 정책에 따라 처리됩니다. 광고나 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
+      'The app currently has no ads or paid features. In the iOS app, anyone who wishes can leave a tip for the developer. A tip is a one-time payment, never renews and unlocks nothing. Payments and refunds follow Apple’s policies. If ads or paid features are introduced, the in-app notice and related policies will be updated first.',
     '앱의 디자인, 설명과 소프트웨어에 관한 권리는 운영자 또는 정당한 권리자에게 있습니다. 지도 데이터에 관한 권리는 OpenStreetMap 기여자에게, 각 기관의 명칭·상표에 관한 권리는 해당 권리자에게 있습니다.':
       "Rights in the app's design, text and software belong to the operator or the rightful holders. Rights in the map data belong to OpenStreetMap contributors, and rights in the names and trademarks of organizations belong to their respective owners.",
     '문의할 때 알려 주세요': 'What to include in your email',
