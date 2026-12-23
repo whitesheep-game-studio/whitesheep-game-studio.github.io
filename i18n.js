@@ -2447,8 +2447,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '아는 가족이 보낸 초대일 때만 수락하세요.': '知っている家族からの招待の場合のみ承認してください。',
     'Family invitation': 'Family invitation',
     '2026년 12월 23일 개정 · 1.1.0부터 적용': '2026年12月23日改定・1.1.0から適用',
-    '광고, 분석 SDK, 결제 기능은 없습니다. 반려동물 기록과 사진, 산책 경로는 기기에 저장합니다. 선택 기능인 가족 연동에 로그인하고 항목별로 동의한 경우에만 6항의 정보를 서버에 저장해 가족과 공유합니다.':
-      '広告、分析SDK、決済機能はありません。ペットの記録、写真、散歩ルートは端末に保存します。任意機能の家族共有にログインし、項目ごとに同意した場合にのみ、第6項の情報をサーバーに保存して家族と共有します。',
+    '광고와 분석 SDK는 없습니다. iOS 앱의 선택 후원은 Apple이 결제를 처리하며, 운영자는 결제 수단 정보를 받지 않습니다. 후원 횟수와 중복 확인용 거래 번호는 기기에만 저장합니다. 반려동물 기록과 사진, 산책 경로는 기기에 저장합니다. 선택 기능인 가족 연동에 로그인하고 항목별로 동의한 경우에만 6항의 정보를 서버에 저장해 가족과 공유합니다.':
+      '広告と分析SDKはありません。iOSアプリの任意の応援はAppleが決済を処理し、運営者は支払い方法の情報を受け取りません。応援の回数と重複確認用の取引番号は端末内にのみ保存します。ペットの記録、写真、散歩ルートは端末に保存します。任意機能の家族共有にログインし、項目ごとに同意した場合にのみ、第6項の情報をサーバーに保存して家族と共有します。',
     '프로필에는 카메라로 찍거나 보관함에서 선택한 사진을, 배변 기록에는 선택한 사진을 첨부할 수 있습니다. 첨부한 사진을 앱 저장 공간에 복사합니다. 사진은 선택 사항입니다.':
       'プロフィールには撮影した写真やライブラリで選んだ写真を、排せつ記録には選んだ写真を添付できます。添付した写真はアプリ内にコピーします。写真の添付は任意です。',
     '위치 사용에 동의하고 GPS 산책을 시작하면 경로와 거리를 기록합니다. 1.1.0에서는 화면을 잠그거나 다른 앱을 이용해도 기록이 이어지며 산책을 종료하면 위치 수집을 중단합니다. 경로 좌표, 거리와 시간은 기기에 저장합니다. 잠금 화면이나 알림에 산책 시간이 표시될 수 있습니다. 위치 권한 없이 직접 입력할 수도 있습니다.':
@@ -2578,8 +2578,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '4. 기록과 개인정보': '4. 記録と個人情報',
     '기록은 기기에 저장되며 앱 삭제나 기기 변경에 따라 사라질 수 있으니 백업 기능을 이용해 주세요. 가족 공유를 이용하면 동의한 기록을 같은 가족 그룹의 구성원이 볼 수 있습니다. 자세한 내용은':
       '記録は端末に保存され、アプリの削除や機種変更によって消えることがあるため、バックアップ機能をご利用ください。家族共有を利用すると、同意した記録を同じ家族グループのメンバーが見ることができます。詳しくは',
-    '현재 앱에는 광고와 유료 기능이 없습니다. 광고나 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
-      '現在、アプリに広告や有料機能はありません。広告や有料機能を導入する場合は、アプリ内のご案内と関連ポリシーを先に更新します。',
+    '현재 앱에는 광고와 유료 기능이 없습니다. iOS 앱에서는 원하는 사용자가 개발자를 후원할 수 있습니다. 후원은 1회 결제이고 자동으로 갱신되지 않으며, 추가되는 기능은 없습니다. 결제와 환불은 Apple의 정책에 따라 처리됩니다. 광고나 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
+      '現在、アプリに広告と有料機能はありません。iOSアプリでは、希望する方が開発者を応援できます。応援は1回限りのお支払いで自動更新はなく、追加される機能もありません。お支払いと返金はAppleのポリシーに従って処理されます。広告や有料機能を導入する場合は、事前にアプリ内の案内と関連ポリシーを更新します。',
     '앱의 디자인, 설명과 소프트웨어에 관한 권리는 운영자 또는 정당한 권리자에게 있습니다. 지도 데이터에 관한 권리는 OpenStreetMap 기여자에게, 각 기관의 명칭·상표에 관한 권리는 해당 권리자에게 있습니다.':
       'アプリのデザイン、説明文およびソフトウェアに関する権利は、運営者または正当な権利者に帰属します。地図データに関する権利はOpenStreetMap寄稿者に、各機関の名称・商標に関する権利は各権利者に帰属します。',
     '문의할 때 알려 주세요': 'お問い合わせに添えていただきたい情報',
@@ -5775,8 +5775,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '아는 가족이 보낸 초대일 때만 수락하세요.': 'Accept only if the invitation came from family you know.',
     'Family invitation': 'Family invitation',
     '2026년 12월 23일 개정 · 1.1.0부터 적용': 'Revised December 23, 2026. Applies from version 1.1.0',
-    '광고, 분석 SDK, 결제 기능은 없습니다. 반려동물 기록과 사진, 산책 경로는 기기에 저장합니다. 선택 기능인 가족 연동에 로그인하고 항목별로 동의한 경우에만 6항의 정보를 서버에 저장해 가족과 공유합니다.':
-      'The app has no ads, analytics SDKs or payments. Pet records, photos and walk routes are stored on the device. Only if you sign in to the optional family sharing and agree to each category is the information in section 6 stored on a server and shared with your family.',
+    '광고와 분석 SDK는 없습니다. iOS 앱의 선택 후원은 Apple이 결제를 처리하며, 운영자는 결제 수단 정보를 받지 않습니다. 후원 횟수와 중복 확인용 거래 번호는 기기에만 저장합니다. 반려동물 기록과 사진, 산책 경로는 기기에 저장합니다. 선택 기능인 가족 연동에 로그인하고 항목별로 동의한 경우에만 6항의 정보를 서버에 저장해 가족과 공유합니다.':
+      'There are no ads or analytics SDKs. Apple processes the optional tips in the iOS app, and the operator receives no payment details. The number of tips and the transaction numbers used to avoid counting one twice are stored only on the device. Pet records, photos and walk routes are stored on the device. Only if you sign in to the optional family sharing and agree to each category is the information in section 6 stored on a server and shared with your family.',
     '프로필에는 카메라로 찍거나 보관함에서 선택한 사진을, 배변 기록에는 선택한 사진을 첨부할 수 있습니다. 첨부한 사진을 앱 저장 공간에 복사합니다. 사진은 선택 사항입니다.':
       'You can take or choose a profile photo and select a photo for a toilet record. Attached photos are copied to app storage. Photos are optional.',
     '위치 사용에 동의하고 GPS 산책을 시작하면 경로와 거리를 기록합니다. 1.1.0에서는 화면을 잠그거나 다른 앱을 이용해도 기록이 이어지며 산책을 종료하면 위치 수집을 중단합니다. 경로 좌표, 거리와 시간은 기기에 저장합니다. 잠금 화면이나 알림에 산책 시간이 표시될 수 있습니다. 위치 권한 없이 직접 입력할 수도 있습니다.':
@@ -5907,8 +5907,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '4. 기록과 개인정보': '4. Records and personal information',
     '기록은 기기에 저장되며 앱 삭제나 기기 변경에 따라 사라질 수 있으니 백업 기능을 이용해 주세요. 가족 공유를 이용하면 동의한 기록을 같은 가족 그룹의 구성원이 볼 수 있습니다. 자세한 내용은':
       'Records are stored on your device and can be lost if you delete the app or change devices, so please use the backup feature. If you use family sharing, members of the same family group can see the records you agreed to share. For details, see',
-    '현재 앱에는 광고와 유료 기능이 없습니다. 광고나 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
-      'The app currently has no ads and no paid features. If ads or paid features are introduced, we will update the in-app notice and related policies first.',
+    '현재 앱에는 광고와 유료 기능이 없습니다. iOS 앱에서는 원하는 사용자가 개발자를 후원할 수 있습니다. 후원은 1회 결제이고 자동으로 갱신되지 않으며, 추가되는 기능은 없습니다. 결제와 환불은 Apple의 정책에 따라 처리됩니다. 광고나 유료 기능을 도입하는 경우 앱 내 안내와 관련 정책을 먼저 갱신합니다.':
+      'The app currently has no ads or paid features. In the iOS app, anyone who wishes can leave a tip for the developer. A tip is a one-time payment, never renews and unlocks nothing. Payments and refunds follow Apple’s policies. If ads or paid features are introduced, the in-app notice and related policies will be updated first.',
     '앱의 디자인, 설명과 소프트웨어에 관한 권리는 운영자 또는 정당한 권리자에게 있습니다. 지도 데이터에 관한 권리는 OpenStreetMap 기여자에게, 각 기관의 명칭·상표에 관한 권리는 해당 권리자에게 있습니다.':
       "Rights in the app's design, text and software belong to the operator or the rightful holders. Rights in the map data belong to OpenStreetMap contributors, and rights in the names and trademarks of organizations belong to their respective owners.",
     '문의할 때 알려 주세요': 'What to include in your email',
