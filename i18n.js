@@ -2877,10 +2877,10 @@ window.WHITESHEEP_TRANSLATIONS = {
     '2026년 12월 23일 개정 · 1.1.0부터 적용': '2026年12月23日改定・1.1.0から適用',
     '광고와 분석 SDK는 없습니다. iOS 앱의 선택 후원은 Apple이 결제를 처리하며, 운영자는 결제 수단 정보를 받지 않습니다. 후원 횟수와 중복 확인용 거래 번호는 기기에만 저장합니다. 반려동물 기록과 사진, 산책 경로는 기기에 저장합니다. 선택 기능인 가족 연동에 로그인하고 항목별로 동의한 경우에만 6항의 정보를 서버에 저장해 가족과 공유합니다.':
       '広告と分析SDKはありません。iOSアプリの任意の応援はAppleが決済を処理し、運営者は支払い方法の情報を受け取りません。応援の回数と重複確認用の取引番号は端末内にのみ保存します。ペットの記録、写真、散歩ルートは端末に保存します。任意機能の家族共有にログインし、項目ごとに同意した場合にのみ、第6項の情報をサーバーに保存して家族と共有します。',
-    '프로필에는 카메라로 찍거나 보관함에서 선택한 사진을, 배변 기록에는 선택한 사진을 첨부할 수 있습니다. 첨부한 사진을 앱 저장 공간에 복사합니다. 사진은 선택 사항입니다.':
-      'プロフィールには撮影した写真やライブラリで選んだ写真を、排せつ記録には選んだ写真を添付できます。添付した写真はアプリ内にコピーします。写真の添付は任意です。',
-    '위치 사용에 동의하고 GPS 산책을 시작하면 경로와 거리를 기록합니다. 1.1.0에서는 화면을 잠그거나 다른 앱을 이용해도 기록이 이어지며 산책을 종료하면 위치 수집을 중단합니다. 경로 좌표, 거리와 시간은 기기에 저장합니다. 잠금 화면이나 알림에 산책 시간이 표시될 수 있습니다. 위치 권한 없이 직접 입력할 수도 있습니다.':
-      '位置情報の利用に同意しGPS散歩を開始すると、ルートと距離を記録します。1.1.0では画面ロック中や他のアプリの使用中も記録を続け、散歩の終了時に位置情報の取得を停止します。座標、距離、時間は端末に保存します。ロック画面や通知に散歩時間が表示されることがあります。位置情報を許可せず手入力もできます。',
+    '프로필에는 카메라로 찍거나 보관함에서 선택한 사진을, 산책 중이나 일상의 배변 기록에는 촬영하거나 선택한 사진을 첨부할 수 있습니다. 첨부한 사진을 앱 저장 공간에 복사합니다. 사진은 선택 사항입니다.':
+      'プロフィールには撮影した写真やライブラリで選んだ写真を、散歩中や普段の排せつ記録には撮影した写真や選んだ写真を添付できます。添付した写真はアプリ内にコピーします。写真の添付は任意です。',
+    '위치 사용에 동의하고 GPS 산책을 시작하면 경로와 거리를 기록합니다. 1.1.0에서는 화면을 잠그거나 다른 앱을 이용해도 기록이 이어지며 산책을 종료하면 위치 수집을 중단합니다. 경로 좌표, 거리와 시간은 기기에 저장합니다. 잠금 화면이나 알림에 산책 시간이 표시될 수 있습니다. 위치 권한 없이 직접 입력할 수도 있습니다. 산책 화면에서 날씨 보기를 켜면 약 1km 단위로 줄인 현재 위치를 Apple 날씨 서비스에 보내 7일 예보를 받습니다. 앱은 날씨용 위치를 저장하지 않으며 설정에서 끌 수 있습니다.':
+      '位置情報の利用に同意しGPS散歩を開始すると、ルートと距離を記録します。1.1.0では画面ロック中や他のアプリの使用中も記録を続け、散歩の終了時に位置情報の取得を停止します。座標、距離、時間は端末に保存します。ロック画面や通知に散歩時間が表示されることがあります。位置情報を許可せず手入力もできます。散歩画面で天気の表示をオンにすると、約1km単位に丸めた現在地をAppleの天気サービスに送り、7日間の予報を受け取ります。アプリは天気用の位置を保存せず、設定でオフにできます。',
     'iOS는 Apple 지도(MapKit)를 사용합니다. Android는 기본적으로 OpenStreetMap 재단의 지도 타일을 요청하며 이때 앱 식별 정보와 타일 좌표를 보냅니다. 지도 제공자는 IP 주소와 표시 지역 등의 정보를 자체 방침에 따라 처리할 수 있습니다.':
       'iOSではAppleマップ（MapKit）を使用します。Androidでは標準でOpenStreetMap財団に地図タイルを要求し、アプリ識別情報とタイル座標を送信します。地図提供者はIPアドレスや表示地域などを各社の方針に従って処理する場合があります。',
     '백업과 상담 리포트는 직접 클립보드에 복사하거나, 공유 화면에서 고른 앱으로 보냅니다. 앱이 대신 전송하지 않습니다. 백업에는 건강 기록, GPS 좌표, 산책 친구와 만남 기록이 포함될 수 있습니다. 마이크로칩 번호와 사진은 선택한 경우에만 포함됩니다. 상담 리포트에는 마이크로칩 번호와 위치 좌표 항목이 없습니다. 복사하거나 공유한 내용의 보관에 주의하고 별도 사본은 직접 삭제하세요.':
@@ -2888,8 +2888,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '6. 가족 연동 (선택 기능)': '6. 家族共有（任意機能）',
     '가족 연동은 1.1.0부터 쓸 수 있습니다. 로그인할 때 계정 정보를 처리하고, 기록은 항목별로 동의한 뒤에만 전송합니다. 초대 링크는 이용자가 고른 메신저로 직접 보냅니다. 링크의 초대 코드는 주소의 # 뒤에 있어 웹 서버로 전송되지 않으며, 24시간 동안 한 번만 쓸 수 있습니다.':
       '家族共有は1.1.0から利用できます。ログイン時にアカウント情報を処理し、記録は項目ごとの同意後にのみ送信します。招待リンクは、利用者が選んだメッセージアプリからご自身で送ります。リンクの招待コードはURLの # の後ろにあるためウェブサーバーには送信されず、24時間以内に1回だけ使えます。',
-    '문의 이메일은 Gmail, 웹페이지는 GitHub Pages, 지도는 Apple 또는 OpenStreetMap 재단, 가족 연동의 로그인은 Apple 또는 Google, 저장은 Supabase를 이용합니다. 제공자는 미국과 일본 등 여러 국가에서 정보를 처리할 수 있습니다.':
-      '問い合わせメールはGmail、ウェブページはGitHub Pages、地図はAppleまたはOpenStreetMap財団、家族共有のログインはAppleまたはGoogle、保存はSupabaseを利用します。提供者は米国や日本など複数の国で情報を処理することがあります。',
+    '문의 이메일은 Gmail, 웹페이지는 GitHub Pages, 지도는 Apple 또는 OpenStreetMap 재단, 날씨는 Apple, 가족 연동의 로그인은 Apple 또는 Google, 저장은 Supabase를 이용합니다. 제공자는 미국과 일본 등 여러 국가에서 정보를 처리할 수 있습니다.':
+      '問い合わせメールはGmail、ウェブページはGitHub Pages、地図はAppleまたはOpenStreetMap財団、天気はApple、家族共有のログインはAppleまたはGoogle、保存はSupabaseを利用します。提供者は米国や日本など複数の国で情報を処理することがあります。',
     '운영자가 보유한 문의 정보와 6항의 계정·공유 기록에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 기기 기록은 앱 데이터 삭제나 앱 제거로 지울 수 있습니다. 보유 기간이 끝난 메일과 첨부는 복구가 어렵도록 삭제합니다. Google, GitHub, Apple과 OpenStreetMap 재단이 독립적으로 보유하는 정보는 각 제공자의 절차를 따릅니다.':
       '運営者が保有する問い合わせ情報と、第6項のアカウント・共有記録について、閲覧、訂正、削除、処理停止を依頼できます。端末の記録はアプリデータの削除またはアプリの削除で消去できます。保有期間が終わったメールと添付は、復元が困難な方法で削除します。Google、GitHub、Apple、OpenStreetMap財団が独自に保有する情報は、各提供者の手続きに従います。',
     '기록은 기기에 저장되며 앱 삭제나 기기 변경으로 사라질 수 있습니다. 필요한 기록은 백업하세요. 가족 연동은 선택 기능이며 동의한 기록만 가족과 공유합니다. 아는 가족만 초대하고, 연동 해제와 계정 삭제는 앱의 가족 탭에서 할 수 있습니다. 자세한 내용은':
@@ -6876,10 +6876,10 @@ window.WHITESHEEP_TRANSLATIONS = {
     '2026년 12월 23일 개정 · 1.1.0부터 적용': 'Revised December 23, 2026. Applies from version 1.1.0',
     '광고와 분석 SDK는 없습니다. iOS 앱의 선택 후원은 Apple이 결제를 처리하며, 운영자는 결제 수단 정보를 받지 않습니다. 후원 횟수와 중복 확인용 거래 번호는 기기에만 저장합니다. 반려동물 기록과 사진, 산책 경로는 기기에 저장합니다. 선택 기능인 가족 연동에 로그인하고 항목별로 동의한 경우에만 6항의 정보를 서버에 저장해 가족과 공유합니다.':
       'There are no ads or analytics SDKs. Apple processes the optional tips in the iOS app, and the operator receives no payment details. The number of tips and the transaction numbers used to avoid counting one twice are stored only on the device. Pet records, photos and walk routes are stored on the device. Only if you sign in to the optional family sharing and agree to each category is the information in section 6 stored on a server and shared with your family.',
-    '프로필에는 카메라로 찍거나 보관함에서 선택한 사진을, 배변 기록에는 선택한 사진을 첨부할 수 있습니다. 첨부한 사진을 앱 저장 공간에 복사합니다. 사진은 선택 사항입니다.':
-      'You can take or choose a profile photo and select a photo for a toilet record. Attached photos are copied to app storage. Photos are optional.',
-    '위치 사용에 동의하고 GPS 산책을 시작하면 경로와 거리를 기록합니다. 1.1.0에서는 화면을 잠그거나 다른 앱을 이용해도 기록이 이어지며 산책을 종료하면 위치 수집을 중단합니다. 경로 좌표, 거리와 시간은 기기에 저장합니다. 잠금 화면이나 알림에 산책 시간이 표시될 수 있습니다. 위치 권한 없이 직접 입력할 수도 있습니다.':
-      'With your permission, starting a GPS walk records the route and distance. In 1.1.0, recording continues with the screen locked or another app open. Ending the walk stops location collection. Coordinates, distance and time are stored on the device. Walk duration may appear on the lock screen or in notifications. Manual entry works without location access.',
+    '프로필에는 카메라로 찍거나 보관함에서 선택한 사진을, 산책 중이나 일상의 배변 기록에는 촬영하거나 선택한 사진을 첨부할 수 있습니다. 첨부한 사진을 앱 저장 공간에 복사합니다. 사진은 선택 사항입니다.':
+      'You can take or choose a profile photo and take or choose a photo for a toilet record, including during a walk. Attached photos are copied to app storage. Photos are optional.',
+    '위치 사용에 동의하고 GPS 산책을 시작하면 경로와 거리를 기록합니다. 1.1.0에서는 화면을 잠그거나 다른 앱을 이용해도 기록이 이어지며 산책을 종료하면 위치 수집을 중단합니다. 경로 좌표, 거리와 시간은 기기에 저장합니다. 잠금 화면이나 알림에 산책 시간이 표시될 수 있습니다. 위치 권한 없이 직접 입력할 수도 있습니다. 산책 화면에서 날씨 보기를 켜면 약 1km 단위로 줄인 현재 위치를 Apple 날씨 서비스에 보내 7일 예보를 받습니다. 앱은 날씨용 위치를 저장하지 않으며 설정에서 끌 수 있습니다.':
+      'With your permission, starting a GPS walk records the route and distance. In 1.1.0, recording continues with the screen locked or another app open. Ending the walk stops location collection. Coordinates, distance and time are stored on the device. Walk duration may appear on the lock screen or in notifications. Manual entry works without location access. If you turn on weather on the walk screen, your current location, rounded to about 1 km, is sent to Apple’s weather service to get a 7-day forecast. The app does not store this location, and you can turn weather off in Settings.',
     'iOS는 Apple 지도(MapKit)를 사용합니다. Android는 기본적으로 OpenStreetMap 재단의 지도 타일을 요청하며 이때 앱 식별 정보와 타일 좌표를 보냅니다. 지도 제공자는 IP 주소와 표시 지역 등의 정보를 자체 방침에 따라 처리할 수 있습니다.':
       'iOS uses Apple Maps (MapKit). Android requests map tiles from the OpenStreetMap Foundation by default, sending the app identifier and tile coordinates. Map providers may process IP addresses and the area in view under their own policies.',
     '백업과 상담 리포트는 직접 클립보드에 복사하거나, 공유 화면에서 고른 앱으로 보냅니다. 앱이 대신 전송하지 않습니다. 백업에는 건강 기록, GPS 좌표, 산책 친구와 만남 기록이 포함될 수 있습니다. 마이크로칩 번호와 사진은 선택한 경우에만 포함됩니다. 상담 리포트에는 마이크로칩 번호와 위치 좌표 항목이 없습니다. 복사하거나 공유한 내용의 보관에 주의하고 별도 사본은 직접 삭제하세요.':
@@ -6887,8 +6887,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '6. 가족 연동 (선택 기능)': '6. Family sharing (optional)',
     '가족 연동은 1.1.0부터 쓸 수 있습니다. 로그인할 때 계정 정보를 처리하고, 기록은 항목별로 동의한 뒤에만 전송합니다. 초대 링크는 이용자가 고른 메신저로 직접 보냅니다. 링크의 초대 코드는 주소의 # 뒤에 있어 웹 서버로 전송되지 않으며, 24시간 동안 한 번만 쓸 수 있습니다.':
       'Family sharing is available from version 1.1.0. Account information is processed when you sign in, and records are sent only after you agree to each category. You send the invitation link yourself in a messaging app you choose. The invitation code comes after # in the address, so it is not sent to the web server, and it works once within 24 hours.',
-    '문의 이메일은 Gmail, 웹페이지는 GitHub Pages, 지도는 Apple 또는 OpenStreetMap 재단, 가족 연동의 로그인은 Apple 또는 Google, 저장은 Supabase를 이용합니다. 제공자는 미국과 일본 등 여러 국가에서 정보를 처리할 수 있습니다.':
-      'We use Gmail for inquiries, GitHub Pages for this website, Apple or the OpenStreetMap Foundation for maps, Apple or Google for family sharing sign-in and Supabase for its storage. Providers may process information in several countries, including the United States and Japan.',
+    '문의 이메일은 Gmail, 웹페이지는 GitHub Pages, 지도는 Apple 또는 OpenStreetMap 재단, 날씨는 Apple, 가족 연동의 로그인은 Apple 또는 Google, 저장은 Supabase를 이용합니다. 제공자는 미국과 일본 등 여러 국가에서 정보를 처리할 수 있습니다.':
+      'We use Gmail for inquiries, GitHub Pages for this website, Apple or the OpenStreetMap Foundation for maps, Apple for weather, Apple or Google for family sharing sign-in and Supabase for its storage. Providers may process information in several countries, including the United States and Japan.',
     '운영자가 보유한 문의 정보와 6항의 계정·공유 기록에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 기기 기록은 앱 데이터 삭제나 앱 제거로 지울 수 있습니다. 보유 기간이 끝난 메일과 첨부는 복구가 어렵도록 삭제합니다. Google, GitHub, Apple과 OpenStreetMap 재단이 독립적으로 보유하는 정보는 각 제공자의 절차를 따릅니다.':
       'You can ask to access, correct, delete or stop processing inquiry information and the account and shared records in section 6. Device records can be removed by deleting the app’s data or the app. Expired emails and attachments are deleted so that recovery is difficult. Information held independently by Google, GitHub, Apple and the OpenStreetMap Foundation follows each provider’s process.',
     '기록은 기기에 저장되며 앱 삭제나 기기 변경으로 사라질 수 있습니다. 필요한 기록은 백업하세요. 가족 연동은 선택 기능이며 동의한 기록만 가족과 공유합니다. 아는 가족만 초대하고, 연동 해제와 계정 삭제는 앱의 가족 탭에서 할 수 있습니다. 자세한 내용은':
