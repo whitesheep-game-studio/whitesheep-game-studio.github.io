@@ -2888,8 +2888,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '6. 가족 연동 (선택 기능)': '6. 家族共有（任意機能）',
     '가족 연동은 1.1.0부터 쓸 수 있습니다. 로그인할 때 계정 정보를 처리하고, 기록은 항목별로 동의한 뒤에만 전송합니다. 초대 링크는 이용자가 고른 메신저로 직접 보냅니다. 링크의 초대 코드는 주소의 # 뒤에 있어 웹 서버로 전송되지 않으며, 24시간 동안 한 번만 쓸 수 있습니다.':
       '家族共有は1.1.0から利用できます。ログイン時にアカウント情報を処理し、記録は項目ごとの同意後にのみ送信します。招待リンクは、利用者が選んだメッセージアプリからご自身で送ります。リンクの招待コードはURLの # の後ろにあるためウェブサーバーには送信されず、24時間以内に1回だけ使えます。',
-    '문의 이메일은 Gmail, 웹페이지는 GitHub Pages, 지도는 Apple 또는 OpenStreetMap 재단, 가족 연동의 로그인은 Apple, 저장은 Supabase를 이용합니다. 제공자는 미국과 일본 등 여러 국가에서 정보를 처리할 수 있습니다.':
-      '問い合わせメールはGmail、ウェブページはGitHub Pages、地図はAppleまたはOpenStreetMap財団、家族共有のログインはApple、保存はSupabaseを利用します。提供者は米国や日本など複数の国で情報を処理することがあります。',
+    '문의 이메일은 Gmail, 웹페이지는 GitHub Pages, 지도는 Apple 또는 OpenStreetMap 재단, 가족 연동의 로그인은 Apple 또는 Google, 저장은 Supabase를 이용합니다. 제공자는 미국과 일본 등 여러 국가에서 정보를 처리할 수 있습니다.':
+      '問い合わせメールはGmail、ウェブページはGitHub Pages、地図はAppleまたはOpenStreetMap財団、家族共有のログインはAppleまたはGoogle、保存はSupabaseを利用します。提供者は米国や日本など複数の国で情報を処理することがあります。',
     '운영자가 보유한 문의 정보와 6항의 계정·공유 기록에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 기기 기록은 앱 데이터 삭제나 앱 제거로 지울 수 있습니다. 보유 기간이 끝난 메일과 첨부는 복구가 어렵도록 삭제합니다. Google, GitHub, Apple과 OpenStreetMap 재단이 독립적으로 보유하는 정보는 각 제공자의 절차를 따릅니다.':
       '運営者が保有する問い合わせ情報と、第6項のアカウント・共有記録について、閲覧、訂正、削除、処理停止を依頼できます。端末の記録はアプリデータの削除またはアプリの削除で消去できます。保有期間が終わったメールと添付は、復元が困難な方法で削除します。Google、GitHub、Apple、OpenStreetMap財団が独自に保有する情報は、各提供者の手続きに従います。',
     '기록은 기기에 저장되며 앱 삭제나 기기 변경으로 사라질 수 있습니다. 필요한 기록은 백업하세요. 가족 연동은 선택 기능이며 동의한 기록만 가족과 공유합니다. 아는 가족만 초대하고, 연동 해제와 계정 삭제는 앱의 가족 탭에서 할 수 있습니다. 자세한 내용은':
@@ -2962,8 +2962,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '6. 가족 공유(선택 기능)': '6. 家族共有（任意機能）',
     '가족 공유는 앱에 가족 공유 화면이 표시되는 버전에서만 이용할 수 있습니다. 이용자가 로그인하고 공유 항목에 동의한 경우에만 아래 정보를 처리하며, 이용하지 않으면 처리하지 않습니다.':
       '家族共有は、アプリに家族共有の画面が表示されるバージョンでのみ利用できます。利用者がログインし、共有する項目に同意した場合にのみ以下の情報を取り扱い、利用しない場合は取り扱いません。',
-    '계정: Apple로 로그인하면 Apple이 제공하는 계정 식별자와 이메일 주소(이메일 가리기를 고르면 전달용 주소), 이용자가 허용한 이름을 받습니다. 이메일 계정을 쓰면 이메일 주소와 비밀번호(복원할 수 없는 형태로 저장)를 처리합니다. 가족 그룹 이름과 그룹에서 보일 표시 이름도 저장합니다. 로그인 정보는 기기의 보안 저장소에 보관합니다.':
-      'アカウント: Appleでログインすると、Appleが提供するアカウント識別子とメールアドレス（「メールを非公開」を選ぶと転送用アドレス）、利用者が許可した名前を受け取ります。メールアカウントを使う場合は、メールアドレスとパスワード（復元できない形で保存）を処理します。家族グループの名前と、グループで表示される名前も保存します。ログイン情報は端末の安全な保存領域に保管します。',
+    '계정: Apple로 로그인하면 Apple이 제공하는 계정 식별자와 이메일 주소(이메일 가리기를 고르면 전달용 주소), 이용자가 허용한 이름을 받습니다. Google로 로그인하면 Google이 제공하는 계정 식별자, 이메일 주소, 이름과 프로필 사진 주소를 받습니다. 이메일 계정을 쓰면 이메일 주소와 비밀번호(복원할 수 없는 형태로 저장)를 처리합니다. 가족 그룹 이름과 그룹에서 보일 표시 이름도 저장합니다. 로그인 정보는 기기의 보안 저장소에 보관합니다.':
+      'アカウント: Appleでログインすると、Appleが提供するアカウント識別子とメールアドレス（「メールを非公開」を選ぶと転送用アドレス）、利用者が許可した名前を受け取ります。Googleでログインすると、Googleが提供するアカウント識別子、メールアドレス、名前、プロフィール写真のURLを受け取ります。メールアカウントを使う場合は、メールアドレスとパスワード（復元できない形で保存）を処理します。家族グループの名前と、グループで表示される名前も保存します。ログイン情報は端末の安全な保存領域に保管します。',
     '공유 기록: 동의한 항목만 서버로 보냅니다. 반려견 기본 프로필(이름, 종, 견종, 성별, 생일, 중성화 여부)과 일상 체크 기록(식사·간식·물·배변·양치·목욕의 시각과 양 등 세부 값)입니다. 사진, 위치, 마이크로칩 번호, 체중, 알레르기·질환, 메모, 투약·예방접종·진료 기록은 보내지 않습니다. 보낸 기록은 같은 가족 그룹의 구성원이 볼 수 있습니다.':
       '共有記録：同意した項目だけをサーバーに送ります。愛犬の基本プロフィール（名前、種、犬種、性別、誕生日、避妊・去勢の有無）と日常チェックの記録（食事・おやつ・水・トイレ・歯みがき・お風呂の時刻と量などの詳細）です。写真、位置情報、マイクロチップ番号、体重、アレルギー・疾患、メモ、投薬・ワクチン・受診の記録は送りません。送った記録は同じ家族グループのメンバーが見ることができます。',
     '처리 제공자: 계정과 공유 기록은 Supabase(Supabase, Inc.)가 운영자를 대신해 저장·처리하며, 서버는 일본(도쿄)에 있습니다.':
@@ -6887,8 +6887,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '6. 가족 연동 (선택 기능)': '6. Family sharing (optional)',
     '가족 연동은 1.1.0부터 쓸 수 있습니다. 로그인할 때 계정 정보를 처리하고, 기록은 항목별로 동의한 뒤에만 전송합니다. 초대 링크는 이용자가 고른 메신저로 직접 보냅니다. 링크의 초대 코드는 주소의 # 뒤에 있어 웹 서버로 전송되지 않으며, 24시간 동안 한 번만 쓸 수 있습니다.':
       'Family sharing is available from version 1.1.0. Account information is processed when you sign in, and records are sent only after you agree to each category. You send the invitation link yourself in a messaging app you choose. The invitation code comes after # in the address, so it is not sent to the web server, and it works once within 24 hours.',
-    '문의 이메일은 Gmail, 웹페이지는 GitHub Pages, 지도는 Apple 또는 OpenStreetMap 재단, 가족 연동의 로그인은 Apple, 저장은 Supabase를 이용합니다. 제공자는 미국과 일본 등 여러 국가에서 정보를 처리할 수 있습니다.':
-      'We use Gmail for inquiries, GitHub Pages for this website, Apple or the OpenStreetMap Foundation for maps, Apple for family sharing sign-in and Supabase for its storage. Providers may process information in several countries, including the United States and Japan.',
+    '문의 이메일은 Gmail, 웹페이지는 GitHub Pages, 지도는 Apple 또는 OpenStreetMap 재단, 가족 연동의 로그인은 Apple 또는 Google, 저장은 Supabase를 이용합니다. 제공자는 미국과 일본 등 여러 국가에서 정보를 처리할 수 있습니다.':
+      'We use Gmail for inquiries, GitHub Pages for this website, Apple or the OpenStreetMap Foundation for maps, Apple or Google for family sharing sign-in and Supabase for its storage. Providers may process information in several countries, including the United States and Japan.',
     '운영자가 보유한 문의 정보와 6항의 계정·공유 기록에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 기기 기록은 앱 데이터 삭제나 앱 제거로 지울 수 있습니다. 보유 기간이 끝난 메일과 첨부는 복구가 어렵도록 삭제합니다. Google, GitHub, Apple과 OpenStreetMap 재단이 독립적으로 보유하는 정보는 각 제공자의 절차를 따릅니다.':
       'You can ask to access, correct, delete or stop processing inquiry information and the account and shared records in section 6. Device records can be removed by deleting the app’s data or the app. Expired emails and attachments are deleted so that recovery is difficult. Information held independently by Google, GitHub, Apple and the OpenStreetMap Foundation follows each provider’s process.',
     '기록은 기기에 저장되며 앱 삭제나 기기 변경으로 사라질 수 있습니다. 필요한 기록은 백업하세요. 가족 연동은 선택 기능이며 동의한 기록만 가족과 공유합니다. 아는 가족만 초대하고, 연동 해제와 계정 삭제는 앱의 가족 탭에서 할 수 있습니다. 자세한 내용은':
@@ -6962,8 +6962,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '6. 가족 공유(선택 기능)': '6. Family sharing (optional)',
     '가족 공유는 앱에 가족 공유 화면이 표시되는 버전에서만 이용할 수 있습니다. 이용자가 로그인하고 공유 항목에 동의한 경우에만 아래 정보를 처리하며, 이용하지 않으면 처리하지 않습니다.':
       'Family sharing is available only in app versions that show the family sharing screen. The information below is processed only if you sign in and agree to the shared items; if you do not use the feature, it is not processed.',
-    '계정: Apple로 로그인하면 Apple이 제공하는 계정 식별자와 이메일 주소(이메일 가리기를 고르면 전달용 주소), 이용자가 허용한 이름을 받습니다. 이메일 계정을 쓰면 이메일 주소와 비밀번호(복원할 수 없는 형태로 저장)를 처리합니다. 가족 그룹 이름과 그룹에서 보일 표시 이름도 저장합니다. 로그인 정보는 기기의 보안 저장소에 보관합니다.':
-      'Account: when you sign in with Apple, we receive the account identifier and email address Apple provides (a relay address if you choose Hide My Email) and the name you allow. For an email account we process the email address and password (stored in a form that cannot be recovered). We also store the family group name and the display name shown in the group. Sign-in information is kept in the device’s secure storage.',
+    '계정: Apple로 로그인하면 Apple이 제공하는 계정 식별자와 이메일 주소(이메일 가리기를 고르면 전달용 주소), 이용자가 허용한 이름을 받습니다. Google로 로그인하면 Google이 제공하는 계정 식별자, 이메일 주소, 이름과 프로필 사진 주소를 받습니다. 이메일 계정을 쓰면 이메일 주소와 비밀번호(복원할 수 없는 형태로 저장)를 처리합니다. 가족 그룹 이름과 그룹에서 보일 표시 이름도 저장합니다. 로그인 정보는 기기의 보안 저장소에 보관합니다.':
+      'Account: when you sign in with Apple, we receive the account identifier and email address Apple provides (a relay address if you choose Hide My Email) and the name you allow. When you sign in with Google, we receive the account identifier, email address, name and profile photo URL Google provides. For an email account we process the email address and password (stored in a form that cannot be recovered). We also store the family group name and the display name shown in the group. Sign-in information is kept in the device’s secure storage.',
     '공유 기록: 동의한 항목만 서버로 보냅니다. 반려견 기본 프로필(이름, 종, 견종, 성별, 생일, 중성화 여부)과 일상 체크 기록(식사·간식·물·배변·양치·목욕의 시각과 양 등 세부 값)입니다. 사진, 위치, 마이크로칩 번호, 체중, 알레르기·질환, 메모, 투약·예방접종·진료 기록은 보내지 않습니다. 보낸 기록은 같은 가족 그룹의 구성원이 볼 수 있습니다.':
       'Shared records: only the items you agree to are sent to the server, namely basic dog profiles (name, species, breed, sex, birthday, neutered status) and daily check records (time and amounts for meals, snacks, water, potty, tooth brushing and baths). Photos, location, microchip numbers, weight, allergies and conditions, notes, and medication, vaccination and vet records are not sent. Records you send can be seen by members of the same family group.',
     '처리 제공자: 계정과 공유 기록은 Supabase(Supabase, Inc.)가 운영자를 대신해 저장·처리하며, 서버는 일본(도쿄)에 있습니다.':
