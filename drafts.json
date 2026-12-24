@@ -96,14 +96,6 @@
     "status": "draft"
   },
   {
-    "slug": "pocket-chemical",
-    "app_id": "app-058",
-    "name": "포켓 화공기사",
-    "application_id": "com.whitesheep0601.pocketchemical",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
     "slug": "pocket-textile",
     "app_id": "app-059",
     "name": "포켓 섬유기사",
