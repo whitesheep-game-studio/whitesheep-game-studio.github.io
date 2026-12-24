@@ -1,5 +1,33 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '화공기사·정밀화학기사·화학분석기사·화학분석기능사·화공기술사 학습': '韓国の化工技士・精密化学技士・化学分析技士・化学分析技能士・化工技術士の学習',
+    '화공기사: 필기 · 실기': '化工技士（화공기사）：筆記・実技',
+    '정밀화학기사: 필기 · 실기': '精密化学技士（정밀화학기사）：筆記・実技',
+    '화학분석기사: 필기 · 실기': '化学分析技士（화학분석기사）：筆記・実技',
+    '화학분석기능사: 필기 · 실기': '化学分析技能士（화학분석기능사）：筆記・実技',
+    '화공기술사: 필기 · 면접': '化工技術士（화공기술사）：筆記・面接',
+    '화공기사 필기: 공업합성, 반응운전, 단위공정관리, 화공계측제어': '化工技士 筆記：工業合成、反応運転、単位工程管理、化工計測制御',
+    '정밀화학기사 필기: 공업합성, 반응운전, 단위공정관리, 정밀화학생산관리': '精密化学技士 筆記：工業合成、反応運転、単位工程管理、精密化学生産管理',
+    '화학분석기사 필기: 화학의 이해와 환경안전관리, 분석계획수립과 분석화학기초, 화학물질특성분석, 화학물질구조 및 표면분석':
+      '化学分析技士 筆記：化学の理解と環境安全管理、分析計画の策定と分析化学の基礎、化学物質の特性分析、化学物質の構造と表面分析',
+    '화학분석기능사 필기: 화학분석과 실험실 안전관리': '化学分析技能士 筆記：化学分析と実験室の安全管理',
+    '실기: 화학공정실무, 화학분석 실무. 필답형과 이론 학습용이며 실험 조작을 대신하지 않습니다.':
+      '実技：化学工程実務、化学分析の実務。筆答と理論の学習用で、実験操作の代わりにはなりません。',
+    '화공기술사: 공정 설계, 운전, 안전·환경, 법규 등 필기와 면접의 주요 주제. 서술형 문제는 직접 쓴 답을 모범 답안과 비교하며 앱이 답안을 채점하지는 않습니다.':
+      '化工技術士：工程設計、運転、安全・環境、法規など筆記と面接の主なテーマ。記述問題は自分の答えを模範解答と見比べ、アプリは答案を採点しません。',
+    '화공기사, 정밀화학기사, 화학분석기사, 화학분석기능사의 필기와 실기, 화공기술사의 필기와 면접을 다룹니다. 응시할 자격과 시험 단계는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '化工技士、精密化学技士、化学分析技士、化学分析技能士の筆記と実技、化工技術士の筆記と面接を扱います。受験する資格と試験の段階は、設定の学習範囲で変更できます。',
+    '비공식 학습 앱이며 화학물질 취급, 공정 설계나 법률 자문을 대신하지 않습니다. 현장 작업은 물질안전보건자료와 사업장 절차를 따르세요.':
+      '非公式の学習アプリであり、化学物質の取り扱い、工程設計や法律相談の代わりにはなりません。現場作業は安全データシートと事業場の手順に従ってください。',
+    '화학·화공 자격시험 5종의 학습을 위한 비공식 학습 앱입니다.': '韓国の化学・化工系の資格5種を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 화학물질 취급, 공정 설계나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国産業人力公団をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、化学物質の取り扱い、工程設計や法律相談でもありません。',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 자격별 출제기준(화공기사·정밀화학기사·화학분석기사 2026~2030, 화학분석기능사 2027~2031, 화공기술사 2027~2030)을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国産業人力公団Q-Netで公開されている資格ごとの出題基準（化工技士・精密化学技士・化学分析技士 2026～2030、化学分析技能士 2027～2031、化工技術士 2027～2030）をもとに整理した編集分類です。',
+    '개념 설명과 연습문제, 해설은 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 법령은 국가법령정보센터의 원문을 바탕으로 하며, 시험일 기준 현행 원문을 함께 확인하세요.':
+      '概念の説明、練習問題、解説は、出題基準と公開資料をもとに新たに構成した学習資料で、過去問の本文は掲載していません。法令は国家法令情報センターの原文に基づいています。試験日時点の現行原文も確認してください。',
+    '포켓 화공기사 서비스 이용약관': 'ポケット化工技士(韓国) サービス利用規約',
+    '최종 갱신 2026년 12월 24일': '最終更新 2026年12月24日',
     '포켓 소방설비기사 서비스 이용약관': 'ポケット消防設備士(韓国) サービス利用規約',
     '소방설비기사·산업기사 필기와 실기 학습': '韓国の消防設備技士・産業技士の筆記・実技学習',
     '소방설비기사·산업기사 필기와 실기 학습을 위한 비공식 학습 앱입니다.': '韓国の消防設備技士・産業技士の筆記と実技を学ぶ非公式の学習アプリです。',
@@ -600,12 +628,12 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 용접기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット溶接技師 · プライバシーポリシー · WhiteSheep Game Studio',
     '포켓 용접기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット溶接技師 · 出典・利用条件 · WhiteSheep Game Studio',
     '포켓 용접기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット溶接技師 · サービス利用規約 · WhiteSheep Game Studio',
-    '포켓 화공기사': 'ポケット化工技師',
-    '포켓 화공기사 · WhiteSheep Game Studio': 'ポケット化工技師 · WhiteSheep Game Studio',
-    '포켓 화공기사 · 지원 · WhiteSheep Game Studio': 'ポケット化工技師 · サポート · WhiteSheep Game Studio',
-    '포켓 화공기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット化工技師 · プライバシーポリシー · WhiteSheep Game Studio',
-    '포켓 화공기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット化工技師 · 出典・利用条件 · WhiteSheep Game Studio',
-    '포켓 화공기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット化工技師 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 화공기사': 'ポケット化工技士(韓国)',
+    '포켓 화공기사 · WhiteSheep Game Studio': 'ポケット化工技士(韓国) · WhiteSheep Game Studio',
+    '포켓 화공기사 · 지원 · WhiteSheep Game Studio': 'ポケット化工技士(韓国) · サポート · WhiteSheep Game Studio',
+    '포켓 화공기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット化工技士(韓国) · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 화공기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット化工技士(韓国) · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 화공기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット化工技士(韓国) · サービス利用規約 · WhiteSheep Game Studio',
     '포켓 섬유기사': 'ポケット繊維技師',
     '포켓 섬유기사 · WhiteSheep Game Studio': 'ポケット繊維技師 · WhiteSheep Game Studio',
     '포켓 섬유기사 · 지원 · WhiteSheep Game Studio': 'ポケット繊維技師 · サポート · WhiteSheep Game Studio',
@@ -3957,9 +3985,39 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'カラー信号 利用規約',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「カラー信号」の利用条件を説明します。',
-    '전체 56개': '全56件'
+    '전체 57개': '全57件'
   },
   en: {
+    '화공기사·정밀화학기사·화학분석기사·화학분석기능사·화공기술사 학습': 'Study for the Korean chemical engineering and chemical analysis qualifications',
+    '화공기사: 필기 · 실기': 'Chemical Engineer (화공기사): written and practical',
+    '정밀화학기사: 필기 · 실기': 'Fine Chemical Engineer (정밀화학기사): written and practical',
+    '화학분석기사: 필기 · 실기': 'Chemical Analysis Engineer (화학분석기사): written and practical',
+    '화학분석기능사: 필기 · 실기': 'Chemical Analysis Craftsman (화학분석기능사): written and practical',
+    '화공기술사: 필기 · 면접': 'Chemical Professional Engineer (화공기술사): written and interview',
+    '화공기사 필기: 공업합성, 반응운전, 단위공정관리, 화공계측제어':
+      'Chemical Engineer, written: industrial synthesis, reaction operation, unit process management, and instrumentation and control',
+    '정밀화학기사 필기: 공업합성, 반응운전, 단위공정관리, 정밀화학생산관리':
+      'Fine Chemical Engineer, written: industrial synthesis, reaction operation, unit process management, and fine chemical production management',
+    '화학분석기사 필기: 화학의 이해와 환경안전관리, 분석계획수립과 분석화학기초, 화학물질특성분석, 화학물질구조 및 표면분석':
+      'Chemical Analysis Engineer, written: chemistry basics and environmental safety, analysis planning and basic analytical chemistry, chemical property analysis, and structure and surface analysis',
+    '화학분석기능사 필기: 화학분석과 실험실 안전관리': 'Chemical Analysis Craftsman, written: chemical analysis and laboratory safety',
+    '실기: 화학공정실무, 화학분석 실무. 필답형과 이론 학습용이며 실험 조작을 대신하지 않습니다.':
+      'Practical: chemical process practice and chemical analysis practice. The cards cover written answers and theory and do not replace laboratory work.',
+    '화공기술사: 공정 설계, 운전, 안전·환경, 법규 등 필기와 면접의 주요 주제. 서술형 문제는 직접 쓴 답을 모범 답안과 비교하며 앱이 답안을 채점하지는 않습니다.':
+      'Chemical Professional Engineer: main written and interview topics such as process design, operation, safety, environment and regulations. For written-answer questions you compare your own answer with a model answer; the app does not grade it.',
+    '화공기사, 정밀화학기사, 화학분석기사, 화학분석기능사의 필기와 실기, 화공기술사의 필기와 면접을 다룹니다. 응시할 자격과 시험 단계는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers the written and practical exams for Chemical Engineer, Fine Chemical Engineer, Chemical Analysis Engineer and Chemical Analysis Craftsman, and the written and interview exams for Chemical Professional Engineer. You can change your qualification and stage under Learning scope in Settings.',
+    '비공식 학습 앱이며 화학물질 취급, 공정 설계나 법률 자문을 대신하지 않습니다. 현장 작업은 물질안전보건자료와 사업장 절차를 따르세요.':
+      'This is an unofficial study app and does not replace guidance on handling chemicals, process design or legal advice. Follow safety data sheets and site procedures for field work.',
+    '화학·화공 자격시험 5종의 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for five Korean chemical engineering and analysis qualifications.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 화학물질 취급, 공정 설계나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with HRD Korea or any other government agency or exam body. It does not guarantee a pass and is not guidance on handling chemicals, process design or legal advice.',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 자격별 출제기준(화공기사·정밀화학기사·화학분석기사 2026~2030, 화학분석기능사 2027~2031, 화공기술사 2027~2030)을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the exam standards published on HRD Korea Q-Net (2026 to 2030 for the three Engineer exams, 2027 to 2031 for the Craftsman exam, 2027 to 2030 for the Professional Engineer exam).',
+    '개념 설명과 연습문제, 해설은 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 법령은 국가법령정보센터의 원문을 바탕으로 하며, 시험일 기준 현행 원문을 함께 확인하세요.':
+      'Explanations, practice questions and answers are study material newly composed from the exam standards and public sources; past exam questions are not included. Laws are based on the texts in the Korean Law Information Center. Check the texts in force on your exam date as well.',
+    '포켓 화공기사 서비스 이용약관': 'Pocket Chemical Engineer Terms of Service',
+    '최종 갱신 2026년 12월 24일': 'Last updated December 24, 2026',
     '포켓 소방설비기사 서비스 이용약관': 'Pocket Fire Protection Terms of Service',
     '소방설비기사·산업기사 필기와 실기 학습': 'Written and practical exam study for the Korean Fire Protection Engineer qualifications',
     '소방설비기사·산업기사 필기와 실기 학습을 위한 비공식 학습 앱입니다.':
@@ -7973,7 +8031,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'Color Signal Terms of Service',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       'These terms describe the conditions for using Color Signal, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
-    '전체 56개': '56 total'
+    '전체 57개': '57 total'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
