@@ -1,10 +1,10 @@
-/* A family invitation code stays in the URL fragment, so it never reaches the host. */
+/* A family or friend invitation code stays in the URL fragment, so it never reaches the host. */
 (() => {
   const invite = document.querySelector('[data-pawcradle-invite]');
   if (!invite) return;
   const code = location.hash.slice(1).toUpperCase();
   if (!/^[0-9A-F]{10}$/.test(code)) return;
-  invite.querySelector('[data-invite-open]').href = 'pawcradle://invite/' + code;
+  invite.querySelector('[data-invite-open]').href = 'pawcradle://invite/' + invite.dataset.pawcradleInvite + code;
   const text = invite.querySelector('[data-invite-code]');
   text.textContent = code;
   text.hidden = false;

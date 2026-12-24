@@ -2893,6 +2893,15 @@ window.WHITESHEEP_TRANSLATIONS = {
       'このアプリは、韓国・日本の労働安全・労働衛生分野の資格の主要な概念と用語の学習を支援する非公式の教育用アプリです。この規約は、このアプリと関連するサポートにのみ適用されます。',
 
     // PawCradle (pawcradle)
+    '멍멍요람 친구 초대 · WhiteSheep Game Studio': 'わんわんゆりかご 友だちへの招待 · WhiteSheep Game Studio',
+    '멍멍요람 친구 초대': 'わんわんゆりかご 友だちへの招待',
+    '앱이 열리지 않으면 앱의 메뉴 > 친구에서 초대 코드를 직접 입력하세요. 친구 메뉴에 초대 코드 입력이 없으면 앱을 업데이트해 주세요. 초대는 24시간 안에 한 번만 쓸 수 있습니다.':
+      'アプリが開かない場合は、アプリのメニュー > 友だちで招待コードを入力してください。友だちメニューに招待コードの入力がない場合は、アプリを更新してください。招待は24時間以内に1回だけ使えます。',
+    '아는 사람이 보낸 초대일 때만 수락하세요.': '知っている人からの招待の場合のみ承認してください。',
+    'Friend invitation': 'Friend invitation',
+    '2026년 12월 25일 개정 · 1.1.0부터 적용': '2026年12月25日改定・1.1.0から適用',
+    '친구 초대는 1.1.0 다음 버전부터 쓸 수 있는 선택 기능이며 가족 연동과 같은 계정으로 로그인합니다. 초대를 보내거나 수락하면 친구에게 표시할 이름, 초대 코드와 만료·수락 시각, 친구 연결 정보를 같은 서버(Supabase, 일본 도쿄)에 저장합니다. 잘못된 초대 코드를 반복해서 입력하면 막기 위해 입력 실패 시각도 저장합니다. 친구는 서로 정한 이름만 볼 수 있고 반려견 기록, 사진과 산책 위치는 공유하지 않습니다. 친구를 끊으면 연결 정보를 삭제하고, 계정을 삭제하면 이름, 초대 코드, 입력 실패 기록과 연결 정보를 모두 삭제합니다.':
+      '友だち招待は1.1.0の次のバージョンから使える任意機能で、家族共有と同じアカウントでログインします。招待を送るか承認すると、友だちに表示する名前、招待コードとその期限・承認時刻、友だちのつながりの情報を同じサーバー（Supabase、日本・東京）に保存します。誤った招待コードの繰り返し入力を防ぐため、入力に失敗した時刻も保存します。友だちはお互いが決めた名前だけを見ることができ、愛犬の記録、写真、散歩の位置は共有しません。友だちを解除するとつながりの情報を削除し、アカウントを削除すると名前、招待コード、入力失敗の記録、つながりの情報をすべて削除します。',
     '멍멍요람 가족 초대 · WhiteSheep Game Studio': 'わんわんゆりかご 家族への招待 · WhiteSheep Game Studio',
     '멍멍요람 가족 초대': 'わんわんゆりかご 家族への招待',
     '멍멍요람이 설치된 휴대폰에서 아래 버튼을 누르면 앱에서 초대를 수락하거나 거절할 수 있습니다.':
@@ -2903,8 +2912,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '아는 가족이 보낸 초대일 때만 수락하세요.': '知っている家族からの招待の場合のみ承認してください。',
     'Family invitation': 'Family invitation',
     '2026년 12월 23일 개정 · 1.1.0부터 적용': '2026年12月23日改定・1.1.0から適用',
-    '광고와 분석 SDK는 없습니다. iOS 앱의 선택 후원은 Apple이 결제를 처리하며, 운영자는 결제 수단 정보를 받지 않습니다. 후원 횟수와 중복 확인용 거래 번호는 기기에만 저장합니다. 반려동물 기록과 사진, 산책 경로는 기기에 저장합니다. 선택 기능인 가족 연동에 로그인하고 항목별로 동의한 경우에만 6항의 정보를 서버에 저장해 가족과 공유합니다.':
-      '広告と分析SDKはありません。iOSアプリの任意の応援はAppleが決済を処理し、運営者は支払い方法の情報を受け取りません。応援の回数と重複確認用の取引番号は端末内にのみ保存します。ペットの記録、写真、散歩ルートは端末に保存します。任意機能の家族共有にログインし、項目ごとに同意した場合にのみ、第6項の情報をサーバーに保存して家族と共有します。',
+    '광고와 분석 SDK는 없습니다. iOS 앱의 선택 후원은 Apple이 결제를 처리하며, 운영자는 결제 수단 정보를 받지 않습니다. 후원 횟수와 중복 확인용 거래 번호는 기기에만 저장합니다. 반려동물 기록과 사진, 산책 경로는 기기에 저장합니다. 선택 기능인 가족 연동에 로그인하고 항목별로 동의한 경우에만 6항의 정보를 서버에 저장해 가족과 공유합니다. 친구 초대를 쓰면 친구에게 표시할 이름과 친구 연결 정보도 서버에 저장합니다.':
+      '広告と分析SDKはありません。iOSアプリの任意の応援はAppleが決済を処理し、運営者は支払い方法の情報を受け取りません。応援の回数と重複確認用の取引番号は端末内にのみ保存します。ペットの記録、写真、散歩ルートは端末に保存します。任意機能の家族共有にログインし、項目ごとに同意した場合にのみ、第6項の情報をサーバーに保存して家族と共有します。友だち招待を使うと、友だちに表示する名前と友だちのつながりの情報もサーバーに保存します。',
     '프로필에는 카메라로 찍거나 보관함에서 선택한 사진을, 산책 중이나 일상의 배변 기록에는 촬영하거나 선택한 사진을 첨부할 수 있습니다. 첨부한 사진을 앱 저장 공간에 복사합니다. 사진은 선택 사항입니다.':
       'プロフィールには撮影した写真やライブラリで選んだ写真を、散歩中や普段の排せつ記録には撮影した写真や選んだ写真を添付できます。添付した写真はアプリ内にコピーします。写真の添付は任意です。',
     '위치 사용에 동의하고 GPS 산책을 시작하면 경로와 거리를 기록합니다. 1.1.0에서는 화면을 잠그거나 다른 앱을 이용해도 기록이 이어지며 산책을 종료하면 위치 수집을 중단합니다. 경로 좌표, 거리와 시간은 기기에 저장합니다. 잠금 화면이나 알림에 산책 시간이 표시될 수 있습니다. 위치 권한 없이 직접 입력할 수도 있습니다. 날씨 보기는 1.1.0에 없으며 이후 버전에서 제공할 예정입니다. 그 버전의 산책 화면에서 날씨 보기를 켜면 약 1km 단위로 줄인 현재 위치를 Apple 날씨 서비스에 보내 7일 예보를 받습니다. 앱은 날씨용 위치를 저장하지 않으며 설정에서 끌 수 있습니다.':
@@ -6922,6 +6931,15 @@ window.WHITESHEEP_TRANSLATIONS = {
       'This is an unofficial educational app that helps you learn the core concepts and terms behind occupational safety and health qualifications in Korea and Japan. These terms apply only to this app and its related support.',
 
     // PawCradle (pawcradle)
+    '멍멍요람 친구 초대 · WhiteSheep Game Studio': 'PawCradle friend invitation · WhiteSheep Game Studio',
+    '멍멍요람 친구 초대': 'PawCradle friend invitation',
+    '앱이 열리지 않으면 앱의 메뉴 > 친구에서 초대 코드를 직접 입력하세요. 친구 메뉴에 초대 코드 입력이 없으면 앱을 업데이트해 주세요. 초대는 24시간 안에 한 번만 쓸 수 있습니다.':
+      'If the app does not open, enter the invitation code in the app under Menu > Friends. If the Friends screen has no place to enter a code, update the app. An invitation works once within 24 hours.',
+    '아는 사람이 보낸 초대일 때만 수락하세요.': 'Accept only if the invitation came from someone you know.',
+    'Friend invitation': 'Friend invitation',
+    '2026년 12월 25일 개정 · 1.1.0부터 적용': 'Revised December 25, 2026. Applies from version 1.1.0',
+    '친구 초대는 1.1.0 다음 버전부터 쓸 수 있는 선택 기능이며 가족 연동과 같은 계정으로 로그인합니다. 초대를 보내거나 수락하면 친구에게 표시할 이름, 초대 코드와 만료·수락 시각, 친구 연결 정보를 같은 서버(Supabase, 일본 도쿄)에 저장합니다. 잘못된 초대 코드를 반복해서 입력하면 막기 위해 입력 실패 시각도 저장합니다. 친구는 서로 정한 이름만 볼 수 있고 반려견 기록, 사진과 산책 위치는 공유하지 않습니다. 친구를 끊으면 연결 정보를 삭제하고, 계정을 삭제하면 이름, 초대 코드, 입력 실패 기록과 연결 정보를 모두 삭제합니다.':
+      'Friend invitations are an optional feature available from the version after 1.1.0 and use the same account as family sharing. When you send or accept an invitation, the name shown to friends, the invitation code with its expiry and acceptance times, and the friend connection are stored on the same server (Supabase, Tokyo, Japan). To stop repeated guessing of invitation codes, the times of failed entries are also stored. Friends see only the name each of you chose; pet records, photos and walk locations are not shared. Removing a friend deletes the connection, and deleting your account deletes your name, invitation codes, failed-entry records and connections.',
     '멍멍요람 가족 초대 · WhiteSheep Game Studio': 'PawCradle family invitation · WhiteSheep Game Studio',
     '멍멍요람 가족 초대': 'PawCradle family invitation',
     '멍멍요람이 설치된 휴대폰에서 아래 버튼을 누르면 앱에서 초대를 수락하거나 거절할 수 있습니다.':
@@ -6932,8 +6950,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '아는 가족이 보낸 초대일 때만 수락하세요.': 'Accept only if the invitation came from family you know.',
     'Family invitation': 'Family invitation',
     '2026년 12월 23일 개정 · 1.1.0부터 적용': 'Revised December 23, 2026. Applies from version 1.1.0',
-    '광고와 분석 SDK는 없습니다. iOS 앱의 선택 후원은 Apple이 결제를 처리하며, 운영자는 결제 수단 정보를 받지 않습니다. 후원 횟수와 중복 확인용 거래 번호는 기기에만 저장합니다. 반려동물 기록과 사진, 산책 경로는 기기에 저장합니다. 선택 기능인 가족 연동에 로그인하고 항목별로 동의한 경우에만 6항의 정보를 서버에 저장해 가족과 공유합니다.':
-      'There are no ads or analytics SDKs. Apple processes the optional tips in the iOS app, and the operator receives no payment details. The number of tips and the transaction numbers used to avoid counting one twice are stored only on the device. Pet records, photos and walk routes are stored on the device. Only if you sign in to the optional family sharing and agree to each category is the information in section 6 stored on a server and shared with your family.',
+    '광고와 분석 SDK는 없습니다. iOS 앱의 선택 후원은 Apple이 결제를 처리하며, 운영자는 결제 수단 정보를 받지 않습니다. 후원 횟수와 중복 확인용 거래 번호는 기기에만 저장합니다. 반려동물 기록과 사진, 산책 경로는 기기에 저장합니다. 선택 기능인 가족 연동에 로그인하고 항목별로 동의한 경우에만 6항의 정보를 서버에 저장해 가족과 공유합니다. 친구 초대를 쓰면 친구에게 표시할 이름과 친구 연결 정보도 서버에 저장합니다.':
+      'There are no ads or analytics SDKs. Apple processes the optional tips in the iOS app, and the operator receives no payment details. The number of tips and the transaction numbers used to avoid counting one twice are stored only on the device. Pet records, photos and walk routes are stored on the device. Only if you sign in to the optional family sharing and agree to each category is the information in section 6 stored on a server and shared with your family. If you use friend invitations, the name shown to friends and your friend connections are also stored on the server.',
     '프로필에는 카메라로 찍거나 보관함에서 선택한 사진을, 산책 중이나 일상의 배변 기록에는 촬영하거나 선택한 사진을 첨부할 수 있습니다. 첨부한 사진을 앱 저장 공간에 복사합니다. 사진은 선택 사항입니다.':
       'You can take or choose a profile photo and take or choose a photo for a toilet record, including during a walk. Attached photos are copied to app storage. Photos are optional.',
     '위치 사용에 동의하고 GPS 산책을 시작하면 경로와 거리를 기록합니다. 1.1.0에서는 화면을 잠그거나 다른 앱을 이용해도 기록이 이어지며 산책을 종료하면 위치 수집을 중단합니다. 경로 좌표, 거리와 시간은 기기에 저장합니다. 잠금 화면이나 알림에 산책 시간이 표시될 수 있습니다. 위치 권한 없이 직접 입력할 수도 있습니다. 날씨 보기는 1.1.0에 없으며 이후 버전에서 제공할 예정입니다. 그 버전의 산책 화면에서 날씨 보기를 켜면 약 1km 단위로 줄인 현재 위치를 Apple 날씨 서비스에 보내 7일 예보를 받습니다. 앱은 날씨용 위치를 저장하지 않으며 설정에서 끌 수 있습니다.':

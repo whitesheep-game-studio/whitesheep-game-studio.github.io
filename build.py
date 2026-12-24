@@ -415,6 +415,7 @@ def main():
             if not draft:
                 routes.append(route)
     # Opened from an invitation message; kept out of navigation and the sitemap.
+    write_page('apps/pawcradle/friend','멍멍요람 친구 초대',(ROOT/'content/pawcradle/friend.html').read_text(encoding='utf-8'),noindex=True)
     write_page('apps/pawcradle/invite','멍멍요람 가족 초대',(ROOT/'content/pawcradle/invite.html').read_text(encoding='utf-8'),noindex=True)
     routes.extend(app_help_pages(slugs))
     write_page('','페이지를 찾을 수 없습니다','<article class="doc"><h1>페이지를 찾을 수 없습니다</h1><p><a class="button" href="/apps/">게임과 앱 살펴보기 ↗</a></p></article>',filename='404.html')
