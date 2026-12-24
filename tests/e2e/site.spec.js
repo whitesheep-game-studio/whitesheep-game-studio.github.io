@@ -37,7 +37,7 @@ test('language switching translates homepage and persists', async ({ page }) => 
 });
 test('app search and mobile layout', async ({ page }) => {
   await page.goto('/apps/');
-  await expect(page.locator('[data-app]')).toHaveCount(53);
+  await expect(page.locator('[data-app]')).toHaveCount(56);
   await page.locator('#app-search').fill('nothing-found-123');
   await expect(page.locator('[data-app]:visible')).toHaveCount(0);
   await page.locator('#app-search').fill('');
@@ -56,21 +56,26 @@ test('localized counts preserve filters and update in all three languages', asyn
   await page.locator('[data-language="en"]').click();
   await page.locator('#app-status').selectOption('출시 예정');
   await expect(page.locator('[data-app]:visible')).toHaveCount(12);
-  await expect(page.locator('#app-count')).toHaveText('26 / 53 total');
+  await expect(page.locator('#app-count')).toHaveText('29 / 56 total');
   await page.locator('#app-search').fill('no-match-ci');
-  await expect(page.locator('#app-count')).toHaveText('0 / 53 total');
+  await expect(page.locator('#app-count')).toHaveText('0 / 56 total');
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ja"]').click();
-  await expect(page.locator('#app-count')).toHaveText('全53件中0件');
+  await expect(page.locator('#app-count')).toHaveText('全56件中0件');
   await expect(page.locator('#app-search')).toHaveValue('no-match-ci');
   await page.locator('#app-search').fill('');
-  await expect(page.locator('#app-count')).toHaveText('全53件中26件');
+  await expect(page.locator('#app-count')).toHaveText('全56件中29件');
   await page.locator('#app-status').selectOption('출시');
   await expect(page.locator('[data-app]:visible')).toHaveCount(12);
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ko"]').click();
-  await expect(page.locator('#app-count')).toHaveText('27개 / 전체 53개');
+  await expect(page.locator('#app-count')).toHaveText('27개 / 전체 56개');
 });
+
+// Live on the App Store with ads from 1.1.0: these policies carry an update date instead of the pre-release notice.
+const livePolicies = new Set(['logis', 'house', 'food-study', 'gamedev-study']);
+const policyMeta = (slug, language) =>
+  (livePolicies.has(slug) ? { ko: '최종 갱신 2026년 12월 19일', en: 'Last updated December 19, 2026' } : { ko: '출시 전 안내', en: 'Pre-release notice' })[language];
 
 test('release candidates publish only draft policy and support content, with app-specific purchase handling', async ({ page }) => {
   const candidates = [
@@ -87,7 +92,7 @@ test('release candidates publish only draft policy and support content, with app
     await expect(body.locator('a[href="mailto:whitesheep0601@gmail.com"]')).toHaveCount(1);
     await body.locator(`a[href="/apps/${slug}/privacy/"]`).click();
     await expect(body).toContainText(packageName);
-    await expect(body).toContainText('출시 전 안내');
+    await expect(body).toContainText(policyMeta(slug, 'ko'));
     await expect(body.getByRole('heading', { name: '선택적 인앱 결제' })).toHaveCount(acceptsTips ? 1 : 0);
     await page.locator('#language-trigger').click();
     await page.locator('[data-language="ja"]').click();
@@ -95,7 +100,8 @@ test('release candidates publish only draft policy and support content, with app
     await page.locator('#language-trigger').click();
     await page.locator('[data-language="en"]').click();
     await expect(body.locator('h1')).toHaveText(`${enName} Privacy Policy`);
-    await expect(body).toContainText('Pre-release notice');
+    await expect(body).toContainText(policyMeta(slug, 'en'));
+    if (livePolicies.has(slug)) await expect(body).toContainText('Google AdMob');
     await expect(body.getByRole('heading', { name: 'Optional in-app purchases' })).toHaveCount(acceptsTips ? 1 : 0);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
     await page.reload();
@@ -132,7 +138,7 @@ test('in-development apps show draft pages in every language without claiming a 
     await page.locator('#language-trigger').click();
     await page.locator('[data-language="ko"]').click();
     await expect(body.locator('h1')).toHaveText(`${koName} 개인정보처리방침`);
-    await expect(body).toContainText('출시 전 안내');
+    await expect(body).toContainText(policyMeta(slug, 'ko'));
     if (packageName) await expect(body).toContainText(packageName);
     else await expect(body).not.toContainText('앱 ID');
     await page.locator('#language-trigger').click();
@@ -141,7 +147,8 @@ test('in-development apps show draft pages in every language without claiming a 
     await page.locator('#language-trigger').click();
     await page.locator('[data-language="en"]').click();
     await expect(body.locator('h1')).toHaveText(`${enName} Privacy Policy`);
-    await expect(body).toContainText('Pre-release notice');
+    await expect(body).toContainText(policyMeta(slug, 'en'));
+    if (livePolicies.has(slug)) await expect(body).toContainText('Google AdMob');
     const leftover = await body.evaluate((article) => article.innerText.replaceAll('초록지붕이층집', ''));
     expect(leftover).not.toMatch(/[가-힣]/);
     await page.goto(`/apps/${slug}/`);

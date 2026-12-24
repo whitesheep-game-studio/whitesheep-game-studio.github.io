@@ -49,6 +49,8 @@ python check_site.py   # 산출물 검사
 
 ## 검사
 
+검사 명령은 [package.json](package.json)의 `scripts`에 정의한다. 번역을 수정했다면 `npm run i18n:check`, 화면 동작을 바꿨다면 `npm run test:e2e`로 해당 범위를 확인한다. 브라우저 검사 설정은 [Playwright 설정](playwright.config.js)에 있다.
+
 ```sh
 npm ci
 python build.py

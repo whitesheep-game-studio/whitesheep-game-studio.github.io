@@ -1,3 +1,15 @@
+/* A family invitation code stays in the URL fragment, so it never reaches the host. */
+(() => {
+  const invite = document.querySelector('[data-pawcradle-invite]');
+  if (!invite) return;
+  const code = location.hash.slice(1).toUpperCase();
+  if (!/^[0-9A-F]{10}$/.test(code)) return;
+  invite.querySelector('[data-invite-open]').href = 'pawcradle://invite/' + code;
+  const text = invite.querySelector('[data-invite-code]');
+  text.textContent = code;
+  text.hidden = false;
+})();
+
 /* URL fragments preserve catalog navigation without sending searches to the static host. */
 (() => {
   const catalog = document.querySelector('#catalog');

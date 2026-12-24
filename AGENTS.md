@@ -35,6 +35,7 @@
 ## 5. App registry and app-specific pages
 - Add a new app by creating a unique, stable lowercase ASCII `slug` in `apps.json`, then add `content/<slug>/index.html`, `support.html`, `privacy.html`, and `sources.html`, plus `assets/<slug>/` as necessary.
 - Use actual supported platforms and honest release stages. Never mark an unlaunched project `출시` or link a nonexistent store listing.
+- **Supported certifications (mandatory, OWNER 2026-12-20):** the page of an app that contains two or more certifications or exams must list every one it supports, with the scope covered (level, written/practical, 1st/2nd stage), in Korean, Japanese and English. Write the list in `content/<slug>/index.html`; do not shorten it to "several certifications". List only what the released build contains, and match the App Store and Google Play descriptions. Whenever such a page is changed or deployed, add a missing list or correct an outdated one in the same change, and do not deploy the page without it. The standard is `release/store-text.md` (지원 자격증 목록) in `studio-management`.
 - Do not break established URLs or change a slug without redirect/migration planning.
 - Present the studio as the umbrella developer brand while distinguishing operator identity, game/app-specific terms, policies, and app-specific support requirements.
 - Do not publish private code, unreleased confidential information, keys, API tokens, personal documents, or third-party artwork without rights.
