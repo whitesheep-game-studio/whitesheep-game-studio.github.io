@@ -8,8 +8,8 @@ window.WHITESHEEP_TRANSLATIONS = {
     '화공기술사: 필기 · 면접': '化工技術士（화공기술사）：筆記・面接',
     '화공기사 필기: 공업합성, 반응운전, 단위공정관리, 화공계측제어': '化工技士 筆記：工業合成、反応運転、単位工程管理、化工計測制御',
     '정밀화학기사 필기: 공업합성, 반응운전, 단위공정관리, 정밀화학생산관리': '精密化学技士 筆記：工業合成、反応運転、単位工程管理、精密化学生産管理',
-    '화학분석기사 필기: 화학의 이해와 안전, 분석계획과 분석화학, 화학물질 특성 분석, 화학구조와 표면 분석':
-      '化学分析技士 筆記：化学の理解と安全、分析計画と分析化学、化学物質の特性分析、化学構造と表面分析',
+    '화학분석기사 필기: 화학의 이해와 환경안전관리, 분석계획수립과 분석화학기초, 화학물질특성분석, 화학물질구조 및 표면분석':
+      '化学分析技士 筆記：化学の理解と環境安全管理、分析計画の策定と分析化学の基礎、化学物質の特性分析、化学物質の構造と表面分析',
     '화학분석기능사 필기: 화학분석과 실험실 안전관리': '化学分析技能士 筆記：化学分析と実験室の安全管理',
     '실기: 화학공정실무, 화학분석 실무. 필답형과 이론 학습용이며 실험 조작을 대신하지 않습니다.':
       '実技：化学工程実務、化学分析の実務。筆答と理論の学習用で、実験操作の代わりにはなりません。',
@@ -3998,8 +3998,8 @@ window.WHITESHEEP_TRANSLATIONS = {
       'Chemical Engineer, written: industrial synthesis, reaction operation, unit process management, and instrumentation and control',
     '정밀화학기사 필기: 공업합성, 반응운전, 단위공정관리, 정밀화학생산관리':
       'Fine Chemical Engineer, written: industrial synthesis, reaction operation, unit process management, and fine chemical production management',
-    '화학분석기사 필기: 화학의 이해와 안전, 분석계획과 분석화학, 화학물질 특성 분석, 화학구조와 표면 분석':
-      'Chemical Analysis Engineer, written: chemistry basics and safety, planning and analytical chemistry, chemical property analysis, and structure and surface analysis',
+    '화학분석기사 필기: 화학의 이해와 환경안전관리, 분석계획수립과 분석화학기초, 화학물질특성분석, 화학물질구조 및 표면분석':
+      'Chemical Analysis Engineer, written: chemistry basics and environmental safety, analysis planning and basic analytical chemistry, chemical property analysis, and structure and surface analysis',
     '화학분석기능사 필기: 화학분석과 실험실 안전관리': 'Chemical Analysis Craftsman, written: chemical analysis and laboratory safety',
     '실기: 화학공정실무, 화학분석 실무. 필답형과 이론 학습용이며 실험 조작을 대신하지 않습니다.':
       'Practical: chemical process practice and chemical analysis practice. The cards cover written answers and theory and do not replace laboratory work.',
