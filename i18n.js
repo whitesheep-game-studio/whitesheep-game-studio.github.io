@@ -4095,7 +4095,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'カラー信号 利用規約',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「カラー信号」の利用条件を説明します。',
-    '전체 60개': '全60件'
+    '전체 61개': '全61件'
   },
   en: {
     '위험물산업기사·위험물기능사·위험물기능장 필기·실기 학습': 'Study for the Korean hazardous materials qualifications, written and practical',
@@ -8254,7 +8254,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'Color Signal Terms of Service',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       'These terms describe the conditions for using Color Signal, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
-    '전체 60개': '60 total'
+    '전체 61개': '61 total'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
