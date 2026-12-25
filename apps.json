@@ -883,5 +883,17 @@
     "icon": "/assets/pocket-elevator/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-25",
     "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-hazardous-materials",
+    "name": "포켓 위험물산업기사",
+    "tagline": "위험물산업기사·위험물기능사·위험물기능장 필기·실기 학습",
+    "description": "위험물산업기사·위험물기능사·위험물기능장 필기·실기 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/pocket-hazardous-materials/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-25",
+    "status_label": "출시 예정"
   }
 ]
