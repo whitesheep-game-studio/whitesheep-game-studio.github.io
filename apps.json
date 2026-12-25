@@ -849,6 +849,17 @@
     "policy_status": "개인정보처리방침 · 2026-12-25"
   },
   {
+    "slug": "moonlight-fishing",
+    "name": "달빛 낚시",
+    "tagline": "찌가 잠기면 당겨요!",
+    "description": "달이 뜬 호숫가에서 찌가 잠기는 순간을 맞춰 물고기를 낚는 픽셀 타이밍 게임.",
+    "category": "게임",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/moonlight-fishing/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-25"
+  },
+  {
     "slug": "pocket-fire",
     "name": "포켓 소방설비기사",
     "tagline": "소방설비기사·산업기사 필기와 실기 학습",
