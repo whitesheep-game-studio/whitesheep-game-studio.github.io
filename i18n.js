@@ -1,5 +1,118 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '카메라·사진·마이크·생체 인증': 'カメラ・写真・マイク・生体認証',
+    '아래 기능은 이용자가 직접 실행할 때만 동작하며, 운영자에게 보내는 정보는 없습니다. 권한을 허용하지 않아도 다른 학습 기능은 그대로 쓸 수 있습니다.':
+      '次の機能は利用者が自分で実行したときだけ動作し、運営者に送信される情報はありません。権限を許可しなくても、ほかの学習機能はそのまま使えます。',
+    '글자 읽기: 촬영하거나 고른 사진 한 장의 글자를 기기에서 인식합니다. 앱은 사진을 저장하지 않습니다.':
+      '文字の読み取り：撮影または選択した写真1枚の文字を端末内で認識します。アプリは写真を保存しません。',
+    '따라 말하기: 기기가 지원하면 마이크로 들은 말을 기기 안에서만 글자로 바꿉니다. 녹음 파일을 저장하지 않습니다.':
+      '復唱練習：端末が対応している場合、マイクの音声を端末内だけで文字に変換します。録音ファイルは保存しません。',
+    '본인 확인: 학습 기록 백업과 복원에 생체 인증을 켤 수 있습니다. 운영체제가 확인하고 앱은 성공 여부만 받습니다.':
+      '本人確認：学習記録のバックアップと復元に生体認証を設定できます。確認はOSが行い、アプリは成否だけを受け取ります。',
+    'Android에서 글자 읽기를 쓰면 Google ML Kit가 기기에서 글자를 인식합니다. ML Kit는 진단과 사용 분석을 위해 기기·앱 정보, 설치별 식별자, 성능과 오류 정보를 Google에 보낼 수 있습니다.':
+      'Androidで文字の読み取りを使うと、Google ML Kitが端末内で文字を認識します。ML Kitは診断と利用分析のため、端末・アプリの情報、インストールごとの識別子、性能とエラーの情報をGoogleに送信することがあります。',
+    '내보내기와 공유': '書き出しと共有',
+    '학습 기록 파일은 이용자가 고른 위치에만 저장되고, 학습 요약은 이용자가 고른 앱으로만 전달됩니다. 파일에는 읽은 카드, 아는 카드, 북마크, 약점 카드의 번호가 들어 있습니다. 고른 앱이나 저장 서비스에서는 그 서비스의 방침이 적용됩니다.':
+      '学習記録のファイルは利用者が選んだ場所にだけ保存され、学習の要約は利用者が選んだアプリにだけ渡されます。ファイルには、読んだカード、覚えたカード、ブックマーク、苦手カードの番号が入ります。選んだアプリや保存サービスでは、そのサービスの方針が適用されます。',
+    '기기 검색을 켜면 카드 제목이 기기의 검색 색인에 등록되며, 같은 설정에서 끌 수 있습니다. 가져온 PDF는 기기에서만 열고 운영자에게 보내지 않습니다.':
+      '端末内検索をオンにすると、カードのタイトルが端末の検索インデックスに登録され、同じ設定でオフにできます。読み込んだPDFは端末内でだけ開き、運営者には送信しません。',
+    '앱을 시작하거나 다시 열 때 스토어 결제 상태를 확인할 수 있습니다. 상품과 거래 상태를 스토어에서 받아 처리하고 응원 기록을 기기에 저장합니다. 결제수단과 스토어 계정은 Apple 또는 Google이 처리하며, 앱은 카드번호를 받지 않습니다.':
+      'アプリの起動時や再開時に、ストアの決済状態を確認することがあります。商品と取引の状態をストアから受け取って処理し、応援の記録を端末に保存します。決済手段とストアアカウントはAppleまたはGoogleが処理し、アプリがカード番号を受け取ることはありません。',
+    '학습 진도와 풀이·모의고사 기록, 북마크, 학습 범위, 최근 검색어, 알림 설정, 표시 언어와 화면 설정은 해당 기능을 사용할 때 기기에 저장됩니다. 계정 없이 이용하며 스튜디오는 기기의 학습 기록을 원격으로 조회하거나 복구할 수 없습니다.':
+      '学習の進み具合と解答・模擬試験の記録、ブックマーク、学習範囲、最近の検索語、通知の設定、表示言語と画面の設定は、その機能を使うときに端末に保存されます。アカウントなしで利用でき、スタジオが端末の学習記録を遠隔で閲覧・復元することはできません。',
+    '국가유산수리기술자(보수): 필기 · 면접': '国家遺産修理技術者・補修（국가유산수리기술자 보수）：筆記・面接',
+    '국가유산수리기술자(단청): 필기 · 면접': '国家遺産修理技術者・丹青（국가유산수리기술자 단청）：筆記・面接',
+    '국가유산수리기술자(실측설계): 필기 · 면접': '国家遺産修理技術者・実測設計（국가유산수리기술자 실측설계）：筆記・面接',
+    '국가유산수리기술자(조경): 필기 · 면접': '国家遺産修理技術者・造園（국가유산수리기술자 조경）：筆記・面接',
+    '국가유산수리기술자(보존과학): 필기 · 면접': '国家遺産修理技術者・保存科学（국가유산수리기술자 보존과학）：筆記・面接',
+    '국가유산수리기술자(식물보호): 필기 · 면접': '国家遺産修理技術者・植物保護（국가유산수리기술자 식물보호）：筆記・面接',
+    '국가유산수리기능자(대목수): 실기·면접 이론': '国家遺産修理技能者・大木手（국가유산수리기능자 대목수）：実技・面接の理論',
+    '국가유산수리기능자(소목수): 실기·면접 이론': '国家遺産修理技能者・小木手（국가유산수리기능자 소목수）：実技・面接の理論',
+    '국가유산수리기능자(가공석공): 실기·면접 이론': '国家遺産修理技能者・加工石工（국가유산수리기능자 가공석공）：実技・面接の理論',
+    '국가유산수리기능자(쌓기석공): 실기·면접 이론': '国家遺産修理技能者・積み石工（국가유산수리기능자 쌓기석공）：実技・面接の理論',
+    '국가유산수리기능자(화공): 실기·면접 이론': '国家遺産修理技能者・画工（국가유산수리기능자 화공）：実技・面接の理論',
+    '국가유산수리기능자(드잡이공): 실기·면접 이론': '国家遺産修理技能者・ドゥジャビ工（국가유산수리기능자 드잡이공）：実技・面接の理論',
+    '국가유산수리기능자(번와와공): 실기·면접 이론': '国家遺産修理技能者・翻瓦工（국가유산수리기능자 번와와공）：実技・面接の理論',
+    '국가유산수리기능자(제작와공): 실기·면접 이론': '国家遺産修理技能者・製瓦工（국가유산수리기능자 제작와공）：実技・面接の理論',
+    '국가유산수리기능자(한식미장공): 실기·면접 이론': '国家遺産修理技能者・韓式左官工（국가유산수리기능자 한식미장공）：実技・面接の理論',
+    '국가유산수리기능자(철물공): 실기·면접 이론': '国家遺産修理技能者・金物工（국가유산수리기능자 철물공）：実技・面接の理論',
+    '국가유산수리기능자(목조각공): 실기·면접 이론': '国家遺産修理技能者・木彫刻工（국가유산수리기능자 목조각공）：実技・面接の理論',
+    '국가유산수리기능자(석조각공): 실기·면접 이론': '国家遺産修理技能者・石彫刻工（국가유산수리기능자 석조각공）：実技・面接の理論',
+    '국가유산수리기능자(칠공): 실기·면접 이론': '国家遺産修理技能者・漆工（국가유산수리기능자 칠공）：実技・面接の理論',
+    '국가유산수리기능자(도금공): 실기·면접 이론': '国家遺産修理技能者・鍍金工（국가유산수리기능자 도금공）：実技・面接の理論',
+    '국가유산수리기능자(표구공): 실기·면접 이론': '国家遺産修理技能者・表具工（국가유산수리기능자 표구공）：実技・面接の理論',
+    '국가유산수리기능자(조경공): 실기·면접 이론': '国家遺産修理技能者・造園工（국가유산수리기능자 조경공）：実技・面接の理論',
+    '국가유산수리기능자(세척공): 실기·면접 이론': '国家遺産修理技能者・洗浄工（국가유산수리기능자 세척공）：実技・面接の理論',
+    '국가유산수리기능자(훈증공): 실기·면접 이론': '国家遺産修理技能者・燻蒸工（국가유산수리기능자 훈증공）：実技・面接の理論',
+    '국가유산수리기능자(보존처리공): 실기·면접 이론': '国家遺産修理技能者・保存処理工（국가유산수리기능자 보존처리공）：実技・面接の理論',
+    '국가유산수리기능자(식물보호공): 실기·면접 이론': '国家遺産修理技能者・植物保護工（국가유산수리기능자 식물보호공）：実技・面接の理論',
+    '국가유산수리기능자(실측설계사보): 실기·면접 이론': '国家遺産修理技能者・実測設計士補（국가유산수리기능자 실측설계사보）：実技・面接の理論',
+    '국가유산수리기능자(박제및표본제작공): 실기·면접 이론': '国家遺産修理技能者・剥製・標本製作工（국가유산수리기능자 박제및표본제작공）：実技・面接の理論',
+    '국가유산수리기능자(온돌공): 실기·면접 이론': '国家遺産修理技能者・オンドル工（국가유산수리기능자 온돌공）：実技・面接の理論',
+    '국가유산수리기능자(모사공): 실기·면접 이론': '国家遺産修理技能者・模写工（국가유산수리기능자 모사공）：実技・面接の理論',
+    '식품안전기사 필기·실기 학습': '韓国の食品安全技師の筆記・実技学習',
+    '식품안전기사: 필기 · 실기': '食品安全技師（식품안전기사）：筆記・実技',
+    '필기 과목: 식품안전, 식품화학, 식품가공·공정공학, 식품미생물 및 생화학': '筆記科目：食品安全、食品化学、食品加工・工程工学、食品微生物・生化学',
+    '실기 과목: 식품안전관리 실무. 선택형과 계산형으로 복습하며 실제 필답형 시험과 다릅니다.':
+      '実技科目：食品安全管理実務。選択式と計算式で復習するもので、実際の記述式試験とは異なります。',
+    '개념 카드와 해설 있는 연습문제, 필기 모의시험(80문항·120분)': '概念カードと解説付きの練習問題、筆記の模擬試験（80問・120分）',
+    '식품안전기사 필기·실기 학습을 위한 비공식 학습 앱입니다.': '韓国の食品安全技師の筆記・実技を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 식품 제조·위생 관리 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国産業人力公団をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、食品製造・衛生管理の指針や法律相談でもありません。',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 식품안전기사 출제기준(2025.1.1~2027.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国産業人力公団Q-Netで公開されている食品安全技師の出題基準（2025.1.1～2027.12.31）をもとに整理した編集分類です。',
+    'Q-Net 식품안전기사 시험정보': 'Q-Net 食品安全技師の試験情報',
+    식품의약품안전처: '韓国食品医薬品安全処',
+    '개념 설명과 연습문제, 해설은 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 법령과 식품공전, 식품첨가물공전은 시험일 기준 현행 원문을 함께 확인하세요.':
+      '概念の説明と練習問題、解説は、出題基準と公開資料をもとに新しく構成した学習資料で、過去問の本文は掲載していません。法令と食品公典、食品添加物公典は、試験日時点の現行原文もあわせて確認してください。',
+    '식품안전기사의 필기와 실기를 다룹니다. 필기와 실기는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '食品安全技師の筆記と実技を扱います。筆記と実技は、設定の学習範囲で変更できます。',
+    '비공식 학습 앱이며 식품 제조·위생 관리 지침이나 법률 자문을 대신하지 않습니다. 현장에서는 현행 법령과 사업장 기준을 따르세요.':
+      '非公式の学習アプリであり、食品製造・衛生管理の指針や法律相談の代わりにはなりません。現場では現行法令と事業場の基準に従ってください。',
+    '농작업안전보건기사 필기·실기 학습': '韓国の農作業安全保健技師の筆記・実技学習',
+    '농작업안전보건기사: 필기 · 실기': '農作業安全保健技師（농작업안전보건기사）：筆記・実技',
+    '필기 과목: 농작업과 안전보건교육, 농작업 안전관리, 농작업 보건관리, 농작업 안전생활': '筆記科目：農作業と安全保健教育、農作業安全管理、農作業保健管理、農作業安全生活',
+    '실기 과목: 농작업안전보건실무. 선택형과 계산형으로 복습하며 실제 필답형 시험과 다릅니다.':
+      '実技科目：農作業安全保健実務。選択式と計算式で復習するもので、実際の記述式試験とは異なります。',
+    '농작업안전보건기사 필기·실기 학습을 위한 비공식 학습 앱입니다.': '韓国の農作業安全保健技師の筆記・実技を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 농작업 안전 지침이나 진료, 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国産業人力公団をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、農作業の安全指針や診療、法律相談でもありません。',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 농작업안전보건기사 출제기준(2026.1.1~2030.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国産業人力公団Q-Netで公開されている農作業安全保健技師の出題基準（2026.1.1～2030.12.31）をもとに整理した編集分類です。',
+    'Q-Net 농작업안전보건기사 시험정보': 'Q-Net 農作業安全保健技師の試験情報',
+    '개념 설명과 연습문제, 해설은 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 법령과 고시는 시험일 기준 현행 원문을 함께 확인하세요.':
+      '概念の説明と練習問題、解説は、出題基準と公開資料をもとに新しく構成した学習資料で、過去問の本文は掲載していません。法令と告示は、試験日時点の現行原文もあわせて確認してください。',
+    '농작업안전보건기사의 필기와 실기를 다룹니다. 필기와 실기는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '農作業安全保健技師の筆記と実技を扱います。筆記と実技は、設定の学習範囲で変更できます。',
+    '비공식 학습 앱이며 응급처치 실습 교육이나 진료, 법률 자문을 대신하지 않습니다. 농기계와 농약은 제조사 설명서와 라벨을 따르고, 응급 상황에서는 119에 신고하세요.':
+      '非公式の学習アプリであり、応急手当の実技講習や診療、法律相談の代わりにはなりません。農業機械と農薬はメーカーの説明書とラベルに従い、韓国での緊急時は119番に通報してください。',
+    '국가유산수리기술자·수리기능자 학습': '韓国の国家遺産修理技術者・修理技能者の学習',
+    '수리기술자 필기는 선택형과 논술형, 면접은 예상 질문과 모범답안으로 공부합니다. 단청의 실기 작도는 다루지 않습니다.':
+      '修理技術者の筆記は選択式と論述式、面接は想定質問と模範解答で学びます。丹青の実技作図は扱いません。',
+    '수리기능자는 실기와 면접에 필요한 이론을 다루며, 실제 작업 실습을 대신하지 않습니다.': '修理技能者は実技と面接に必要な理論を扱い、実際の作業実習の代わりにはなりません。',
+    '필기 선택형 모의시험(50문항·55분)은 보수·단청·실측설계·보존과학에서 제공합니다.': '筆記・選択式の模擬試験（50問・55分）は、補修・丹青・実測設計・保存科学で利用できます。',
+    '국가유산수리기술자·수리기능자 학습을 위한 비공식 학습 앱입니다.': '韓国の国家遺産修理技術者・修理技能者を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 국가유산청·한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 국가유산 수리 작업 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国の国家遺産庁・産業人力公団をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、国家遺産の修理作業の指針や法律相談でもありません。',
+    '시험 과목과 방법은 한국산업인력공단의 2027년도 제45회 국가유산수리기술자 시행계획 공고(제2026-232호)를 확인했습니다. 세부 출제기준이 공개되지 않은 과목은 기출 범위를 참고해 정리한 편집 분류입니다.':
+      '試験科目と方法は、韓国産業人力公団の2027年度第45回国家遺産修理技術者試験の施行計画公告（第2026-232号）で確認しました。詳細な出題基準が公開されていない科目は、過去の出題範囲を参考に整理した編集分類です。',
+    'Q-Net 국가유산수리기술자 시행공고': 'Q-Net 国家遺産修理技術者の施行公告',
+    국가유산청: '韓国国家遺産庁',
+    '개념 설명과 연습문제, 해설은 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 논술과 면접의 모범답안은 공식 채점기준이 아닙니다. 법령은 시험일 기준 현행 원문을 함께 확인하세요.':
+      '概念の説明と練習問題、解説は、公開資料をもとに新しく構成した学習資料で、過去問の本文は掲載していません。論述と面接の模範解答は公式の採点基準ではありません。法令は、試験日時点の現行原文もあわせて確認してください。',
+    '국가유산수리기술자 6개 분야와 국가유산수리기능자 24개 종목을 다룹니다. 응시할 종목과 시험은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '国家遺産修理技術者6分野と国家遺産修理技能者24種目を扱います。受験する種目と試験は、設定の学習範囲で変更できます。',
+    '비공식 학습 앱이며 국가유산 수리 작업 지침이나 법률 자문을 대신하지 않습니다. 현장 작업은 자격자의 감독 아래 관계 법령과 설계도서를 따르세요.':
+      '非公式の学習アプリであり、国家遺産の修理作業の指針や法律相談の代わりにはなりません。現場作業は有資格者の監督の下で、関係法令と設計図書に従ってください。',
+    '포켓 식품안전기사 서비스 이용약관': 'ポケット食品安全技師 サービス利用規約',
+    '포켓 농작업안전보건기사 서비스 이용약관': 'ポケット農作業安全保健技師 サービス利用規約',
+    '포켓 농작업안전보건기사': 'ポケット農作業安全保健技師',
+    '포켓 농작업안전보건기사 · WhiteSheep Game Studio': 'ポケット農作業安全保健技師 · WhiteSheep Game Studio',
+    '포켓 농작업안전보건기사 · 지원 · WhiteSheep Game Studio': 'ポケット農作業安全保健技師 · サポート · WhiteSheep Game Studio',
+    '포켓 농작업안전보건기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット農作業安全保健技師 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 농작업안전보건기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット農作業安全保健技師 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 농작업안전보건기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット農作業安全保健技師 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 국가유산수리기술자 서비스 이용약관': 'ポケット国家遺産修理技術者 サービス利用規約',
     '위험물산업기사·위험물기능사·위험물기능장 필기·실기 학습': '韓国の危険物産業技士・技能士・技能長の筆記・実技学習',
     '위험물산업기사: 필기 · 실기': '危険物産業技士（위험물산업기사）：筆記・実技',
     '위험물기능사: 필기 · 실기': '危険物技能士（위험물기능사）：筆記・実技',
@@ -4095,9 +4208,128 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'カラー信号 利用規約',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「カラー信号」の利用条件を説明します。',
-    '전체 61개': '全61件'
+    '전체 64개': '全64件'
   },
   en: {
+    '카메라·사진·마이크·생체 인증': 'Camera, photos, microphone and biometrics',
+    '아래 기능은 이용자가 직접 실행할 때만 동작하며, 운영자에게 보내는 정보는 없습니다. 권한을 허용하지 않아도 다른 학습 기능은 그대로 쓸 수 있습니다.':
+      'These features run only when you start them, and nothing is sent to the studio. If you decline a permission, the other study features still work.',
+    '글자 읽기: 촬영하거나 고른 사진 한 장의 글자를 기기에서 인식합니다. 앱은 사진을 저장하지 않습니다.':
+      'Text capture: text in one photo you take or choose is recognised on your device. The app does not save the photo.',
+    '따라 말하기: 기기가 지원하면 마이크로 들은 말을 기기 안에서만 글자로 바꿉니다. 녹음 파일을 저장하지 않습니다.':
+      'Speaking practice: where your device supports it, speech from the microphone is turned into text on the device only. No recording is saved.',
+    '본인 확인: 학습 기록 백업과 복원에 생체 인증을 켤 수 있습니다. 운영체제가 확인하고 앱은 성공 여부만 받습니다.':
+      'Identity check: you can turn on biometrics for backing up and restoring study records. The operating system does the check and the app receives only whether it succeeded.',
+    'Android에서 글자 읽기를 쓰면 Google ML Kit가 기기에서 글자를 인식합니다. ML Kit는 진단과 사용 분석을 위해 기기·앱 정보, 설치별 식별자, 성능과 오류 정보를 Google에 보낼 수 있습니다.':
+      'On Android, text capture uses Google ML Kit, which recognises text on the device. For diagnostics and usage analytics, ML Kit may send Google device and app information, per-installation identifiers, and performance and error information.',
+    '내보내기와 공유': 'Export and sharing',
+    '학습 기록 파일은 이용자가 고른 위치에만 저장되고, 학습 요약은 이용자가 고른 앱으로만 전달됩니다. 파일에는 읽은 카드, 아는 카드, 북마크, 약점 카드의 번호가 들어 있습니다. 고른 앱이나 저장 서비스에서는 그 서비스의 방침이 적용됩니다.':
+      'A study record file is saved only where you choose, and a study summary goes only to the app you pick. The file holds the IDs of cards you have read, know, bookmarked or marked as weak. The policy of the app or storage service you choose applies there.',
+    '기기 검색을 켜면 카드 제목이 기기의 검색 색인에 등록되며, 같은 설정에서 끌 수 있습니다. 가져온 PDF는 기기에서만 열고 운영자에게 보내지 않습니다.':
+      'If you turn on device search, card titles are added to the search index on your device, and you can turn it off in the same setting. PDFs you import are opened only on your device and are not sent to the studio.',
+    '앱을 시작하거나 다시 열 때 스토어 결제 상태를 확인할 수 있습니다. 상품과 거래 상태를 스토어에서 받아 처리하고 응원 기록을 기기에 저장합니다. 결제수단과 스토어 계정은 Apple 또는 Google이 처리하며, 앱은 카드번호를 받지 않습니다.':
+      'The app may check the store payment status when it starts or reopens. It receives product and transaction status from the store and keeps your support history on your device. Apple or Google handles payment methods and store accounts, and the app never receives card numbers.',
+    '학습 진도와 풀이·모의고사 기록, 북마크, 학습 범위, 최근 검색어, 알림 설정, 표시 언어와 화면 설정은 해당 기능을 사용할 때 기기에 저장됩니다. 계정 없이 이용하며 스튜디오는 기기의 학습 기록을 원격으로 조회하거나 복구할 수 없습니다.':
+      'Progress, answer and mock exam history, bookmarks, study scope, recent searches, reminder settings, display language and screen settings are stored on your device when you use those features. No account is needed, and the studio cannot view or restore your records remotely.',
+    '국가유산수리기술자(보수): 필기 · 면접': 'Heritage Repair Engineer, Repair (국가유산수리기술자 보수): written and interview',
+    '국가유산수리기술자(단청): 필기 · 면접': 'Heritage Repair Engineer, Dancheong (국가유산수리기술자 단청): written and interview',
+    '국가유산수리기술자(실측설계): 필기 · 면접': 'Heritage Repair Engineer, Survey and design (국가유산수리기술자 실측설계): written and interview',
+    '국가유산수리기술자(조경): 필기 · 면접': 'Heritage Repair Engineer, Landscape (국가유산수리기술자 조경): written and interview',
+    '국가유산수리기술자(보존과학): 필기 · 면접': 'Heritage Repair Engineer, Conservation science (국가유산수리기술자 보존과학): written and interview',
+    '국가유산수리기술자(식물보호): 필기 · 면접': 'Heritage Repair Engineer, Plant protection (국가유산수리기술자 식물보호): written and interview',
+    '국가유산수리기능자(대목수): 실기·면접 이론': 'Heritage Repair Craftsman, master carpenter (국가유산수리기능자 대목수): theory for the practical and interview',
+    '국가유산수리기능자(소목수): 실기·면접 이론': 'Heritage Repair Craftsman, joiner (국가유산수리기능자 소목수): theory for the practical and interview',
+    '국가유산수리기능자(가공석공): 실기·면접 이론': 'Heritage Repair Craftsman, stone dresser (국가유산수리기능자 가공석공): theory for the practical and interview',
+    '국가유산수리기능자(쌓기석공): 실기·면접 이론': 'Heritage Repair Craftsman, stone mason (국가유산수리기능자 쌓기석공): theory for the practical and interview',
+    '국가유산수리기능자(화공): 실기·면접 이론': 'Heritage Repair Craftsman, painter (국가유산수리기능자 화공): theory for the practical and interview',
+    '국가유산수리기능자(드잡이공): 실기·면접 이론': 'Heritage Repair Craftsman, structure leveller (국가유산수리기능자 드잡이공): theory for the practical and interview',
+    '국가유산수리기능자(번와와공): 실기·면접 이론': 'Heritage Repair Craftsman, roof tiler (국가유산수리기능자 번와와공): theory for the practical and interview',
+    '국가유산수리기능자(제작와공): 실기·면접 이론': 'Heritage Repair Craftsman, tile maker (국가유산수리기능자 제작와공): theory for the practical and interview',
+    '국가유산수리기능자(한식미장공): 실기·면접 이론': 'Heritage Repair Craftsman, traditional plasterer (국가유산수리기능자 한식미장공): theory for the practical and interview',
+    '국가유산수리기능자(철물공): 실기·면접 이론': 'Heritage Repair Craftsman, metal fittings maker (국가유산수리기능자 철물공): theory for the practical and interview',
+    '국가유산수리기능자(목조각공): 실기·면접 이론': 'Heritage Repair Craftsman, wood carver (국가유산수리기능자 목조각공): theory for the practical and interview',
+    '국가유산수리기능자(석조각공): 실기·면접 이론': 'Heritage Repair Craftsman, stone carver (국가유산수리기능자 석조각공): theory for the practical and interview',
+    '국가유산수리기능자(칠공): 실기·면접 이론': 'Heritage Repair Craftsman, lacquerer (국가유산수리기능자 칠공): theory for the practical and interview',
+    '국가유산수리기능자(도금공): 실기·면접 이론': 'Heritage Repair Craftsman, gilder (국가유산수리기능자 도금공): theory for the practical and interview',
+    '국가유산수리기능자(표구공): 실기·면접 이론': 'Heritage Repair Craftsman, mounter (국가유산수리기능자 표구공): theory for the practical and interview',
+    '국가유산수리기능자(조경공): 실기·면접 이론': 'Heritage Repair Craftsman, landscaper (국가유산수리기능자 조경공): theory for the practical and interview',
+    '국가유산수리기능자(세척공): 실기·면접 이론': 'Heritage Repair Craftsman, cleaner (국가유산수리기능자 세척공): theory for the practical and interview',
+    '국가유산수리기능자(훈증공): 실기·면접 이론': 'Heritage Repair Craftsman, fumigator (국가유산수리기능자 훈증공): theory for the practical and interview',
+    '국가유산수리기능자(보존처리공): 실기·면접 이론': 'Heritage Repair Craftsman, conservation technician (국가유산수리기능자 보존처리공): theory for the practical and interview',
+    '국가유산수리기능자(식물보호공): 실기·면접 이론': 'Heritage Repair Craftsman, plant protection worker (국가유산수리기능자 식물보호공): theory for the practical and interview',
+    '국가유산수리기능자(실측설계사보): 실기·면접 이론':
+      'Heritage Repair Craftsman, survey design assistant (국가유산수리기능자 실측설계사보): theory for the practical and interview',
+    '국가유산수리기능자(박제및표본제작공): 실기·면접 이론':
+      'Heritage Repair Craftsman, taxidermist and specimen maker (국가유산수리기능자 박제및표본제작공): theory for the practical and interview',
+    '국가유산수리기능자(온돌공): 실기·면접 이론': 'Heritage Repair Craftsman, ondol worker (국가유산수리기능자 온돌공): theory for the practical and interview',
+    '국가유산수리기능자(모사공): 실기·면접 이론': 'Heritage Repair Craftsman, replica painter (국가유산수리기능자 모사공): theory for the practical and interview',
+    '식품안전기사 필기·실기 학습': 'Study for the Korean Food Safety Engineer written and practical exams',
+    '식품안전기사: 필기 · 실기': 'Food Safety Engineer (식품안전기사): written and practical',
+    '필기 과목: 식품안전, 식품화학, 식품가공·공정공학, 식품미생물 및 생화학':
+      'Written subjects: food safety, food chemistry, food processing and process engineering, food microbiology and biochemistry',
+    '실기 과목: 식품안전관리 실무. 선택형과 계산형으로 복습하며 실제 필답형 시험과 다릅니다.':
+      'Practical subject: food safety management practice. Review is multiple choice and numeric, unlike the real written-answer exam.',
+    '개념 카드와 해설 있는 연습문제, 필기 모의시험(80문항·120분)': 'Concept cards, practice questions with explanations, and a written mock exam (80 questions, 120 minutes)',
+    '식품안전기사 필기·실기 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean Food Safety Engineer written and practical exams.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 식품 제조·위생 관리 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with HRD Korea or any other government agency or exam body. It does not guarantee a pass and is not guidance on food manufacturing or hygiene control, or legal advice.',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 식품안전기사 출제기준(2025.1.1~2027.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the Food Safety Engineer exam standard (1 January 2025 to 31 December 2027) published on HRD Korea Q-Net.',
+    'Q-Net 식품안전기사 시험정보': 'Q-Net: Food Safety Engineer exam information',
+    식품의약품안전처: 'Ministry of Food and Drug Safety',
+    '개념 설명과 연습문제, 해설은 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 법령과 식품공전, 식품첨가물공전은 시험일 기준 현행 원문을 함께 확인하세요.':
+      'Explanations, practice questions and answers are newly written from the exam standard and public material, and past exam questions are not reproduced. Also check the texts of the laws and the Korean food and food additive codes in force on your exam date.',
+    '식품안전기사의 필기와 실기를 다룹니다. 필기와 실기는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers the Food Safety Engineer written and practical exams. You can switch between them under Learning scope in Settings.',
+    '비공식 학습 앱이며 식품 제조·위생 관리 지침이나 법률 자문을 대신하지 않습니다. 현장에서는 현행 법령과 사업장 기준을 따르세요.':
+      'This is an unofficial study app and does not replace guidance on food manufacturing or hygiene control, or legal advice. At work, follow current law and your site standards.',
+    '농작업안전보건기사 필기·실기 학습': 'Study for the Korean Farm Work Safety and Health Engineer written and practical exams',
+    '농작업안전보건기사: 필기 · 실기': 'Farm Work Safety and Health Engineer (농작업안전보건기사): written and practical',
+    '필기 과목: 농작업과 안전보건교육, 농작업 안전관리, 농작업 보건관리, 농작업 안전생활':
+      'Written subjects: farm work and safety and health education, farm work safety management, farm work health management, safe living in farm work',
+    '실기 과목: 농작업안전보건실무. 선택형과 계산형으로 복습하며 실제 필답형 시험과 다릅니다.':
+      'Practical subject: farm work safety and health practice. Review is multiple choice and numeric, unlike the real written-answer exam.',
+    '농작업안전보건기사 필기·실기 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean Farm Work Safety and Health Engineer written and practical exams.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 농작업 안전 지침이나 진료, 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with HRD Korea or any other government agency or exam body. It does not guarantee a pass and is not farm work safety guidance, medical care or legal advice.',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 농작업안전보건기사 출제기준(2026.1.1~2030.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the Farm Work Safety and Health Engineer exam standard (1 January 2026 to 31 December 2030) published on HRD Korea Q-Net.',
+    'Q-Net 농작업안전보건기사 시험정보': 'Q-Net: Farm Work Safety and Health Engineer exam information',
+    '개념 설명과 연습문제, 해설은 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 법령과 고시는 시험일 기준 현행 원문을 함께 확인하세요.':
+      'Explanations, practice questions and answers are newly written from the exam standard and public material, and past exam questions are not reproduced. Also check the texts of the laws and public notices in force on your exam date.',
+    '농작업안전보건기사의 필기와 실기를 다룹니다. 필기와 실기는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers the Farm Work Safety and Health Engineer written and practical exams. You can switch between them under Learning scope in Settings.',
+    '비공식 학습 앱이며 응급처치 실습 교육이나 진료, 법률 자문을 대신하지 않습니다. 농기계와 농약은 제조사 설명서와 라벨을 따르고, 응급 상황에서는 119에 신고하세요.':
+      'This is an unofficial study app and does not replace hands-on first aid training, medical care or legal advice. Follow manufacturer manuals and labels for machinery and pesticides, and call 119 in an emergency in Korea.',
+    '국가유산수리기술자·수리기능자 학습': 'Study for the Korean Heritage Repair Engineer and Craftsman exams',
+    '수리기술자 필기는 선택형과 논술형, 면접은 예상 질문과 모범답안으로 공부합니다. 단청의 실기 작도는 다루지 않습니다.':
+      'Engineer written study covers multiple choice and essays, and interview study uses likely questions with model answers. The dancheong drawing test is not covered.',
+    '수리기능자는 실기와 면접에 필요한 이론을 다루며, 실제 작업 실습을 대신하지 않습니다.':
+      'Craftsman study covers the theory needed for the practical and interview, and does not replace hands-on training.',
+    '필기 선택형 모의시험(50문항·55분)은 보수·단청·실측설계·보존과학에서 제공합니다.':
+      'Multiple-choice mock exams (50 questions, 55 minutes) are available for repair, dancheong, survey and design, and conservation science.',
+    '국가유산수리기술자·수리기능자 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean Heritage Repair Engineer and Craftsman exams.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 국가유산청·한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 국가유산 수리 작업 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with the Korea Heritage Service, HRD Korea or any other government agency or exam body. It does not guarantee a pass and is not guidance for heritage repair work or legal advice.',
+    '시험 과목과 방법은 한국산업인력공단의 2027년도 제45회 국가유산수리기술자 시행계획 공고(제2026-232호)를 확인했습니다. 세부 출제기준이 공개되지 않은 과목은 기출 범위를 참고해 정리한 편집 분류입니다.':
+      'Engineer exam subjects and methods were checked against HRD Korea notice no. 2026-232 for the 45th exam in 2027. Where no detailed exam standard is published, the scope is our own arrangement based on past exam coverage.',
+    'Q-Net 국가유산수리기술자 시행공고': 'Q-Net: Heritage Repair Engineer exam notices',
+    국가유산청: 'Korea Heritage Service',
+    '개념 설명과 연습문제, 해설은 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 논술과 면접의 모범답안은 공식 채점기준이 아닙니다. 법령은 시험일 기준 현행 원문을 함께 확인하세요.':
+      'Explanations, practice questions and answers are newly written from public material, and past exam questions are not reproduced. Model answers for essays and interviews are not official marking criteria. Also check the texts of the laws in force on your exam date.',
+    '국가유산수리기술자 6개 분야와 국가유산수리기능자 24개 종목을 다룹니다. 응시할 종목과 시험은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers 6 Heritage Repair Engineer fields and 24 Heritage Repair Craftsman trades. You can change your field and exam under Learning scope in Settings.',
+    '비공식 학습 앱이며 국가유산 수리 작업 지침이나 법률 자문을 대신하지 않습니다. 현장 작업은 자격자의 감독 아래 관계 법령과 설계도서를 따르세요.':
+      'This is an unofficial study app and does not replace guidance for heritage repair work or legal advice. Do site work under qualified supervision and follow the applicable laws and design documents.',
+    '포켓 식품안전기사 서비스 이용약관': 'Pocket Food Safety Engineer Terms of Service',
+    '포켓 농작업안전보건기사 서비스 이용약관': 'Pocket Farm Safety Engineer Terms of Service',
+    '포켓 농작업안전보건기사': 'Pocket Farm Safety Engineer',
+    '포켓 농작업안전보건기사 · WhiteSheep Game Studio': 'Pocket Farm Safety Engineer · WhiteSheep Game Studio',
+    '포켓 농작업안전보건기사 · 지원 · WhiteSheep Game Studio': 'Pocket Farm Safety Engineer · Support · WhiteSheep Game Studio',
+    '포켓 농작업안전보건기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Farm Safety Engineer · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 농작업안전보건기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Farm Safety Engineer · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 농작업안전보건기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Farm Safety Engineer · Terms of Service · WhiteSheep Game Studio',
+    '포켓 국가유산수리기술자 서비스 이용약관': 'Pocket Heritage Repair Terms of Service',
     '위험물산업기사·위험물기능사·위험물기능장 필기·실기 학습': 'Study for the Korean hazardous materials qualifications, written and practical',
     '위험물산업기사: 필기 · 실기': 'Industrial Engineer Hazardous Material (위험물산업기사): written and practical',
     '위험물기능사: 필기 · 실기': 'Craftsman Hazardous Material (위험물기능사): written and practical',
@@ -4908,12 +5140,12 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 사서 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Librarian · Privacy Policy · WhiteSheep Game Studio',
     '포켓 사서 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Librarian · Sources and Terms of Use · WhiteSheep Game Studio',
     '포켓 사서 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Librarian · Terms of Service · WhiteSheep Game Studio',
-    '포켓 국가유산수리기술자': 'Pocket Heritage Repair Technician',
-    '포켓 국가유산수리기술자 · WhiteSheep Game Studio': 'Pocket Heritage Repair Technician · WhiteSheep Game Studio',
-    '포켓 국가유산수리기술자 · 지원 · WhiteSheep Game Studio': 'Pocket Heritage Repair Technician · Support · WhiteSheep Game Studio',
-    '포켓 국가유산수리기술자 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Heritage Repair Technician · Privacy Policy · WhiteSheep Game Studio',
-    '포켓 국가유산수리기술자 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Heritage Repair Technician · Sources and Terms of Use · WhiteSheep Game Studio',
-    '포켓 국가유산수리기술자 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Heritage Repair Technician · Terms of Service · WhiteSheep Game Studio',
+    '포켓 국가유산수리기술자': 'Pocket Heritage Repair',
+    '포켓 국가유산수리기술자 · WhiteSheep Game Studio': 'Pocket Heritage Repair · WhiteSheep Game Studio',
+    '포켓 국가유산수리기술자 · 지원 · WhiteSheep Game Studio': 'Pocket Heritage Repair · Support · WhiteSheep Game Studio',
+    '포켓 국가유산수리기술자 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Heritage Repair · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 국가유산수리기술자 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Heritage Repair · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 국가유산수리기술자 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Heritage Repair · Terms of Service · WhiteSheep Game Studio',
     '포켓 박물관및미술관준학예사': 'Pocket Associate Curator',
     '포켓 박물관및미술관준학예사 · WhiteSheep Game Studio': 'Pocket Associate Curator · WhiteSheep Game Studio',
     '포켓 박물관및미술관준학예사 · 지원 · WhiteSheep Game Studio': 'Pocket Associate Curator · Support · WhiteSheep Game Studio',
@@ -8254,7 +8486,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'Color Signal Terms of Service',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       'These terms describe the conditions for using Color Signal, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
-    '전체 61개': '61 total'
+    '전체 64개': '64 total'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
