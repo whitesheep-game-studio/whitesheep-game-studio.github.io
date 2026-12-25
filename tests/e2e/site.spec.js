@@ -37,7 +37,7 @@ test('language switching translates homepage and persists', async ({ page }) => 
 });
 test('app search and mobile layout', async ({ page }) => {
   await page.goto('/apps/');
-  await expect(page.locator('[data-app]')).toHaveCount(58);
+  await expect(page.locator('[data-app]')).toHaveCount(59);
   await page.locator('#app-search').fill('nothing-found-123');
   await expect(page.locator('[data-app]:visible')).toHaveCount(0);
   await page.locator('#app-search').fill('');
@@ -56,20 +56,20 @@ test('localized counts preserve filters and update in all three languages', asyn
   await page.locator('[data-language="en"]').click();
   await page.locator('#app-status').selectOption('출시 예정');
   await expect(page.locator('[data-app]:visible')).toHaveCount(12);
-  await expect(page.locator('#app-count')).toHaveText('31 / 58 total');
+  await expect(page.locator('#app-count')).toHaveText('32 / 59 total');
   await page.locator('#app-search').fill('no-match-ci');
-  await expect(page.locator('#app-count')).toHaveText('0 / 58 total');
+  await expect(page.locator('#app-count')).toHaveText('0 / 59 total');
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ja"]').click();
-  await expect(page.locator('#app-count')).toHaveText('全58件中0件');
+  await expect(page.locator('#app-count')).toHaveText('全59件中0件');
   await expect(page.locator('#app-search')).toHaveValue('no-match-ci');
   await page.locator('#app-search').fill('');
-  await expect(page.locator('#app-count')).toHaveText('全58件中31件');
+  await expect(page.locator('#app-count')).toHaveText('全59件中32件');
   await page.locator('#app-status').selectOption('출시');
   await expect(page.locator('[data-app]:visible')).toHaveCount(12);
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ko"]').click();
-  await expect(page.locator('#app-count')).toHaveText('27개 / 전체 58개');
+  await expect(page.locator('#app-count')).toHaveText('27개 / 전체 59개');
 });
 
 // Live on the App Store with ads from 1.1.0: these policies carry an update date instead of the pre-release notice.
