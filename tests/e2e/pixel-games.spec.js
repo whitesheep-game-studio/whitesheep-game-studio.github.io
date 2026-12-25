@@ -5,7 +5,8 @@ const games = {
   'tiny-train-station': { ko: '꼬마 기차역', ja: '小さな駅', en: 'Tiny Train Station' },
   'number-vault': { ko: '숫자 금고', ja: '数字の金庫', en: 'Number Vault' },
   'sock-pairs': { ko: '양말 짝꿍', ja: 'くつしたペア', en: 'Sock Pairs' },
-  'color-signal': { ko: '컬러 신호등', ja: 'カラー信号', en: 'Color Signal' }
+  'color-signal': { ko: '컬러 신호등', ja: 'カラー信号', en: 'Color Signal' },
+  'perfect-landing': { ko: '완벽한 착지', ja: 'ぴったり着陸', en: 'Perfect Landing' }
 };
 
 for (const [slug, names] of Object.entries(games)) {
