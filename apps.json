@@ -838,6 +838,17 @@
     "policy_status": "개인정보처리방침 · 2026-12-18"
   },
   {
+    "slug": "perfect-landing",
+    "name": "완벽한 착지",
+    "tagline": "띠에 닿는 순간 역추진!",
+    "description": "착륙선의 발이 띠에 닿을 때 눌러 화성에 살며시 내려앉는 픽셀 타이밍 게임.",
+    "category": "게임",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/perfect-landing/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-25"
+  },
+  {
     "slug": "pocket-fire",
     "name": "포켓 소방설비기사",
     "tagline": "소방설비기사·산업기사 필기와 실기 학습",

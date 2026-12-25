@@ -3989,6 +3989,41 @@ window.WHITESHEEP_TRANSLATIONS = {
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘양말 짝꿍’의 이용 조건을 안내합니다.':
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「くつしたペア」の利用条件を説明します。',
     '컬러 신호등': 'カラー信号',
+    '완벽한 착지': 'ぴったり着陸',
+    '완벽한 착지 · WhiteSheep Game Studio': 'ぴったり着陸 · WhiteSheep Game Studio',
+    '완벽한 착지 · 개인정보 안내 · WhiteSheep Game Studio': 'ぴったり着陸 · プライバシーポリシー · WhiteSheep Game Studio',
+    '완벽한 착지 · 지원 · WhiteSheep Game Studio': 'ぴったり着陸 · サポート · WhiteSheep Game Studio',
+    '완벽한 착지 · 출처·이용 조건 · WhiteSheep Game Studio': 'ぴったり着陸 · 出典・利用条件 · WhiteSheep Game Studio',
+    '완벽한 착지 · 서비스 이용약관 · WhiteSheep Game Studio': 'ぴったり着陸 · 利用規約 · WhiteSheep Game Studio',
+    '띠에 닿는 순간 역추진!': '帯に入ったら逆噴射！',
+    '착륙선의 발이 띠에 닿을 때 눌러 화성에 살며시 내려앉는 픽셀 타이밍 게임.': '着陸脚が帯に入ったらタップして火星にそっと着陸するドット絵のタイミングゲーム。',
+    '타이밍에 맞춰 역추진': 'タイミングよく逆噴射',
+    '착륙선의 발이 표시된 띠에 닿을 때 한 번 누릅니다. 너무 높은 곳에서 누르거나 늦으면 판이 끝납니다.':
+      '着陸脚が帯に入ったら1回タップします。高すぎる位置で押したり、遅れたりすると終了です。',
+    '점점 빨라지는 착륙': 'だんだん速くなる着陸',
+    '연속으로 성공할수록 낙하가 빨라지고 띠가 좁아집니다. 미션 6개는 차례로 열립니다.': '連続で成功するほど落下が速くなり、帯が狭くなります。6つのミッションは順に開きます。',
+    '초급·중급·고급을 연속 3회, 5회, 8회 성공하면 별을 모읍니다.': '初級・中級・上級で3回・5回・8回連続で成功すると星が集まります。',
+    '한국어·일본어·영어·스페인어·힌디어·중국어 간체·중국어 번체·포르투갈어(브라질)를 지원하며 게임 안에서 언어와 소리를 바꿀 수 있습니다.':
+      '韓国語・日本語・英語・スペイン語・ヒンディー語・簡体中文・繁体中文・ポルトガル語（ブラジル）に対応し、ゲーム内で言語とサウンドを変えられます。',
+    '완벽한 착지 아이콘': 'ぴったり着陸のアイコン',
+    '완벽한 착지 개인정보처리방침': 'ぴったり着陸 プライバシーポリシー',
+    '최종 갱신 2026년 12월 25일': '最終更新 2026年12月25日',
+    '앱 버전 1.0.0 (패키지 ID: com.whitesheep0601.perfectlanding)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
+      'アプリのバージョン1.0.0（パッケージID: com.whitesheep0601.perfectlanding）に適用します。運営者は초록지붕이층집（WhiteSheep Game Studio）です。',
+    '‘기록 제출’을 선택할 때만 일반 모드 최고 기록이 로그인한 Game Center 계정으로 Apple에 전송됩니다. 자동으로 보내지 않으며 미션과 오늘의 도전 기록은 보내지 않습니다.':
+      '「記録を送信」を選んだ場合にのみ、通常モードのベスト記録が、サインインしているGame CenterアカウントでAppleに送信されます。自動では送信せず、ミッションと今日のチャレンジの記録は送信しません。',
+    '최고 기록(일반 모드 연속 성공 횟수)': 'ベスト記録（通常モードの連続成功回数）',
+    '미션 진행 상태': 'ミッションの進行状況',
+    '완벽한 착지 지원': 'ぴったり着陸 サポート',
+    '완벽한 착지 출처와 이용 조건': 'ぴったり着陸 出典・利用条件',
+    'Pretendard, Pretendard JP, Noto Sans Devanagari, Fusion Pixel Font, Galmuri는 SIL Open Font License 1.1로 제공됩니다.':
+      'Pretendard、Pretendard JP、Noto Sans Devanagari、Fusion Pixel Font、GalmuriはSIL Open Font License 1.1で提供されています。',
+    배경음악: 'BGM',
+    'Scribe의 ‘Summer Park - 8bit tune (loop)’는 CC0 1.0으로 제공됩니다.': 'Scribeの「Summer Park - 8bit tune (loop)」はCC0 1.0で提供されています。',
+    '음원 페이지': '音源ページ',
+    '완벽한 착지 서비스 이용약관': 'ぴったり着陸 利用規約',
+    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘완벽한 착지’의 이용 조건을 안내합니다.':
+      '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「ぴったり着陸」の利用条件を説明します。',
     '컬러 신호등 · WhiteSheep Game Studio': 'カラー信号 · WhiteSheep Game Studio',
     '컬러 신호등 · 지원 · WhiteSheep Game Studio': 'カラー信号 · サポート · WhiteSheep Game Studio',
     '컬러 신호등 · 개인정보 안내 · WhiteSheep Game Studio': 'カラー信号 · プライバシーポリシー · WhiteSheep Game Studio',
@@ -8065,6 +8100,42 @@ window.WHITESHEEP_TRANSLATIONS = {
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘양말 짝꿍’의 이용 조건을 안내합니다.':
       'These terms describe the conditions for using Sock Pairs, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
     '컬러 신호등': 'Color Signal',
+    '완벽한 착지': 'Perfect Landing',
+    '완벽한 착지 · WhiteSheep Game Studio': 'Perfect Landing · WhiteSheep Game Studio',
+    '완벽한 착지 · 개인정보 안내 · WhiteSheep Game Studio': 'Perfect Landing · Privacy policy · WhiteSheep Game Studio',
+    '완벽한 착지 · 지원 · WhiteSheep Game Studio': 'Perfect Landing · Support · WhiteSheep Game Studio',
+    '완벽한 착지 · 출처·이용 조건 · WhiteSheep Game Studio': 'Perfect Landing · Sources and terms of use · WhiteSheep Game Studio',
+    '완벽한 착지 · 서비스 이용약관 · WhiteSheep Game Studio': 'Perfect Landing · Terms of service · WhiteSheep Game Studio',
+    '띠에 닿는 순간 역추진!': 'Brake when you reach the band!',
+    '착륙선의 발이 띠에 닿을 때 눌러 화성에 살며시 내려앉는 픽셀 타이밍 게임.': 'A pixel timing game: tap as the lander reaches the band and set down softly on Mars.',
+    '타이밍에 맞춰 역추진': 'Brake on time',
+    '착륙선의 발이 표시된 띠에 닿을 때 한 번 누릅니다. 너무 높은 곳에서 누르거나 늦으면 판이 끝납니다.':
+      'Tap once when the lander’s feet reach the marked band. Brake too high or too late and the round ends.',
+    '점점 빨라지는 착륙': 'Faster landings',
+    '연속으로 성공할수록 낙하가 빨라지고 띠가 좁아집니다. 미션 6개는 차례로 열립니다.':
+      'Each success in a row makes the fall faster and the band narrower. Six missions open one after another.',
+    '초급·중급·고급을 연속 3회, 5회, 8회 성공하면 별을 모읍니다.': 'Land 3, 5 or 8 times in a row on Easy, Normal or Hard to collect stars.',
+    '한국어·일본어·영어·스페인어·힌디어·중국어 간체·중국어 번체·포르투갈어(브라질)를 지원하며 게임 안에서 언어와 소리를 바꿀 수 있습니다.':
+      'Supports Korean, Japanese, English, Spanish, Hindi, Simplified Chinese, Traditional Chinese and Portuguese (Brazil), and you can change language and sound in the game.',
+    '완벽한 착지 아이콘': 'Perfect Landing icon',
+    '완벽한 착지 개인정보처리방침': 'Perfect Landing Privacy Policy',
+    '최종 갱신 2026년 12월 25일': 'Last updated December 25, 2026',
+    '앱 버전 1.0.0 (패키지 ID: com.whitesheep0601.perfectlanding)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
+      'Applies to app version 1.0.0 (package ID: com.whitesheep0601.perfectlanding). The operator is 초록지붕이층집 (WhiteSheep Game Studio).',
+    '‘기록 제출’을 선택할 때만 일반 모드 최고 기록이 로그인한 Game Center 계정으로 Apple에 전송됩니다. 자동으로 보내지 않으며 미션과 오늘의 도전 기록은 보내지 않습니다.':
+      'Your classic mode best is sent to Apple with your signed-in Game Center account only when you choose “Submit score”. Nothing is sent automatically, and mission and Daily challenge results are not sent.',
+    '최고 기록(일반 모드 연속 성공 횟수)': 'Best record (landings in a row in classic mode)',
+    '미션 진행 상태': 'Mission progress',
+    '완벽한 착지 지원': 'Perfect Landing Support',
+    '완벽한 착지 출처와 이용 조건': 'Perfect Landing Sources and Terms of Use',
+    'Pretendard, Pretendard JP, Noto Sans Devanagari, Fusion Pixel Font, Galmuri는 SIL Open Font License 1.1로 제공됩니다.':
+      'Pretendard, Pretendard JP, Noto Sans Devanagari, Fusion Pixel Font and Galmuri are provided under the SIL Open Font License 1.1.',
+    배경음악: 'Background music',
+    'Scribe의 ‘Summer Park - 8bit tune (loop)’는 CC0 1.0으로 제공됩니다.': '“Summer Park - 8bit tune (loop)” by Scribe is provided under CC0 1.0.',
+    '음원 페이지': 'Track page',
+    '완벽한 착지 서비스 이용약관': 'Perfect Landing Terms of Service',
+    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘완벽한 착지’의 이용 조건을 안내합니다.':
+      'These terms explain the conditions for using the game “Perfect Landing”, provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
     '컬러 신호등 · WhiteSheep Game Studio': 'Color Signal · WhiteSheep Game Studio',
     '컬러 신호등 · 지원 · WhiteSheep Game Studio': 'Color Signal · Support · WhiteSheep Game Studio',
     '컬러 신호등 · 개인정보 안내 · WhiteSheep Game Studio': 'Color Signal · Privacy policy · WhiteSheep Game Studio',
