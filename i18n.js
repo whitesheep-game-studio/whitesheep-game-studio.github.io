@@ -1,5 +1,29 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '위험물산업기사·위험물기능사·위험물기능장 필기·실기 학습': '韓国の危険物産業技士・技能士・技能長の筆記・実技学習',
+    '위험물산업기사: 필기 · 실기': '危険物産業技士（위험물산업기사）：筆記・実技',
+    '위험물기능사: 필기 · 실기': '危険物技能士（위험물기능사）：筆記・実技',
+    '위험물기능장: 필기 · 실기': '危険物技能長（위험물기능장）：筆記・実技',
+    '필기 과목: 물질의 물리·화학적 성질, 화재예방과 소화방법, 위험물의 성상 및 취급, 공업경영(기능장)':
+      '筆記科目：物質の物理・化学的性質、火災予防と消火方法、危険物の性状と取扱い、工業経営（技能長）',
+    '개념 카드와 해설 있는 연습문제, 필기 모의시험. 실기 문제는 선택형 복습이며 실제 필답형 시험과 다릅니다.':
+      '概念カードと解説付きの練習問題、筆記の模擬試験。実技の問題は選択式の復習で、実際の記述式試験とは異なります。',
+    '포켓 위험물산업기사 서비스 이용약관': 'ポケット危険物産業技士(韓国) サービス利用規約',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 위험물 취급·사고 대응 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国産業人力公団をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、危険物の取扱い・事故対応の指針や法律相談でもありません。',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 위험물산업기사·위험물기능사(2025~2029)와 위험물기능장(2025~2028) 출제기준을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国産業人力公団Q-Netで公開されている危険物産業技士・技能士（2025～2029）と技能長（2025～2028）の出題基準をもとに整理した編集分類です。',
+    '위험물산업기사·위험물기능사·위험물기능장 필기·실기 학습을 위한 비공식 학습 앱입니다.': '韓国の危険物系資格の筆記・実技を学ぶ非公式の学習アプリです。',
+    '위험물산업기사·기능사·기능장의 필기와 실기를 다룹니다. 응시할 자격과 시험은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '危険物産業技士・技能士・技能長の筆記と実技を扱います。受験する資格と試験は、設定の学習範囲で変更できます。',
+    '비공식 학습 앱이며 위험물 취급·사고 대응 지침이나 법률 자문을 대신하지 않습니다. 물질안전보건자료(MSDS), 제조사 자료와 사업장 절차를 따르세요.':
+      '非公式の学習アプリであり、危険物の取扱い・事故対応の指針や法律相談の代わりにはなりません。安全データシート(SDS)、メーカー資料、事業場の手順に従ってください。',
+    '포켓 위험물산업기사': 'ポケット危険物産業技士(韓国)',
+    '포켓 위험물산업기사 · WhiteSheep Game Studio': 'ポケット危険物産業技士(韓国) · WhiteSheep Game Studio',
+    '포켓 위험물산업기사 · 지원 · WhiteSheep Game Studio': 'ポケット危険物産業技士(韓国) · サポート · WhiteSheep Game Studio',
+    '포켓 위험물산업기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット危険物産業技士(韓国) · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 위험물산업기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット危険物産業技士(韓国) · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 위험물산업기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット危険物産業技士(韓国) · サービス利用規約 · WhiteSheep Game Studio',
     '승강기기사·승강기산업기사 필기 학습': '韓国の昇降機技士・昇降機産業技士の筆記学習',
     '승강기기사: 필기': '昇降機技士（승강기기사）：筆記',
     '승강기산업기사: 필기': '昇降機産業技士（승강기산업기사）：筆記',
@@ -4047,9 +4071,33 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'カラー信号 利用規約',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「カラー信号」の利用条件を説明します。',
-    '전체 59개': '全59件'
+    '전체 60개': '全60件'
   },
   en: {
+    '위험물산업기사·위험물기능사·위험물기능장 필기·실기 학습': 'Study for the Korean hazardous materials qualifications, written and practical',
+    '위험물산업기사: 필기 · 실기': 'Industrial Engineer Hazardous Material (위험물산업기사): written and practical',
+    '위험물기능사: 필기 · 실기': 'Craftsman Hazardous Material (위험물기능사): written and practical',
+    '위험물기능장: 필기 · 실기': 'Master Craftsman Hazardous Material (위험물기능장): written and practical',
+    '필기 과목: 물질의 물리·화학적 성질, 화재예방과 소화방법, 위험물의 성상 및 취급, 공업경영(기능장)':
+      'Written subjects: physical and chemical properties, fire prevention and extinction, properties and handling of hazardous materials, and industrial management (master craftsman)',
+    '개념 카드와 해설 있는 연습문제, 필기 모의시험. 실기 문제는 선택형 복습이며 실제 필답형 시험과 다릅니다.':
+      'Concept cards, practice questions with explanations and written mock exams. Practical questions are multiple-choice review; the real practical exam requires written answers.',
+    '포켓 위험물산업기사 서비스 이용약관': 'Pocket Hazardous Materials Terms of Service',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 위험물 취급·사고 대응 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with HRD Korea or any other government agency or exam body. It does not guarantee a pass and is not guidance on handling hazardous materials or responding to incidents, or legal advice.',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 위험물산업기사·위험물기능사(2025~2029)와 위험물기능장(2025~2028) 출제기준을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the exam standards published on HRD Korea Q-Net for the Industrial Engineer and Craftsman (2025 to 2029) and Master Craftsman (2025 to 2028) qualifications.',
+    '위험물산업기사·위험물기능사·위험물기능장 필기·실기 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean hazardous materials qualifications.',
+    '위험물산업기사·기능사·기능장의 필기와 실기를 다룹니다. 응시할 자격과 시험은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers the written and practical exams for the three hazardous materials qualifications. You can change your qualification and exam under Learning scope in Settings.',
+    '비공식 학습 앱이며 위험물 취급·사고 대응 지침이나 법률 자문을 대신하지 않습니다. 물질안전보건자료(MSDS), 제조사 자료와 사업장 절차를 따르세요.':
+      'This is an unofficial study app and does not replace guidance on handling hazardous materials or responding to incidents, or legal advice. Follow safety data sheets, manufacturer documents and site procedures.',
+    '포켓 위험물산업기사': 'Pocket Hazardous Materials',
+    '포켓 위험물산업기사 · WhiteSheep Game Studio': 'Pocket Hazardous Materials · WhiteSheep Game Studio',
+    '포켓 위험물산업기사 · 지원 · WhiteSheep Game Studio': 'Pocket Hazardous Materials · Support · WhiteSheep Game Studio',
+    '포켓 위험물산업기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Hazardous Materials · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 위험물산업기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Hazardous Materials · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 위험물산업기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Hazardous Materials · Terms of Service · WhiteSheep Game Studio',
     '승강기기사·승강기산업기사 필기 학습': 'Study for the Korean Elevator Engineer and Elevator Industrial Engineer written exams',
     '승강기기사: 필기': 'Elevator Engineer (승강기기사): written',
     '승강기산업기사: 필기': 'Elevator Industrial Engineer (승강기산업기사): written',
@@ -8157,7 +8205,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'Color Signal Terms of Service',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       'These terms describe the conditions for using Color Signal, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
-    '전체 59개': '59 total'
+    '전체 60개': '60 total'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
