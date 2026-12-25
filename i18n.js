@@ -3990,6 +3990,30 @@ window.WHITESHEEP_TRANSLATIONS = {
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「くつしたペア」の利用条件を説明します。',
     '컬러 신호등': 'カラー信号',
     '완벽한 착지': 'ぴったり着陸',
+    '달빛 낚시': '月夜の釣り',
+    '달빛 낚시 · WhiteSheep Game Studio': '月夜の釣り · WhiteSheep Game Studio',
+    '달빛 낚시 · 개인정보 안내 · WhiteSheep Game Studio': '月夜の釣り · プライバシーポリシー · WhiteSheep Game Studio',
+    '달빛 낚시 · 지원 · WhiteSheep Game Studio': '月夜の釣り · サポート · WhiteSheep Game Studio',
+    '달빛 낚시 · 출처·이용 조건 · WhiteSheep Game Studio': '月夜の釣り · 出典・利用条件 · WhiteSheep Game Studio',
+    '달빛 낚시 · 서비스 이용약관 · WhiteSheep Game Studio': '月夜の釣り · 利用規約 · WhiteSheep Game Studio',
+    '달빛 낚시 아이콘': '月夜の釣りのアイコン',
+    '달빛 낚시 개인정보처리방침': '月夜の釣り プライバシーポリシー',
+    '앱 버전 1.0.0 (패키지 ID: com.whitesheep0601.moonlightfishing)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
+      'アプリのバージョン1.0.0（パッケージID: com.whitesheep0601.moonlightfishing）に適用します。運営者は초록지붕이층집（WhiteSheep Game Studio）です。',
+    '달빛 낚시 지원': '月夜の釣り サポート',
+    '달빛 낚시 출처와 이용 조건': '月夜の釣り 出典・利用条件',
+    '달빛 낚시 서비스 이용약관': '月夜の釣り 利用規約',
+    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘달빛 낚시’의 이용 조건을 안내합니다.':
+      '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「月夜の釣り」の利用条件を説明します。',
+    '찌가 잠기면 당겨요!': '浮きが沈んだら引こう！',
+    '달이 뜬 호숫가에서 찌가 잠기는 순간을 맞춰 물고기를 낚는 픽셀 타이밍 게임.': '月夜の湖で、浮きが沈む瞬間を狙って魚を釣るドット絵のタイミングゲーム。',
+    '찌가 잠기면 당기기': '浮きが沈んだら引く',
+    '찌가 잠길 때까지 기다렸다가 한 번 누릅니다. 너무 일찍 누르거나 늦으면 판이 끝납니다.': '浮きが沈むまで待って1回タップします。早すぎたり遅れたりすると終了です。',
+    '노란 띠에서 끌어올리기': '黄色い帯で釣り上げる',
+    '물고기가 노란 띠에 왔을 때 한 번 더 누릅니다. 일반 모드는 연속으로 낚을수록 빨라지고, 미션 6개는 차례로 열립니다.':
+      '魚が黄色い帯に来たらもう1回タップします。通常モードでは連続で釣るほど速くなり、6つのミッションは順に開きます。',
+    '최고 기록(일반 모드 연속으로 낚은 횟수)': 'ベスト記録（通常モードで連続して釣った回数）',
+    'SubspaceAudio의 ‘Peaceful Days’(JRPG Pack 4 Calm)는 CC0 1.0으로 제공됩니다.': 'SubspaceAudioの「Peaceful Days」（JRPG Pack 4 Calm）はCC0 1.0で提供されています。',
     '완벽한 착지 · WhiteSheep Game Studio': 'ぴったり着陸 · WhiteSheep Game Studio',
     '완벽한 착지 · 개인정보 안내 · WhiteSheep Game Studio': 'ぴったり着陸 · プライバシーポリシー · WhiteSheep Game Studio',
     '완벽한 착지 · 지원 · WhiteSheep Game Studio': 'ぴったり着陸 · サポート · WhiteSheep Game Studio',
@@ -4047,7 +4071,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'カラー信号 利用規約',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「カラー信号」の利用条件を説明します。',
-    '전체 59개': '全59件'
+    '전체 60개': '全60件'
   },
   en: {
     '승강기기사·승강기산업기사 필기 학습': 'Study for the Korean Elevator Engineer and Elevator Industrial Engineer written exams',
@@ -8100,6 +8124,31 @@ window.WHITESHEEP_TRANSLATIONS = {
       'These terms describe the conditions for using Sock Pairs, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
     '컬러 신호등': 'Color Signal',
     '완벽한 착지': 'Perfect Landing',
+    '달빛 낚시': 'Moonlight Fishing',
+    '달빛 낚시 · WhiteSheep Game Studio': 'Moonlight Fishing · WhiteSheep Game Studio',
+    '달빛 낚시 · 개인정보 안내 · WhiteSheep Game Studio': 'Moonlight Fishing · Privacy policy · WhiteSheep Game Studio',
+    '달빛 낚시 · 지원 · WhiteSheep Game Studio': 'Moonlight Fishing · Support · WhiteSheep Game Studio',
+    '달빛 낚시 · 출처·이용 조건 · WhiteSheep Game Studio': 'Moonlight Fishing · Sources and terms of use · WhiteSheep Game Studio',
+    '달빛 낚시 · 서비스 이용약관 · WhiteSheep Game Studio': 'Moonlight Fishing · Terms of service · WhiteSheep Game Studio',
+    '달빛 낚시 아이콘': 'Moonlight Fishing icon',
+    '달빛 낚시 개인정보처리방침': 'Moonlight Fishing Privacy Policy',
+    '앱 버전 1.0.0 (패키지 ID: com.whitesheep0601.moonlightfishing)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
+      'Applies to app version 1.0.0 (package ID: com.whitesheep0601.moonlightfishing). The operator is 초록지붕이층집 (WhiteSheep Game Studio).',
+    '달빛 낚시 지원': 'Moonlight Fishing Support',
+    '달빛 낚시 출처와 이용 조건': 'Moonlight Fishing Sources and Terms of Use',
+    '달빛 낚시 서비스 이용약관': 'Moonlight Fishing Terms of Service',
+    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘달빛 낚시’의 이용 조건을 안내합니다.':
+      'These terms explain the conditions for using the game “Moonlight Fishing”, provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
+    '찌가 잠기면 당겨요!': 'Pull when the float sinks!',
+    '달이 뜬 호숫가에서 찌가 잠기는 순간을 맞춰 물고기를 낚는 픽셀 타이밍 게임.': 'A pixel timing game: catch fish at a moonlit lake by pulling the moment the float sinks.',
+    '찌가 잠기면 당기기': 'Pull when it sinks',
+    '찌가 잠길 때까지 기다렸다가 한 번 누릅니다. 너무 일찍 누르거나 늦으면 판이 끝납니다.':
+      'Wait until the float sinks, then tap once. Pull too early or too late and the round ends.',
+    '노란 띠에서 끌어올리기': 'Reel in over the gold stripe',
+    '물고기가 노란 띠에 왔을 때 한 번 더 누릅니다. 일반 모드는 연속으로 낚을수록 빨라지고, 미션 6개는 차례로 열립니다.':
+      'Tap again when the fish is over the gold stripe. In classic mode it gets faster as your streak grows, and six missions open one after another.',
+    '최고 기록(일반 모드 연속으로 낚은 횟수)': 'Best record (catches in a row in classic mode)',
+    'SubspaceAudio의 ‘Peaceful Days’(JRPG Pack 4 Calm)는 CC0 1.0으로 제공됩니다.': '“Peaceful Days” (JRPG Pack 4 Calm) by SubspaceAudio is provided under CC0 1.0.',
     '완벽한 착지 · WhiteSheep Game Studio': 'Perfect Landing · WhiteSheep Game Studio',
     '완벽한 착지 · 개인정보 안내 · WhiteSheep Game Studio': 'Perfect Landing · Privacy policy · WhiteSheep Game Studio',
     '완벽한 착지 · 지원 · WhiteSheep Game Studio': 'Perfect Landing · Support · WhiteSheep Game Studio',
@@ -8157,7 +8206,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'Color Signal Terms of Service',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       'These terms describe the conditions for using Color Signal, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
-    '전체 59개': '59 total'
+    '전체 60개': '60 total'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
