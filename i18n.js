@@ -1,5 +1,24 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '승강기기사·승강기산업기사 필기 학습': '韓国の昇降機技士・昇降機産業技士の筆記学習',
+    '승강기기사: 필기': '昇降機技士（승강기기사）：筆記',
+    '승강기산업기사: 필기': '昇降機産業技士（승강기산업기사）：筆記',
+    '필기 과목: 승강기개론, 승강기설계, 일반기계공학, 전기제어공학': '筆記科目：昇降機概論、昇降機設計、一般機械工学、電気制御工学',
+    '개념 카드와 해설 있는 연습문제, 필기 모의시험. 승강기기능사와 실기시험은 다루지 않습니다.':
+      '概念カードと解説付きの練習問題、筆記の模擬試験。昇降機技能士と実技試験は扱いません。',
+    '학습 진도와 풀이 기록, 북마크, 마지막 학습 위치, 표시 언어와 화면 설정은 해당 기능을 사용할 때 기기에 저장됩니다. 계정 없이 이용하며 스튜디오는 기기의 학습 기록을 원격으로 조회하거나 복구할 수 없습니다.':
+      '学習の進み具合と解答記録、ブックマーク、最後の学習位置、表示言語と画面の設定は、その機能を使うときに端末に保存されます。アカウントなしで利用でき、スタジオが端末の学習記録を遠隔で閲覧・復元することはできません。',
+    '승강기기사·승강기산업기사 필기 학습을 위한 비공식 학습 앱입니다.': '韓国の昇降機技士・昇降機産業技士の筆記を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 승강기 설계·검사·정비나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国産業人力公団をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、昇降機の設計・検査・整備や法律相談でもありません。',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 승강기기사·승강기산업기사 필기 출제기준(2024~2028)을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国産業人力公団Q-Netで公開されている昇降機技士・昇降機産業技士の筆記出題基準（2024～2028）をもとに整理した編集分類です。',
+    '승강기기사와 승강기산업기사의 필기를 다룹니다. 응시할 자격은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '昇降機技士と昇降機産業技士の筆記を扱います。受験する資格は、設定の学習範囲で変更できます。',
+    '비공식 학습 앱이며 승강기 설계·검사·정비나 법률 자문을 대신하지 않습니다. 현장 작업은 제조사 지침과 사업장 절차를 따르세요.':
+      '非公式の学習アプリであり、昇降機の設計・検査・整備や法律相談の代わりにはなりません。現場作業はメーカーの指示と事業場の手順に従ってください。',
+    '포켓 승강기기사 서비스 이용약관': 'ポケット昇降機技士(韓国) サービス利用規約',
+    '최종 갱신 2026년 12월 25일': '最終更新 2026年12月25日',
     '화공기사·정밀화학기사·화학분석기사·화학분석기능사·화공기술사 학습': '韓国の化工技士・精密化学技士・化学分析技士・化学分析技能士・化工技術士の学習',
     '화공기사: 필기 · 실기': '化工技士（화공기사）：筆記・実技',
     '정밀화학기사: 필기 · 실기': '精密化学技士（정밀화학기사）：筆記・実技',
@@ -1398,12 +1417,12 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 신재생에너지발전설비기사(태양광) · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット新再生エネルギー発電設備技師（太陽光） · 出典・利用条件 · WhiteSheep Game Studio',
     '포켓 신재생에너지발전설비기사(태양광) · 서비스 이용약관 · WhiteSheep Game Studio':
       'ポケット新再生エネルギー発電設備技師（太陽光） · サービス利用規約 · WhiteSheep Game Studio',
-    '포켓 승강기기사': 'ポケット昇降機技師',
-    '포켓 승강기기사 · WhiteSheep Game Studio': 'ポケット昇降機技師 · WhiteSheep Game Studio',
-    '포켓 승강기기사 · 지원 · WhiteSheep Game Studio': 'ポケット昇降機技師 · サポート · WhiteSheep Game Studio',
-    '포켓 승강기기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット昇降機技師 · プライバシーポリシー · WhiteSheep Game Studio',
-    '포켓 승강기기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット昇降機技師 · 出典・利用条件 · WhiteSheep Game Studio',
-    '포켓 승강기기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット昇降機技師 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 승강기기사': 'ポケット昇降機技士(韓国)',
+    '포켓 승강기기사 · WhiteSheep Game Studio': 'ポケット昇降機技士(韓国) · WhiteSheep Game Studio',
+    '포켓 승강기기사 · 지원 · WhiteSheep Game Studio': 'ポケット昇降機技士(韓国) · サポート · WhiteSheep Game Studio',
+    '포켓 승강기기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット昇降機技士(韓国) · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 승강기기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット昇降機技士(韓国) · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 승강기기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット昇降機技士(韓国) · サービス利用規約 · WhiteSheep Game Studio',
     '포켓 자동화설비산업기사': 'ポケット自動化設備産業技師',
     '포켓 자동화설비산업기사 · WhiteSheep Game Studio': 'ポケット自動化設備産業技師 · WhiteSheep Game Studio',
     '포켓 자동화설비산업기사 · 지원 · WhiteSheep Game Studio': 'ポケット自動化設備産業技師 · サポート · WhiteSheep Game Studio',
@@ -3994,9 +4013,29 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'カラー信号 利用規約',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「カラー信号」の利用条件を説明します。',
-    '전체 57개': '全57件'
+    '전체 58개': '全58件'
   },
   en: {
+    '승강기기사·승강기산업기사 필기 학습': 'Study for the Korean Elevator Engineer and Elevator Industrial Engineer written exams',
+    '승강기기사: 필기': 'Elevator Engineer (승강기기사): written',
+    '승강기산업기사: 필기': 'Elevator Industrial Engineer (승강기산업기사): written',
+    '필기 과목: 승강기개론, 승강기설계, 일반기계공학, 전기제어공학':
+      'Written subjects: introduction to lifts, lift design, general mechanical engineering, and electrical control engineering',
+    '개념 카드와 해설 있는 연습문제, 필기 모의시험. 승강기기능사와 실기시험은 다루지 않습니다.':
+      'Concept cards, practice questions with explanations and written mock exams. The craftsman exam and practical exams are not covered.',
+    '학습 진도와 풀이 기록, 북마크, 마지막 학습 위치, 표시 언어와 화면 설정은 해당 기능을 사용할 때 기기에 저장됩니다. 계정 없이 이용하며 스튜디오는 기기의 학습 기록을 원격으로 조회하거나 복구할 수 없습니다.':
+      'Progress, answer history, bookmarks, your last position, display language and screen settings are stored on your device when you use those features. No account is needed, and the studio cannot view or restore your records remotely.',
+    '승강기기사·승강기산업기사 필기 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean Elevator Engineer and Elevator Industrial Engineer written exams.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 승강기 설계·검사·정비나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with HRD Korea or any other government agency or exam body. It does not guarantee a pass and is not guidance on lift design, inspection or maintenance, or legal advice.',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 승강기기사·승강기산업기사 필기 출제기준(2024~2028)을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the written exam standards (2024 to 2028) for the two qualifications published on HRD Korea Q-Net.',
+    '승강기기사와 승강기산업기사의 필기를 다룹니다. 응시할 자격은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers the written exams for Elevator Engineer and Elevator Industrial Engineer. You can change your qualification under Learning scope in Settings.',
+    '비공식 학습 앱이며 승강기 설계·검사·정비나 법률 자문을 대신하지 않습니다. 현장 작업은 제조사 지침과 사업장 절차를 따르세요.':
+      'This is an unofficial study app and does not replace professional guidance on lift design, inspection or maintenance, or legal advice. Follow manufacturer instructions and site procedures for field work.',
+    '포켓 승강기기사 서비스 이용약관': 'Pocket Elevator Engineer Terms of Service',
+    '최종 갱신 2026년 12월 25일': 'Last updated 25 December 2026',
     '화공기사·정밀화학기사·화학분석기사·화학분석기능사·화공기술사 학습': 'Study for the Korean chemical engineering and chemical analysis qualifications',
     '화공기사: 필기 · 실기': 'Chemical Engineer (화공기사): written and practical',
     '정밀화학기사: 필기 · 실기': 'Fine Chemical Engineer (정밀화학기사): written and practical',
@@ -8049,7 +8088,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'Color Signal Terms of Service',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       'These terms describe the conditions for using Color Signal, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
-    '전체 57개': '57 total'
+    '전체 58개': '58 total'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */

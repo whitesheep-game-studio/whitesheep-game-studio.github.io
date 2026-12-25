@@ -1136,14 +1136,6 @@
     "status": "draft"
   },
   {
-    "slug": "pocket-elevator",
-    "app_id": "app-187",
-    "name": "포켓 승강기기사",
-    "application_id": "com.whitesheep0601.pocketelevator",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
     "slug": "pocket-automation-control",
     "app_id": "app-188",
     "name": "포켓 자동화설비산업기사",
