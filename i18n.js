@@ -4007,7 +4007,6 @@ window.WHITESHEEP_TRANSLATIONS = {
       '韓国語・日本語・英語・スペイン語・ヒンディー語・簡体中文・繁体中文・ポルトガル語（ブラジル）に対応し、ゲーム内で言語とサウンドを変えられます。',
     '완벽한 착지 아이콘': 'ぴったり着陸のアイコン',
     '완벽한 착지 개인정보처리방침': 'ぴったり着陸 プライバシーポリシー',
-    '최종 갱신 2026년 12월 25일': '最終更新 2026年12月25日',
     '앱 버전 1.0.0 (패키지 ID: com.whitesheep0601.perfectlanding)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
       'アプリのバージョン1.0.0（パッケージID: com.whitesheep0601.perfectlanding）に適用します。運営者は초록지붕이층집（WhiteSheep Game Studio）です。',
     '‘기록 제출’을 선택할 때만 일반 모드 최고 기록이 로그인한 Game Center 계정으로 Apple에 전송됩니다. 자동으로 보내지 않으며 미션과 오늘의 도전 기록은 보내지 않습니다.':
@@ -4048,7 +4047,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'カラー信号 利用規約',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「カラー信号」の利用条件を説明します。',
-    '전체 58개': '全58件'
+    '전체 59개': '全59件'
   },
   en: {
     '승강기기사·승강기산업기사 필기 학습': 'Study for the Korean Elevator Engineer and Elevator Industrial Engineer written exams',
@@ -8119,7 +8118,6 @@ window.WHITESHEEP_TRANSLATIONS = {
       'Supports Korean, Japanese, English, Spanish, Hindi, Simplified Chinese, Traditional Chinese and Portuguese (Brazil), and you can change language and sound in the game.',
     '완벽한 착지 아이콘': 'Perfect Landing icon',
     '완벽한 착지 개인정보처리방침': 'Perfect Landing Privacy Policy',
-    '최종 갱신 2026년 12월 25일': 'Last updated December 25, 2026',
     '앱 버전 1.0.0 (패키지 ID: com.whitesheep0601.perfectlanding)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
       'Applies to app version 1.0.0 (package ID: com.whitesheep0601.perfectlanding). The operator is 초록지붕이층집 (WhiteSheep Game Studio).',
     '‘기록 제출’을 선택할 때만 일반 모드 최고 기록이 로그인한 Game Center 계정으로 Apple에 전송됩니다. 자동으로 보내지 않으며 미션과 오늘의 도전 기록은 보내지 않습니다.':
@@ -8159,7 +8157,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'Color Signal Terms of Service',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       'These terms describe the conditions for using Color Signal, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
-    '전체 58개': '58 total'
+    '전체 59개': '59 total'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
