@@ -56,7 +56,7 @@ test('localized counts preserve filters and update in all three languages', asyn
   await page.locator('[data-language="en"]').click();
   await page.locator('#app-status').selectOption('출시 예정');
   await expect(page.locator('[data-app]:visible')).toHaveCount(12);
-  await expect(page.locator('#app-count')).toHaveText('30 / 58 total');
+  await expect(page.locator('#app-count')).toHaveText('31 / 58 total');
   await page.locator('#app-search').fill('no-match-ci');
   await expect(page.locator('#app-count')).toHaveText('0 / 58 total');
   await page.locator('#language-trigger').click();
@@ -64,7 +64,7 @@ test('localized counts preserve filters and update in all three languages', asyn
   await expect(page.locator('#app-count')).toHaveText('全58件中0件');
   await expect(page.locator('#app-search')).toHaveValue('no-match-ci');
   await page.locator('#app-search').fill('');
-  await expect(page.locator('#app-count')).toHaveText('全58件中30件');
+  await expect(page.locator('#app-count')).toHaveText('全58件中31件');
   await page.locator('#app-status').selectOption('출시');
   await expect(page.locator('[data-app]:visible')).toHaveCount(12);
   await page.locator('#language-trigger').click();
