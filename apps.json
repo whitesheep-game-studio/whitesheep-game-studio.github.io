@@ -860,5 +860,17 @@
     "icon": "/assets/pocket-chemical/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-24",
     "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-elevator",
+    "name": "포켓 승강기기사",
+    "tagline": "승강기기사·승강기산업기사 필기 학습",
+    "description": "승강기기사·승강기산업기사 필기 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/pocket-elevator/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-25",
+    "status_label": "출시 예정"
   }
 ]
