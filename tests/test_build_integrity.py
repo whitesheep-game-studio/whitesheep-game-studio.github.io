@@ -64,10 +64,14 @@ class BuildIntegrityTests(unittest.TestCase):
         self.assertGreater(len(pages), 0)
         for page in pages:
             references = Assets(page.read_text(encoding="utf-8")).refs
-            self.assertEqual(len(references), 3, page)
+            # Banner targets (/go/, /japanese/<language>/) are static per language: stylesheet only, no script.
+            parts = page.relative_to(self.output).parts
+            static = parts[0] == 'go' or (parts[0] == 'japanese' and len(parts) == 3)
+            expected = 1 if static else 3
+            self.assertEqual(len(references), expected, page)
             self.assertEqual(
                 {urlsplit(url).path for url, _ in references},
-                {"/style.css", "/directory.js", "/i18n.js"},
+                {"/style.css"} if static else {"/style.css", "/directory.js", "/i18n.js"},
             )
             for url, integrity in references:
                 with self.subTest(page=page.relative_to(self.output), url=url):

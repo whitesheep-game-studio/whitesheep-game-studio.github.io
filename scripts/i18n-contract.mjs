@@ -105,7 +105,7 @@ export function collectGaps(directory, { dictionaries }) {
     const page = relative(directory, path).replaceAll('\\', '/');
     // /go/ pages are authored once per language, so their Korean text is not a fallback.
     // tests/test_go_pages.py checks their eight languages instead.
-    if (page.startsWith('go/')) continue;
+    if (page.startsWith('go/') || /^japanese\/[^/]+\//.test(page)) continue;
     const dom = new JSDOM(readFileSync(path, 'utf8'));
     const document = dom.window.document;
     const walker = document.createTreeWalker(document.body, dom.window.NodeFilter.SHOW_TEXT);

@@ -178,7 +178,7 @@ FOX_GAMES=(
 def fox_page(apps):
     """Series page inside the site; the eight-language banner target is /go/fox/."""
     registry={app['slug']:app for app in apps}
-    cards=''.join(f'<article class="japanese-app"><div class="japanese-app-heading"><img src="{escape(registry[slug]["icon"])}" alt="" width="64" height="64"><div><h2>{escape(registry[slug]["name"])}</h2></div></div><p class="japanese-description">{summary}</p><p><a class="button" href="https://apps.apple.com/app/id{app_id}">App Store에서 받기</a></p></article>' for slug,app_id,summary in FOX_GAMES)
+    cards=''.join(f'<article class="japanese-app"><div class="japanese-app-heading"><img src="{escape(registry[slug]["icon"])}" alt="" width="64" height="64"><div><h2 id="fox-{slug}">{escape(registry[slug]["name"])}</h2></div></div><p class="japanese-description">{summary}</p>{store_tiles([("iOS",f"https://apps.apple.com/app/id{app_id}")],f"fox-{slug}")}</article>' for slug,app_id,summary in FOX_GAMES)
     body=('<section class="japanese-intro"><p class="eyebrow">WhiteSheep · Mori</p><h1>여우 모리 게임 시리즈</h1>'
           '<p class="lead">여우 모리와 함께하는 작은 게임 100개를 목표로, 하나씩 만들고 있습니다.</p></section>'
           f'<div class="japanese-apps">{cards}</div><p class="qr-hint">지금 받을 수 있는 게임만 표시합니다. 한국·일본·미국 App Store에서 받을 수 있습니다.</p>')
@@ -191,7 +191,7 @@ def japanese_page(apps):
     for slug in JAPANESE_APPS:
         app=registry[slug]
         downloads=[]
-        for store,key,badge,label in [('ios','app_store_url','app-store.svg','App Store에서 다운로드'),('android','play_store_url','google-play-official.png','Google Play에서 다운로드')]:
+        for store,key,platform,label in [('ios','app_store_url','iOS','App Store에서 다운로드'),('android','play_store_url','Android','Google Play에서 다운로드')]:
             url=app.get(key)
             if url:
                 public_store_url(url,store)
@@ -203,13 +203,21 @@ def japanese_page(apps):
                 codes={language:qr_asset(target) for language,target in targets.items()}
                 sources=''.join(f' data-src-{language}="{path}"' for language,path in codes.items())
                 qr_html=f'<img class="download-qr" src="{codes["ko"]}"{sources} alt="" width="160" height="160">' if codes['ko'] else ''
-                downloads.append(f'<a class="download-option" href="{escape(url)}"{hrefs}>{qr_html}<img class="download-badge" src="/assets/badges/{badge}" alt="{label}" width="150" height="50"></a>')
+                downloads.append(f'<a class="download-option" href="{escape(url)}"{hrefs}>{qr_html}<span class="store-pill" role="img" aria-label="{label}">{STORE_ICONS[platform]}{platform}</span></a>')
             else:
                 pending='다운로드 예정' if slug=='jgrammar' else '출시 예정'
                 downloads.append(f'<div class="download-option download-pending" aria-disabled="true"><div class="pending-platform">{"iOS" if store=="ios" else "Android"}<span>{pending}</span></div></div>')
         cards.append(f'<article class="japanese-app" data-japanese-app="{slug}"><div class="japanese-app-heading"><img src="{escape(app["icon"])}" alt="" width="64" height="64"><div><h2>{escape(app["name"])}</h2></div></div><p class="japanese-description">{escape(app["description"])}</p><div class="download-options">{"".join(downloads)}</div></article>')
     body='<section class="japanese-intro"><p class="eyebrow">WhiteSheep · Japanese</p><h1>일상을 채우는 작은 배움</h1><p class="lead">매일 한 장씩, 일본어에 가까워지는 시간.</p></section><div class="japanese-apps">'+''.join(cards)+'</div><p class="qr-hint">휴대폰에서는 배지를 누르고, PC에서는 QR을 스캔하세요.</p>'
     write_page('japanese','칸지결·문법결 다운로드',body,landing=('매일 한 장씩, 일본어에 가까워지는 시간.', '/assets/japanese/share.png', 'summary_large_image'))
+    # The five languages the site dictionary does not carry have their own static copies.
+    extra=''.join(f'<a href="/japanese/{code}/" hreflang="{code}" lang="{code}">{escape(label)}</a>' for code,label in go_data()['languages'].items() if code not in ('ko',*LOCALIZED_LANGUAGES))
+    page=OUT/'japanese'/'index.html'
+    doc=page.read_text(encoding='utf-8')
+    marker='<span class="language-check"></span></button></div></div></header>'
+    if marker not in doc:
+        raise ValueError('Language menu markup changed; update japanese_page')
+    page.write_text(doc.replace(marker,marker.replace('</button></div></div></header>','</button>'+extra+'</div></div></header>'),1),encoding='utf-8',newline='\n')
 
 
 def store_badge(url,image,label,localized=None):
@@ -386,49 +394,94 @@ def app_help_pages(registered_slugs):
     return routes
 
 
+STORE_ICONS={
+    'iOS':'<svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.21 3.09 3.79 3.04 1.52-.07 2.09-.99 3.94-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.64-3.32 1.66-3.41-.04-.01-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.16-3.68 1.09-4.62 1.1zM15.53 3.83c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.8-3.53 1.82-.78.9-1.45 2.34-1.27 3.71 1.34.1 2.71-.69 3.55-1.7z"/></svg>',
+    'Android':'<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.6 9.48l1.84-3.18a.4.4 0 0 0-.69-.4l-1.86 3.22a11.6 11.6 0 0 0-9.78 0L5.25 5.9a.4.4 0 0 0-.69.4L6.4 9.48C3.3 11.25 1.28 14.44 1 18h22c-.28-3.56-2.3-6.75-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>',
+}
+
+
+def store_tiles(stores, label_id):
+    """QR card over a black platform button; one link per store."""
+    tiles=[]
+    for platform,url in stores:
+        code=qr_asset(url,'go')
+        if not code:
+            raise ValueError(f'Missing QR artwork for {url}. Run scripts/generate-go-qr.swift')
+        tiles.append(f'<a class="store-tile" href="{escape(url)}" aria-describedby="{label_id}"><span class="store-qr"><img src="{code}" alt="" width="148" height="148"></span><span class="store-pill">{STORE_ICONS[platform]}{platform}</span></a>')
+    return f'<div class="store-tiles">{"".join(tiles)}</div>'
+
+
 GO_APPS={
     'kanjigyeol':('6832132208','com.whitesheep0601.kanji'),
     'jgrammar':('6833926694','com.whitesheep0601.jgrammar'),
 }
 
 
+GLOBE='<svg class="language-globe" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><ellipse cx="12" cy="12" rx="4" ry="9"></ellipse><path d="M3 12h18"></path></svg>'
+
+
+def go_data():
+    return json.loads((ROOT/'content'/'go'/'pages.json').read_text(encoding='utf-8'))
+
+
 def go_pages():
-    """Targets of the in-game house banner: /go/<page>/<language>/ in eight languages."""
-    data=json.loads((ROOT/'content'/'go'/'pages.json').read_text(encoding='utf-8'))
+    """Targets of the in-game house banner in eight languages.
+
+    /go/<page>/<language>/ for single pages, /japanese/<language>/ for the Japanese set page.
+    """
+    data=go_data()
     ui,languages=data['ui'],data['languages']
     css_url,css_integrity=asset_metadata('style.css')
     routes=[]
     for name,page in data['pages'].items():
-        alternates=''.join(f'<link rel="alternate" hreflang="{code}" href="{ORIGIN}/go/{name}/{code}/">' for code in languages)
-        alternates+=f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}/go/{name}/">'
-        for code,route in [('en',f'go/{name}')]+[(code,f'go/{name}/{code}') for code in languages]:
+        is_set='sets' in page
+        base=name if is_set else f'go/{name}'
+        alternates=''.join(f'<link rel="alternate" hreflang="{code}" href="{ORIGIN}/{base}/{code}/">' for code in languages)
+        alternates+=f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}/{base}/">'
+        # /japanese/ itself is the existing set page; only single pages get an English copy at their root.
+        targets=[] if is_set else [('en',base)]
+        for code,route in targets+[(code,f'{base}/{code}') for code in languages]:
             text=lambda item:escape(item[code])
-            switch=''.join(f'<li><a href="/go/{name}/{other}/" hreflang="{other}" lang="{other}"'+(' aria-current="page"' if other==code else '')+f'>{escape(label)}</a></li>' for other,label in languages.items())
+            menu=''.join(f'<a href="/{base}/{other}/" hreflang="{other}" lang="{other}"'+(' aria-current="page"' if other==code else '')+f'>{escape(label)}<span class="language-check">{"✓" if other==code else ""}</span></a>' for other,label in languages.items())
+            picker=(f'<details class="language-picker"><summary class="language-trigger">{GLOBE}<span class="current-language">{escape(languages[code])}</span>'
+                    f'<span class="language-chevron" aria-hidden="true"></span></summary><nav class="language-menu" aria-label="{text(ui["switch"])}">{menu}</nav></details>')
+            icon=legal=''
             if 'apps' in page:
-                links=[(subject[code],f'https://apps.apple.com/app/id{app_id}','App Store',f'/apps/{slug}/support/',f'/apps/{slug}/privacy/') for slug,app_id,subject in page['apps']]
-                cards=''.join('<li><a class="go-app" href="'+store+'">'+(f'<img src="/assets/{icon_slug}/icon.png" alt="" width="64" height="64">' if (ROOT/'assets'/icon_slug/'icon.png').is_file() else '')+f'<strong>{escape(label)}</strong><span>{shop} ↗</span></a></li>' for (label,store,shop,_,_),(icon_slug,_,_) in zip(links,page['apps']))
-                body=f'<ul class="go-grid">{cards}</ul>'
-                legal=''
+                items=[]
+                for slug,app_id,subject in page['apps']:
+                    image=f'<img src="/assets/{slug}/icon.png" alt="" width="56" height="56">' if (ROOT/'assets'/slug/'icon.png').is_file() else ''
+                    items.append(f'<li class="go-app">{image}<h2 id="app-{slug}">{escape(subject[code])}</h2>'+store_tiles([('iOS',f'https://apps.apple.com/app/id{app_id}')],f'app-{slug}')+'</li>')
+                body=f'<ul class="go-grid">{"".join(items)}</ul>'
             else:
-                app_id,package=GO_APPS[name]
-                body=(f'<p class="go-actions"><a class="button" href="https://apps.apple.com/app/id{app_id}">App Store ↗</a> '
-                      f'<a class="button" href="https://play.google.com/store/apps/details?id={package}">Google Play ↗</a></p>')
-                legal=f'<a href="/apps/{name}/support/">{text(ui["support"])}</a><a href="/apps/{name}/privacy/">{text(ui["privacy"])}</a>'
-            icon=f'<img src="/assets/{name}/icon.svg" alt="" width="96" height="96">' if name in GO_APPS else ''
-            canonical=f'{ORIGIN}/go/{name}/{code}/'
+                blocks=[];links=[]
+                for slug,item in (page['sets'] if is_set else {name:page}).items():
+                    app_id,package=GO_APPS[slug]
+                    stores=[('iOS',f'https://apps.apple.com/app/id{app_id}'),('Android',f'https://play.google.com/store/apps/details?id={package}')]
+                    image=f'<img src="/assets/{slug}/icon.svg" alt="" width="72" height="72">'
+                    prefix=f'{text(item["title"])} · ' if is_set else ''
+                    links.append(f'<a href="/apps/{slug}/support/">{prefix}{text(ui["support"])}</a><a href="/apps/{slug}/privacy/">{prefix}{text(ui["privacy"])}</a>')
+                    if is_set:
+                        blocks.append(f'<section class="go-set">{image}<h2 id="app-{slug}">{text(item["title"])}</h2><p>{text(item["lead"])}</p>{store_tiles(stores,f"app-{slug}")}<p class="meta">{text(item["note"])}</p></section>')
+                    else:
+                        icon=image
+                        blocks.append(store_tiles(stores,'go-title'))
+                body=f'<div class="go-sets">{"".join(blocks)}</div>' if is_set else blocks[0]
+                legal=''.join(links)
+            canonical=f'{ORIGIN}/{base}/{code}/'
+            robots='<meta name="robots" content="noindex, follow">' if is_set else ''
             doc=(f'<!doctype html><html lang="{code}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
                  f'<meta name="color-scheme" content="light dark"><title>{text(page["title"])} · WhiteSheep Game Studio</title>'
-                 f'<meta name="description" content="{text(page["lead"])}"><link rel="canonical" href="{canonical}">{alternates}'
+                 f'<meta name="description" content="{text(page["lead"])}">{robots}<link rel="canonical" href="{canonical}">{alternates}'
                  f'<link rel="icon" href="/assets/studio.svg"><link rel="stylesheet" href="{css_url}" integrity="{css_integrity}"></head>'
                  f'<body><a class="skip" href="#main">{text(ui["skip"])}</a>'
-                 '<header><a class="brand" href="/"><img src="/assets/studio.svg" alt="" width="38" height="38"><span>WhiteSheep<br><small>Game Studio</small></span></a></header>'
-                 f'<main id="main" class="go">{icon}<h1>{text(page["title"])}</h1><p class="lead">{text(page["lead"])}</p>{body}'
-                 f'<p>{text(page["note"])}</p><p class="meta">{text(page.get("availability",ui["availability"]))}</p>'
-                 f'<nav class="go-languages" aria-label="{text(ui["switch"])}"><ul>{switch}</ul></nav></main>'
+                 f'<header><a class="brand" href="/"><img src="/assets/studio.svg" alt="" width="38" height="38"><span>WhiteSheep<br><small>Game Studio</small></span></a>{picker}</header>'
+                 f'<main id="main" class="go">{icon}<h1 id="go-title">{text(page["title"])}</h1><p class="lead">{text(page["lead"])}</p>{body}'
+                 f'<p>{text(page["note"])}</p><p class="meta">{text(page.get("availability",ui["availability"]))}</p></main>'
                  f'<footer><div>WhiteSheep Game Studio · © 2026</div><div class="links">{legal}<a href="mailto:{EMAIL}">{EMAIL}</a></div></footer></body></html>')
             dest=OUT/route;dest.mkdir(parents=True,exist_ok=True)
             (dest/'index.html').write_text(doc,encoding='utf-8',newline='\n')
-            routes.append(route)
+            if not is_set:
+                routes.append(route)
     return routes
 
 

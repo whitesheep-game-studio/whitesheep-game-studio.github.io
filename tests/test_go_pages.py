@@ -20,16 +20,23 @@ class GoPagesTest(unittest.TestCase):
         self.assertEqual(sorted(self.data['languages']), sorted(LANGUAGES))
         for name in self.data['pages']:
             for code in LANGUAGES:
-                text = (ROOT / 'docs/go' / name / code / 'index.html').read_text(encoding='utf-8')
+                base = name if 'sets' in self.data['pages'][name] else f'go/{name}'
+                text = (ROOT / 'docs' / base / code / 'index.html').read_text(encoding='utf-8')
+                self.assertIn('class="language-picker"', text.split('</header>')[0])
                 self.assertIn(f'<html lang="{code}">', text)
-                self.assertEqual(text.count('<h1>'), 1)
+                self.assertEqual(len(re.findall(r'<h1[ >]', text)), 1)
                 if code != 'ko':
-                    body = re.sub(r'<nav class="go-languages".*?</nav>', '', text.split('<body>')[1], flags=re.S)
+                    body = re.sub(r'<details class="language-picker".*?</details>', '', text.split('<body>')[1], flags=re.S)
                     self.assertIsNone(re.search('[가-힣]', body), f'{name}/{code}')
 
     def test_daily_series_links_thirteen_apps(self):
         text = (ROOT / 'docs/go/daily/ja/index.html').read_text(encoding='utf-8')
         self.assertEqual(text.count('https://apps.apple.com/app/id'), 13)
+
+    def test_japanese_set_page_offers_both_apps_on_both_stores(self):
+        text = (ROOT / 'docs/japanese/hi/index.html').read_text(encoding='utf-8')
+        self.assertEqual(text.count('https://apps.apple.com/app/id'), 2)
+        self.assertEqual(text.count('https://play.google.com/store/apps/details?id='), 2)
 
     def test_fox_series_lists_released_games_on_both_pages(self):
         for path in ('docs/go/fox/pt-BR/index.html', 'docs/fox/index.html'):

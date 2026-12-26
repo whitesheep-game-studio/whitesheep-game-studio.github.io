@@ -8,7 +8,6 @@ window.WHITESHEEP_TRANSLATIONS = {
     '단서를 모아 금고 번호를 푸는 퍼즐': '手がかりを集めて金庫の番号を解くパズル',
     '빨래 속 양말 짝을 맞추는 게임': '洗濯物の中から靴下のペアを探すゲーム',
     '선로를 바꿔 작은 기차를 보내는 퍼즐': '線路を切り替えて小さな列車を送るパズル',
-    'App Store에서 받기': 'App Storeで入手',
     '지금 받을 수 있는 게임만 표시합니다. 한국·일본·미국 App Store에서 받을 수 있습니다.':
       '現在ダウンロードできるゲームのみを掲載しています。韓国・日本・米国のApp Storeで入手できます。',
     '최종 갱신 2026년 12월 26일': '最終更新 2026年12月26日',
@@ -4610,7 +4609,6 @@ window.WHITESHEEP_TRANSLATIONS = {
     '단서를 모아 금고 번호를 푸는 퍼즐': 'Collect clues and crack the vault code',
     '빨래 속 양말 짝을 맞추는 게임': 'Match the sock pairs in the laundry',
     '선로를 바꿔 작은 기차를 보내는 퍼즐': 'Switch the tracks to send little trains on their way',
-    'App Store에서 받기': 'Get it on the App Store',
     '지금 받을 수 있는 게임만 표시합니다. 한국·일본·미국 App Store에서 받을 수 있습니다.':
       'Only games you can download now are listed. Available on the App Store in Korea, Japan and the United States.',
     '최종 갱신 2026년 12월 26일': 'Last updated 26 December 2026',

@@ -451,6 +451,104 @@
      }
     ]
    ]
+  },
+  "japanese": {
+   "title": {
+    "ko": "일상을 채우는 작은 배움",
+    "en": "Small lessons for everyday life",
+    "ja": "日々を満たす、小さな学び",
+    "es": "Pequeñas lecciones para cada día",
+    "hi": "रोज़मर्रा के छोटे-छोटे पाठ",
+    "zh-Hans": "填满日常的小小学习",
+    "zh-Hant": "填滿日常的小小學習",
+    "pt-BR": "Pequenas lições para o dia a dia"
+   },
+   "lead": {
+    "ko": "매일 한 장씩, 일본어에 가까워지는 시간.",
+    "en": "One card a day, a little closer to Japanese.",
+    "ja": "毎日一枚ずつ、日本語に近づく時間。",
+    "es": "Una tarjeta al día, cada vez más cerca del japonés.",
+    "hi": "रोज़ एक कार्ड, जापानी के थोड़ा और करीब।",
+    "zh-Hans": "每天一张卡片，离日语更近一点。",
+    "zh-Hant": "每天一張卡片，離日語更近一點。",
+    "pt-BR": "Um cartão por dia, cada vez mais perto do japonês."
+   },
+   "note": {
+    "ko": "두 앱 모두 한국어 사용자를 위한 앱입니다.",
+    "en": "Both apps are made for Korean speakers.",
+    "ja": "どちらも韓国語話者向けのアプリです。",
+    "es": "Las dos apps están pensadas para hablantes de coreano.",
+    "hi": "दोनों ऐप कोरियाई बोलने वालों के लिए हैं।",
+    "zh-Hans": "两款应用均面向韩语使用者。",
+    "zh-Hant": "兩款應用程式皆以韓語使用者為對象。",
+    "pt-BR": "Os dois apps são feitos para falantes de coreano."
+   },
+   "sets": {
+    "kanjigyeol": {
+     "title": {
+      "ko": "칸지결 — 일본어 한자 2,136자",
+      "en": "Kanjigyeol — 2,136 Japanese kanji",
+      "ja": "カンジギョル — 常用漢字2,136字",
+      "es": "Kanjigyeol: 2136 kanji japoneses",
+      "hi": "Kanjigyeol — 2,136 जापानी कांजी",
+      "zh-Hans": "Kanjigyeol — 2,136个日语汉字",
+      "zh-Hant": "Kanjigyeol — 2,136個日語漢字",
+      "pt-BR": "Kanjigyeol — 2.136 kanjis japoneses"
+     },
+     "lead": {
+      "ko": "상용한자 2,136자를 한 장에 한 글자씩. 읽기와 단어, 구성 요소, 암기 팁, 따라 쓰기를 함께 봅니다.",
+      "en": "Study all 2,136 jōyō kanji one card at a time, with readings, vocabulary, components, memory tips and tracing practice.",
+      "ja": "常用漢字2,136字を1枚に1字ずつ。読み、単語、構成要素、覚え方、なぞり書きをまとめて学べます。",
+      "es": "Estudia los 2136 kanji jōyō, uno por tarjeta, con lecturas, vocabulario, componentes, trucos de memoria y práctica de trazado.",
+      "hi": "सभी 2,136 जोयो कांजी, एक कार्ड पर एक — उच्चारण, शब्द, घटक, याद रखने के तरीके और लिखने का अभ्यास।",
+      "zh-Hans": "逐张学习2,136个常用汉字，包含读音、词汇、部件、记忆技巧和描红练习。",
+      "zh-Hant": "逐張學習2,136個常用漢字，包含讀音、詞彙、部件、記憶技巧和描寫練習。",
+      "pt-BR": "Estude os 2.136 kanjis jōyō, um por cartão, com leituras, vocabulário, componentes, dicas de memorização e prática de traçado."
+     },
+     "note": {
+      "ko": "한국어 사용자를 위한 앱입니다. 화면은 한국어·영어·일본어를 지원하고, 뜻과 암기 팁은 한국어입니다.",
+      "en": "Made for Korean speakers. The interface is in English, Korean or Japanese; meanings and memory tips are in Korean.",
+      "ja": "韓国語話者向けのアプリです。画面表示は日本語・韓国語・英語で、意味と覚え方は韓国語です。",
+      "es": "Pensada para hablantes de coreano. La interfaz está en inglés, coreano o japonés; los significados y trucos están en coreano.",
+      "hi": "यह ऐप कोरियाई बोलने वालों के लिए है। इंटरफ़ेस अंग्रेज़ी, कोरियाई या जापानी में है; अर्थ और टिप्स कोरियाई में हैं।",
+      "zh-Hans": "本应用面向韩语使用者。界面支持英语、韩语和日语；释义和记忆技巧为韩语。",
+      "zh-Hant": "本應用程式以韓語使用者為對象。介面支援英語、韓語和日語；釋義和記憶技巧為韓語。",
+      "pt-BR": "Feito para falantes de coreano. A interface está em inglês, coreano ou japonês; os significados e as dicas estão em coreano."
+     }
+    },
+    "jgrammar": {
+     "title": {
+      "ko": "일본문법결 — 활용과 문형",
+      "en": "Japanese Grammar Grain — conjugations and patterns",
+      "ja": "日本文法キョル — 活用と文型",
+      "es": "Japanese Grammar Grain: conjugaciones y patrones",
+      "hi": "Japanese Grammar Grain — रूप और वाक्य-ढाँचे",
+      "zh-Hans": "Japanese Grammar Grain — 日语活用与句型",
+      "zh-Hant": "Japanese Grammar Grain — 日語活用與句型",
+      "pt-BR": "Japanese Grammar Grain — conjugações e padrões"
+     },
+     "lead": {
+      "ko": "N5부터 N1까지 단어 9,424개의 활용과 문형 183개를 한 화면씩 익힙니다.",
+      "en": "Conjugations of 9,424 words from N5 to N1 and 183 grammar patterns, one screen at a time.",
+      "ja": "N5からN1までの9,424語の活用と183の文型を、1画面ずつ学べます。",
+      "es": "Conjugaciones de 9424 palabras de N5 a N1 y 183 patrones gramaticales, pantalla a pantalla.",
+      "hi": "N5 से N1 तक के 9,424 शब्दों के रूप और 183 व्याकरण-ढाँचे, एक-एक स्क्रीन पर।",
+      "zh-Hans": "从N5到N1的9,424个单词活用和183个语法句型，一屏一屏地学。",
+      "zh-Hant": "從N5到N1的9,424個單字活用和183個文法句型，一次學一個畫面。",
+      "pt-BR": "Conjugações de 9.424 palavras do N5 ao N1 e 183 padrões gramaticais, uma tela por vez."
+     },
+     "note": {
+      "ko": "한국어 사용자를 위한 앱이며 설명은 한국어입니다.",
+      "en": "Made for Korean speakers; explanations are in Korean.",
+      "ja": "韓国語話者向けのアプリで、解説は韓国語です。",
+      "es": "Pensada para hablantes de coreano; las explicaciones están en coreano.",
+      "hi": "यह ऐप कोरियाई बोलने वालों के लिए है; व्याख्याएँ कोरियाई में हैं।",
+      "zh-Hans": "本应用面向韩语使用者，讲解为韩语。",
+      "zh-Hant": "本應用程式以韓語使用者為對象，解說為韓語。",
+      "pt-BR": "Feito para falantes de coreano; as explicações estão em coreano."
+     }
+    }
+   }
   }
  }
 }

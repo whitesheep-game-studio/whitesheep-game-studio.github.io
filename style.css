@@ -279,9 +279,24 @@ td{padding-top:var(--wsds-space-2)}}
 
 /* House-banner landing pages (/go/) */
 .go { max-width: 46rem; }
-.go-grid, .go-languages ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .75rem; }
-.go-grid li { flex: 1 1 13rem; }
-.go-app { display: flex; flex-direction: column; gap: .25rem; min-height: 44px; padding: 1rem; border: 1px solid var(--line); text-decoration: none; }
-.go-languages { margin-top: 3rem; border-top: 1px solid var(--line); }
-.go-languages a { display: inline-block; min-height: 44px; line-height: 44px; }
-.go-languages a[aria-current="page"] { font-weight: 700; }
+.go-grid { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .75rem; }
+.go-grid { gap: 2.5rem 1.5rem; justify-content: center; }
+.go-app { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.go-app h2 { margin: .5rem 0; font-size: 1.1rem; }
+.store-tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; margin: 1.5rem 0; }
+.go-app .store-tiles { margin: 0; }
+.store-tile { display: flex; flex-direction: column; gap: .75rem; width: 172px; text-decoration: none; }
+.store-qr { display: flex; justify-content: center; align-items: center; aspect-ratio: 1; background: #fff; border: 1px solid #ddd; border-radius: 1.25rem; }
+.store-qr img { width: 148px; height: 148px; }
+.store-pill { display: flex; justify-content: center; align-items: center; gap: .5rem; min-height: 52px; border-radius: 999px; background: #0e0e0e; border: 1px solid #444; color: #fff; font-size: 1.1rem; }
+/* A phone cannot scan its own screen: keep only the store button there. */
+@media (max-width: 640px), (hover: none) and (pointer: coarse) {
+  .store-qr { display: none; }
+}
+.go-sets { display: flex; flex-wrap: wrap; gap: 2.5rem 1.5rem; }
+.go-set { flex: 1 1 20rem; text-align: center; }
+details.language-picker > summary { list-style: none; cursor: pointer; }
+details.language-picker > summary::-webkit-details-marker { display: none; }
+.language-menu a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 44px; padding: 0 .9rem; text-decoration: none; white-space: nowrap; }
+.language-menu a[aria-current="page"] { font-weight: 700; }
+.japanese-app .store-pill { width: 100%; max-width: 172px; }
