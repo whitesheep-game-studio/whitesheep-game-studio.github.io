@@ -211,7 +211,11 @@ header .bar{flex-wrap:wrap;gap:0 var(--space-3);padding-top:var(--space-2)}
 .filter-row select{min-width:0}
 .app-head>img{width:72px;height:72px;border-radius:17px}
 .app-head .store-tiles{width:100%}
-table,tbody,tr,td,th{display:block}}
+table,tbody,tr,td,th{display:block}
+/* Both apps of a two-app landing page stay above the fold, also with taller fallback fonts. */
+.landing-intro{padding:var(--space-3) 0}
+.sets{gap:var(--space-3)}
+.set{padding:var(--space-4)}}
 /* A phone cannot scan its own screen: keep only the store button there. */
 @media (max-width:640px),(hover:none) and (pointer:coarse){
 .store-qr{display:none}
