@@ -4743,7 +4743,6 @@ window.WHITESHEEP_TRANSLATIONS = {
     '빗방울 수호대 출처와 이용 조건': '雨粒ガード隊 出典・利用条件',
     '픽셀 그림, 효과음, 배경음악, 앱 이름과 아이콘은 WhiteSheep Game Studio의 자료이며 위 조건에 포함되지 않습니다.':
       'ドット絵、効果音、BGM、アプリ名とアイコンはWhiteSheep Game Studioの素材であり、上記の条件には含まれません。',
-    '광고 제거를 구매했는데 배너가 보여요': '広告削除を購入したのにバナーが表示されます',
     '전체 80개': '全80件'
   },
   en: {
@@ -9582,7 +9581,6 @@ window.WHITESHEEP_TRANSLATIONS = {
     '빗방울 수호대 출처와 이용 조건': 'Raindrop Guardians Sources and Terms of Use',
     '픽셀 그림, 효과음, 배경음악, 앱 이름과 아이콘은 WhiteSheep Game Studio의 자료이며 위 조건에 포함되지 않습니다.':
       'The pixel art, sound effects, music, app name and icon belong to WhiteSheep Game Studio and are not covered by the terms above.',
-    '광고 제거를 구매했는데 배너가 보여요': 'I bought remove ads but the banner is still there',
     '전체 80개': '80 total'
   }
 };
