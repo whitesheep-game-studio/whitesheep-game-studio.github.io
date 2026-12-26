@@ -1,0 +1,456 @@
+{
+ "languages": {
+  "ko": "한국어",
+  "en": "English",
+  "ja": "日本語",
+  "es": "Español",
+  "hi": "हिन्दी",
+  "zh-Hans": "简体中文",
+  "zh-Hant": "繁體中文",
+  "pt-BR": "Português (Brasil)"
+ },
+ "ui": {
+  "skip": {
+   "ko": "본문 바로가기",
+   "en": "Skip to content",
+   "ja": "本文へ移動",
+   "es": "Ir al contenido",
+   "hi": "मुख्य सामग्री पर जाएँ",
+   "zh-Hans": "跳到正文",
+   "zh-Hant": "跳到正文",
+   "pt-BR": "Ir para o conteúdo"
+  },
+  "switch": {
+   "ko": "언어",
+   "en": "Language",
+   "ja": "言語",
+   "es": "Idioma",
+   "hi": "भाषा",
+   "zh-Hans": "语言",
+   "zh-Hant": "語言",
+   "pt-BR": "Idioma"
+  },
+  "availability": {
+   "ko": "App Store와 Google Play의 한국·일본·미국 스토어에서 받을 수 있습니다.",
+   "en": "Available in the Korea, Japan and United States stores.",
+   "ja": "韓国・日本・米国のストアで入手できます。",
+   "es": "Disponible en las tiendas de Corea, Japón y Estados Unidos.",
+   "hi": "कोरिया, जापान और अमेरिका के स्टोर में उपलब्ध।",
+   "zh-Hans": "仅在韩国、日本和美国的应用商店提供。",
+   "zh-Hant": "僅在韓國、日本和美國的應用程式商店提供。",
+   "pt-BR": "Disponível nas lojas da Coreia, do Japão e dos Estados Unidos."
+  },
+  "support": {
+   "ko": "지원",
+   "en": "Support",
+   "ja": "サポート",
+   "es": "Soporte",
+   "hi": "सहायता",
+   "zh-Hans": "支持",
+   "zh-Hant": "支援",
+   "pt-BR": "Suporte"
+  },
+  "privacy": {
+   "ko": "개인정보 안내",
+   "en": "Privacy",
+   "ja": "プライバシー",
+   "es": "Privacidad",
+   "hi": "गोपनीयता",
+   "zh-Hans": "隐私",
+   "zh-Hant": "隱私權",
+   "pt-BR": "Privacidade"
+  }
+ },
+ "pages": {
+  "kanjigyeol": {
+   "title": {
+    "ko": "칸지결 — 일본어 한자 2,136자",
+    "en": "Kanjigyeol — 2,136 Japanese kanji",
+    "ja": "カンジギョル — 常用漢字2,136字",
+    "es": "Kanjigyeol: 2136 kanji japoneses",
+    "hi": "Kanjigyeol — 2,136 जापानी कांजी",
+    "zh-Hans": "Kanjigyeol — 2,136个日语汉字",
+    "zh-Hant": "Kanjigyeol — 2,136個日語漢字",
+    "pt-BR": "Kanjigyeol — 2.136 kanjis japoneses"
+   },
+   "lead": {
+    "ko": "상용한자 2,136자를 한 장에 한 글자씩. 읽기와 단어, 구성 요소, 암기 팁, 따라 쓰기를 함께 봅니다.",
+    "en": "Study all 2,136 jōyō kanji one card at a time, with readings, vocabulary, components, memory tips and tracing practice.",
+    "ja": "常用漢字2,136字を1枚に1字ずつ。読み、単語、構成要素、覚え方、なぞり書きをまとめて学べます。",
+    "es": "Estudia los 2136 kanji jōyō, uno por tarjeta, con lecturas, vocabulario, componentes, trucos de memoria y práctica de trazado.",
+    "hi": "सभी 2,136 जोयो कांजी, एक कार्ड पर एक — उच्चारण, शब्द, घटक, याद रखने के तरीके और लिखने का अभ्यास।",
+    "zh-Hans": "逐张学习2,136个常用汉字，包含读音、词汇、部件、记忆技巧和描红练习。",
+    "zh-Hant": "逐張學習2,136個常用漢字，包含讀音、詞彙、部件、記憶技巧和描寫練習。",
+    "pt-BR": "Estude os 2.136 kanjis jōyō, um por cartão, com leituras, vocabulário, componentes, dicas de memorização e prática de traçado."
+   },
+   "note": {
+    "ko": "한국어 사용자를 위한 앱입니다. 화면은 한국어·영어·일본어를 지원하고, 뜻과 암기 팁은 한국어입니다.",
+    "en": "Made for Korean speakers. The interface is in English, Korean or Japanese; meanings and memory tips are in Korean.",
+    "ja": "韓国語話者向けのアプリです。画面表示は日本語・韓国語・英語で、意味と覚え方は韓国語です。",
+    "es": "Pensada para hablantes de coreano. La interfaz está en inglés, coreano o japonés; los significados y trucos están en coreano.",
+    "hi": "यह ऐप कोरियाई बोलने वालों के लिए है। इंटरफ़ेस अंग्रेज़ी, कोरियाई या जापानी में है; अर्थ और टिप्स कोरियाई में हैं।",
+    "zh-Hans": "本应用面向韩语使用者。界面支持英语、韩语和日语；释义和记忆技巧为韩语。",
+    "zh-Hant": "本應用程式以韓語使用者為對象。介面支援英語、韓語和日語；釋義和記憶技巧為韓語。",
+    "pt-BR": "Feito para falantes de coreano. A interface está em inglês, coreano ou japonês; os significados e as dicas estão em coreano."
+   }
+  },
+  "jgrammar": {
+   "title": {
+    "ko": "일본문법결 — 활용과 문형",
+    "en": "Japanese Grammar Grain — conjugations and patterns",
+    "ja": "日本文法キョル — 活用と文型",
+    "es": "Japanese Grammar Grain: conjugaciones y patrones",
+    "hi": "Japanese Grammar Grain — रूप और वाक्य-ढाँचे",
+    "zh-Hans": "Japanese Grammar Grain — 日语活用与句型",
+    "zh-Hant": "Japanese Grammar Grain — 日語活用與句型",
+    "pt-BR": "Japanese Grammar Grain — conjugações e padrões"
+   },
+   "lead": {
+    "ko": "N5부터 N1까지 단어 9,424개의 활용과 문형 183개를 한 화면씩 익힙니다.",
+    "en": "Conjugations of 9,424 words from N5 to N1 and 183 grammar patterns, one screen at a time.",
+    "ja": "N5からN1までの9,424語の活用と183の文型を、1画面ずつ学べます。",
+    "es": "Conjugaciones de 9424 palabras de N5 a N1 y 183 patrones gramaticales, pantalla a pantalla.",
+    "hi": "N5 से N1 तक के 9,424 शब्दों के रूप और 183 व्याकरण-ढाँचे, एक-एक स्क्रीन पर।",
+    "zh-Hans": "从N5到N1的9,424个单词活用和183个语法句型，一屏一屏地学。",
+    "zh-Hant": "從N5到N1的9,424個單字活用和183個文法句型，一次學一個畫面。",
+    "pt-BR": "Conjugações de 9.424 palavras do N5 ao N1 e 183 padrões gramaticais, uma tela por vez."
+   },
+   "note": {
+    "ko": "한국어 사용자를 위한 앱이며 설명은 한국어입니다.",
+    "en": "Made for Korean speakers; explanations are in Korean.",
+    "ja": "韓国語話者向けのアプリで、解説は韓国語です。",
+    "es": "Pensada para hablantes de coreano; las explicaciones están en coreano.",
+    "hi": "यह ऐप कोरियाई बोलने वालों के लिए है; व्याख्याएँ कोरियाई में हैं।",
+    "zh-Hans": "本应用面向韩语使用者，讲解为韩语。",
+    "zh-Hant": "本應用程式以韓語使用者為對象，解說為韓語。",
+    "pt-BR": "Feito para falantes de coreano; as explicações estão em coreano."
+   }
+  },
+  "daily": {
+   "title": {
+    "ko": "매일매일 이학·철학 시리즈",
+    "en": "Daily Science & Humanities series",
+    "ja": "毎日の理学・人文学シリーズ（韓国語）",
+    "es": "Serie diaria de ciencias y humanidades",
+    "hi": "दैनिक विज्ञान और मानविकी शृंखला",
+    "zh-Hans": "每日理学与人文系列",
+    "zh-Hant": "每日理學與人文系列",
+    "pt-BR": "Série diária de ciências e humanidades"
+   },
+   "lead": {
+    "ko": "고등학교 수준의 핵심 개념을 짧은 카드로 읽는 13개 앱입니다.",
+    "en": "Thirteen apps with short lesson cards on high-school-level core concepts.",
+    "ja": "高校レベルの基本概念を短いカードで読む13のアプリです。",
+    "es": "Trece apps con tarjetas breves sobre conceptos clave de nivel bachillerato.",
+    "hi": "हाई स्कूल स्तर की मूल अवधारणाओं पर छोटे पाठ-कार्ड वाले 13 ऐप।",
+    "zh-Hans": "13款应用，用简短卡片讲解高中水平的核心概念。",
+    "zh-Hant": "13款應用程式，用簡短卡片講解高中程度的核心概念。",
+    "pt-BR": "Treze apps com cartões curtos sobre conceitos essenciais de nível médio."
+   },
+   "note": {
+    "ko": "수업 내용과 제목은 한국어입니다. 현재 iPhone·iPad용만 있습니다.",
+    "en": "Lessons and topic titles are in Korean. Currently for iPhone and iPad only.",
+    "ja": "本文とテーマ名は韓国語です。現在はiPhone・iPad版のみです。",
+    "es": "Las lecciones y los títulos están en coreano. Por ahora solo para iPhone y iPad.",
+    "hi": "पाठ और विषय-शीर्षक कोरियाई में हैं। फ़िलहाल केवल iPhone और iPad के लिए।",
+    "zh-Hans": "课程和主题标题为韩语。目前仅支持iPhone和iPad。",
+    "zh-Hant": "課程和主題標題為韓語。目前僅支援iPhone和iPad。",
+    "pt-BR": "As lições e os títulos estão em coreano. Por enquanto, apenas para iPhone e iPad."
+   },
+   "availability": {
+    "ko": "App Store의 한국·일본·미국 스토어에서 받을 수 있습니다.",
+    "en": "Available on the App Store in Korea, Japan and the United States.",
+    "ja": "韓国・日本・米国のApp Storeで入手できます。",
+    "es": "Disponible en el App Store de Corea, Japón y Estados Unidos.",
+    "hi": "कोरिया, जापान और अमेरिका के App Store में उपलब्ध।",
+    "zh-Hans": "仅在韩国、日本和美国的App Store提供。",
+    "zh-Hant": "僅在韓國、日本和美國的App Store提供。",
+    "pt-BR": "Disponível na App Store da Coreia, do Japão e dos Estados Unidos."
+   },
+   "apps": [
+    [
+     "daily-math",
+     "6847639450",
+     {
+      "ko": "수학",
+      "en": "Mathematics",
+      "ja": "数学",
+      "es": "Matemáticas",
+      "hi": "गणित",
+      "zh-Hans": "数学",
+      "zh-Hant": "數學",
+      "pt-BR": "Matemática"
+     }
+    ],
+    [
+     "daily-physics",
+     "6847639908",
+     {
+      "ko": "물리",
+      "en": "Physics",
+      "ja": "物理",
+      "es": "Física",
+      "hi": "भौतिकी",
+      "zh-Hans": "物理",
+      "zh-Hant": "物理",
+      "pt-BR": "Física"
+     }
+    ],
+    [
+     "daily-chemistry",
+     "6847639658",
+     {
+      "ko": "화학",
+      "en": "Chemistry",
+      "ja": "化学",
+      "es": "Química",
+      "hi": "रसायन विज्ञान",
+      "zh-Hans": "化学",
+      "zh-Hant": "化學",
+      "pt-BR": "Química"
+     }
+    ],
+    [
+     "daily-biology",
+     "6847640123",
+     {
+      "ko": "생물",
+      "en": "Biology",
+      "ja": "生物",
+      "es": "Biología",
+      "hi": "जीव विज्ञान",
+      "zh-Hans": "生物",
+      "zh-Hant": "生物",
+      "pt-BR": "Biologia"
+     }
+    ],
+    [
+     "daily-earth-science",
+     "6847640238",
+     {
+      "ko": "지구과학",
+      "en": "Earth science",
+      "ja": "地学",
+      "es": "Ciencias de la Tierra",
+      "hi": "पृथ्वी विज्ञान",
+      "zh-Hans": "地球科学",
+      "zh-Hant": "地球科學",
+      "pt-BR": "Ciências da Terra"
+     }
+    ],
+    [
+     "daily-statistics",
+     "6847640192",
+     {
+      "ko": "통계학",
+      "en": "Statistics",
+      "ja": "統計学",
+      "es": "Estadística",
+      "hi": "सांख्यिकी",
+      "zh-Hans": "统计学",
+      "zh-Hant": "統計學",
+      "pt-BR": "Estatística"
+     }
+    ],
+    [
+     "daily-philosophy",
+     "6847640196",
+     {
+      "ko": "철학",
+      "en": "Philosophy",
+      "ja": "哲学",
+      "es": "Filosofía",
+      "hi": "दर्शनशास्त्र",
+      "zh-Hans": "哲学",
+      "zh-Hant": "哲學",
+      "pt-BR": "Filosofia"
+     }
+    ],
+    [
+     "daily-world-history",
+     "6847640484",
+     {
+      "ko": "세계사",
+      "en": "World history",
+      "ja": "世界史",
+      "es": "Historia universal",
+      "hi": "विश्व इतिहास",
+      "zh-Hans": "世界史",
+      "zh-Hant": "世界史",
+      "pt-BR": "História mundial"
+     }
+    ],
+    [
+     "daily-literature",
+     "6847640410",
+     {
+      "ko": "문학",
+      "en": "Literature",
+      "ja": "文学",
+      "es": "Literatura",
+      "hi": "साहित्य",
+      "zh-Hans": "文学",
+      "zh-Hant": "文學",
+      "pt-BR": "Literatura"
+     }
+    ],
+    [
+     "daily-linguistics",
+     "6847640447",
+     {
+      "ko": "언어학",
+      "en": "Linguistics",
+      "ja": "言語学",
+      "es": "Lingüística",
+      "hi": "भाषाविज्ञान",
+      "zh-Hans": "语言学",
+      "zh-Hant": "語言學",
+      "pt-BR": "Linguística"
+     }
+    ],
+    [
+     "daily-art-history",
+     "6847640843",
+     {
+      "ko": "예술사",
+      "en": "Art history",
+      "ja": "美術史",
+      "es": "Historia del arte",
+      "hi": "कला इतिहास",
+      "zh-Hans": "艺术史",
+      "zh-Hant": "藝術史",
+      "pt-BR": "História da arte"
+     }
+    ],
+    [
+     "daily-religious-studies",
+     "6847640940",
+     {
+      "ko": "종교학",
+      "en": "Religious studies",
+      "ja": "宗教学",
+      "es": "Estudios de las religiones",
+      "hi": "धर्म अध्ययन",
+      "zh-Hans": "宗教学",
+      "zh-Hant": "宗教學",
+      "pt-BR": "Ciências da religião"
+     }
+    ],
+    [
+     "daily-archaeology",
+     "6847641124",
+     {
+      "ko": "고고학",
+      "en": "Archaeology",
+      "ja": "考古学",
+      "es": "Arqueología",
+      "hi": "पुरातत्त्व",
+      "zh-Hans": "考古学",
+      "zh-Hant": "考古學",
+      "pt-BR": "Arqueologia"
+     }
+    ]
+   ]
+  },
+  "fox": {
+   "title": {
+    "ko": "여우 모리 게임 시리즈",
+    "en": "Mori the Fox game series",
+    "ja": "きつねのモリ ゲームシリーズ",
+    "es": "Serie de juegos del zorro Mori",
+    "hi": "लोमड़ी मोरी गेम शृंखला",
+    "zh-Hans": "小狐狸Mori游戏系列",
+    "zh-Hant": "小狐狸Mori遊戲系列",
+    "pt-BR": "Série de jogos da raposa Mori"
+   },
+   "lead": {
+    "ko": "여우 모리와 함께하는 작은 게임 100개를 목표로, 하나씩 만들고 있습니다.",
+    "en": "Small games with Mori the fox, made one at a time on the way to one hundred.",
+    "ja": "きつねのモリと遊ぶ小さなゲームを、100本を目標に1本ずつ作っています。",
+    "es": "Pequeños juegos con el zorro Mori, creados uno a uno con la meta de llegar a cien.",
+    "hi": "लोमड़ी मोरी के साथ छोटे-छोटे खेल — सौ के लक्ष्य की ओर, एक-एक करके।",
+    "zh-Hans": "与小狐狸Mori一起的小游戏，朝着100款的目标逐一制作。",
+    "zh-Hant": "與小狐狸Mori一起的小遊戲，朝著100款的目標逐一製作。",
+    "pt-BR": "Pequenos jogos com a raposa Mori, feitos um a um rumo à meta de cem."
+   },
+   "note": {
+    "ko": "지금 받을 수 있는 게임만 표시합니다. 지원 언어는 게임마다 다릅니다.",
+    "en": "Only games you can download now are listed. Supported languages vary by game.",
+    "ja": "現在ダウンロードできるゲームのみを掲載しています。対応言語はゲームごとに異なります。",
+    "es": "Solo se muestran los juegos que ya se pueden descargar. Los idiomas varían según el juego.",
+    "hi": "केवल अभी डाउनलोड किए जा सकने वाले गेम दिखाए गए हैं। समर्थित भाषाएँ हर गेम में अलग हैं।",
+    "zh-Hans": "仅列出目前可下载的游戏。支持的语言因游戏而异。",
+    "zh-Hant": "僅列出目前可下載的遊戲。支援語言因遊戲而異。",
+    "pt-BR": "Apenas os jogos já disponíveis são listados. Os idiomas variam conforme o jogo."
+   },
+   "availability": {
+    "ko": "App Store의 한국·일본·미국 스토어에서 받을 수 있습니다.",
+    "en": "Available on the App Store in Korea, Japan and the United States.",
+    "ja": "韓国・日本・米国のApp Storeで入手できます。",
+    "es": "Disponible en el App Store de Corea, Japón y Estados Unidos.",
+    "hi": "कोरिया, जापान और अमेरिका के App Store में उपलब्ध।",
+    "zh-Hans": "仅在韩国、日本和美国的App Store提供。",
+    "zh-Hant": "僅在韓國、日本和美國的App Store提供。",
+    "pt-BR": "Disponível na App Store da Coreia, do Japão e dos Estados Unidos."
+   },
+   "apps": [
+    [
+     "memory-forest",
+     "6848595773",
+     {
+      "ko": "기억의 숲",
+      "en": "Memory Forest",
+      "ja": "記憶の森",
+      "es": "Memory Forest",
+      "hi": "Memory Forest",
+      "zh-Hans": "Memory Forest",
+      "zh-Hant": "Memory Forest",
+      "pt-BR": "Memory Forest"
+     }
+    ],
+    [
+     "number-vault",
+     "6848595792",
+     {
+      "ko": "숫자 금고",
+      "en": "Number Vault",
+      "ja": "数字の金庫",
+      "es": "Number Vault",
+      "hi": "Number Vault",
+      "zh-Hans": "Number Vault",
+      "zh-Hant": "Number Vault",
+      "pt-BR": "Number Vault"
+     }
+    ],
+    [
+     "sock-pairs",
+     "6848596187",
+     {
+      "ko": "양말 짝꿍",
+      "en": "Sock Pairs",
+      "ja": "くつしたペア",
+      "es": "Sock Pairs",
+      "hi": "Sock Pairs",
+      "zh-Hans": "Sock Pairs",
+      "zh-Hant": "Sock Pairs",
+      "pt-BR": "Sock Pairs"
+     }
+    ],
+    [
+     "tiny-train-station",
+     "6848595616",
+     {
+      "ko": "꼬마 기차역",
+      "en": "Tiny Train Station",
+      "ja": "小さな駅",
+      "es": "Tiny Train Station",
+      "hi": "Tiny Train Station",
+      "zh-Hans": "Tiny Train Station",
+      "zh-Hant": "Tiny Train Station",
+      "pt-BR": "Tiny Train Station"
+     }
+    ]
+   ]
+  }
+ }
+}

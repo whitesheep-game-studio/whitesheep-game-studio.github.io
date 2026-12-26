@@ -276,3 +276,12 @@ td{padding-top:var(--wsds-space-2)}}
  .exam-grid{gap:12px}
  .exam section>h2{margin:24px 0 12px;font-size:20px}
 }
+
+/* House-banner landing pages (/go/) */
+.go { max-width: 46rem; }
+.go-grid, .go-languages ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .75rem; }
+.go-grid li { flex: 1 1 13rem; }
+.go-app { display: flex; flex-direction: column; gap: .25rem; min-height: 44px; padding: 1rem; border: 1px solid var(--line); text-decoration: none; }
+.go-languages { margin-top: 3rem; border-top: 1px solid var(--line); }
+.go-languages a { display: inline-block; min-height: 44px; line-height: 44px; }
+.go-languages a[aria-current="page"] { font-weight: 700; }

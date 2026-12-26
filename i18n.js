@@ -1,5 +1,16 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '여우 모리 게임 시리즈': 'きつねのモリ ゲームシリーズ',
+    '여우 모리 게임 시리즈 보기': 'きつねのモリ ゲームシリーズを見る',
+    '여우 모리 게임 시리즈 · WhiteSheep Game Studio': 'きつねのモリ ゲームシリーズ · WhiteSheep Game Studio',
+    '여우 모리와 함께하는 작은 게임 100개를 목표로, 하나씩 만들고 있습니다.': 'きつねのモリと遊ぶ小さなゲームを、100本を目標に1本ずつ作っています。',
+    '순서대로 빛나는 반딧불을 기억하는 게임': '順番に光るホタルを覚えるゲーム',
+    '단서를 모아 금고 번호를 푸는 퍼즐': '手がかりを集めて金庫の番号を解くパズル',
+    '빨래 속 양말 짝을 맞추는 게임': '洗濯物の中から靴下のペアを探すゲーム',
+    '선로를 바꿔 작은 기차를 보내는 퍼즐': '線路を切り替えて小さな列車を送るパズル',
+    'App Store에서 받기': 'App Storeで入手',
+    '지금 받을 수 있는 게임만 표시합니다. 한국·일본·미국 App Store에서 받을 수 있습니다.':
+      '現在ダウンロードできるゲームのみを掲載しています。韓国・日本・米国のApp Storeで入手できます。',
     '최종 갱신 2026년 12월 26일': '最終更新 2026年12月26日',
     '개념 설명과 연습문제, 해설은 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 서술형 모범답안은 공식 채점기준이 아닙니다. 법령과 설계기준, 표준은 시험일 기준 현행 원문을 함께 확인하세요.':
       '概念の説明と練習問題、解説は、出題基準と公開資料をもとに新しく構成した学習資料で、過去問の本文は掲載していません。記述式の模範解答は公式の採点基準ではありません。法令と設計基準、規格は、試験日時点の現行原文もあわせて確認してください。',
@@ -4591,6 +4602,17 @@ window.WHITESHEEP_TRANSLATIONS = {
     '전체 79개': '全79件'
   },
   en: {
+    '여우 모리 게임 시리즈': 'Mori the Fox game series',
+    '여우 모리 게임 시리즈 보기': 'See the Mori the Fox game series',
+    '여우 모리 게임 시리즈 · WhiteSheep Game Studio': 'Mori the Fox game series · WhiteSheep Game Studio',
+    '여우 모리와 함께하는 작은 게임 100개를 목표로, 하나씩 만들고 있습니다.': 'Small games with Mori the fox, made one at a time on the way to one hundred.',
+    '순서대로 빛나는 반딧불을 기억하는 게임': 'Remember the order in which the fireflies light up',
+    '단서를 모아 금고 번호를 푸는 퍼즐': 'Collect clues and crack the vault code',
+    '빨래 속 양말 짝을 맞추는 게임': 'Match the sock pairs in the laundry',
+    '선로를 바꿔 작은 기차를 보내는 퍼즐': 'Switch the tracks to send little trains on their way',
+    'App Store에서 받기': 'Get it on the App Store',
+    '지금 받을 수 있는 게임만 표시합니다. 한국·일본·미국 App Store에서 받을 수 있습니다.':
+      'Only games you can download now are listed. Available on the App Store in Korea, Japan and the United States.',
     '최종 갱신 2026년 12월 26일': 'Last updated 26 December 2026',
     '개념 설명과 연습문제, 해설은 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 서술형 모범답안은 공식 채점기준이 아닙니다. 법령과 설계기준, 표준은 시험일 기준 현행 원문을 함께 확인하세요.':
       'Explanations, practice questions and answers are newly written from the exam standards and public material, and past exam questions are not reproduced. Model answers for essays are not official marking criteria. Also check the texts of the laws, design standards and technical standards in force on your exam date.',

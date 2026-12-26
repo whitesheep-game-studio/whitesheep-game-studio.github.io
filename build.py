@@ -167,6 +167,24 @@ def accounting_page(apps):
                landing=(description, registry['pocket-cpa-cta']['icon'], 'summary'))
 
 
+FOX_GAMES=(
+    ('memory-forest','6848595773','순서대로 빛나는 반딧불을 기억하는 게임'),
+    ('number-vault','6848595792','단서를 모아 금고 번호를 푸는 퍼즐'),
+    ('sock-pairs','6848596187','빨래 속 양말 짝을 맞추는 게임'),
+    ('tiny-train-station','6848595616','선로를 바꿔 작은 기차를 보내는 퍼즐'),
+)
+
+
+def fox_page(apps):
+    """Series page inside the site; the eight-language banner target is /go/fox/."""
+    registry={app['slug']:app for app in apps}
+    cards=''.join(f'<article class="japanese-app"><div class="japanese-app-heading"><img src="{escape(registry[slug]["icon"])}" alt="" width="64" height="64"><div><h2>{escape(registry[slug]["name"])}</h2></div></div><p class="japanese-description">{summary}</p><p><a class="button" href="https://apps.apple.com/app/id{app_id}">App Store에서 받기</a></p></article>' for slug,app_id,summary in FOX_GAMES)
+    body=('<section class="japanese-intro"><p class="eyebrow">WhiteSheep · Mori</p><h1>여우 모리 게임 시리즈</h1>'
+          '<p class="lead">여우 모리와 함께하는 작은 게임 100개를 목표로, 하나씩 만들고 있습니다.</p></section>'
+          f'<div class="japanese-apps">{cards}</div><p class="qr-hint">지금 받을 수 있는 게임만 표시합니다. 한국·일본·미국 App Store에서 받을 수 있습니다.</p>')
+    write_page('fox','여우 모리 게임 시리즈',body)
+
+
 def japanese_page(apps):
     registry={app['slug']:app for app in apps}
     cards=[]
@@ -251,7 +269,7 @@ def catalog_page(apps,categories):
     platforms=ordered_values((platform for app in apps for platform in app['platforms']),PLATFORM_ORDER)
     statuses=ordered_values((app['status'] for app in apps),STATUS_ORDER)
     cards=''.join(app_card(app) for app in apps)
-    return f'''<section class="catalog-intro"><h1>게임과 앱</h1></section>
+    return f'''<section class="catalog-intro"><h1>게임과 앱</h1><p><a href="/fox/">여우 모리 게임 시리즈 보기</a></p></section>
 <div class="catalog" id="catalog">
   <div class="catalog-filters" id="catalog-filters" hidden>
     <label>이름·종류로 찾기<input id="app-search" type="search" placeholder="게임 또는 앱 이름" autocomplete="off"></label>
@@ -368,6 +386,52 @@ def app_help_pages(registered_slugs):
     return routes
 
 
+GO_APPS={
+    'kanjigyeol':('6832132208','com.whitesheep0601.kanji'),
+    'jgrammar':('6833926694','com.whitesheep0601.jgrammar'),
+}
+
+
+def go_pages():
+    """Targets of the in-game house banner: /go/<page>/<language>/ in eight languages."""
+    data=json.loads((ROOT/'content'/'go'/'pages.json').read_text(encoding='utf-8'))
+    ui,languages=data['ui'],data['languages']
+    css_url,css_integrity=asset_metadata('style.css')
+    routes=[]
+    for name,page in data['pages'].items():
+        alternates=''.join(f'<link rel="alternate" hreflang="{code}" href="{ORIGIN}/go/{name}/{code}/">' for code in languages)
+        alternates+=f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}/go/{name}/">'
+        for code,route in [('en',f'go/{name}')]+[(code,f'go/{name}/{code}') for code in languages]:
+            text=lambda item:escape(item[code])
+            switch=''.join(f'<li><a href="/go/{name}/{other}/" hreflang="{other}" lang="{other}"'+(' aria-current="page"' if other==code else '')+f'>{escape(label)}</a></li>' for other,label in languages.items())
+            if 'apps' in page:
+                links=[(subject[code],f'https://apps.apple.com/app/id{app_id}','App Store',f'/apps/{slug}/support/',f'/apps/{slug}/privacy/') for slug,app_id,subject in page['apps']]
+                cards=''.join('<li><a class="go-app" href="'+store+'">'+(f'<img src="/assets/{icon_slug}/icon.png" alt="" width="64" height="64">' if (ROOT/'assets'/icon_slug/'icon.png').is_file() else '')+f'<strong>{escape(label)}</strong><span>{shop} ↗</span></a></li>' for (label,store,shop,_,_),(icon_slug,_,_) in zip(links,page['apps']))
+                body=f'<ul class="go-grid">{cards}</ul>'
+                legal=''
+            else:
+                app_id,package=GO_APPS[name]
+                body=(f'<p class="go-actions"><a class="button" href="https://apps.apple.com/app/id{app_id}">App Store ↗</a> '
+                      f'<a class="button" href="https://play.google.com/store/apps/details?id={package}">Google Play ↗</a></p>')
+                legal=f'<a href="/apps/{name}/support/">{text(ui["support"])}</a><a href="/apps/{name}/privacy/">{text(ui["privacy"])}</a>'
+            icon=f'<img src="/assets/{name}/icon.svg" alt="" width="96" height="96">' if name in GO_APPS else ''
+            canonical=f'{ORIGIN}/go/{name}/{code}/'
+            doc=(f'<!doctype html><html lang="{code}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
+                 f'<meta name="color-scheme" content="light dark"><title>{text(page["title"])} · WhiteSheep Game Studio</title>'
+                 f'<meta name="description" content="{text(page["lead"])}"><link rel="canonical" href="{canonical}">{alternates}'
+                 f'<link rel="icon" href="/assets/studio.svg"><link rel="stylesheet" href="{css_url}" integrity="{css_integrity}"></head>'
+                 f'<body><a class="skip" href="#main">{text(ui["skip"])}</a>'
+                 '<header><a class="brand" href="/"><img src="/assets/studio.svg" alt="" width="38" height="38"><span>WhiteSheep<br><small>Game Studio</small></span></a></header>'
+                 f'<main id="main" class="go">{icon}<h1>{text(page["title"])}</h1><p class="lead">{text(page["lead"])}</p>{body}'
+                 f'<p>{text(page["note"])}</p><p class="meta">{text(page.get("availability",ui["availability"]))}</p>'
+                 f'<nav class="go-languages" aria-label="{text(ui["switch"])}"><ul>{switch}</ul></nav></main>'
+                 f'<footer><div>WhiteSheep Game Studio · © 2026</div><div class="links">{legal}<a href="mailto:{EMAIL}">{EMAIL}</a></div></footer></body></html>')
+            dest=OUT/route;dest.mkdir(parents=True,exist_ok=True)
+            (dest/'index.html').write_text(doc,encoding='utf-8',newline='\n')
+            routes.append(route)
+    return routes
+
+
 def main():
     apps=json.loads((ROOT/'apps.json').read_text(encoding='utf-8'))
     # Pre-release skeletons: built at stable URLs but kept out of the home page,
@@ -396,6 +460,8 @@ def main():
     routes=['','apps','about','support','privacy']
     # Deliberately absent from navigation, the registry directory and sitemap.
     japanese_page(apps)
+    fox_page(apps)
+    routes.append('fox')
     accounting_page(apps)
     draft_slugs={d['slug'] for d in drafts}
     for app in apps+drafts:
@@ -418,6 +484,7 @@ def main():
     write_page('apps/pawcradle/friend','멍멍요람 친구 초대',(ROOT/'content/pawcradle/friend.html').read_text(encoding='utf-8'),noindex=True)
     write_page('apps/pawcradle/invite','멍멍요람 가족 초대',(ROOT/'content/pawcradle/invite.html').read_text(encoding='utf-8'),noindex=True)
     routes.extend(app_help_pages(slugs))
+    routes.extend(go_pages())
     write_page('','페이지를 찾을 수 없습니다','<article class="doc"><h1>페이지를 찾을 수 없습니다</h1><p><a class="button" href="/apps/">게임과 앱 살펴보기 ↗</a></p></article>',filename='404.html')
     (OUT/'.nojekyll').write_text('',encoding='utf-8',newline='\n')
     (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n',encoding='utf-8',newline='\n')
