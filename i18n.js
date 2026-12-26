@@ -4068,6 +4068,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '기억의 숲 · 서비스 이용약관 · WhiteSheep Game Studio': '記憶の森 · 利用規約 · WhiteSheep Game Studio',
     '반딧불이가 밝히는 순서를 기억해 따라 누르는 픽셀 기억력 게임.': 'ホタルが光らせる順番を覚えてタップする、ドット絵の記憶ゲーム。',
     '빛나는 순서를 기억해요': '光る順番を覚えよう',
+    '광고 제거를 구매했는데 배너가 보여요': '広告削除を購入したのにバナーが表示されます',
     '여러 가지 모드': 'いろいろなモード',
     '1.2.0 업데이트부터 스테이지 30개와 무한 모드를 즐길 수 있습니다. 클래식 모드는 세 번에서 시작해 최대 여덟 번까지 늘어납니다.':
       'バージョン1.2.0から全30ステージとエンドレスモードで遊べます。クラシックモードは3回から始まり、最大8回まで増えます。',
@@ -8818,6 +8819,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '기억의 숲 · 서비스 이용약관 · WhiteSheep Game Studio': 'Memory Forest · Terms of service · WhiteSheep Game Studio',
     '반딧불이가 밝히는 순서를 기억해 따라 누르는 픽셀 기억력 게임.': 'A pixel memory game: remember the order the fireflies light up and tap it back.',
     '빛나는 순서를 기억해요': 'Remember the glowing path',
+    '광고 제거를 구매했는데 배너가 보여요': 'I bought Remove Ads but the banner still shows',
     '여러 가지 모드': 'Several ways to play',
     '1.2.0 업데이트부터 스테이지 30개와 무한 모드를 즐길 수 있습니다. 클래식 모드는 세 번에서 시작해 최대 여덟 번까지 늘어납니다.':
       'From version 1.2.0 you can play 30 stages and an endless mode. Classic mode starts at three lights and grows to eight.',
