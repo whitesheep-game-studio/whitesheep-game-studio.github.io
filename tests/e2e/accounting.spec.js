@@ -6,7 +6,7 @@ test('CPA and CTA downloads match all seven apps and the selected storefront', a
   await page.goto('/cpa-cta/');
   await expect(page.locator('h1')).toHaveCount(1);
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, follow');
-  await expect(page.locator('.exam-card')).toHaveCount(7);
+  await expect(page.locator('.exam .set')).toHaveCount(7);
   for (const [lang, country] of [
     ['ko', 'kr'],
     ['ja', 'jp'],
@@ -20,13 +20,21 @@ test('CPA and CTA downloads match all seven apps and the selected storefront', a
       expect(await page.title()).not.toMatch(/[가-힣]/u);
     }
     const links = await page
-      .locator('.exam-card a')
-      .evaluateAll((items) => items.map((a) => [a.closest('article').id, a.href, a.querySelector('.download-qr').getAttribute('src')]));
+      .locator('.exam .set a[data-store="iOS"]')
+      .evaluateAll((items) => items.map((a) => [a.closest('.set').id, a.href, a.querySelector('.store-qr img').getAttribute('src')]));
     expect(links.map((row) => row[0])).toEqual(['pocket-cpa-cta', 'ac', 'tax', 'claw', 'fi', 'ec', 'audit']);
     expect(new Set(links.map((row) => row[1])).size).toBe(7);
+    // Daily Economics is also out on Google Play; its QR follows the same rule.
+    const android = page.locator('.exam .set a[data-store="Android"]');
+    await expect(android).toHaveCount(1);
+    const play = 'https://play.google.com/store/apps/details?id=com.whitesheep0601.ecstudy';
+    await expect(android).toHaveAttribute('href', play);
+    await expect(android.locator('.store-qr img')).toHaveAttribute('src', '/assets/go/' + createHash('sha256').update(play).digest('hex').slice(0, 16) + '.svg');
     for (const [, href, src] of links) {
       expect(href).toContain('https://apps.apple.com/' + country + '/app/id');
-      expect(src).toBe('/assets/cpa-cta/' + createHash('sha256').update(href).digest('hex').slice(0, 16) + '.svg');
+      // One QR per app, drawn for the address without a storefront because the phone that scans it picks its own.
+      const scanned = href.replace('/' + country + '/app/', '/app/');
+      expect(src).toBe('/assets/go/' + createHash('sha256').update(scanned).digest('hex').slice(0, 16) + '.svg');
     }
   }
   await page.reload();
@@ -34,7 +42,7 @@ test('CPA and CTA downloads match all seven apps and the selected storefront', a
   for (const width of [320, 390, 768, 920, 1440]) {
     await page.setViewportSize({ width, height: 844 });
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-    await expect(page.locator('.download-qr').first()).toBeVisible({ visible: width > 760 });
+    await expect(page.locator('.store-qr').first()).toBeVisible({ visible: width > 760 });
   }
   await page.emulateMedia({ colorScheme: 'dark' });
   expect((await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze()).violations).toEqual([]);

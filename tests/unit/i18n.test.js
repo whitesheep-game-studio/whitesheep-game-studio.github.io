@@ -1,11 +1,11 @@
 import { test, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
+
 const script = readFileSync('i18n.js', 'utf8');
-test('translations include Korean Japanese English', () => {
-  expect(script).toContain('WHITESHEEP_TRANSLATIONS');
-  expect(script).toContain('日本語');
-  expect(script).toContain('English');
+test('page text is downloaded per language instead of shipped to every visitor', () => {
+  expect(script).toContain('/i18n/${language}/${digest}.json');
+  expect(script.length).toBeLessThan(20_000);
 });
-test('text matching uses whitespace regex', () => {
-  expect(script).toContain('original.match(/^(\\s*)([\\s\\S]*?)(\\s*)$/)');
+test('text matching keeps the surrounding whitespace', () => {
+  expect(script).toContain('match(/^(\\s*)([\\s\\S]*?)(\\s*)$/)');
 });

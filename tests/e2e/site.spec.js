@@ -34,12 +34,12 @@ test('language switching translates homepage and persists', async ({ page }) => 
   await expect(page.locator('#language-menu')).toBeHidden();
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="en"]').click();
-  await expect(page.locator('h1')).toContainText('Games & apps in one place');
+  await expect(page.locator('h1')).toContainText('We make games and learning, one at a time');
   await page.reload();
-  await expect(page.locator('h1')).toContainText('Games & apps in one place');
+  await expect(page.locator('h1')).toContainText('We make games and learning, one at a time');
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ja"]').click();
-  await expect(page.locator('h1')).toContainText('ゲームとアプリを、ひとつの場所で');
+  await expect(page.locator('h1')).toContainText('ゲームと学びを、ひとつずつ作ります');
 });
 test('app search and mobile layout', async ({ page }) => {
   await page.goto('/apps/');
@@ -80,8 +80,11 @@ test('localized counts preserve filters and update in all three languages', asyn
 
 // Live on the App Store with ads from 1.1.0: these policies carry an update date instead of the pre-release notice.
 const livePolicies = new Set(['logis', 'house', 'food-study', 'gamedev-study']);
-const policyMeta = (slug, language) =>
-  (livePolicies.has(slug) ? { ko: '최종 갱신 2026년 12월 19일', en: 'Last updated December 19, 2026' } : { ko: '출시 전 안내', en: 'Pre-release notice' })[language];
+const policyMeta = (slug, language) => {
+  // Released since: its pre-release label was replaced with the date of that change.
+  if (slug === 'design-study') return { ko: '최종 갱신 2026년 12월 26일', en: 'Last updated December 26, 2026' }[language];
+  return (livePolicies.has(slug) ? { ko: '최종 갱신 2026년 12월 19일', en: 'Last updated December 19, 2026' } : { ko: '출시 전 안내', en: 'Pre-release notice' })[language];
+};
 
 test('release candidates publish only draft policy and support content, with app-specific purchase handling', async ({ page }) => {
   const candidates = [
@@ -125,17 +128,20 @@ test('in-development apps show draft pages in every language without claiming a 
     ['chronicle', '강호삼협전', '江湖三侠伝', 'Three Heroes of the Jianghu', null],
     ['cpu-marine', 'CPU Marine', 'CPU Marine', 'CPU Marine', null]
   ];
+  // These three have since been released on iOS; the other four are still in development.
+  const releasedSince = ['design-study', 'food-study', 'gamedev-study'];
   await page.goto('/apps/');
-  for (const [language, label] of [
-    ['ko', '개발 중'],
-    ['en', 'In development']
+  for (const [language, developing, iosReleased] of [
+    ['ko', '개발 중', 'iOS 출시 · Android 출시 예정'],
+    ['en', 'In development', 'iOS released · Android coming soon']
   ]) {
     await page.locator('#language-trigger').click();
     await page.locator(`[data-language="${language}"]`).click();
     for (const [slug] of drafts) {
       const card = page.locator(`[data-app]:has(a[href="/apps/${slug}/"])`);
-      await expect(card.locator('.status')).toHaveText(label);
-      await expect(card.locator('.store-links')).toHaveCount(0);
+      const out = releasedSince.includes(slug);
+      await expect(card.locator('.status')).toHaveText(out ? iosReleased : developing);
+      await expect(card.locator('a.get')).toHaveCount(out ? 1 : 0);
     }
   }
   for (const [slug, koName, jaName, enName, packageName] of drafts) {
@@ -158,7 +164,8 @@ test('in-development apps show draft pages in every language without claiming a 
     const leftover = await body.evaluate((article) => article.innerText.replaceAll('초록지붕이층집', ''));
     expect(leftover).not.toMatch(/[가-힣]/);
     await page.goto(`/apps/${slug}/`);
-    await expect(page.locator('article.doc .status')).toHaveText('In development');
+    await expect(page.locator('.app-head .status')).toHaveText(releasedSince.includes(slug) ? 'iOS released · Android coming soon' : 'In development');
+    if (!releasedSince.includes(slug)) await expect(page.locator('main .store-tile')).toHaveCount(0);
   }
 });
 
@@ -195,57 +202,64 @@ test('app privacy policy preserves data and advertising boundaries in every lang
   expect(results.violations.filter((v) => ['serious', 'critical'].includes(v.impact))).toEqual([]);
 });
 
-const APP_STORE_HREF = 'https://apps.apple.com/kr/app/%EC%B9%B8%EC%A7%80%EA%B2%B0/id6832132208';
+const KANJI_APP_STORE = (storefront) =>
+  storefront === 'jp' ? 'https://apps.apple.com/jp/app/id6832132208' : 'https://apps.apple.com/kr/app/%EC%B9%B8%EC%A7%80%EA%B2%B0/id6832132208';
 const PLAY_STORE_HREF = 'https://play.google.com/store/apps/details?id=com.whitesheep0601.kanji';
-for (const [locale, status, label, playLabel] of [
-  ['ko', 'iOS · Android 출시', 'App Store에서 다운로드', 'Google Play에서 다운로드'],
-  ['ja', 'iOS・Android 公開済み', 'App Storeからダウンロード', 'Google Playでダウンロード'],
-  ['en', 'iOS and Android released', 'Download on the App Store', 'Get it on Google Play']
+for (const [locale, status, storefront, label, playLabel, appName] of [
+  ['ko', 'iOS · Android 출시', 'kr', 'App Store에서 다운로드', 'Google Play에서 다운로드', '칸지결'],
+  ['ja', 'iOS・Android 公開済み', 'jp', 'App Storeからダウンロード', 'Google Playでダウンロード', '漢字結'],
+  // Not on sale in the US storefront, so English keeps the Korean listing.
+  ['en', 'iOS and Android released', 'kr', 'Download on the App Store', 'Get it on Google Play', 'KanjiGyeol']
 ]) {
   test(`released iOS and Android store links and icons in ${locale}`, async ({ page }) => {
     await page.goto('/');
     await page.locator('#language-trigger').click();
     await page.locator(`[data-language="${locale}"]`).click();
+    await expect(page.locator('html')).toHaveAttribute('lang', locale);
     for (const route of ['/', '/apps/', '/apps/kanjigyeol/']) {
       await page.goto(route);
       await expect(page.locator('html')).toHaveAttribute('lang', locale);
-      const app = route === '/apps/kanjigyeol/' ? page.locator('main') : page.locator('[data-slug="kanjigyeol"]');
-      const badge = app.getByRole('link', { name: label, exact: true }).first();
-      const playBadge = app.getByRole('link', { name: playLabel, exact: true }).first();
-      await expect(badge).toHaveAttribute('href', APP_STORE_HREF);
+      const detail = route === '/apps/kanjigyeol/';
+      const app = detail ? page.locator('main') : page.locator('[data-slug="kanjigyeol"]');
+      // Rows show the short platform name; the app page also speaks the store's call to action.
+      const badge = app.getByRole('link', { name: detail ? `iOS ${label}` : 'iOS', exact: true });
+      const playBadge = app.getByRole('link', { name: detail ? `Android ${playLabel}` : 'Android', exact: true });
+      await expect(badge).toHaveAttribute('href', KANJI_APP_STORE(storefront));
       await expect(playBadge).toHaveAttribute('href', PLAY_STORE_HREF);
+      await expect(badge).toHaveAccessibleDescription(appName);
+      await expect(playBadge).toHaveAccessibleDescription(appName);
       await expect(app.locator('.status').first()).toHaveText(status);
-      await expect(badge.locator('img')).toBeVisible();
-      await expect(playBadge.locator('img')).toBeVisible();
-      const icon = app.locator('img[src="/assets/kanjigyeol/icon.svg"]').first();
-      await expect(icon).toBeVisible();
-      await icon.scrollIntoViewIfNeeded();
-      expect(await icon.evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
-      expect(await badge.locator('img').evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
-      expect(await playBadge.locator('img').evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
+      const images = [app.locator('img[src="/assets/kanjigyeol/icon.svg"]').first()];
+      if (detail) {
+        // A phone cannot scan its own screen, so the QR card is desktop only.
+        if (page.viewportSize().width > 640) images.push(badge.locator('.store-qr img'), playBadge.locator('.store-qr img'));
+        await expect(badge.locator('.store-pill svg')).toBeVisible();
+        await expect(playBadge.locator('.store-pill svg')).toBeVisible();
+      }
+      for (const image of images) {
+        await expect(image).toBeVisible();
+        await image.scrollIntoViewIfNeeded();
+        await expect.poll(() => image.evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
+      }
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
       await expect(app.locator('a[href*="play.google.com"]')).toHaveCount(1);
     }
-    await page.goto('/apps/kanjigyeol/');
-    await expect(page.locator('.store-links')).toHaveCount(1);
-    await playBadgeFocus(page, playLabel);
+    await expect(page.locator('.store-tiles')).toHaveCount(1);
+    const playBadge = page.getByRole('link', { name: `Android ${playLabel}`, exact: true });
+    await playBadge.focus();
+    await expect(playBadge).toBeFocused();
   });
-}
-
-async function playBadgeFocus(page, playLabel) {
-  const playBadge = page.getByRole('link', { name: playLabel, exact: true }).first();
-  await playBadge.focus();
-  await expect(playBadge).toBeFocused();
 }
 
 test('only released Android apps link to Google Play', async ({ page }) => {
   await page.goto('/apps/');
-  for (const slug of ['jgrammar', 'itcert']) {
+  const android = ['kanjigyeol', 'jgrammar', 'ec'];
+  for (const slug of [...android, 'itcert']) {
     const card = page.locator(`article.app:has(a.app-main[href="/apps/${slug}/"])`);
     await expect(card.locator('a[href*="apps.apple.com"]')).toHaveCount(1);
-    await expect(card.locator('a[href*="play.google.com"]')).toHaveCount(slug === 'jgrammar' ? 1 : 0);
+    await expect(card.locator('a[href*="play.google.com"]')).toHaveCount(android.includes(slug) ? 1 : 0);
   }
-  await expect(page.locator('a[href*="play.google.com"]')).toHaveCount(2);
+  await expect(page.locator('a[href*="play.google.com"]')).toHaveCount(android.length);
 });
 
 const IOS_AD_POLICIES = { ac: '1.3.0', fi: '1.1.0', tax: '1.3.0', claw: '1.3.0', audit: '1.2.0' };
@@ -262,10 +276,10 @@ test('released iOS study apps show iOS release status, App Store links, and tran
     ['safetyengineer', '포켓 안전자격증 공부', '安全衛生国家資格勉強', 'Safety Certification Study']
   ];
   await page.goto('/');
-  for (const [index, locale, status, storefront, privacy, draft] of [
-    [1, 'ko', 'iOS 출시 · Android 출시 예정', 'kr', '개인정보처리방침', '이 방침은 출시 전 안내이며 앱 출시와 함께 확정됩니다.'],
-    [2, 'ja', 'iOS 公開済み · Android 公開予定', 'jp', 'プライバシーポリシー', '本ポリシーは公開前のご案内であり、アプリの公開に合わせて確定します。'],
-    [3, 'en', 'iOS released · Android coming soon', 'us', 'Privacy Policy', 'This policy is a pre-release notice and will be finalized with the app release.']
+  for (const [index, locale, status, bothStatus, storefront, privacy] of [
+    [1, 'ko', 'iOS 출시 · Android 출시 예정', 'iOS · Android 출시', 'kr', '개인정보처리방침'],
+    [2, 'ja', 'iOS 公開済み · Android 公開予定', 'iOS・Android 公開済み', 'jp', 'プライバシーポリシー'],
+    [3, 'en', 'iOS released · Android coming soon', 'iOS and Android released', 'us', 'Privacy Policy']
   ]) {
     await page.locator('#language-trigger').click();
     await page.locator(`[data-language="${locale}"]`).click();
@@ -273,10 +287,12 @@ test('released iOS study apps show iOS release status, App Store links, and tran
       await page.goto(`/apps/${app[0]}/`);
       await expect(page.locator('html')).toHaveAttribute('lang', locale);
       await expect(page).toHaveTitle(`${app[index]} · WhiteSheep Game Studio`);
-      await expect(page.locator('.hero .status')).toHaveText(status);
-      await expect(page.locator('.hero .store-badge')).toHaveAttribute('href', new RegExp(`^https://apps\\.apple\\.com/${storefront}/app/id[0-9]+$`));
-      await expect(page.locator('a[href*="play.google.com"]')).toHaveCount(0);
-      const icon = page.locator('.hero-mark img');
+      // Daily Economics is the one app in this list that is also out on Google Play.
+      const android = app[0] === 'ec';
+      await expect(page.locator('.app-head .status')).toHaveText(android ? bothStatus : status);
+      await expect(page.locator('.app-head .store-tile[data-store="iOS"]')).toHaveAttribute('href', new RegExp(`^https://apps\\.apple\\.com/${storefront}/app/id[0-9]+$`));
+      await expect(page.locator('a[href*="play.google.com"]')).toHaveCount(android ? 1 : 0);
+      const icon = page.locator('.app-head > img');
       expect(await icon.evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
       await page.goto(`/apps/${app[0]}/privacy/`);
       await expect(page.locator('article.doc h1')).toHaveText(`${app[index]} ${privacy}`);
@@ -302,7 +318,8 @@ test('released iOS study apps show iOS release status, App Store links, and tran
           }[locale]
         );
       } else {
-        await expect(page.locator('article.doc .note')).toHaveText(draft);
+        // Released apps carry no pre-release wording.
+        await expect(page.locator('article.doc .note')).toHaveCount(0);
       }
       if (locale !== 'ko') expect((await page.locator('article.doc').innerText()).replaceAll('초록지붕이층집', '')).not.toMatch(/[가-힣]/u);
     }
@@ -326,4 +343,57 @@ test('Solitaire Duo privacy policy is finalized with display theme and iOS backu
     expect(policy).toMatch(expected);
     if (locale !== 'ko') expect(policy).not.toMatch(/[가-힣]/u);
   }
+});
+
+test('choosing a language downloads only that language page dictionary', async ({ page }) => {
+  const requested = [];
+  page.on('request', (request) => {
+    const path = new URL(request.url()).pathname;
+    if (path.startsWith('/i18n/')) requested.push(path);
+  });
+  const dictionary = async (language) => `/i18n/${language}/${await page.locator('meta[name="whitesheep-dictionary"]').getAttribute('content')}.json`;
+  await page.goto('/apps/kanjigyeol/');
+  await expect(page.locator('#language-trigger')).toBeEnabled();
+  // The test browser is English, so only the English dictionary of this page is fetched.
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  const expected = [await dictionary('en')];
+  expect(requested).toEqual(expected);
+
+  await page.locator('#language-trigger').click();
+  await page.locator('[data-language="ja"]').click();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'ja');
+  expected.push(await dictionary('ja'));
+  expect(requested).toEqual(expected);
+
+  // The stored choice applies on the next page, which fetches its own dictionary in the same language only.
+  await page.goto('/apps/');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'ja');
+  await expect(page.locator('#language-trigger')).toBeEnabled();
+  expected.push(await dictionary('ja'));
+  expect(requested).toEqual(expected);
+});
+
+test('the language menu works from the keyboard and a failed download keeps the current language', async ({ page }) => {
+  await page.goto('/support/');
+  await page.locator('#language-trigger').click();
+  await page.locator('[data-language="ko"]').click();
+  await page.locator('#language-trigger').press('Enter');
+  await page.keyboard.press('ArrowDown');
+  await expect(page.locator('[data-language="en"]')).toBeFocused();
+  await page.keyboard.press('End');
+  await expect(page.locator('[data-language="pt-BR"]')).toBeFocused();
+  await page.route('**/i18n/pt-BR/**', (route) => route.abort());
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#language-trigger')).toBeFocused();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'ko');
+  await expect.poll(() => page.evaluate(() => localStorage.getItem('whitesheep-language'))).toBe('ko');
+});
+
+test('the skip link does not clear catalog filters', async ({ page }) => {
+  await page.goto('/apps/#platform=Windows');
+  await expect(page.locator('[data-app]:visible')).toHaveCount(1);
+  await page.locator('.skip').focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#app-platform')).toHaveValue('Windows');
+  await expect(page.locator('[data-app]:visible')).toHaveCount(1);
 });

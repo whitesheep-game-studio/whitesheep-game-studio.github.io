@@ -1,4 +1,8 @@
+import { readFileSync } from 'node:fs';
 import { test, expect } from '@playwright/test';
+
+const registry = JSON.parse(readFileSync(new URL('../../apps.json', import.meta.url), 'utf8'));
+const released = ['memory-forest', 'tiny-train-station', 'number-vault', 'sock-pairs'];
 
 const games = {
   'memory-forest': { ko: '기억의 숲', ja: '記憶の森', en: 'Memory Forest' },
@@ -25,7 +29,14 @@ for (const [slug, names] of Object.entries(games)) {
         }
         expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
       }
-      await expect(page.locator('main a[href*="apps.apple.com"], main a[href*="play.google.com"]')).toHaveCount(0);
+      const links = page.locator('main a[href*="apps.apple.com"], main a[href*="play.google.com"]');
+      if (released.includes(slug)) {
+        // The loop ends in Korean, so the authored Korean storefront is expected.
+        await expect(links).toHaveCount(1);
+        await expect(links).toHaveAttribute('href', registry.find((app) => app.slug === slug).app_store_url);
+      } else {
+        await expect(links).toHaveCount(0);
+      }
     }
   });
 }

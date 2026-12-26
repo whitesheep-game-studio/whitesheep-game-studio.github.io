@@ -5,7 +5,7 @@
     "profile": "reading",
     "tips": true,
     "scope": "성경 읽기와 개인 기록",
-    "updated": "2026년 12월 19일",
+    "updated": "2026년 12월 26일",
     "app_store_url": "https://apps.apple.com/kr/app/id6843315241",
     "localized_store_urls": {
       "app_store_url": {
@@ -21,8 +21,15 @@
     "profile": "study",
     "tips": true,
     "scope": "한국사와 한국사능력검정시험 학습",
-    "updated": "2026년 12월 19일",
-    "ads": "study"
+    "updated": "2026년 12월 26일",
+    "ads": "study",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843315177",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843315177",
+        "en": "https://apps.apple.com/us/app/id6843315177"
+      }
+    }
   },
   {
     "slug": "pocket-design",
@@ -39,7 +46,7 @@
     "profile": "study",
     "tips": true,
     "scope": "한국 한자와 한자어, 사자성어·고전 읽기",
-    "updated": "2026년 12월 19일",
+    "updated": "2026년 12월 26일",
     "app_store_url": "https://apps.apple.com/kr/app/id6843560205",
     "localized_store_urls": {
       "app_store_url": {
@@ -55,7 +62,7 @@
     "profile": "planner",
     "tips": true,
     "scope": "일정·할 일·가계부·근태를 달력 하나에서 관리",
-    "updated": "2026년 12월 19일",
+    "updated": "2026년 12월 26일",
     "app_store_url": "https://apps.apple.com/kr/app/id6845025705",
     "localized_store_urls": {
       "app_store_url": {

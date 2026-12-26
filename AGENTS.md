@@ -15,21 +15,21 @@
 - Keep `main` deployable; check the Pages result after publishing, not only the Git commit.
 
 ## 3. Design system and UI quality
-- Match the established warm off-white, deep forest green, muted gold, restrained typography, generous whitespace, and minimal decorative style.
-- Reuse `style.css` variables (`--ink`, `--paper`, `--line`, `--gold`, `--muted`) and existing components before adding new variants.
-- Keep the language selector as a compact globe-style header dropdown (한국어 / 日本語 / English), with clear current selection and a checkmark. Do not imitate external themes at the expense of this website's visual identity.
+- Use the WhiteSheep Design System (WSDS) modern theme: white / `#1b1b1d` background, one blue action color, lines and spacing instead of boxed cards, surface fill only on pressable or selected items, pill buttons, radius 10 / 16, no gradients or second accent. Dark mode follows `prefers-color-scheme`.
+- Reuse `style.css` tokens (`--bg`, `--surface`, `--selected`, `--text`, `--muted`, `--line`, `--border`, `--action`) and components (global-nav, local-nav, breadcrumb, table of contents, search field, filter chips, pagination, list item, badge, button, language select) before adding new variants. The store tile (white QR card above a black platform button; button only on phones) is the one site-specific component, because WSDS has no download-by-QR component.
+- Keep the language selector as a globe dropdown at the top right of every page, with all eight languages, clear current selection and a checkmark.
 - Support desktop and mobile widths, touch targets, keyboard focus, Tab, Escape, visible focus, meaningful accessible labels, and `prefers-reduced-motion`. Avoid layout shift and horizontal overflow.
 - Semantic HTML, exactly one meaningful `<h1>` per page, informative alt text for content imagery, and a working skip link are mandatory.
 - No unnecessary frameworks, external JS/CSS/CDN, web fonts, analytics, trackers, or inline secrets.
 
 ## 4. Internationalization (i18n) — mandatory
-- Supported locale codes: `ko`, `ja`, `en`. Korean is the authored fallback. Browser language can choose the first locale; explicit user choice wins and persists in `localStorage`.
-- The selector must appear on **all** pages and work without navigating away. Set `<html lang>` correctly and keep keyboard/ARIA behavior intact.
+- Supported locale codes: `ko`, `en`, `ja`, `es`, `hi`, `zh-Hans`, `zh-Hant`, `pt-BR`. Korean is the authored source. Browser language can choose the first locale; explicit user choice wins and persists in `localStorage`.
+- The selector must appear on **all** pages and work without navigating away (`/go/` and `/japanese/<language>/` are static per-language pages). Set `<html lang>` correctly and keep keyboard/ARIA behavior intact.
 - All public UI strings must be translated, including navigation, hero/CTA, descriptions, app cards, search/filter labels, result counts, support pages, privacy pages, titles, meta description, image alt text, placeholders, accessibility labels, and errors.
-- **No fake coverage:** if a string lacks a verified translation, retain the Korean source; never silently replace legal or policy text with a generic summary. Treat legal/privacy/source notices as high-risk content requiring faithful translation and manual review.
-- Maintain translations in `i18n.js` or an explicitly documented, build-integrated locale resource. Prefer stable translation keys to fragile source-text matching when expanding the site. Never alter proper nouns, email addresses, technical versions, license names, or URLs as a side effect.
+- **No fake coverage:** never replace legal or policy text with a generic summary; translate it faithfully. Translated privacy, terms and source pages show that the Korean original prevails. Do not state that a translation was reviewed by a person unless it was.
+- Page text lives in `locales/<language>.json`, keyed by the Korean source string. `build.py` records every string in `.ci/i18n-strings.json` and writes one small dictionary per page and language to `docs/i18n/`. `i18n.js` holds only the few dynamic UI strings. Never alter proper nouns, email addresses, technical versions, license names, or URLs as a side effect.
 - Remember that `directory.js` dynamically updates counts: counts and empty states must be localized too. User search must remain functional in all supported locales and must not send queries to servers.
-- Every new feature/app/page must include Korean, Japanese, and English strings **in the same change**. If full translation is not ready, document the gaps prominently and do not claim the page is fully multilingual.
+- Every new feature/app/page must add its strings to all seven translation files **in the same change**; `npm run i18n:check` and the unit tests fail when any string is missing.
 - Store only a non-sensitive language preference in the browser; reflect that behavior in the privacy notice where accurate.
 
 ## 5. App registry and app-specific pages
@@ -48,7 +48,7 @@
 
 ## 7. Validation and definition of done
 1. Inspect current branch and changes. Avoid accidental unrelated edits.
-2. Update source code and full `ko/ja/en` text/metadata as required.
+2. Update source code and text/metadata in all eight languages as required.
 3. Run `python build.py` and `python check_site.py`; address all failures.
 4. Check HTML title/meta/lang, canonical URL, one `h1`, links, image loading, keyboard and mobile layout, and language persistence across pages.
 5. Exercise all three languages, especially app cards, search/filter/count, and privacy/support/source pages. Do not report partially translated legal pages as complete.

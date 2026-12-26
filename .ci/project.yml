@@ -22,9 +22,11 @@ i18n:
   directory: .ci/locales
   files:
     ko: ko.json
-    ja: ja.json
     en: en.json
-  locales: [ko, ja, en]
+    ja: ja.json
+  # The shared check accepts only the studio's ko/ja/en. All eight languages are
+  # checked for coverage and placeholders by scripts/export-i18n.mjs above.
+  locales: [ko, en, ja]
   base: ko
   fallback: ko
 dependencies:

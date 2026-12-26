@@ -26,9 +26,10 @@ for (const [slug, enName, jaName, examBody] of apps) {
       ]) {
         await page.locator('#language-trigger').click();
         await page.locator(`[data-language="${language}"]`).click();
-        await expect(body.locator('h1')).toContainText(name);
+        await expect(page.locator('main h1')).toHaveCount(1);
+        await expect(page.locator('main h1')).toContainText(name);
         // The operator name and official Korean qualification names (in parentheses) stay in Korean.
-        const leftover = await body.evaluate((article) => article.innerText.replaceAll('초록지붕이층집', '').replace(/[(（][^)）]*[)）]/g, ''));
+        const leftover = await page.locator('main').evaluate((main) => main.innerText.replaceAll('초록지붕이층집', '').replace(/[(（][^)）]*[)）]/g, ''));
         expect(leftover, `${path} ${language}`).not.toMatch(/[가-힣]/);
         expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
       }

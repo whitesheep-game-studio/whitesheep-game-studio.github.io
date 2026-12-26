@@ -1,5 +1,5 @@
-// Author QR artwork for the /go/ and /fox/ store blocks with macOS CoreImage (authoring-only; not needed in CI).
-// Run from the repository root after changing content/go/pages.json or GO_APPS:  swift scripts/generate-go-qr.swift
+// Author QR artwork for the store tiles with macOS CoreImage (authoring-only; not needed in CI).
+// Run from the repository root after changing content/go/pages.json, GO_APPS or store links in apps.json:  swift scripts/generate-go-qr.swift
 import CoreImage
 import CryptoKit
 import Foundation
@@ -12,6 +12,11 @@ for (_, page) in data["pages"] as! [String: Any] {
 for (id, package) in [("6832132208", "com.whitesheep0601.kanji"), ("6833926694", "com.whitesheep0601.jgrammar")] {
     urls.append("https://apps.apple.com/app/id\(id)")
     urls.append("https://play.google.com/store/apps/details?id=\(package)")
+}
+let registry = try ["apps.json", "content/app-help.json"].flatMap { try JSONSerialization.jsonObject(with: Data(contentsOf: URL(fileURLWithPath: $0))) as! [[String: Any]] }
+for app in registry {
+    if let listing = app["app_store_url"] as? String, let number = listing.components(separatedBy: "/id").last { urls.append("https://apps.apple.com/app/id\(number)") }
+    if let listing = app["play_store_url"] as? String { urls.append(listing) }
 }
 try FileManager.default.createDirectory(atPath: "assets/go", withIntermediateDirectories: true)
 let context = CIContext()
