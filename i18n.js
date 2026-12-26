@@ -4105,6 +4105,32 @@ window.WHITESHEEP_TRANSLATIONS = {
     '최고 기록(일반 모드 최고 점수)': 'ベスト記録（通常モードの最高スコア）',
     '양말 자리를 외워 짝을 찾아요': '靴下の場所を覚えてペアを探そう',
     '외우고 고르기': '覚えて選ぶ',
+    '양말 자리를 잠깐 보고 외운 뒤, 뒤집힌 양말에서 같은 무늬 두 개를 누릅니다. 맞히면 기다리지 않고 바로 다음 짝을 누를 수 있습니다.':
+      '靴下の場所を少しの間見て覚え、裏返った靴下から同じ柄の2枚をタップします。そろえたら待たずに次のペアを押せます。',
+    '스테이지와 무한': 'ステージと無限',
+    '스테이지를 넘을수록 쌍이 늘고 닮은 양말과 자리 바꾸기가 더해집니다. 깬 스테이지는 다시 골라 별을 모으고, 무한 모드에서는 얼마나 많은 쌍을 찾는지 겨룹니다.':
+      'ステージが進むとペアが増え、似た靴下や場所の入れ替えが加わります。クリアしたステージは選び直して星を集め、無限モードでは見つけたペアの数に挑みます。',
+    '여우 모리가 빨래를 거듭니다. 인터넷 연결 없이 즐길 수 있고 회원가입이 필요 없습니다. 버전 1.1.0부터 화면 아래에 자체 앱 홍보 배너가 있으며, 광고 제거를 한 번 구매하면 사라집니다. iOS의 Game Center 순위표는 선택 사항이며 인터넷 연결이 필요합니다.':
+      'きつねのモリが洗濯を手伝います。インターネットなしで遊べて、会員登録は不要です。バージョン1.1.0から画面下に自社アプリの紹介バナーがあり、広告削除を一度購入すると表示されなくなります。iOSのGame Centerランキングは任意で、インターネット接続が必要です。',
+    '한국어·일본어·영어·스페인어·힌디어·중국어 간체·중국어 번체·포르투갈어(브라질) 8개 언어를 지원하며 게임 안에서 언어와 소리를 바꿀 수 있습니다.':
+      '韓国語・日本語・英語・スペイン語・ヒンディー語・中国語（簡体・繁体）・ポルトガル語（ブラジル）の8言語に対応し、ゲーム内で言語とサウンドを切り替えられます。',
+    '앱 버전 1.0.0과 1.1.0 (패키지 ID: com.whitesheep0601.sockpairs)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
+      'アプリのバージョン1.0.0と1.1.0（パッケージID: com.whitesheep0601.sockpairs）に適用します。運営者は초록지붕이층집（WhiteSheep Game Studio）です。',
+    '광고 SDK와 분석·추적 도구가 없습니다. 버전 1.0.0에는 광고와 앱 내 결제가 없습니다.':
+      '広告SDKや解析・追跡ツールはありません。バージョン1.0.0には広告もアプリ内課金もありません。',
+    '배너를 누르거나, 광고 제거를 구매·복원하거나, Game Center를 쓰지 않으면 게임은 네트워크 통신을 요청하지 않습니다. 버전 1.1.0은 시작할 때 구매 여부를 Apple에 확인할 수 있습니다.':
+      'バナーのタップ、広告削除の購入・復元、Game Centerの利用を除き、ゲームは通信を必要としません。バージョン1.1.0は起動時に購入状況をAppleに確認することがあります。',
+    '자체 홍보 배너와 광고 제거(버전 1.1.0부터)': '自社アプリ紹介バナーと広告削除（バージョン1.1.0から）',
+    '화면 아래 배너는 앱에 담긴 이미지로 스튜디오의 다른 앱을 알립니다. 배너를 보여 주는 데 정보를 보내지 않으며, 누르면 브라우저에서 이 사이트의 페이지가 열립니다.':
+      '画面下のバナーは、アプリに含まれる画像でスタジオの他のアプリを紹介します。表示のために情報を送信せず、タップするとブラウザでこのサイトのページが開きます。',
+    '광고 제거 결제와 복원은 Apple이 처리합니다. 운영자는 결제 수단 정보를 받지 않으며, 구매 여부만 기기에 저장합니다.':
+      '広告削除の決済と復元はAppleが処理します。運営者は支払い情報を受け取らず、購入の有無だけを端末に保存します。',
+    '버전 1.1.0: 스테이지별 별, 무한 모드 최고 기록, 광고 제거 구매 여부': 'バージョン1.1.0: ステージごとの星、無限モードのベスト記録、広告削除の購入状況',
+    '광고 제거를 구매했는데 배너가 보여요': '広告削除を購入したのにバナーが表示されます',
+    '같은 Apple 계정으로 로그인했는지 확인한 뒤, 설정의 광고 제거에서 구매 복원을 눌러 주세요. 버전 1.1.0부터 해당합니다.':
+      '同じAppleアカウントでサインインしていることを確認し、設定の広告削除から購入の復元を押してください。バージョン1.1.0以降が対象です。',
+    '앱 버전 1.0.0에는 광고와 앱 내 결제가 없습니다. 1.1.0부터 자체 앱 홍보 배너가 있고, 배너를 없애는 비소모성 광고 제거 상품을 App Store에서 살 수 있습니다. 가격과 환불은 App Store의 안내와 정책을 따릅니다.':
+      'バージョン1.0.0には広告もアプリ内課金もありません。1.1.0から自社アプリの紹介バナーがあり、バナーを消す非消耗型の広告削除をApp Storeで購入できます。価格と返金はApp Storeの案内と方針に従います。',
     '양말 자리를 잠깐 보고 외운 뒤, 뒤집힌 양말에서 같은 무늬 두 개를 차례로 누릅니다.': '靴下の場所を少しの間見て覚え、裏返った靴下から同じ柄の2枚を順にタップします。',
     '단계가 오르면 쌍이 늘고 보는 시간이 줄며, 닮은 색 양말과 자리 바꾸기가 더해집니다.':
       'ステージが進むとペアが増え、見る時間が短くなり、色違いの似た靴下や場所の入れ替えが加わります。',
@@ -8778,6 +8804,32 @@ window.WHITESHEEP_TRANSLATIONS = {
     '최고 기록(일반 모드 최고 점수)': 'Best record (highest score in classic mode)',
     '양말 자리를 외워 짝을 찾아요': 'Remember where the socks are and match them',
     '외우고 고르기': 'Remember, then pick',
+    '양말 자리를 잠깐 보고 외운 뒤, 뒤집힌 양말에서 같은 무늬 두 개를 누릅니다. 맞히면 기다리지 않고 바로 다음 짝을 누를 수 있습니다.':
+      'Take a short look, then tap two socks with the same pattern once they turn over. After a match you can tap the next pair right away.',
+    '스테이지와 무한': 'Stages and endless',
+    '스테이지를 넘을수록 쌍이 늘고 닮은 양말과 자리 바꾸기가 더해집니다. 깬 스테이지는 다시 골라 별을 모으고, 무한 모드에서는 얼마나 많은 쌍을 찾는지 겨룹니다.':
+      'Later stages add pairs, look-alikes and socks that trade places. Replay cleared stages for stars, or see how many pairs you can find in endless mode.',
+    '여우 모리가 빨래를 거듭니다. 인터넷 연결 없이 즐길 수 있고 회원가입이 필요 없습니다. 버전 1.1.0부터 화면 아래에 자체 앱 홍보 배너가 있으며, 광고 제거를 한 번 구매하면 사라집니다. iOS의 Game Center 순위표는 선택 사항이며 인터넷 연결이 필요합니다.':
+      'Mori the fox helps with the laundry. Play offline with no sign-up. From version 1.1.0 a banner for our own apps sits at the bottom, and a one-time Remove Ads purchase takes it away. The iOS Game Center leaderboard is optional and needs a connection.',
+    '한국어·일본어·영어·스페인어·힌디어·중국어 간체·중국어 번체·포르투갈어(브라질) 8개 언어를 지원하며 게임 안에서 언어와 소리를 바꿀 수 있습니다.':
+      'Supports eight languages: Korean, Japanese, English, Spanish, Hindi, Simplified Chinese, Traditional Chinese and Brazilian Portuguese. Change language and sound in the game.',
+    '앱 버전 1.0.0과 1.1.0 (패키지 ID: com.whitesheep0601.sockpairs)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
+      'Applies to app versions 1.0.0 and 1.1.0 (package ID: com.whitesheep0601.sockpairs). The operator is 초록지붕이층집 (WhiteSheep Game Studio).',
+    '광고 SDK와 분석·추적 도구가 없습니다. 버전 1.0.0에는 광고와 앱 내 결제가 없습니다.':
+      'There is no advertising SDK and no analytics or tracking tool. Version 1.0.0 has no ads and no in-app purchase.',
+    '배너를 누르거나, 광고 제거를 구매·복원하거나, Game Center를 쓰지 않으면 게임은 네트워크 통신을 요청하지 않습니다. 버전 1.1.0은 시작할 때 구매 여부를 Apple에 확인할 수 있습니다.':
+      'Apart from tapping the banner, buying or restoring Remove Ads and using Game Center, the game needs no network. Version 1.1.0 may ask Apple about your purchase when it starts.',
+    '자체 홍보 배너와 광고 제거(버전 1.1.0부터)': 'Own-app banner and Remove Ads (from version 1.1.0)',
+    '화면 아래 배너는 앱에 담긴 이미지로 스튜디오의 다른 앱을 알립니다. 배너를 보여 주는 데 정보를 보내지 않으며, 누르면 브라우저에서 이 사이트의 페이지가 열립니다.':
+      "The bottom banner promotes the studio's other apps with images inside the app. Showing it sends nothing; tapping it opens a page of this site in your browser.",
+    '광고 제거 결제와 복원은 Apple이 처리합니다. 운영자는 결제 수단 정보를 받지 않으며, 구매 여부만 기기에 저장합니다.':
+      'Apple processes the Remove Ads purchase and restore. We receive no payment details and store only whether it was bought, on your device.',
+    '버전 1.1.0: 스테이지별 별, 무한 모드 최고 기록, 광고 제거 구매 여부': 'Version 1.1.0: stars per stage, endless best, and whether Remove Ads was bought',
+    '광고 제거를 구매했는데 배너가 보여요': 'I bought Remove Ads but the banner still shows',
+    '같은 Apple 계정으로 로그인했는지 확인한 뒤, 설정의 광고 제거에서 구매 복원을 눌러 주세요. 버전 1.1.0부터 해당합니다.':
+      'Check that you are signed in with the same Apple account, then open Remove ads in Settings and tap Restore purchases. Applies from version 1.1.0.',
+    '앱 버전 1.0.0에는 광고와 앱 내 결제가 없습니다. 1.1.0부터 자체 앱 홍보 배너가 있고, 배너를 없애는 비소모성 광고 제거 상품을 App Store에서 살 수 있습니다. 가격과 환불은 App Store의 안내와 정책을 따릅니다.':
+      "Version 1.0.0 has no ads and no in-app purchase. From 1.1.0 there is a banner for our own apps, and a non-consumable Remove Ads purchase on the App Store takes it away. Price and refunds follow the App Store's terms.",
     '양말 자리를 잠깐 보고 외운 뒤, 뒤집힌 양말에서 같은 무늬 두 개를 차례로 누릅니다.': 'Take a short look at the socks, then tap two with the same pattern once they turn over.',
     '단계가 오르면 쌍이 늘고 보는 시간이 줄며, 닮은 색 양말과 자리 바꾸기가 더해집니다.':
       'Later stages add pairs, shorten the look, and bring look-alike colors and socks that trade places.',
