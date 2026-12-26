@@ -82,7 +82,7 @@ test('localized counts preserve filters and update in all three languages', asyn
 const livePolicies = new Set(['logis', 'house', 'food-study', 'gamedev-study']);
 const policyMeta = (slug, language) => {
   // Released since: its pre-release label was replaced with the date of that change.
-  if (slug === 'design-study') return { ko: '최종 갱신 2026년 12월 26일', en: 'Last updated December 26, 2026' }[language];
+  if (['design-study', 'food-study', 'gamedev-study'].includes(slug)) return { ko: '최종 갱신 2026년 12월 26일', en: 'Last updated December 26, 2026' }[language];
   return (livePolicies.has(slug) ? { ko: '최종 갱신 2026년 12월 19일', en: 'Last updated December 19, 2026' } : { ko: '출시 전 안내', en: 'Pre-release notice' })[language];
 };
 
@@ -122,8 +122,8 @@ test('in-development apps show draft pages in every language without claiming a 
   const drafts = [
     ['soldier', '군인의 삶', '兵士の人生', 'The Life of a Soldier', 'com.whitesheep0601.soldier'],
     ['design-study', '매일매일 디자인 공부', '毎日 デザインの勉強', 'Daily Design Study', 'com.whitesheep0601.designstudy'],
-    ['food-study', '매일매일 음식공부', '毎日 食の勉強', 'Daily Food Study', 'com.whitesheep0601.foodstudy'],
-    ['gamedev-study', '매일매일 게임개발 공부', '毎日 ゲーム開発の勉強', 'Daily Game Dev Study', 'com.whitesheep0601.gamedevstudy'],
+    ['food-study', '포켓 음식 자격증', 'ポケット食の資格', 'Pocket Food Certs', 'com.whitesheep0601.foodstudy'],
+    ['gamedev-study', '포켓 게임개발 자격증', 'ポケットゲーム開発資格', 'Pocket Game Dev Certs', 'com.whitesheep0601.gamedevstudy'],
     ['screw', '나사 풀기 3D', 'ネジはずし3D', 'Screw Fall 3D', null],
     ['chronicle', '강호삼협전', '江湖三侠伝', 'Three Heroes of the Jianghu', null],
     ['cpu-marine', 'CPU Marine', 'CPU Marine', 'CPU Marine', null]
