@@ -1,5 +1,15 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '여우 모리 게임 시리즈': 'きつねのモリ ゲームシリーズ',
+    '여우 모리 게임 시리즈 보기': 'きつねのモリ ゲームシリーズを見る',
+    '여우 모리 게임 시리즈 · WhiteSheep Game Studio': 'きつねのモリ ゲームシリーズ · WhiteSheep Game Studio',
+    '여우 모리와 함께하는 작은 게임 100개를 목표로, 하나씩 만들고 있습니다.': 'きつねのモリと遊ぶ小さなゲームを、100本を目標に1本ずつ作っています。',
+    '순서대로 빛나는 반딧불을 기억하는 게임': '順番に光るホタルを覚えるゲーム',
+    '단서를 모아 금고 번호를 푸는 퍼즐': '手がかりを集めて金庫の番号を解くパズル',
+    '빨래 속 양말 짝을 맞추는 게임': '洗濯物の中から靴下のペアを探すゲーム',
+    '선로를 바꿔 작은 기차를 보내는 퍼즐': '線路を切り替えて小さな列車を送るパズル',
+    '지금 받을 수 있는 게임만 표시합니다. 한국·일본·미국 App Store에서 받을 수 있습니다.':
+      '現在ダウンロードできるゲームのみを掲載しています。韓国・日本・米国のApp Storeで入手できます。',
     '스테이지 30개와 무한 모드 (1.1.0부터)': 'ステージ30面とエンドレスモード（1.1.0から）',
     '스테이지 모드는 노선 다섯 곳의 30개 스테이지를 차례로 엽니다. 무한 모드는 기존의 점수 도전이며 순위표 기록이 이어집니다. 여우 모리가 신호 레버를 맡아 함께합니다.':
       'ステージモードでは5つの路線の30ステージを順に開放します。エンドレスモードはこれまでのスコアチャレンジで、ランキングの記録も引き継がれます。キツネのモリが信号レバーを担当します。',
@@ -4616,6 +4626,16 @@ window.WHITESHEEP_TRANSLATIONS = {
     '전체 79개': '全79件'
   },
   en: {
+    '여우 모리 게임 시리즈': 'Mori the Fox game series',
+    '여우 모리 게임 시리즈 보기': 'See the Mori the Fox game series',
+    '여우 모리 게임 시리즈 · WhiteSheep Game Studio': 'Mori the Fox game series · WhiteSheep Game Studio',
+    '여우 모리와 함께하는 작은 게임 100개를 목표로, 하나씩 만들고 있습니다.': 'Small games with Mori the fox, made one at a time on the way to one hundred.',
+    '순서대로 빛나는 반딧불을 기억하는 게임': 'Remember the order in which the fireflies light up',
+    '단서를 모아 금고 번호를 푸는 퍼즐': 'Collect clues and crack the vault code',
+    '빨래 속 양말 짝을 맞추는 게임': 'Match the sock pairs in the laundry',
+    '선로를 바꿔 작은 기차를 보내는 퍼즐': 'Switch the tracks to send little trains on their way',
+    '지금 받을 수 있는 게임만 표시합니다. 한국·일본·미국 App Store에서 받을 수 있습니다.':
+      'Only games you can download now are listed. Available on the App Store in Korea, Japan and the United States.',
     '스테이지 30개와 무한 모드 (1.1.0부터)': '30 stages and endless mode (from 1.1.0)',
     '스테이지 모드는 노선 다섯 곳의 30개 스테이지를 차례로 엽니다. 무한 모드는 기존의 점수 도전이며 순위표 기록이 이어집니다. 여우 모리가 신호 레버를 맡아 함께합니다.':
       'Stage mode opens 30 stages on five lines one by one. Endless mode is the earlier score challenge and keeps its leaderboard records. Mori the fox works the signal lever.',
