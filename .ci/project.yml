@@ -24,12 +24,9 @@ i18n:
     ko: ko.json
     en: en.json
     ja: ja.json
-    es: es.json
-    hi: hi.json
-    zh-Hans: zh-Hans.json
-    zh-Hant: zh-Hant.json
-    pt-BR: pt-BR.json
-  locales: [ko, en, ja, es, hi, zh-Hans, zh-Hant, pt-BR]
+  # The shared check accepts only the studio's ko/ja/en. All eight languages are
+  # checked for coverage and placeholders by scripts/export-i18n.mjs above.
+  locales: [ko, en, ja]
   base: ko
   fallback: ko
 dependencies:

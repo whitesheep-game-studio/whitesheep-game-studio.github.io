@@ -28,6 +28,9 @@ export function assertCoverage(sources, locales, ui) {
     const missing = sources.filter((source) => typeof table[source] !== 'string' || !table[source].trim());
     // Official Korean statute titles stay as they are, which the English table records.
     const untouched = sources.filter((source) => table[source] === source && locales.en?.[source] !== source);
+    const placeholders = (text) => [...new Set(text.match(/\{[A-Za-z_][A-Za-z0-9_]*\}/g))].sort().join();
+    const mismatched = sources.filter((source) => typeof table[source] === 'string' && placeholders(table[source]) !== placeholders(source));
+    if (mismatched.length) problems.push(`${locale}: ${mismatched.length} placeholder mismatches, first: ${mismatched[0]}`);
     if (missing.length) problems.push(`${locale}: ${missing.length} missing, first: ${missing[0]}`);
     if (untouched.length) problems.push(`${locale}: ${untouched.length} left in Korean, first: ${untouched[0]}`);
   }

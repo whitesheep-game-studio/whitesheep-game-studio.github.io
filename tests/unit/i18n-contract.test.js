@@ -16,6 +16,11 @@ test('a missing or untranslated entry fails instead of falling back to Korean', 
   locales.es[sources[1]] = sources[1];
   expect(() => assertCoverage(sources, locales, uiStrings(script))).toThrow(/es: 1 left in Korean[^]*|hi: 1 missing/);
 });
+test('a translation that loses a placeholder fails', () => {
+  const locales = loadLocales();
+  locales.hi['{name} 안내'] = 'गाइड';
+  expect(() => assertCoverage(['{name} 안내'], locales, uiStrings(script))).toThrow(/hi: 1 placeholder mismatches/);
+});
 test('the page walk skips the language menu and protected names', () => {
   const { strings } = pageStrings('<title>제목</title><body><p>본문</p><p translate="no">이름</p><div class="language-picker">한국어</div><img alt="그림"></body>');
   expect(strings.sort()).toEqual(['그림', '본문', '제목']);
