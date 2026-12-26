@@ -1,5 +1,9 @@
+import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
+
+const registry = JSON.parse(readFileSync(new URL('../../apps.json', import.meta.url), 'utf8'));
+const total = registry.length;
 
 test('home is curated and category, filter and detail navigation retain catalog state', async ({ page }) => {
   await page.goto('/');
@@ -68,7 +72,7 @@ test('static catalog links remain usable without JavaScript', async ({ browser, 
     await expect(page.locator('#catalog-filters')).toBeHidden();
     await expect(page.locator('#catalog-sort')).toBeHidden();
     await expect(page.locator('#catalog-pagination')).toBeHidden();
-    await expect(page.locator('[data-app]:visible')).toHaveCount(64);
+    await expect(page.locator('[data-app]:visible')).toHaveCount(total);
     await page.locator('[data-app] a[href="/apps/cpu-marine/support/"]').click();
     await expect(page).toHaveURL(/\/apps\/cpu-marine\/support\/$/);
   } finally {
