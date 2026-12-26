@@ -4087,7 +4087,6 @@ window.WHITESHEEP_TRANSLATIONS = {
     '광고 제거는 Apple이 처리하는 1회 구매입니다. 운영자는 결제 수단 정보를 받지 않습니다. 구매 여부는 Apple에서 확인해 기기에 저장하며, 앱에서 구매를 복원할 수 있습니다.':
       '広告削除はAppleが処理する買い切りの商品です。運営者は支払い方法の情報を受け取りません。購入の有無はAppleに確認して端末に保存し、アプリで購入を復元できます。',
     '스테이지별 별 개수, 무한 모드 최고 기록, 광고 제거 구매 여부': 'ステージごとの星の数、エンドレスモードの最高記録、広告削除の購入の有無',
-    '광고 제거를 구매했는데 배너가 보여요': '広告削除を購入したのにバナーが表示されます',
     '설정의 광고 제거에서 구매 복원을 눌러 주세요. 구매한 Apple 계정으로 로그인되어 있어야 합니다. 환불은 Apple에 요청해 주세요.':
       '設定の「広告を削除」で購入の復元を押してください。購入したAppleアカウントでサインインしている必要があります。返金はAppleにご依頼ください。',
     '앱 버전 1.1.0까지는 광고와 앱 내 결제가 없습니다. 1.2.0부터는 저희 앱을 소개하는 배너와, 배너를 없애는 1회 구매 상품이 있습니다. 결제와 환불은 Apple App Store의 규정과 관련 법령을 따릅니다.':
@@ -8879,7 +8878,6 @@ window.WHITESHEEP_TRANSLATIONS = {
     '광고 제거는 Apple이 처리하는 1회 구매입니다. 운영자는 결제 수단 정보를 받지 않습니다. 구매 여부는 Apple에서 확인해 기기에 저장하며, 앱에서 구매를 복원할 수 있습니다.':
       'Removing ads is a one-time purchase processed by Apple. The operator receives no payment details. Whether you bought it is checked with Apple and stored on your device, and you can restore it in the app.',
     '스테이지별 별 개수, 무한 모드 최고 기록, 광고 제거 구매 여부': 'Stars for each stage, the endless mode record and whether ads were removed',
-    '광고 제거를 구매했는데 배너가 보여요': 'I bought remove ads but the banner is still there',
     '설정의 광고 제거에서 구매 복원을 눌러 주세요. 구매한 Apple 계정으로 로그인되어 있어야 합니다. 환불은 Apple에 요청해 주세요.':
       'Open Remove ads in Settings and tap Restore purchases. You need to be signed in with the Apple account that bought it. Ask Apple for refunds.',
     '앱 버전 1.1.0까지는 광고와 앱 내 결제가 없습니다. 1.2.0부터는 저희 앱을 소개하는 배너와, 배너를 없애는 1회 구매 상품이 있습니다. 결제와 환불은 Apple App Store의 규정과 관련 법령을 따릅니다.':
