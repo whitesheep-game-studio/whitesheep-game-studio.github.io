@@ -10,6 +10,31 @@ window.WHITESHEEP_TRANSLATIONS = {
     '선로를 바꿔 작은 기차를 보내는 퍼즐': '線路を切り替えて小さな列車を送るパズル',
     '지금 받을 수 있는 게임만 표시합니다. 한국·일본·미국 App Store에서 받을 수 있습니다.':
       '現在ダウンロードできるゲームのみを掲載しています。韓国・日本・米国のApp Storeで入手できます。',
+    '스테이지 30개와 무한 모드 (1.1.0부터)': 'ステージ30面とエンドレスモード（1.1.0から）',
+    '스테이지 모드는 노선 다섯 곳의 30개 스테이지를 차례로 엽니다. 무한 모드는 기존의 점수 도전이며 순위표 기록이 이어집니다. 여우 모리가 신호 레버를 맡아 함께합니다.':
+      'ステージモードでは5つの路線の30ステージを順に開放します。エンドレスモードはこれまでのスコアチャレンジで、ランキングの記録も引き継がれます。キツネのモリが信号レバーを担当します。',
+    '인터넷 연결 없이 즐길 수 있고 회원가입이 필요 없습니다. 1.1.0부터 화면 아래에 저희 앱을 알리는 배너가 있고, 한 번 구매하는 ‘광고 제거’ 상품(한국 1,100원, 일본 100엔, 미국 0.99달러)으로 없앨 수 있습니다. 외부 광고 SDK는 쓰지 않습니다. iOS의 Game Center 순위표는 선택 사항이며 인터넷 연결이 필요합니다.':
+      'インターネット接続なしで遊べ、会員登録も不要です。1.1.0から画面下に当スタジオのアプリを紹介するバナーが表示され、買い切りの「広告を削除」（韓国1,100ウォン、日本100円、米国0.99ドル）で消せます。外部の広告SDKは使いません。iOSのGame Centerランキングは任意で、インターネット接続が必要です。',
+    '1.1.0부터 한국어·일본어·영어·스페인어·힌디어·중국어 간체·중국어 번체·브라질 포르투갈어를 지원하며 게임 안에서 언어와 소리를 바꿀 수 있습니다.':
+      '1.1.0から韓国語・日本語・英語・スペイン語・ヒンディー語・簡体字中国語・繁体字中国語・ブラジルポルトガル語に対応し、ゲーム内で言語と音を変更できます。',
+    '앱 버전 1.0.0과 1.1.0 (패키지 ID: com.whitesheep0601.tinytrainstation)에 적용합니다. 배너와 앱 내 결제는 1.1.0부터 있습니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
+      'アプリのバージョン1.0.0と1.1.0（パッケージID：com.whitesheep0601.tinytrainstation）に適用します。バナーとアプリ内課金は1.1.0からです。運営者はWhiteSheep Game Studio（초록지붕이층집）です。',
+    '외부 광고 SDK와 분석·추적 도구를 쓰지 않습니다.': '外部の広告SDKや解析・追跡ツールは使いません。',
+    'Game Center와 앱 내 결제, 배너 링크를 쓰지 않으면 게임은 네트워크 통신 없이 실행됩니다. 앱은 실행할 때 구매 상태를 Apple에 확인할 수 있습니다.':
+      'Game Center、アプリ内課金、バナーのリンクを使わなければ、ゲームは通信なしで動作します。起動時に購入状況をAppleへ確認することがあります。',
+    '자체 홍보 배너 (1.1.0부터)': '自社アプリのバナー（1.1.0から）',
+    '화면 아래 배너는 저희 앱만 알리며 그림과 문구가 앱에 들어 있습니다. 배너를 보여 주는 동안에는 어떤 정보도 보내지 않습니다. 배너를 누르면 브라우저에서 저희 웹사이트의 안내 페이지가 열립니다.':
+      '画面下のバナーは当スタジオのアプリだけを紹介し、画像と文章はアプリに含まれています。表示中に情報を送信することはありません。バナーを押すと、ブラウザで当スタジオのウェブサイトの案内ページが開きます。',
+    '광고 제거 구매 (1.1.0부터)': '「広告を削除」の購入（1.1.0から）',
+    '결제는 Apple App Store가 처리하며 운영자는 카드 번호 등 결제 정보를 받지 않습니다. 앱은 구매 여부만 기기에 저장하고, 설정의 ‘광고 제거’에서 구매를 복원할 수 있습니다.':
+      '決済はApple App Storeが処理し、運営者はカード番号などの決済情報を受け取りません。アプリは購入の有無だけを端末に保存し、設定の「広告を削除」から購入を復元できます。',
+    '‘기록 제출’을 선택할 때만 무한 모드(1.0.0의 일반 모드) 최고 기록이 로그인한 Game Center 계정으로 Apple에 전송됩니다. 자동으로 보내지 않으며 오늘의 도전 기록은 보내지 않습니다.':
+      '「記録を送信」を選んだときだけ、エンドレスモード（1.0.0の通常モード）のベスト記録が、ログイン中のGame CenterアカウントとしてAppleに送信されます。自動では送信せず、今日のチャレンジの記録は送りません。',
+    '무한 모드 최고 점수와 스테이지 진행·별 기록': 'エンドレスモードの最高スコアと、ステージの進行・星の記録',
+    '광고 제거 구매 여부': '「広告を削除」の購入の有無',
+    '광고 제거를 샀는데 배너가 보여요': '「広告を削除」を購入したのにバナーが表示されます',
+    '같은 Apple 계정인지 확인한 뒤 설정 → 광고 제거 → 구매 복원을 눌러 주세요(1.1.0부터). 환불은 Apple이 처리합니다.':
+      '同じAppleアカウントか確認し、設定→広告を削除→購入を復元を押してください（1.1.0から）。返金はAppleが処理します。',
     '최종 갱신 2026년 12월 26일': '最終更新 2026年12月26日',
     '개념 설명과 연습문제, 해설은 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 서술형 모범답안은 공식 채점기준이 아닙니다. 법령과 설계기준, 표준은 시험일 기준 현행 원문을 함께 확인하세요.':
       '概念の説明と練習問題、解説は、出題基準と公開資料をもとに新しく構成した学習資料で、過去問の本文は掲載していません。記述式の模範解答は公式の採点基準ではありません。法令と設計基準、規格は、試験日時点の現行原文もあわせて確認してください。',
@@ -4689,6 +4714,31 @@ window.WHITESHEEP_TRANSLATIONS = {
     '선로를 바꿔 작은 기차를 보내는 퍼즐': 'Switch the tracks to send little trains on their way',
     '지금 받을 수 있는 게임만 표시합니다. 한국·일본·미국 App Store에서 받을 수 있습니다.':
       'Only games you can download now are listed. Available on the App Store in Korea, Japan and the United States.',
+    '스테이지 30개와 무한 모드 (1.1.0부터)': '30 stages and endless mode (from 1.1.0)',
+    '스테이지 모드는 노선 다섯 곳의 30개 스테이지를 차례로 엽니다. 무한 모드는 기존의 점수 도전이며 순위표 기록이 이어집니다. 여우 모리가 신호 레버를 맡아 함께합니다.':
+      'Stage mode opens 30 stages on five lines one by one. Endless mode is the earlier score challenge and keeps its leaderboard records. Mori the fox works the signal lever.',
+    '인터넷 연결 없이 즐길 수 있고 회원가입이 필요 없습니다. 1.1.0부터 화면 아래에 저희 앱을 알리는 배너가 있고, 한 번 구매하는 ‘광고 제거’ 상품(한국 1,100원, 일본 100엔, 미국 0.99달러)으로 없앨 수 있습니다. 외부 광고 SDK는 쓰지 않습니다. iOS의 Game Center 순위표는 선택 사항이며 인터넷 연결이 필요합니다.':
+      'Play offline with no sign-up. From 1.1.0 a banner about our own apps sits at the bottom, and the one-time “Remove Ads” purchase (KRW 1,100, JPY 100, USD 0.99) removes it. No third-party ad SDK is used. The iOS Game Center leaderboard is optional and needs an internet connection.',
+    '1.1.0부터 한국어·일본어·영어·스페인어·힌디어·중국어 간체·중국어 번체·브라질 포르투갈어를 지원하며 게임 안에서 언어와 소리를 바꿀 수 있습니다.':
+      'From 1.1.0 the game supports Korean, Japanese, English, Spanish, Hindi, Simplified Chinese, Traditional Chinese and Brazilian Portuguese; language and sound can be changed in the game.',
+    '앱 버전 1.0.0과 1.1.0 (패키지 ID: com.whitesheep0601.tinytrainstation)에 적용합니다. 배너와 앱 내 결제는 1.1.0부터 있습니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
+      'Applies to app versions 1.0.0 and 1.1.0 (package ID: com.whitesheep0601.tinytrainstation). The banner and in-app purchase exist from 1.1.0. The operator is WhiteSheep Game Studio (초록지붕이층집).',
+    '외부 광고 SDK와 분석·추적 도구를 쓰지 않습니다.': 'No third-party advertising SDK or analytics and tracking tools are used.',
+    'Game Center와 앱 내 결제, 배너 링크를 쓰지 않으면 게임은 네트워크 통신 없이 실행됩니다. 앱은 실행할 때 구매 상태를 Apple에 확인할 수 있습니다.':
+      'Without Game Center, purchases or the banner link, the game runs without network communication. At launch the app may check purchase status with Apple.',
+    '자체 홍보 배너 (1.1.0부터)': 'Our own banner (from 1.1.0)',
+    '화면 아래 배너는 저희 앱만 알리며 그림과 문구가 앱에 들어 있습니다. 배너를 보여 주는 동안에는 어떤 정보도 보내지 않습니다. 배너를 누르면 브라우저에서 저희 웹사이트의 안내 페이지가 열립니다.':
+      'The bottom banner only promotes our own apps, with images and text bundled in the app. Nothing is sent while it is shown. Tapping it opens our web page in the browser.',
+    '광고 제거 구매 (1.1.0부터)': 'Remove Ads purchase (from 1.1.0)',
+    '결제는 Apple App Store가 처리하며 운영자는 카드 번호 등 결제 정보를 받지 않습니다. 앱은 구매 여부만 기기에 저장하고, 설정의 ‘광고 제거’에서 구매를 복원할 수 있습니다.':
+      'Apple’s App Store processes the payment; the operator receives no card or payment details. The app stores only whether you bought it, and you can restore the purchase from “Remove ads” in Settings.',
+    '‘기록 제출’을 선택할 때만 무한 모드(1.0.0의 일반 모드) 최고 기록이 로그인한 Game Center 계정으로 Apple에 전송됩니다. 자동으로 보내지 않으며 오늘의 도전 기록은 보내지 않습니다.':
+      'Only when you choose “Submit record” is your endless mode (normal mode in 1.0.0) best score sent to Apple under your Game Center account. Nothing is sent automatically, and Daily challenge records are not sent.',
+    '무한 모드 최고 점수와 스테이지 진행·별 기록': 'Endless best score, stage progress and stars',
+    '광고 제거 구매 여부': 'Whether Remove Ads was bought',
+    '광고 제거를 샀는데 배너가 보여요': 'I bought Remove Ads but still see the banner',
+    '같은 Apple 계정인지 확인한 뒤 설정 → 광고 제거 → 구매 복원을 눌러 주세요(1.1.0부터). 환불은 Apple이 처리합니다.':
+      'Check that you use the same Apple Account, then open Settings → Remove ads → Restore purchases (from 1.1.0). Refunds are handled by Apple.',
     '최종 갱신 2026년 12월 26일': 'Last updated 26 December 2026',
     '개념 설명과 연습문제, 해설은 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 서술형 모범답안은 공식 채점기준이 아닙니다. 법령과 설계기준, 표준은 시험일 기준 현행 원문을 함께 확인하세요.':
       'Explanations, practice questions and answers are newly written from the exam standards and public material, and past exam questions are not reproduced. Model answers for essays are not official marking criteria. Also check the texts of the laws, design standards and technical standards in force on your exam date.',
