@@ -4150,7 +4150,6 @@ window.WHITESHEEP_TRANSLATIONS = {
     '광고 제거 결제와 복원은 Apple이 처리합니다. 운영자는 결제 수단 정보를 받지 않으며, 구매 여부만 기기에 저장합니다.':
       '広告削除の決済と復元はAppleが処理します。運営者は支払い情報を受け取らず、購入の有無だけを端末に保存します。',
     '버전 1.1.0: 스테이지별 별, 무한 모드 최고 기록, 광고 제거 구매 여부': 'バージョン1.1.0: ステージごとの星、無限モードのベスト記録、広告削除の購入状況',
-    '광고 제거를 구매했는데 배너가 보여요': '広告削除を購入したのにバナーが表示されます',
     '같은 Apple 계정으로 로그인했는지 확인한 뒤, 설정의 광고 제거에서 구매 복원을 눌러 주세요. 버전 1.1.0부터 해당합니다.':
       '同じAppleアカウントでサインインしていることを確認し、設定の広告削除から購入の復元を押してください。バージョン1.1.0以降が対象です。',
     '앱 버전 1.0.0에는 광고와 앱 내 결제가 없습니다. 1.1.0부터 자체 앱 홍보 배너가 있고, 배너를 없애는 비소모성 광고 제거 상품을 App Store에서 살 수 있습니다. 가격과 환불은 App Store의 안내와 정책을 따릅니다.':
@@ -4678,7 +4677,48 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 아마추어무선기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケットアマチュア無線技士 · プライバシーポリシー · WhiteSheep Game Studio',
     '포켓 아마추어무선기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケットアマチュア無線技士 · 出典・利用条件 · WhiteSheep Game Studio',
     '포켓 아마추어무선기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケットアマチュア無線技士 · サービス利用規約 · WhiteSheep Game Studio',
-    '전체 79개': '全79件'
+    '빗방울 수호대': '雨粒ガード隊',
+    '빗방울 수호대 · WhiteSheep Game Studio': '雨粒ガード隊 · WhiteSheep Game Studio',
+    '빗방울 수호대 · 개인정보 안내 · WhiteSheep Game Studio': '雨粒ガード隊 · プライバシーポリシー · WhiteSheep Game Studio',
+    '빗방울 수호대 · 지원 · WhiteSheep Game Studio': '雨粒ガード隊 · サポート · WhiteSheep Game Studio',
+    '빗방울 수호대 · 출처·이용 조건 · WhiteSheep Game Studio': '雨粒ガード隊 · 出典・利用条件 · WhiteSheep Game Studio',
+    '빗방울 수호대 · 서비스 이용약관 · WhiteSheep Game Studio': '雨粒ガード隊 · サービス利用規約 · WhiteSheep Game Studio',
+    '우산을 옮겨 새싹을 지켜요!': '傘を動かして芽を守ろう！',
+    '우산을 옮겨 빗방울로부터 화분의 새싹을 지키는 픽셀 아케이드 게임.': '傘を動かして鉢の芽を雨粒から守るドット絵アーケードゲーム。',
+    '빗방울 수호대 아이콘': '雨粒ガード隊のアイコン',
+    '우산 옮기기': '傘を動かす',
+    '빗방울이 떨어지는 화분의 번호를 눌러 우산을 옮깁니다. 햇살은 가리지 말고 비켜 줍니다.': '雨粒が落ちる鉢の番号を押して傘を動かします。日ざしはさえぎらずによけます。',
+    '달라지는 날씨': '変わる天気',
+    '바람에 밀리는 빗방울, 두 방울씩 오는 소나기, 떨어질 곳을 가리는 구름이 차례로 나옵니다.': '風に流れる雨粒、2粒続くにわか雨、落ちる場所を隠す雲が順に登場します。',
+    '30개 스테이지, 갈수록 빨라지는 무한 모드, 날짜마다 도전하는 오늘의 도전이 있습니다.': '30ステージ、だんだん速くなるエンドレスモード、日替わりの今日のチャレンジがあります。',
+    '인터넷 연결 없이 즐길 수 있고 회원가입이 필요 없습니다. 앱 아래에 자체 게임·앱 홍보 배너가 표시되며, 한 번 구매로 없앨 수 있습니다. 광고 SDK는 사용하지 않습니다. Game Center 순위표는 선택 사항이며 인터넷 연결이 필요합니다.':
+      'インターネット接続なしで遊べ、会員登録は不要です。画面下に自社のゲーム・アプリを紹介するバナーが表示され、一度の購入で非表示にできます。広告SDKは使用しません。Game Centerランキングは任意で、インターネット接続が必要です。',
+    '빗방울 수호대 개인정보처리방침': '雨粒ガード隊 プライバシーポリシー',
+    '앱 버전 1.0.0 (패키지 ID: com.whitesheep0601.raindropguardians)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
+      'アプリのバージョン1.0.0（パッケージID: com.whitesheep0601.raindropguardians）に適用します。運営者は초록지붕이층집（WhiteSheep Game Studio）です。',
+    '운영자는 이 게임으로 개인정보를 수집하지 않습니다.': '運営者はこのゲームで個人情報を収集しません。',
+    '광고 SDK와 분석·추적 도구가 없습니다.': '広告SDKや解析・追跡ツールはありません。',
+    '홍보 배너와 광고 제거 구매': '紹介バナーと広告削除の購入',
+    '앱 아래 배너는 앱에 들어 있는 그림으로 자체 게임·앱을 소개합니다. 배너를 누르면 브라우저에서 이 사이트의 안내 페이지가 열리며, 게임이 개인정보를 붙여 보내지 않습니다. 광고 제거를 구매하면 결제와 구매 복원은 Apple이 처리하고, 게임은 구매 여부만 기기에 저장합니다.':
+      '画面下のバナーは、アプリに入っている画像で自社のゲーム・アプリを紹介します。バナーを押すとブラウザでこのサイトの案内ページが開きますが、ゲームが個人情報を付けて送ることはありません。広告削除の購入では、決済と購入の復元はAppleが処理し、ゲームは購入の有無だけを端末に保存します。',
+    'Game Center 순위표(선택 사항)': 'Game Centerランキング（任意）',
+    'Game Center를 누르지 않으면 로그인을 요청하지 않으며, 게임은 그대로 즐길 수 있습니다. ‘기록 제출’을 선택할 때만 무한 모드 최고 점수가 로그인한 Game Center 계정으로 Apple에 전송됩니다. 제출한 기록은 Game Center 설정에 따라 닉네임과 함께 다른 이용자에게 보일 수 있고, 앱을 삭제해도 남을 수 있습니다.':
+      'Game Centerを押さなければサインインは求めず、ゲームはそのまま遊べます。「記録を送信」を選んだ場合にのみ、エンドレスモードのベストスコアが、サインインしているGame CenterアカウントでAppleに送信されます。送信した記録は、Game Centerの設定に応じてニックネームとともに他の利用者に表示されることがあり、アプリを削除しても残ることがあります。',
+    '스테이지 별, 무한 모드 최고 점수, 오늘의 도전 기록, 광고 제거 구매 여부': 'ステージの星、エンドレスモードのベストスコア、今日のチャレンジの記録、広告削除の購入の有無',
+    '기록은 앱을 삭제하거나 운영체제에서 앱 데이터를 지우면 삭제됩니다. 운영체제 백업에 포함되거나 다시 설치할 때 복원될 수 있습니다. 운영자는 기기의 기록을 조회하거나 복구할 수 없습니다.':
+      '記録はアプリを削除するか、OSでアプリのデータを消すと削除されます。OSのバックアップに含まれ、再インストール時に復元されることがあります。運営者は端末の記録を閲覧・復元できません。',
+    '빗방울 수호대 지원': '雨粒ガード隊 サポート',
+    '기록과 설정은 기기에 저장됩니다. 앱을 삭제하면 사라질 수 있으며 운영자가 복구할 수 없습니다. 광고 제거 구매는 같은 Apple 계정으로 설정 → 광고 제거 → 구매 복원을 눌러 되살릴 수 있습니다.':
+      '記録と設定は端末に保存されます。アプリを削除すると消えることがあり、運営者は復元できません。広告削除の購入は、同じAppleアカウントで「設定 → 広告を削除 → 購入を復元」から戻せます。',
+    '빗방울 수호대 서비스 이용약관': '雨粒ガード隊 利用規約',
+    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘빗방울 수호대’의 이용 조건을 안내합니다.':
+      '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「雨粒ガード隊」の利用条件を説明します。',
+    '자체 게임·앱 홍보 배너와, 이를 없애는 비소모성 앱 내 구매 1개가 있습니다. 가격은 구매 화면에 표시되며 결제와 환불은 Apple의 정책을 따릅니다.':
+      '自社のゲーム・アプリを紹介するバナーと、それを非表示にする非消耗型のアプリ内購入が1つあります。価格は購入画面に表示され、決済と返金はAppleのポリシーに従います。',
+    '빗방울 수호대 출처와 이용 조건': '雨粒ガード隊 出典・利用条件',
+    '픽셀 그림, 효과음, 배경음악, 앱 이름과 아이콘은 WhiteSheep Game Studio의 자료이며 위 조건에 포함되지 않습니다.':
+      'ドット絵、効果音、BGM、アプリ名とアイコンはWhiteSheep Game Studioの素材であり、上記の条件には含まれません。',
+    '전체 80개': '全80件'
   },
   en: {
     '여우 모리 게임 시리즈': 'Mori the Fox game series',
@@ -8903,7 +8943,6 @@ window.WHITESHEEP_TRANSLATIONS = {
     '광고 제거 결제와 복원은 Apple이 처리합니다. 운영자는 결제 수단 정보를 받지 않으며, 구매 여부만 기기에 저장합니다.':
       'Apple processes the Remove Ads purchase and restore. We receive no payment details and store only whether it was bought, on your device.',
     '버전 1.1.0: 스테이지별 별, 무한 모드 최고 기록, 광고 제거 구매 여부': 'Version 1.1.0: stars per stage, endless best, and whether Remove Ads was bought',
-    '광고 제거를 구매했는데 배너가 보여요': 'I bought Remove Ads but the banner still shows',
     '같은 Apple 계정으로 로그인했는지 확인한 뒤, 설정의 광고 제거에서 구매 복원을 눌러 주세요. 버전 1.1.0부터 해당합니다.':
       'Check that you are signed in with the same Apple account, then open Remove ads in Settings and tap Restore purchases. Applies from version 1.1.0.',
     '앱 버전 1.0.0에는 광고와 앱 내 결제가 없습니다. 1.1.0부터 자체 앱 홍보 배너가 있고, 배너를 없애는 비소모성 광고 제거 상품을 App Store에서 살 수 있습니다. 가격과 환불은 App Store의 안내와 정책을 따릅니다.':
@@ -9449,7 +9488,50 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 아마추어무선기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Amateur Radio · Privacy Policy · WhiteSheep Game Studio',
     '포켓 아마추어무선기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Amateur Radio · Sources and Terms of Use · WhiteSheep Game Studio',
     '포켓 아마추어무선기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Amateur Radio · Terms of Service · WhiteSheep Game Studio',
-    '전체 79개': '79 total'
+    '빗방울 수호대': 'Raindrop Guardians',
+    '빗방울 수호대 · WhiteSheep Game Studio': 'Raindrop Guardians · WhiteSheep Game Studio',
+    '빗방울 수호대 · 개인정보 안내 · WhiteSheep Game Studio': 'Raindrop Guardians · Privacy policy · WhiteSheep Game Studio',
+    '빗방울 수호대 · 지원 · WhiteSheep Game Studio': 'Raindrop Guardians · Support · WhiteSheep Game Studio',
+    '빗방울 수호대 · 출처·이용 조건 · WhiteSheep Game Studio': 'Raindrop Guardians · Sources and terms of use · WhiteSheep Game Studio',
+    '빗방울 수호대 · 서비스 이용약관 · WhiteSheep Game Studio': 'Raindrop Guardians · Terms of service · WhiteSheep Game Studio',
+    '우산을 옮겨 새싹을 지켜요!': 'Move the umbrella and save the sprouts!',
+    '우산을 옮겨 빗방울로부터 화분의 새싹을 지키는 픽셀 아케이드 게임.': 'A pixel arcade game: move the umbrella to keep the sprouts in their pots dry.',
+    '빗방울 수호대 아이콘': 'Raindrop Guardians icon',
+    '우산 옮기기': 'Move the umbrella',
+    '빗방울이 떨어지는 화분의 번호를 눌러 우산을 옮깁니다. 햇살은 가리지 말고 비켜 줍니다.':
+      'Tap the number of the pot the drop is falling on. Do not block sunbeams: step aside for them.',
+    '달라지는 날씨': 'Changing weather',
+    '바람에 밀리는 빗방울, 두 방울씩 오는 소나기, 떨어질 곳을 가리는 구름이 차례로 나옵니다.':
+      'Windy drops, two-drop showers and clouds that hide the landing spot join one by one.',
+    '30개 스테이지, 갈수록 빨라지는 무한 모드, 날짜마다 도전하는 오늘의 도전이 있습니다.': '30 stages, an endless mode that speeds up, and a Daily challenge for each day.',
+    '인터넷 연결 없이 즐길 수 있고 회원가입이 필요 없습니다. 앱 아래에 자체 게임·앱 홍보 배너가 표시되며, 한 번 구매로 없앨 수 있습니다. 광고 SDK는 사용하지 않습니다. Game Center 순위표는 선택 사항이며 인터넷 연결이 필요합니다.':
+      'Play without an internet connection or an account. A banner at the bottom introduces our own games and apps; a one-time purchase removes it. No ad SDK is used. The Game Center leaderboard is optional and needs a connection.',
+    '빗방울 수호대 개인정보처리방침': 'Raindrop Guardians Privacy Policy',
+    '앱 버전 1.0.0 (패키지 ID: com.whitesheep0601.raindropguardians)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
+      'Applies to app version 1.0.0 (package ID: com.whitesheep0601.raindropguardians). The operator is 초록지붕이층집 (WhiteSheep Game Studio).',
+    '운영자는 이 게임으로 개인정보를 수집하지 않습니다.': 'The operator does not collect personal information through this game.',
+    '광고 SDK와 분석·추적 도구가 없습니다.': 'There is no ad SDK and no analytics or tracking tool.',
+    '홍보 배너와 광고 제거 구매': 'Banner and the remove-ads purchase',
+    '앱 아래 배너는 앱에 들어 있는 그림으로 자체 게임·앱을 소개합니다. 배너를 누르면 브라우저에서 이 사이트의 안내 페이지가 열리며, 게임이 개인정보를 붙여 보내지 않습니다. 광고 제거를 구매하면 결제와 구매 복원은 Apple이 처리하고, 게임은 구매 여부만 기기에 저장합니다.':
+      'The banner introduces our own games and apps with images bundled in the app. Tapping it opens a page on this site in your browser, and the game attaches no personal information. Apple handles payment and restore for the remove-ads purchase; the game only stores on your device whether you bought it.',
+    'Game Center 순위표(선택 사항)': 'Game Center leaderboard (optional)',
+    'Game Center를 누르지 않으면 로그인을 요청하지 않으며, 게임은 그대로 즐길 수 있습니다. ‘기록 제출’을 선택할 때만 무한 모드 최고 점수가 로그인한 Game Center 계정으로 Apple에 전송됩니다. 제출한 기록은 Game Center 설정에 따라 닉네임과 함께 다른 이용자에게 보일 수 있고, 앱을 삭제해도 남을 수 있습니다.':
+      'Unless you press Game Center, no sign-in is requested and the game works as usual. Your endless-mode best is sent to Apple with your signed-in Game Center account only when you choose to submit it. Submitted scores may be shown to others with your nickname, depending on your Game Center settings, and may remain after you delete the app.',
+    '스테이지 별, 무한 모드 최고 점수, 오늘의 도전 기록, 광고 제거 구매 여부': 'Stage stars, endless-mode best score, Daily challenge records and whether ads were removed',
+    '기록은 앱을 삭제하거나 운영체제에서 앱 데이터를 지우면 삭제됩니다. 운영체제 백업에 포함되거나 다시 설치할 때 복원될 수 있습니다. 운영자는 기기의 기록을 조회하거나 복구할 수 없습니다.':
+      'Records are removed when you delete the app or its data. They may be included in operating system backups and restored on reinstall. The operator cannot read or recover records on your device.',
+    '빗방울 수호대 지원': 'Raindrop Guardians Support',
+    '기록과 설정은 기기에 저장됩니다. 앱을 삭제하면 사라질 수 있으며 운영자가 복구할 수 없습니다. 광고 제거 구매는 같은 Apple 계정으로 설정 → 광고 제거 → 구매 복원을 눌러 되살릴 수 있습니다.':
+      'Records and settings are stored on your device. Deleting the app may erase them and we cannot recover them. Restore the remove-ads purchase with the same Apple account from Settings → Remove ads → Restore purchases.',
+    '빗방울 수호대 서비스 이용약관': 'Raindrop Guardians Terms of Service',
+    '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘빗방울 수호대’의 이용 조건을 안내합니다.':
+      'These terms explain the conditions for using the game “Raindrop Guardians”, provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
+    '자체 게임·앱 홍보 배너와, 이를 없애는 비소모성 앱 내 구매 1개가 있습니다. 가격은 구매 화면에 표시되며 결제와 환불은 Apple의 정책을 따릅니다.':
+      'There is a banner for our own games and apps and one non-consumable in-app purchase that removes it. The price is shown on the purchase screen; payment and refunds follow Apple’s policies.',
+    '빗방울 수호대 출처와 이용 조건': 'Raindrop Guardians Sources and Terms of Use',
+    '픽셀 그림, 효과음, 배경음악, 앱 이름과 아이콘은 WhiteSheep Game Studio의 자료이며 위 조건에 포함되지 않습니다.':
+      'The pixel art, sound effects, music, app name and icon belong to WhiteSheep Game Studio and are not covered by the terms above.',
+    '전체 80개': '80 total'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
