@@ -1,13 +1,5 @@
 [
   {
-    "slug": "pocket-civil",
-    "app_id": "app-046",
-    "name": "포켓 토목기사",
-    "application_id": "com.whitesheep0601.pocketcivil",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
     "slug": "pocket-survey",
     "app_id": "app-047",
     "name": "포켓 측량및지형공간정보기사",
@@ -28,14 +20,6 @@
     "app_id": "app-049",
     "name": "포켓 화약류관리기사",
     "application_id": "com.whitesheep0601.pocketmining",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
-    "slug": "pocket-mechanical",
-    "app_id": "app-050",
-    "name": "포켓 일반기계기사",
-    "application_id": "com.whitesheep0601.pocketmechanical",
     "lane": "new_release",
     "status": "draft"
   },
@@ -344,14 +328,6 @@
     "status": "draft"
   },
   {
-    "slug": "pocket-social-work",
-    "app_id": "app-091",
-    "name": "포켓 사회복지사",
-    "application_id": "com.whitesheep0601.pocketsocialwork",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
     "slug": "pocket-childcare",
     "app_id": "app-092",
     "name": "포켓 보육교사",
@@ -532,14 +508,6 @@
     "app_id": "app-115",
     "name": "포켓 바이오화학제품제조기사",
     "application_id": "com.whitesheep0601.pocketbioprocess",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
-    "slug": "pocket-care-worker",
-    "app_id": "app-116",
-    "name": "포켓 요양보호사",
-    "application_id": "com.whitesheep0601.pocketcareworker",
     "lane": "new_release",
     "status": "draft"
   },

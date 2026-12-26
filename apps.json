@@ -944,6 +944,66 @@
     "status_label": "출시 예정"
   },
   {
+    "slug": "pocket-construction-machinery",
+    "name": "포켓 건설기계설비기사",
+    "tagline": "건설기계설비기사·산업기사·건설기계기술사 학습",
+    "description": "건설기계설비기사·산업기사·건설기계기술사 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/pocket-construction-machinery/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
+    "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-mechanical",
+    "name": "포켓 일반기계기사",
+    "tagline": "일반기계기사와 기계 분야 자격 필기 학습",
+    "description": "일반기계기사와 기계 분야 자격 필기 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/pocket-mechanical/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
+    "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-civil",
+    "name": "포켓 토목기사",
+    "tagline": "토목기사와 토목 분야 자격 학습",
+    "description": "토목기사와 토목 분야 자격 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/pocket-civil/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
+    "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-social-work",
+    "name": "포켓 사회복지사",
+    "tagline": "사회복지사 1급 필기 학습",
+    "description": "사회복지사 1급 필기 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/pocket-social-work/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
+    "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-care-worker",
+    "name": "포켓 요양보호사",
+    "tagline": "요양보호사 필기·실기 학습",
+    "description": "요양보호사 필기·실기 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/pocket-care-worker/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
+    "status_label": "출시 예정"
+  },
+  {
     "slug": "pocket-fire-safety-manager",
     "name": "포켓 소방안전관리자",
     "tagline": "소방안전관리자 자격시험 학습",
