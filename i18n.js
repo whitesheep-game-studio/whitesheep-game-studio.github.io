@@ -4181,6 +4181,36 @@ window.WHITESHEEP_TRANSLATIONS = {
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘꼬마 기차역’의 이용 조건을 안내합니다.':
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「小さな駅」の利用条件を説明します。',
     '숫자 금고': '数字の金庫',
+    '도형에 숨은 숫자를 풀어 금고를 여세요!': '図形に隠れた数字を解いて金庫を開けよう！',
+    '빈칸이 하나뿐인 단서부터 차례로 풀어 도형마다 숨은 숫자를 알아냅니다.': 'わからない数字が1つだけのヒントから順に解いて、図形ごとの数字を見つけます。',
+    '숫자 입력': '数字の入力',
+    '원하는 칸부터 채우고 확인합니다. 틀려도 맞힌 칸은 열린 채로 남고, 하트를 다 쓰면 다시 도전합니다.':
+      '好きな欄から入力して決定します。間違えても当たった欄は開いたままで、ハートがなくなると再挑戦します。',
+    '세 가지 모드': '3つのモード',
+    '100단계 스테이지, 하트를 이어 가는 무한 모드, 날짜마다 새 문제가 나오는 오늘의 도전이 있습니다.':
+      '100ステージ、ハートを引き継ぐエンドレス、日替わりの今日のチャレンジがあります。',
+    '인터넷 연결 없이 즐길 수 있고 회원가입이 필요 없습니다. 1.1.0부터 iOS 앱 아래에 자체 게임·앱 홍보 배너가 표시되며, 한 번 구매로 없앨 수 있습니다. 광고 SDK는 사용하지 않습니다. Game Center 순위표는 선택 사항이며 인터넷 연결이 필요합니다.':
+      'インターネット接続なしで遊べ、会員登録は不要です。1.1.0からiOS版の下部に当社のゲーム・アプリの紹介バナーが表示され、一度の購入で削除できます。広告SDKは使いません。Game Centerのランキングは任意で、インターネット接続が必要です。',
+    '1.1.0부터 한국어·일본어·영어·스페인어·힌디어·중국어(간체·번체)·포르투갈어(브라질) 8개 언어를 지원하며 게임 안에서 언어와 소리를 바꿀 수 있습니다.':
+      '1.1.0から日本語・韓国語・英語・スペイン語・ヒンディー語・中国語（簡体字・繁体字）・ポルトガル語（ブラジル）の8言語に対応し、ゲーム内で言語とサウンドを切り替えられます。',
+    '앱 버전 1.0.0과 1.1.0 (패키지 ID: com.whitesheep0601.numbervault)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
+      'アプリのバージョン1.0.0と1.1.0（パッケージID：com.whitesheep0601.numbervault）に適用します。運営者は초록지붕이층집（WhiteSheep Game Studio）です。',
+    '광고 SDK와 분석·추적 도구가 없습니다. 버전 1.0.0에는 광고와 앱 내 결제도 없습니다.':
+      '広告SDKや分析・追跡ツールはありません。バージョン1.0.0には広告もアプリ内課金もありません。',
+    '게임은 네트워크 통신 없이 실행됩니다. 통신은 Game Center, 앱 내 구매, 홍보 배너를 눌렀을 때만 일어납니다.':
+      'ゲームは通信なしで動作します。通信が発生するのは、Game Center、アプリ内課金、紹介バナーをタップしたときだけです。',
+    '설정에서 Game Center를 누르면 Apple의 로그인 화면이나 순위표가 열립니다. 누르지 않으면 로그인을 요청하지 않으며, 게임은 그대로 즐길 수 있습니다. 1.1.0 버전의 iOS 앱 아래 배너는 앱에 들어 있는 그림으로 자체 게임·앱을 소개합니다. 배너를 누르면 브라우저에서 이 사이트의 안내 페이지가 열리며, 게임이 개인정보를 붙여 보내지 않습니다. 광고 제거를 구매하면 결제와 구매 복원은 Apple이 처리하고, 게임은 구매 여부만 기기에 저장합니다.':
+      '設定でGame Centerを押すと、Appleのサインイン画面またはランキングが開きます。押さなければサインインは求められず、そのままゲームを楽しめます。1.1.0のiOS版下部のバナーは、アプリ内の画像で当社のゲーム・アプリを紹介します。タップするとブラウザでこのサイトの案内ページが開き、ゲームが個人情報を付けて送ることはありません。広告削除の購入と復元はAppleが処理し、ゲームは購入の有無だけを端末に保存します。',
+    '‘기록 제출’을 선택할 때만 최고 단계(1.0.0의 일반 모드, 1.1.0의 스테이지 모드)가 로그인한 Game Center 계정으로 Apple에 전송됩니다. 자동으로 보내지 않으며 무한 모드와 오늘의 도전 기록은 보내지 않습니다.':
+      '「記録を送信」を選んだときだけ、最高ステージ（1.0.0の通常モード、1.1.0のステージモード）がサインイン中のGame CenterアカウントでAppleに送られます。自動送信はせず、エンドレスと今日のチャレンジの記録は送りません。',
+    '최고 기록(가장 높은 단계, 단계별 별, 무한 모드 최고 기록)과 광고 제거 구매 여부': '最高記録（最高ステージ、ステージごとの星、エンドレスの最高記録）と広告削除の購入の有無',
+    '데이터 처리 방식이 달라지는 기능을 넣으면 적용 전에 이 페이지를 고칩니다.': 'データの扱いが変わる機能を追加する場合は、適用前にこのページを更新します。',
+    '기록과 설정은 기기에 저장됩니다. 앱을 삭제하면 사라질 수 있으며 운영자가 복구할 수 없습니다. iOS에서 Game Center에 직접 제출한 최고 기록은 Apple 순위표에도 남습니다. 광고 제거 구매는 같은 Apple 계정으로 설정 → 광고 제거 → 구매 복원을 눌러 되살릴 수 있습니다.':
+      '記録と設定は端末に保存されます。アプリを削除すると消えることがあり、運営者は復元できません。iOSでGame Centerに自分で送信した最高記録はAppleのランキングにも残ります。広告削除の購入は、同じAppleアカウントで設定→広告削除→購入を復元を押すと戻せます。',
+    'Pretendard, Pretendard JP, Noto Sans Devanagari, Fusion Pixel 글꼴은 SIL Open Font License 1.1로 제공됩니다. 배경음악은 yd의 Where was I?(CC0)입니다.':
+      'Pretendard、Pretendard JP、Noto Sans Devanagari、Fusion PixelフォントはSIL Open Font License 1.1で提供されます。BGMはydの「Where was I?」（CC0）です。',
+    '앱 버전 1.0.0에는 광고와 앱 내 결제가 없습니다. iOS 1.1.0에는 자체 게임·앱 홍보 배너와, 이를 없애는 비소모성 앱 내 구매 1개가 있습니다. 가격은 구매 화면에 표시되며 결제와 환불은 Apple의 정책을 따릅니다.':
+      'アプリのバージョン1.0.0には広告もアプリ内課金もありません。iOS版1.1.0には当社のゲーム・アプリの紹介バナーと、それを削除する非消耗型のアプリ内課金が1つあります。価格は購入画面に表示され、支払いと返金はAppleのポリシーに従います。',
     '숫자 금고 · WhiteSheep Game Studio': '数字の金庫 · WhiteSheep Game Studio',
     '숫자 금고 · 지원 · WhiteSheep Game Studio': '数字の金庫 · サポート · WhiteSheep Game Studio',
     '숫자 금고 · 개인정보 안내 · WhiteSheep Game Studio': '数字の金庫 · プライバシーポリシー · WhiteSheep Game Studio',
@@ -8846,6 +8876,38 @@ window.WHITESHEEP_TRANSLATIONS = {
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘꼬마 기차역’의 이용 조건을 안내합니다.':
       'These terms describe the conditions for using Tiny Train Station, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
     '숫자 금고': 'Number Vault',
+    '도형에 숨은 숫자를 풀어 금고를 여세요!': 'Solve the digit behind each shape and open the vault!',
+    '빈칸이 하나뿐인 단서부터 차례로 풀어 도형마다 숨은 숫자를 알아냅니다.': 'Start with a clue that has one unknown and work out the digit behind every shape.',
+    '숫자 입력': 'Enter the digits',
+    '원하는 칸부터 채우고 확인합니다. 틀려도 맞힌 칸은 열린 채로 남고, 하트를 다 쓰면 다시 도전합니다.':
+      'Fill any box first and check. Right boxes stay open after a mistake, and you retry when the hearts run out.',
+    '세 가지 모드': 'Three modes',
+    '100단계 스테이지, 하트를 이어 가는 무한 모드, 날짜마다 새 문제가 나오는 오늘의 도전이 있습니다.':
+      'Play 100 stages, an Endless run that keeps your hearts, and a Daily challenge for each date.',
+    '인터넷 연결 없이 즐길 수 있고 회원가입이 필요 없습니다. 1.1.0부터 iOS 앱 아래에 자체 게임·앱 홍보 배너가 표시되며, 한 번 구매로 없앨 수 있습니다. 광고 SDK는 사용하지 않습니다. Game Center 순위표는 선택 사항이며 인터넷 연결이 필요합니다.':
+      'Play offline with no sign-up. From version 1.1.0 the iOS app shows a banner for our own games and apps at the bottom, which one purchase removes. No ad SDK is used. The Game Center leaderboard is optional and needs an internet connection.',
+    '1.1.0부터 한국어·일본어·영어·스페인어·힌디어·중국어(간체·번체)·포르투갈어(브라질) 8개 언어를 지원하며 게임 안에서 언어와 소리를 바꿀 수 있습니다.':
+      'From version 1.1.0 it supports 8 languages (Korean, Japanese, English, Spanish, Hindi, Simplified and Traditional Chinese, Brazilian Portuguese), and you can change language and sound in the game.',
+    '앱 버전 1.0.0과 1.1.0 (패키지 ID: com.whitesheep0601.numbervault)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.':
+      'This applies to app versions 1.0.0 and 1.1.0 (package ID: com.whitesheep0601.numbervault). The operator is 초록지붕이층집 (WhiteSheep Game Studio).',
+    '광고 SDK와 분석·추적 도구가 없습니다. 버전 1.0.0에는 광고와 앱 내 결제도 없습니다.':
+      'There is no ad SDK and no analytics or tracking tool. Version 1.0.0 also has no advertising and no in-app purchases.',
+    '게임은 네트워크 통신 없이 실행됩니다. 통신은 Game Center, 앱 내 구매, 홍보 배너를 눌렀을 때만 일어납니다.':
+      'The game runs without network access. It connects only for Game Center, the in-app purchase, or when you tap the promotional banner.',
+    '설정에서 Game Center를 누르면 Apple의 로그인 화면이나 순위표가 열립니다. 누르지 않으면 로그인을 요청하지 않으며, 게임은 그대로 즐길 수 있습니다. 1.1.0 버전의 iOS 앱 아래 배너는 앱에 들어 있는 그림으로 자체 게임·앱을 소개합니다. 배너를 누르면 브라우저에서 이 사이트의 안내 페이지가 열리며, 게임이 개인정보를 붙여 보내지 않습니다. 광고 제거를 구매하면 결제와 구매 복원은 Apple이 처리하고, 게임은 구매 여부만 기기에 저장합니다.':
+      "Tapping Game Center in Settings opens Apple's sign-in screen or leaderboard. If you do not tap it you are never asked to sign in, and the game works as usual. In version 1.1.0 the banner at the bottom of the iOS app introduces our own games and apps with images stored in the app. Tapping it opens a page on this site in your browser, and the game attaches no personal information. If you buy Remove Ads, Apple handles the payment and restore, and the game stores only whether you bought it on your device.",
+    '‘기록 제출’을 선택할 때만 최고 단계(1.0.0의 일반 모드, 1.1.0의 스테이지 모드)가 로그인한 Game Center 계정으로 Apple에 전송됩니다. 자동으로 보내지 않으며 무한 모드와 오늘의 도전 기록은 보내지 않습니다.':
+      'Only when you choose to submit is your highest stage (classic mode in 1.0.0, stage mode in 1.1.0) sent to Apple under your Game Center account. Nothing is sent automatically, and Endless and Daily records are never sent.',
+    '최고 기록(가장 높은 단계, 단계별 별, 무한 모드 최고 기록)과 광고 제거 구매 여부':
+      'Best records (highest stage, stars per stage, best Endless run) and whether Remove Ads was bought',
+    '데이터 처리 방식이 달라지는 기능을 넣으면 적용 전에 이 페이지를 고칩니다.':
+      'If we add a feature that changes how data is handled, we will update this page before it applies.',
+    '기록과 설정은 기기에 저장됩니다. 앱을 삭제하면 사라질 수 있으며 운영자가 복구할 수 없습니다. iOS에서 Game Center에 직접 제출한 최고 기록은 Apple 순위표에도 남습니다. 광고 제거 구매는 같은 Apple 계정으로 설정 → 광고 제거 → 구매 복원을 눌러 되살릴 수 있습니다.':
+      "Records and settings are stored on your device. Deleting the app may erase them and we cannot restore them. A best record you submitted to Game Center on iOS also stays on Apple's leaderboard. To restore Remove Ads, use the same Apple account and tap Settings → Remove ads → Restore purchases.",
+    'Pretendard, Pretendard JP, Noto Sans Devanagari, Fusion Pixel 글꼴은 SIL Open Font License 1.1로 제공됩니다. 배경음악은 yd의 Where was I?(CC0)입니다.':
+      'The Pretendard, Pretendard JP, Noto Sans Devanagari and Fusion Pixel fonts are provided under the SIL Open Font License 1.1. The background music is Where was I? by yd (CC0).',
+    '앱 버전 1.0.0에는 광고와 앱 내 결제가 없습니다. iOS 1.1.0에는 자체 게임·앱 홍보 배너와, 이를 없애는 비소모성 앱 내 구매 1개가 있습니다. 가격은 구매 화면에 표시되며 결제와 환불은 Apple의 정책을 따릅니다.':
+      "App version 1.0.0 has no advertising or in-app purchases. iOS version 1.1.0 has a banner for our own games and apps and one non-consumable in-app purchase that removes it. The price is shown on the purchase screen, and payment and refunds follow Apple's policies.",
     '숫자 금고 · WhiteSheep Game Studio': 'Number Vault · WhiteSheep Game Studio',
     '숫자 금고 · 지원 · WhiteSheep Game Studio': 'Number Vault · Support · WhiteSheep Game Studio',
     '숫자 금고 · 개인정보 안내 · WhiteSheep Game Studio': 'Number Vault · Privacy policy · WhiteSheep Game Studio',
