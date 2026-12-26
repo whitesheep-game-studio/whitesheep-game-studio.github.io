@@ -137,14 +137,15 @@
     "platforms": ["Android", "iOS"],
     "icon": "/assets/ec/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-11",
-    "status_label": "iOS 출시 · Android 출시 예정",
+    "status_label": "iOS · Android 출시",
     "app_store_url": "https://apps.apple.com/kr/app/id6840339291",
     "localized_store_urls": {
       "app_store_url": {
         "ja": "https://apps.apple.com/jp/app/id6840339291",
         "en": "https://apps.apple.com/us/app/id6840339291"
       }
-    }
+    },
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.whitesheep0601.ecstudy"
   },
   {
     "slug": "tax",
@@ -228,11 +229,18 @@
     "tagline": "반려견의 하루와 평생을, 한 곳에.",
     "description": "식사·투약·산책·예방접종·진료를 기기에 기록하는 반려견 생애 케어 일지. 회원가입 없음.",
     "category": "라이프스타일",
-    "status": "출시 예정",
-    "status_label": "Android 출시 예정",
-    "platforms": ["Android"],
+    "status": "출시",
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "platforms": ["Android", "iOS"],
     "icon": "/assets/pawcradle/icon.svg",
-    "policy_status": "개인정보처리방침 · 2026-12-03"
+    "policy_status": "개인정보처리방침 · 2026-12-03",
+    "app_store_url": "https://apps.apple.com/kr/app/id6842876671",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6842876671",
+        "en": "https://apps.apple.com/us/app/id6842876671"
+      }
+    }
   },
   {
     "slug": "yarn",
@@ -301,11 +309,18 @@
     "tagline": "디자인 기초와 서비스·경험디자인기사 시험 준비를 돕는 오프라인 학습 앱입니다.",
     "description": "디자인 기초와 서비스·경험디자인기사 시험 준비를 돕는 오프라인 학습 앱입니다.",
     "category": "학습",
-    "status": "출시 예정",
-    "status_label": "개발 중",
+    "status": "출시",
+    "status_label": "iOS 출시 · Android 출시 예정",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/design-study/icon.png",
-    "policy_status": "출시 전 안내 · 2026-12-04"
+    "policy_status": "출시 전 안내 · 2026-12-04",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843331818",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843331818",
+        "en": "https://apps.apple.com/us/app/id6843331818"
+      }
+    }
   },
   {
     "slug": "food-study",
@@ -313,11 +328,18 @@
     "tagline": "음식·조리·영양·식품 자격 학습을 돕는 오프라인 학습 앱입니다.",
     "description": "음식·조리·영양·식품 자격 학습을 돕는 오프라인 학습 앱입니다.",
     "category": "학습",
-    "status": "출시 예정",
-    "status_label": "개발 중",
+    "status": "출시",
+    "status_label": "iOS 출시 · Android 출시 예정",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/food-study/icon.png",
-    "policy_status": "출시 전 안내 · 2026-12-04"
+    "policy_status": "출시 전 안내 · 2026-12-04",
+    "app_store_url": "https://apps.apple.com/kr/app/id6845037095",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6845037095",
+        "en": "https://apps.apple.com/us/app/id6845037095"
+      }
+    }
   },
   {
     "slug": "gamedev-study",
@@ -325,11 +347,18 @@
     "tagline": "게임개발 지식과 게임국가기술자격(게임기획·게임그래픽·게임프로그래밍전문가) 학습을 돕는 오프라인 학습 앱입니다.",
     "description": "게임개발 지식과 게임국가기술자격(게임기획·게임그래픽·게임프로그래밍전문가) 학습을 돕는 오프라인 학습 앱입니다.",
     "category": "학습",
-    "status": "출시 예정",
-    "status_label": "개발 중",
+    "status": "출시",
+    "status_label": "iOS 출시 · Android 출시 예정",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/gamedev-study/icon.png",
-    "policy_status": "출시 전 안내 · 2026-12-04"
+    "policy_status": "출시 전 안내 · 2026-12-04",
+    "app_store_url": "https://apps.apple.com/kr/app/id6845314748",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6845314748",
+        "en": "https://apps.apple.com/us/app/id6845314748"
+      }
+    }
   },
   {
     "slug": "screw",
@@ -620,11 +649,18 @@
     "tagline": "한국 광학 분야 자격시험 학습",
     "description": "한국 광학 분야 자격시험 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-optics/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-13",
-    "status_label": "iOS 심사 중 · Android 출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6845495134",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6845495134",
+        "en": "https://apps.apple.com/us/app/id6845495134"
+      }
+    }
   },
   {
     "slug": "pocket-gas",
@@ -632,11 +668,18 @@
     "tagline": "한국 가스 분야 자격시험 학습",
     "description": "한국 가스 분야 자격시험 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-gas/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-13",
-    "status_label": "iOS 심사 중 · Android 출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6845506586",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6845506586",
+        "en": "https://apps.apple.com/us/app/id6845506586"
+      }
+    }
   },
   {
     "slug": "pocket-forest",
@@ -644,11 +687,18 @@
     "tagline": "한국 산림·식물보호 분야 자격시험 학습",
     "description": "한국 산림·식물보호 분야 자격시험 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-forest/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-10",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6845545772",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6845545772",
+        "en": "https://apps.apple.com/us/app/id6845545772"
+      }
+    }
   },
   {
     "slug": "pocket-landscape",
@@ -656,11 +706,18 @@
     "tagline": "한국 조경 분야 자격시험 학습",
     "description": "한국 조경 분야 자격시험 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-landscape/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-10",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6845544508",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6845544508",
+        "en": "https://apps.apple.com/us/app/id6845544508"
+      }
+    }
   },
   {
     "slug": "pocket-management-consultant",
@@ -668,11 +725,18 @@
     "tagline": "한국 경영지도사 시험 학습",
     "description": "한국 경영지도사 시험 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-management-consultant/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-10",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6845563685",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6845563685",
+        "en": "https://apps.apple.com/us/app/id6845563685"
+      }
+    }
   },
   {
     "slug": "pocket-technology-consultant",
@@ -680,11 +744,18 @@
     "tagline": "한국 기술지도사 시험 학습",
     "description": "한국 기술지도사 시험 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-technology-consultant/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-10",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6845563205",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6845563205",
+        "en": "https://apps.apple.com/us/app/id6845563205"
+      }
+    }
   },
   {
     "slug": "pocket-equipment-operator",
@@ -692,11 +763,18 @@
     "tagline": "한국 운전기능사 필기시험 학습",
     "description": "한국 운전기능사 필기시험 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-equipment-operator/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-12",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6846335630",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6846335630",
+        "en": "https://apps.apple.com/us/app/id6846335630"
+      }
+    }
   },
   {
     "slug": "pocket-urban-planning",
@@ -704,11 +782,18 @@
     "tagline": "한국 도시계획기사·기술사 시험 학습",
     "description": "한국 도시계획기사·기술사 시험 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-urban-planning/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-13",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6846295563",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6846295563",
+        "en": "https://apps.apple.com/us/app/id6846295563"
+      }
+    }
   },
   {
     "slug": "pocket-office",
@@ -716,11 +801,18 @@
     "tagline": "한국 사무 분야 국가기술자격 학습",
     "description": "한국 사무 분야 국가기술자격 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-office/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-12",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6846335807",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6846335807",
+        "en": "https://apps.apple.com/us/app/id6846335807"
+      }
+    }
   },
   {
     "slug": "pocket-jp-financial-planning",
@@ -728,11 +820,18 @@
     "tagline": "일본 FP기능사 1급·2급 시험 학습",
     "description": "일본 FP기능사 1급·2급 시험 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-jp-financial-planning/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-13",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6846604362",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6846604362",
+        "en": "https://apps.apple.com/us/app/id6846604362"
+      }
+    }
   },
   {
     "slug": "pocket-safety-professional",
@@ -740,11 +839,18 @@
     "tagline": "안전기술사·산업안전지도사 개념 학습",
     "description": "안전기술사·산업안전지도사 개념 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-safety-professional/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-20",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6849739691",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6849739691",
+        "en": "https://apps.apple.com/us/app/id6849739691"
+      }
+    }
   },
   {
     "slug": "pocket-jp-safety-health-consultant",
@@ -752,11 +858,18 @@
     "tagline": "일본 노동안전·노동위생 컨설턴트 기초 학습",
     "description": "일본 노동안전·노동위생 컨설턴트 기초 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-jp-safety-health-consultant/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-20",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6849739999",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6849739999",
+        "en": "https://apps.apple.com/us/app/id6849739999"
+      }
+    }
   },
   {
     "slug": "pocket-computerized-accounting",
@@ -764,11 +877,18 @@
     "tagline": "전산회계운용사·전산세무·TAT·ERP정보관리사 시험 학습",
     "description": "전산회계운용사·전산세무·TAT·ERP정보관리사 시험 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-computerized-accounting/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-13",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6846603757",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6846603757",
+        "en": "https://apps.apple.com/us/app/id6846603757"
+      }
+    }
   },
   {
     "slug": "pocket-jp-cpa-cta",
@@ -776,11 +896,18 @@
     "tagline": "일본 공인회계사·세리사 시험 학습",
     "description": "일본 공인회계사·세리사 시험 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-jp-cpa-cta/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-13",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6846604763",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6846604763",
+        "en": "https://apps.apple.com/us/app/id6846604763"
+      }
+    }
   },
   {
     "slug": "memory-forest",
@@ -788,10 +915,18 @@
     "tagline": "빛나는 순서를 기억해요.",
     "description": "반딧불이가 밝히는 순서를 기억해 따라 누르는 픽셀 기억력 게임.",
     "category": "게임",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/memory-forest/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-19"
+    "policy_status": "개인정보처리방침 · 2026-12-19",
+    "app_store_url": "https://apps.apple.com/kr/app/id6848595773",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6848595773",
+        "en": "https://apps.apple.com/us/app/id6848595773"
+      }
+    },
+    "status_label": "iOS 출시 · Android 출시 예정"
   },
   {
     "slug": "tiny-train-station",
@@ -799,10 +934,18 @@
     "tagline": "선로를 바꿔 같은 색 역으로 보내요.",
     "description": "달리는 기차의 선로를 바꿔 같은 색 역으로 보내는 픽셀 게임.",
     "category": "게임",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/tiny-train-station/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-20"
+    "policy_status": "개인정보처리방침 · 2026-12-20",
+    "app_store_url": "https://apps.apple.com/kr/app/id6848595616",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6848595616",
+        "en": "https://apps.apple.com/us/app/id6848595616"
+      }
+    },
+    "status_label": "iOS 출시 · Android 출시 예정"
   },
   {
     "slug": "number-vault",
@@ -810,10 +953,18 @@
     "tagline": "덧셈 단서로 세 자리 번호를 찾아요.",
     "description": "도형마다 숨은 숫자를 단서로 찾아 금고를 여는 픽셀 숫자 퍼즐 게임.",
     "category": "게임",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/number-vault/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-18"
+    "policy_status": "개인정보처리방침 · 2026-12-18",
+    "app_store_url": "https://apps.apple.com/kr/app/id6848595792",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6848595792",
+        "en": "https://apps.apple.com/us/app/id6848595792"
+      }
+    },
+    "status_label": "iOS 출시 · Android 출시 예정"
   },
   {
     "slug": "sock-pairs",
@@ -821,10 +972,18 @@
     "tagline": "양말 자리를 외워 짝을 찾아요.",
     "description": "양말 자리를 외워 같은 무늬를 짝지어 빨랫줄에 거는 픽셀 기억력 게임.",
     "category": "게임",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/sock-pairs/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-20"
+    "policy_status": "개인정보처리방침 · 2026-12-20",
+    "app_store_url": "https://apps.apple.com/kr/app/id6848596187",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6848596187",
+        "en": "https://apps.apple.com/us/app/id6848596187"
+      }
+    },
+    "status_label": "iOS 출시 · Android 출시 예정"
   },
   {
     "slug": "color-signal",
@@ -865,11 +1024,18 @@
     "tagline": "소방설비기사·산업기사 필기와 실기 학습",
     "description": "소방설비기사·산업기사 필기와 실기 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-fire/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-22",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6850683232",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6850683232",
+        "en": "https://apps.apple.com/us/app/id6850683232"
+      }
+    }
   },
   {
     "slug": "pocket-chemical",
@@ -877,11 +1043,18 @@
     "tagline": "화공기사·정밀화학기사·화학분석기사·화학분석기능사·화공기술사 학습",
     "description": "화공기사·정밀화학기사·화학분석기사·화학분석기능사·화공기술사 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-chemical/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-24",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시 · Android 출시 예정",
+    "app_store_url": "https://apps.apple.com/kr/app/id6851668629",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6851668629",
+        "en": "https://apps.apple.com/us/app/id6851668629"
+      }
+    }
   },
   {
     "slug": "pocket-elevator",

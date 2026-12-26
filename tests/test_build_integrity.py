@@ -47,17 +47,15 @@ class BuildIntegrityTests(unittest.TestCase):
             for page in (f"apps/{slug}", "apps", ""):
                 html = (self.output / page / "index.html").read_text(encoding="utf-8")
                 self.assertEqual(html.count(play), 1, page)
-                self.assertIn('src="/assets/badges/google-play-official.png"', html)
-                self.assertIn('alt="Google Play에서 다운로드"', html)
+                self.assertIn('data-store="Android"', html)
                 self.assertLess(html.index("apps.apple.com"), html.index(play), page)
             detail = (self.output / f"apps/{slug}/index.html").read_text(encoding="utf-8")
-            self.assertEqual(detail.count('class="store-links"'), 1)
-            self.assertEqual(detail.count('class="store-badge"'), 2)
+            self.assertEqual(detail.count('class="store-tiles"'), 1)
+            self.assertEqual(detail.count('class="store-tile"'), 2)
         for slug in ("itcert",):
             html = (self.output / "apps" / slug / "index.html").read_text(encoding="utf-8")
             self.assertEqual(html.count("play.google.com"), 0, slug)
-            self.assertEqual(html.count('class="store-badge"'), 1, slug)
-        self.assertTrue((ROOT / "assets/badges/google-play-official.png").is_file())
+            self.assertEqual(html.count('class="store-tile"'), 1, slug)
 
     def test_all_pages_match_actual_served_asset_bytes(self):
         pages = list(self.output.rglob("*.html"))
@@ -118,12 +116,12 @@ class BuildIntegrityTests(unittest.TestCase):
                 self.assertEqual('<p class="eyebrow">iOS 출시</p>' in support, live)
                 self.assertEqual('<p class="eyebrow">iOS 출시</p>' in privacy, live)
                 self.assertEqual("출시 예정" in support, not live)
-                self.assertEqual(f'class="store-badge" href="{app.get("app_store_url")}"' in support, live)
+                self.assertEqual(f'class="store-tile" data-store="iOS" href="{app.get("app_store_url")}"' in support, live)
 
     def test_all_released_apps_render_valid_app_store_badges(self):
         apps = json.loads((ROOT / "apps.json").read_text(encoding="utf-8"))
         released = [app for app in apps if app["status"] == "출시"]
-        self.assertEqual(len(released), 27)
+        self.assertEqual(len(released), 51)
         catalog = (self.output / "apps/index.html").read_text(encoding="utf-8")
         for app in released:
             slug = app["slug"]
@@ -133,7 +131,7 @@ class BuildIntegrityTests(unittest.TestCase):
                 self.assertIn(url, catalog)
                 detail = (self.output / "apps" / slug / "index.html").read_text(encoding="utf-8")
                 self.assertIn(url, detail)
-                self.assertGreaterEqual(detail.count('class="store-badge"'), 1)
+                self.assertGreaterEqual(detail.count('class="store-tile"'), 1)
 
     def test_customs_sources_are_published_and_linked_from_support(self):
         support = (self.output / 'apps/pocket-customs/support/index.html').read_text(encoding='utf-8')

@@ -16,7 +16,6 @@ for (const [slug, enName, jaName] of apps) {
   test(`${slug} pages are complete, fully translated and fit the screen`, async ({ page }) => {
     for (const path of pages) {
       await page.goto(`/apps/${slug}/${path}`);
-      const body = page.locator('article.doc');
       await expect(page.locator('[data-skeleton]')).toHaveCount(0);
       for (const [language, name] of [
         ['en', enName],
@@ -24,9 +23,10 @@ for (const [slug, enName, jaName] of apps) {
       ]) {
         await page.locator('#language-trigger').click();
         await page.locator(`[data-language="${language}"]`).click();
-        await expect(body.locator('h1')).toContainText(name);
+        await expect(page.locator('main h1')).toHaveCount(1);
+        await expect(page.locator('main h1')).toContainText(name);
         // The operator name and official Korean qualification names (in parentheses) stay in Korean.
-        const leftover = await body.evaluate((article) => article.innerText.replaceAll('초록지붕이층집', '').replace(/[(（][^)）]*[)）]/g, ''));
+        const leftover = await page.locator('main').evaluate((main) => main.innerText.replaceAll('초록지붕이층집', '').replace(/[(（][^)）]*[)）]/g, ''));
         expect(leftover, `${path} ${language}`).not.toMatch(/[가-힣]/);
         expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
       }

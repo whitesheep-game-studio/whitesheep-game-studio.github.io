@@ -22,12 +22,14 @@ test('all page templates share the landing language control design', async ({ pa
           font: button.font,
           menuRadius: menu.borderRadius,
           menuBorder: menu.borderColor,
-          labelDisplay: getComputedStyle(picker.querySelector('[data-i18n="lang.label"]')).display
+          // The label stays in the accessibility tree and takes no visible room.
+          labelBox: ['position', 'width', 'height', 'overflow', 'clipPath'].map((key) => getComputedStyle(picker.querySelector('[data-i18n="lang.label"]'))[key])
         };
       });
       if (route === '/japanese/') landingStyle = style;
       expect(style, `${colorScheme} ${route}`).toEqual(landingStyle);
-      expect(style.labelDisplay).toBe('none');
+      expect(style.labelBox).toEqual(['absolute', '1px', '1px', 'hidden', 'inset(50%)']);
+      await expect(page.locator('#language-trigger')).toHaveAccessibleName(/^Change language /);
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
       if (route === '/') {
         await page.locator('#language-trigger').click();
@@ -47,9 +49,9 @@ test('SNS landing keeps exactly two apps, public downloads, QR and no global nav
   await expect(page.locator('.japanese-release')).toHaveCount(0);
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, follow');
   await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', 'https://whitesheep-game-studio.github.io/assets/japanese/share.png');
-  await expect(page.locator('.download-option[href]')).toHaveCount(4);
-  await expect(page.locator('.download-pending')).toHaveCount(0);
-  await expect(page.locator('[data-japanese-app="jgrammar"] a[href*="com.whitesheep0601.jgrammar"] .download-qr')).toHaveCount(1);
+  await expect(page.locator('.store-tile[href]')).toHaveCount(4);
+  await expect(page.locator('.store-tile:not([href])')).toHaveCount(0);
+  await expect(page.locator('[data-japanese-app="jgrammar"] a[href*="com.whitesheep0601.jgrammar"] .store-qr img')).toHaveCount(1);
   for (const image of await page.locator('img').all()) {
     // Mobile engines may defer decoding QR images hidden by the responsive CSS.
     if (!(await image.isVisible())) continue;
@@ -59,20 +61,25 @@ test('SNS landing keeps exactly two apps, public downloads, QR and no global nav
   await expect(page.locator('a[href="/japanese/"]')).toHaveCount(0);
 });
 
-test('language captions follow the selected locale on the landing and homepage', async ({ page }, testInfo) => {
+test('the language menu offers eight languages by their own names', async ({ page }, testInfo) => {
   for (const route of ['/japanese/', '/']) {
     await page.goto(route);
-    for (const [locale, captions] of [
-      ['ko', ['· 한국어', '· 일본어', '· 영어']],
-      ['ja', ['· 韓国語', '· 日本語', '· 英語']],
-      ['en', ['· Korean', '· Japanese', '· English']]
-    ]) {
+    for (const locale of ['ko', 'ja', 'en']) {
       await page.locator('#language-trigger').click();
       await page.locator(`[data-language="${locale}"]`).click();
+      await expect(page.locator('html')).toHaveAttribute('lang', locale);
       await page.locator('#language-trigger').click();
-      await expect(page.locator('#language-menu small')).toHaveText(captions);
-      const chevron = await page.locator('.language-chevron').boundingBox();
-      expect(chevron.width).toBeGreaterThanOrEqual(20);
+      await expect(page.locator('#language-menu [data-language]')).toContainText([
+        '한국어',
+        'English',
+        '日本語',
+        'Español',
+        'हिन्दी',
+        '简体中文',
+        '繁體中文',
+        'Português (Brasil)'
+      ]);
+      await expect(page.locator('.language-chevron')).toBeVisible();
       if (route === '/japanese/' && locale === 'ja') {
         await page.screenshot({ path: testInfo.outputPath('language-menu-ja.png'), fullPage: true });
       }
@@ -118,7 +125,8 @@ test('landing fits small screens and dark mode with accessible downloads', async
     if (width === 390) {
       const second = await page.locator('[data-japanese-app="jgrammar"]').boundingBox();
       expect(second.y + second.height).toBeLessThan(844);
-      await expect(page.locator('.download-qr').first()).toBeHidden();
+      await expect(page.locator('.store-qr')).toHaveCount(4);
+      for (const code of await page.locator('.store-qr').all()) await expect(code).toBeHidden();
       await page.screenshot({ path: testInfo.outputPath('japanese-mobile.png'), fullPage: true });
     }
   }
@@ -155,6 +163,6 @@ test('without JavaScript the authored content and downloads remain usable', asyn
   const page = await context.newPage();
   await page.goto('/japanese/');
   await expect(page.locator('h1')).toHaveText('일상을 채우는 작은 배움');
-  await expect(page.locator('.download-option[href]')).toHaveCount(4);
+  await expect(page.locator('.store-tile[href]')).toHaveCount(4);
   await context.close();
 });

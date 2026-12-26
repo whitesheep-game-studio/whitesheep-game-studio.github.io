@@ -35,6 +35,7 @@ test('SNS link names follow the selected language', async ({ page }) => {
   ]) {
     await page.locator('#language-trigger').click();
     await page.locator(`[data-language="${locale}"]`).click();
+    await expect(page.locator('html')).toHaveAttribute('lang', locale);
     const labels = await page.locator('footer .social-links a').evaluateAll((items) => items.map((a) => a.getAttribute('aria-label')));
     expect(labels).toEqual(accounts.map(([name]) => `${app} ${name}`));
   }

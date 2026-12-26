@@ -1,33 +1,19 @@
 import { appendFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { extractLocalization, resourcesFrom, collectGaps, assertKnownGaps } from './i18n-contract.mjs';
+import { LOCALES, assertCoverage, assertDictionaries, loadLocales, sourceId, uiStrings } from './i18n-contract.mjs';
 
-const source = extractLocalization(readFileSync('i18n.js', 'utf8'));
-const resources = resourcesFrom(source);
-const gaps = collectGaps('docs', source);
-const baselinePath = '.ci/i18n-known-gaps.json';
-if (process.argv.includes('--write-baseline')) {
-  writeFileSync(
-    baselinePath,
-    JSON.stringify(
-      {
-        version: 1,
-        fallback: 'ko',
-        note: 'Existing authored Korean fallback. These texts are not verified ja/en translations. Review faithful translations before removing gaps; CI never regenerates this baseline.',
-        knownGaps: gaps
-      },
-      null,
-      2
-    ) + '\n'
-  );
-} else {
-  assertKnownGaps(gaps, JSON.parse(readFileSync(baselinePath, 'utf8')));
-}
+// Run after `python build.py`, which records the strings of every translated page.
+const sources = JSON.parse(readFileSync('.ci/i18n-strings.json', 'utf8'));
+const locales = loadLocales();
+const ui = uiStrings(readFileSync('i18n.js', 'utf8'));
+assertCoverage(sources, locales, ui);
+const pages = assertDictionaries('docs');
+
 mkdirSync('.ci/locales', { recursive: true });
-for (const [locale, values] of Object.entries(resources)) {
+for (const locale of ['ko', ...LOCALES]) {
+  const values = Object.fromEntries([...sources].sort().map((source) => [sourceId(source), locale === 'ko' ? source : locales[locale][source]]));
+  for (const [key, value] of Object.entries(ui[locale])) values[`ui.${key}`] = value;
   writeFileSync(`.ci/locales/${locale}.json`, JSON.stringify(values, null, 2) + '\n');
 }
-const report =
-  `Existing dictionary: ${Object.keys(resources.ko).length} keys across ko/ja/en. ` +
-  `Known authored Korean fallback: ${gaps.length} distinct strings. Full-page localization is incomplete.\n`;
+const report = `Translations: ${sources.length} strings on ${pages} pages in ko and ${LOCALES.join('/')}.\n`;
 console.log(report);
 if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, report);

@@ -1,80 +1,47 @@
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { parse } from 'acorn';
 import { JSDOM } from 'jsdom';
 
-function literalObject(node) {
-  if (node?.type === 'Literal' && typeof node.value === 'string') return node.value;
-  if (node?.type !== 'ObjectExpression') throw new Error('Locale dictionaries must contain static string objects');
-  const result = Object.create(null);
-  for (const property of node.properties) {
-    if (property.type !== 'Property' || property.computed || property.method || property.kind !== 'init') {
-      throw new Error('Dynamic locale properties are unsupported');
-    }
-    const key = property.key.type === 'Identifier' ? property.key.name : property.key.value;
-    if (typeof key !== 'string' || Object.hasOwn(result, key)) throw new Error(`Duplicate/invalid locale key: ${key}`);
-    result[key] = literalObject(property.value);
-  }
-  return result;
-}
-
-function sameKeys(actual, expected, label) {
-  if (JSON.stringify(Object.keys(actual).sort()) !== JSON.stringify(Object.keys(expected).sort())) {
-    throw new Error(`Locale key mismatch: ${label}`);
-  }
-}
-
-export function extractLocalization(source) {
-  const program = parse(source, { ecmaVersion: 'latest', sourceType: 'script' });
-  const assignments = program.body.filter(
-    (node) =>
-      node.type === 'ExpressionStatement' &&
-      node.expression.type === 'AssignmentExpression' &&
-      node.expression.left.type === 'MemberExpression' &&
-      !node.expression.left.computed &&
-      node.expression.left.object.name === 'window' &&
-      node.expression.left.property.name === 'WHITESHEEP_TRANSLATIONS'
-  );
-  if (assignments.length !== 1) throw new Error('Expected one top-level translation dictionary');
-  const dictionaries = literalObject(assignments[0].expression.right);
-  sameKeys(dictionaries, { ja: null, en: null }, 'source-text locales');
-  sameKeys(dictionaries.ja, dictionaries.en, 'source-text ja/en');
-  const calls = program.body.filter(
-    (node) => node.type === 'ExpressionStatement' && node.expression.type === 'CallExpression' && node.expression.callee.type === 'ArrowFunctionExpression'
-  );
-  if (calls.length !== 1) throw new Error('Expected one runtime localization function');
-  const declarations = calls[0].expression.callee.body.body
-    .filter((node) => node.type === 'VariableDeclaration')
-    .flatMap((node) => node.declarations)
-    .filter((node) => node.id.name === 'languages');
-  if (declarations.length !== 1) throw new Error('Expected runtime languages declaration');
-  const ui = literalObject(declarations[0].init);
-  sameKeys(ui, { ko: null, ja: null, en: null }, 'UI locales');
-  for (const locale of ['ja', 'en']) sameKeys(ui.ko, ui[locale], `UI ${locale}`);
-  for (const dictionary of [...Object.values(dictionaries), ...Object.values(ui)]) {
-    for (const value of Object.values(dictionary)) {
-      if (typeof value !== 'string' || !value.trim()) throw new Error('Translation values must be nonempty strings');
-    }
-  }
-  return { dictionaries, ui };
-}
+export const LOCALES = ['en', 'ja', 'es', 'hi', 'zh-Hans', 'zh-Hant', 'pt-BR'];
+const HANGUL = /[가-힣]/u;
 
 export const sourceId = (source) => `text.${createHash('sha256').update(source).digest('hex').slice(0, 20)}`;
 
-export function resourcesFrom({ dictionaries, ui }) {
-  const resources = Object.fromEntries(['ko', 'ja', 'en'].map((locale) => [locale, {}]));
-  for (const source of Object.keys(dictionaries.ja).sort()) {
-    const id = sourceId(source);
-    if (Object.hasOwn(resources.ko, id)) throw new Error('Source ID collision');
-    resources.ko[id] = source;
-    resources.ja[id] = dictionaries.ja[source];
-    resources.en[id] = dictionaries.en[source];
+/** The strings i18n.js keeps itself (dynamic text), read by running the script without a picker. */
+export function uiStrings(script) {
+  const window = {};
+  const document = { querySelector: () => null, getElementById: () => null };
+  new Function('window', 'document', script)(window, document);
+  return window.WHITESHEEP_UI_TRANSLATIONS;
+}
+
+export function loadLocales(directory = 'locales') {
+  return Object.fromEntries(LOCALES.map((locale) => [locale, JSON.parse(readFileSync(join(directory, `${locale}.json`), 'utf8'))]));
+}
+
+/** Every language must translate every string; nothing may fall back to Korean silently. */
+export function assertCoverage(sources, locales, ui) {
+  const problems = [];
+  for (const locale of LOCALES) {
+    const table = locales[locale] ?? {};
+    const missing = sources.filter((source) => typeof table[source] !== 'string' || !table[source].trim());
+    // Official Korean statute titles stay as they are, which the English table records.
+    const untouched = sources.filter((source) => table[source] === source && locales.en?.[source] !== source);
+    if (missing.length) problems.push(`${locale}: ${missing.length} missing, first: ${missing[0]}`);
+    if (untouched.length) problems.push(`${locale}: ${untouched.length} left in Korean, first: ${untouched[0]}`);
   }
-  for (const key of Object.keys(ui.ko).sort()) {
-    for (const locale of ['ko', 'ja', 'en']) resources[locale][`ui.${key}`] = ui[locale][key];
+  const keys = Object.keys(ui.ko).sort().join();
+  for (const locale of ['ko', ...LOCALES]) {
+    if (
+      Object.keys(ui[locale] ?? {})
+        .sort()
+        .join() !== keys
+    )
+      problems.push(`UI keys differ: ${locale}`);
+    else if (Object.values(ui[locale]).some((value) => !value.trim())) problems.push(`Empty UI text: ${locale}`);
   }
-  return resources;
+  if (problems.length) throw new Error(`Incomplete translations\n${problems.join('\n')}`);
 }
 
 function* htmlFiles(directory) {
@@ -86,70 +53,49 @@ function* htmlFiles(directory) {
   }
 }
 
-export function collectGaps(directory, { dictionaries }) {
-  const gaps = new Map();
-  let pages = 0;
-  const add = (source, location, translatedByRuntime) => {
-    source = source.trim();
-    if (!/[가-힣]/u.test(source)) return;
-    const missing = ['ja', 'en'].filter((locale) => !translatedByRuntime || !Object.hasOwn(dictionaries[locale], source));
-    if (!missing.length) return;
-    const id = sourceId(source);
-    const item = gaps.get(id) || { id, source, locales: missing, locations: [] };
-    item.locales = [...new Set([...item.locales, ...missing])].sort();
-    if (!item.locations.includes(location)) item.locations.push(location);
-    gaps.set(id, item);
+/** Banner targets are authored once per language; every other page is translated in the browser. */
+export const translatedPages = (directory) => [...htmlFiles(directory)].filter((path) => !/^(go\/|japanese\/[^/]+\/)/.test(relative(directory, path).replaceAll('\\', '/')));
+
+/** The same walk i18n.js performs, so build.py cannot leave out a string the browser asks for. */
+export function pageStrings(html) {
+  const dom = new JSDOM(html);
+  const { document, NodeFilter } = dom.window;
+  const found = new Set();
+  const add = (value) => {
+    if (value && HANGUL.test(value)) found.add(value.trim());
   };
-  for (const path of htmlFiles(directory)) {
-    pages++;
-    const page = relative(directory, path).replaceAll('\\', '/');
-    // /go/ pages are authored once per language, so their Korean text is not a fallback.
-    // tests/test_go_pages.py checks their eight languages instead.
-    if (page.startsWith('go/') || /^japanese\/[^/]+\//.test(page)) continue;
-    const dom = new JSDOM(readFileSync(path, 'utf8'));
-    const document = dom.window.document;
-    const walker = document.createTreeWalker(document.body, dom.window.NodeFilter.SHOW_TEXT);
-    let node;
-    while ((node = walker.nextNode())) {
-      if (node.parentElement?.closest('script,style,svg,.language-picker')) continue;
-      add(node.nodeValue, `${page}:text`, true);
-    }
-    for (const element of document.querySelectorAll('[placeholder],[aria-label],[alt]')) {
-      for (const attribute of ['placeholder', 'aria-label', 'alt']) {
-        if (element.hasAttribute(attribute)) add(element.getAttribute(attribute), `${page}:${attribute}`, true);
-      }
-    }
-    add(document.title, `${page}:title`, true);
-    for (const element of document.querySelectorAll('meta[content]')) {
-      const supported = element.matches('meta[name="description"], meta[property="og:title"], meta[property="og:description"]');
-      add(element.content, `${page}:meta:${element.name || element.getAttribute('property')}`, supported);
-    }
-    dom.window.close();
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let node;
+  while ((node = walker.nextNode())) {
+    if (!node.parentElement.closest('script,style,svg,.language-picker,[data-i18n],[translate="no"]')) add(node.nodeValue.trim());
   }
-  if (!pages) throw new Error('No generated HTML pages inventoried');
-  return [...gaps.values()].map((item) => ({ ...item, locations: item.locations.sort() })).sort((a, b) => a.id.localeCompare(b.id));
+  for (const element of document.querySelectorAll('[placeholder],[aria-label],[alt]')) {
+    for (const attribute of ['placeholder', 'aria-label', 'alt']) add(element.getAttribute(attribute));
+  }
+  add(document.title);
+  for (const element of document.querySelectorAll('meta[name="description"], meta[property="og:title"], meta[property="og:description"]')) add(element.content);
+  const digest = document.querySelector('meta[name="whitesheep-dictionary"]')?.content;
+  dom.window.close();
+  return { digest, strings: [...found] };
 }
 
-export function assertKnownGaps(actual, baseline) {
-  if (baseline.version !== 1 || baseline.fallback !== 'ko' || !Array.isArray(baseline.knownGaps)) {
-    throw new Error('Invalid authored fallback baseline');
-  }
-  // The app-specific terms page is an explicitly reviewed Korean-only addition.
-  // Preserve the legacy baseline exactly; only the terms page and its navigation
-  // label may introduce additional untranslated strings.
-  const legacy = new Map(baseline.knownGaps.map((gap) => [gap.id, gap]));
-  const observed = new Map(actual.map((gap) => [gap.id, gap]));
-  for (const [id, expected] of legacy) {
-    if (JSON.stringify(observed.get(id)) !== JSON.stringify(expected)) {
-      throw new Error('Authored Korean fallback inventory changed; review missing translations and baseline explicitly');
+export function assertDictionaries(directory) {
+  const cache = new Map();
+  const table = (locale, digest) => {
+    const path = join(directory, 'i18n', locale, `${digest}.json`);
+    if (!cache.has(path)) cache.set(path, JSON.parse(readFileSync(path, 'utf8')));
+    return cache.get(path);
+  };
+  const problems = [];
+  const pages = translatedPages(directory).filter((path) => !relative(directory, path).startsWith('google'));
+  if (!pages.length) throw new Error('No generated HTML pages inventoried');
+  for (const path of pages) {
+    const { digest, strings } = pageStrings(readFileSync(path, 'utf8'));
+    for (const locale of LOCALES) {
+      const missing = strings.filter((value) => !Object.hasOwn(table(locale, digest), value));
+      if (missing.length) problems.push(`${relative(directory, path)} ${locale}: ${missing[0]}`);
     }
   }
-  for (const gap of actual) {
-    if (legacy.has(gap.id)) continue;
-    const termsOnly = gap.locations.every((location) => location.startsWith('apps/kanjigyeol/terms/index.html:'));
-    const termsNavigation = gap.source === '이용약관' && gap.locations.every((location) => location.endsWith(':text'));
-    if (!termsOnly && !termsNavigation) {
-      throw new Error('Authored Korean fallback inventory changed; review missing translations and baseline explicitly');
-    }
-  }
+  if (problems.length) throw new Error(`${problems.length} incomplete page dictionaries\n${problems.slice(0, 10).join('\n')}`);
+  return pages.length;
 }

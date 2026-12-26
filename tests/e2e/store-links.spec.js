@@ -1,10 +1,13 @@
 import { test, expect } from '@playwright/test';
+import { createHash } from 'node:crypto';
 
-const hrefs = (page) => page.locator('a.download-option').evaluateAll((links) => links.map((link) => link.getAttribute('href')));
+const hrefs = (page) => page.locator('a.store-tile').evaluateAll((links) => links.map((link) => link.getAttribute('href')));
 
 async function choose(page, locale) {
   await page.locator('#language-trigger').click();
   await page.locator(`[data-language="${locale}"]`).click();
+  // The dictionary is downloaded first; links change together with the page language.
+  await expect(page.locator('html')).toHaveAttribute('lang', locale);
 }
 
 test('store links and App Store QR codes follow the selected language', async ({ page }) => {
@@ -37,23 +40,15 @@ test('a visible QR code always matches the link beside it', async ({ page }) => 
   await page.goto('/japanese/');
   for (const locale of ['ko', 'ja', 'en']) {
     await choose(page, locale);
-    const mismatched = await page.locator('a.download-option').evaluateAll(
-      (links) =>
-        links.filter((link) => {
-          const code = link.querySelector('.download-qr');
-          if (!code || code.hidden || !link.href.startsWith('https://apps.apple.com/')) return false;
-          // The App Store QR may stay only while the link is still the Korean default it was drawn for.
-          return code.getAttribute('src') === code.getAttribute('data-src-ko') && link.getAttribute('href') !== link.getAttribute('data-href-ko');
-        }).length
-    );
-    expect(mismatched, locale).toBe(0);
-    for (const link of await page.locator('a.download-option[href^="https://apps.apple.com/"]').all()) {
-      // Every App Store destination in use today has its own artwork.
-      const code = await link.locator('.download-qr').evaluate((img) => ({ hidden: img.hidden, src: img.getAttribute('src') }));
-      expect(code.hidden, locale).toBe(false);
-      expect(code.src).toMatch(/^\/assets\/japanese\/[0-9a-f]{16}\.svg$/);
+    const links = page.locator('a.store-tile');
+    await expect(links).toHaveCount(4);
+    for (const link of await links.all()) {
+      const code = link.locator('.store-qr img');
+      await expect(code).toBeVisible({ visible: page.viewportSize().width > 640 });
+      // QR codes carry no storefront or page language: the scanning phone picks its own.
+      const scanned = (await link.getAttribute('href')).replace(/(apps\.apple\.com)\/[a-z]{2}\/app\/(?:[^/]+\/)?/, '$1/app/').replace(/&hl=[\w-]+$/, '');
+      await expect(code, `${locale} ${scanned}`).toHaveAttribute('src', '/assets/go/' + createHash('sha256').update(scanned).digest('hex').slice(0, 16) + '.svg');
     }
-    for (const code of await page.locator('.download-qr[hidden]').all()) await expect(code).toBeHidden();
   }
 });
 

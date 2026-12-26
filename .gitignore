@@ -6,3 +6,4 @@ playwright-report/
 test-results/
 .lighthouseci/
 .ci/locales/
+.ci/i18n-strings.json

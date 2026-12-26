@@ -16,8 +16,21 @@
   if (!catalog) return;
 
   const search = catalog.querySelector('#app-search');
+  const typeGroup = catalog.querySelector('#app-type');
+  const typeInputs = [...typeGroup.querySelectorAll('input')];
+  // The category chips are a radio group; give it the value/options shape of the selects.
+  const type = {
+    get value() {
+      return typeInputs.find((input) => input.checked)?.value ?? '';
+    },
+    set value(next) {
+      for (const input of typeInputs) input.checked = input.value === next;
+    },
+    options: typeInputs,
+    addEventListener: (name, listener) => typeGroup.addEventListener(name, listener)
+  };
   const filters = {
-    type: catalog.querySelector('#app-category'),
+    type,
     platform: catalog.querySelector('#app-platform'),
     status: catalog.querySelector('#app-status'),
     sort: catalog.querySelector('#app-sort')
@@ -35,19 +48,21 @@
   const apps = [...list.querySelectorAll('[data-app]')].map((element) => ({
     element,
     name: element.querySelector('h2'),
-    sourceText: [element.querySelector('h2').textContent, element.querySelector('.app-copy p').textContent, element.dataset.category],
     platforms: element.dataset.platforms.split(' '),
+    types: element.dataset.types.split('|'),
+    keywords: [...element.querySelectorAll('h2, p')].map((node) => node.textContent).join(' '),
     text: ''
   }));
   let page = 1;
   let order = '';
   let orderedApps = apps;
 
+  // Korean source text, the title in every language (data-keywords) and the language on screen.
   function indexSearch() {
-    const dictionaries = Object.values(window.WHITESHEEP_TRANSLATIONS ?? {});
     for (const app of apps) {
-      const translations = dictionaries.flatMap((dictionary) => app.sourceText.map((text) => dictionary[text] ?? ''));
-      app.text = normalize([...app.sourceText, app.element.dataset.slug, ...app.platforms, ...translations].join(' '));
+      const { element } = app;
+      const shown = [...element.querySelectorAll('h2, p')].map((node) => node.textContent);
+      app.text = normalize([app.keywords, element.dataset.keywords ?? '', element.dataset.slug, element.dataset.types, ...app.platforms, ...shown].join(' '));
     }
   }
 
@@ -77,7 +92,7 @@
     const results = orderedApps.filter(
       (app) =>
         terms.every((term) => app.text.includes(term)) &&
-        (!filters.type.value || app.element.dataset.category === filters.type.value) &&
+        (!filters.type.value || app.types.includes(filters.type.value)) &&
         (!filters.platform.value || app.platforms.includes(filters.platform.value)) &&
         (!filters.status.value || app.element.dataset.status === filters.status.value)
     );
@@ -107,6 +122,8 @@
   }
 
   function restore() {
+    // The skip link's "#main" is not a catalog state.
+    if (window.location.hash === '#main') return;
     const state = new URLSearchParams(window.location.hash.slice(1));
     search.value = state.get('q') ?? '';
     for (const [key, select] of Object.entries(filters)) {

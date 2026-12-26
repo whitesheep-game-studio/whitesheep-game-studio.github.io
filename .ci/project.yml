@@ -22,9 +22,14 @@ i18n:
   directory: .ci/locales
   files:
     ko: ko.json
-    ja: ja.json
     en: en.json
-  locales: [ko, ja, en]
+    ja: ja.json
+    es: es.json
+    hi: hi.json
+    zh-Hans: zh-Hans.json
+    zh-Hant: zh-Hant.json
+    pt-BR: pt-BR.json
+  locales: [ko, en, ja, es, hi, zh-Hans, zh-Hant, pt-BR]
   base: ko
   fallback: ko
 dependencies:
