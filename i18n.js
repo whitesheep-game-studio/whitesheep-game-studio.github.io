@@ -4336,7 +4336,259 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'カラー信号 利用規約',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「カラー信号」の利用条件を説明します。',
-    '전체 69개': '全69件'
+    '개념 카드와 해설 있는 연습문제를 제공합니다. 모의시험은 없습니다.': '概念カードと解説付きの練習問題を利用できます。模擬試験はありません。',
+    '개념 카드와 해설 있는 연습문제': '概念カードと解説付きの練習問題',
+    '필기 모의시험: 기사 100문항·150분, 산업기사 80문항·120분, 기능사 60문항·60분': '筆記の模擬試験：技士100問・150分、産業技士80問・120分、技能士60問・60分',
+    '시험 일정과 출제기준, 법령은 바뀔 수 있으니 시험 전에 한국방송통신전파진흥원과 국가법령정보센터를 확인하세요.':
+      '試験日程、出題基準、法令は変わることがあります。受験前に韓国放送通信電波振興院と国家法令情報センターを確認してください。',
+    '소방안전관리자 자격시험 학습': '韓国の消防安全管理者資格試験の学習',
+    '특급 소방안전관리자: 선택형': '特級消防安全管理者（특급 소방안전관리자）：選択式',
+    '1급 소방안전관리자: 선택형': '1級消防安全管理者（1급 소방안전관리자）：選択式',
+    '2급 소방안전관리자: 선택형': '2級消防安全管理者（2급 소방안전관리자）：選択式',
+    '3급 소방안전관리자: 선택형': '3級消防安全管理者（3급 소방안전관리자）：選択式',
+    '학습 과목: 소방안전관리 제도·법령, 소방학·위험물·화기취급, 소방시설·방화시설, 소방계획·초기대응·응급처치':
+      '学習科目：消防安全管理の制度・法令、消防学・危険物・火気取扱、消防用設備・防火施設、消防計画・初期対応・応急手当',
+    '특급 제2차 시험의 서술형·단답형 연습은 다루지 않습니다.': '特級の第2次試験の記述式・短答式の練習は扱いません。',
+    '소방안전관리자 자격시험 학습을 위한 비공식 학습 앱입니다.': '韓国の消防安全管理者資格試験を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국소방안전원·소방청을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 소방시설 점검·관리 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国消防安全院・韓国消防庁をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、消防用設備の点検・管理の指針や法律相談でもありません。',
+    '학습 범위는 화재의 예방 및 안전관리에 관한 법률 시행규칙 별표 4(2025.6.26. 개정)의 급수별 시험과목을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国の「火災の予防及び安全管理に関する法律」施行規則の別表4（2025.6.26.改正）にある級別の試験科目をもとに整理した編集分類です。',
+    '한국소방안전원 시험 안내': '韓国消防安全院の試験案内',
+    '특급·1급·2급·3급 소방안전관리자를 다룹니다. 응시할 급수는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '特級・1級・2級・3級の消防安全管理者を扱います。受験する級は、設定の学習範囲で変更できます。',
+    '시험 일정과 출제기준, 법령은 바뀔 수 있으니 시험 전에 한국소방안전원과 국가법령정보센터를 확인하세요.':
+      '試験日程、出題基準、法令は変わることがあります。受験前に韓国消防安全院と国家法令情報センターを確認してください。',
+    '비공식 학습 앱이며 소방시설 점검·관리나 응급처치 실습 교육, 법률 자문을 대신하지 않습니다. 화재 등 응급 상황에서는 119에 신고하세요.':
+      '非公式の学習アプリであり、消防用設備の点検・管理や応急手当の実技講習、法律相談の代わりにはなりません。韓国での火災などの緊急時は119番に通報してください。',
+    '방재기사 필기·실기 학습': '韓国の防災技士の筆記・実技学習',
+    '방재기사: 필기 · 실기': '防災技士（방재기사）：筆記・実技',
+    '필기 과목: 재난관리, 방재시설, 재해분석, 재해대책': '筆記科目：災害管理、防災施設、災害分析、災害対策',
+    '실기 과목: 방재실무. 선택형과 계산형으로 복습하며 실제 필답형 시험과 다릅니다.': '実技科目：防災実務。選択式と計算式で復習するもので、実際の記述式試験とは異なります。',
+    '방재전문인력은 자격 안내만 있고 학습 카드는 없습니다.': '防災専門人材（방재전문인력）は資格案内のみで、学習カードはありません。',
+    '방재기사 필기·실기 학습을 위한 비공식 학습 앱입니다.': '韓国の防災技士の筆記・実技を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단·기업재해경감협회를 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 재난 대응·방재시설 설계 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国産業人力公団・韓国企業災害軽減協会をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、災害対応・防災施設設計の指針や法律相談でもありません。',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 방재기사 출제기준(2027.1.1~2029.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国産業人力公団Q-Netで公開されている防災技士の出題基準（2027.1.1～2029.12.31）をもとに整理した編集分類です。',
+    'Q-Net 방재기사 시험정보': 'Q-Net 防災技士の試験情報',
+    '방재기사의 필기와 실기를 다룹니다. 필기와 실기는 설정의 학습 범위에서 바꿀 수 있습니다.': '防災技士の筆記と実技を扱います。筆記と実技は、設定の学習範囲で変更できます。',
+    '비공식 학습 앱이며 재난 대응·방재시설 설계 지침이나 법률 자문을 대신하지 않습니다. 재난 대응과 대피는 관계기관의 현행 지침과 현장 지시를 따르세요.':
+      '非公式の学習アプリであり、災害対応・防災施設設計の指針や法律相談の代わりにはなりません。災害対応と避難は、関係機関の現行指針と現場の指示に従ってください。',
+    '기업재난관리사 학습': '韓国の企業災害管理士の学習',
+    '기업재난관리사: 재해경감활동 계획관리 · 우수기업 인증평가': '企業災害管理士（기업재난관리사）：災害軽減活動の計画管理・優秀企業認証評価',
+    '학습 분야: 재해경감활동 계획관리, 우수기업 인증평가': '学習分野：災害軽減活動の計画管理、優秀企業認証評価',
+    '기업재난관리사 학습을 위한 비공식 학습 앱입니다.': '韓国の企業災害管理士を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 행정안전부·기업재해경감협회를 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 기업 재난관리 컨설팅이나 인증 심사, 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国行政安全部・韓国企業災害軽減協会をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、企業の災害管理コンサルティングや認証審査、法律相談でもありません。',
+    '2027년 시험과목과 세부 출제범위의 공식 공고는 확인되지 않았습니다(2026년 12월 25일 기준). 두 분야는 2027년 시행 전문인력 교육운영규정의 구분이며, 분야 안의 학습 순서는 편집 분류입니다.':
+      '2027年の試験科目と詳細な出題範囲の公式公告は確認されていません（2026年12月25日時点）。二つの分野は2027年施行の専門人材教育運営規定の区分で、分野内の学習順序は編集分類です。',
+    '국가법령정보센터 전문인력 교육운영규정': '国家法令情報センター 専門人材教育運営規定',
+    '기업재해경감협회 시험과목 안내': '韓国企業災害軽減協会の試験科目案内',
+    '개념 설명과 연습문제, 해설은 법령과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 법령·고시와 시험 공고는 시험일 기준 현행 원문을 함께 확인하세요.':
+      '概念の説明と練習問題、解説は、法令と公開資料をもとに新しく構成した学習資料で、過去問の本文は掲載していません。法令・告示と試験公告は、試験日時点の現行原文もあわせて確認してください。',
+    '기업재난관리사의 두 분야를 다룹니다. 응시할 분야는 설정의 학습 범위에서 바꿀 수 있습니다.': '企業災害管理士の2分野を扱います。受験する分野は、設定の学習範囲で変更できます。',
+    '시험 일정과 출제기준, 법령은 바뀔 수 있으니 시험 전에 기업재해경감협회와 국가법령정보센터를 확인하세요.':
+      '試験日程、出題基準、法令は変わることがあります。受験前に韓国企業災害軽減協会と国家法令情報センターを確認してください。',
+    '비공식 학습 앱이며 기업 재난관리 컨설팅이나 인증 심사, 법률 자문을 대신하지 않습니다. 실제 계획 수립과 인증은 현행 법령과 고시를 따르세요.':
+      '非公式の学習アプリであり、企業の災害管理コンサルティングや認証審査、法律相談の代わりにはなりません。実際の計画策定と認証は、現行の法令と告示に従ってください。',
+    '연구실안전관리사 제1차 시험 학습': '韓国の研究室安全管理士・第1次試験の学習',
+    '연구실안전관리사: 제1차': '研究室安全管理士（연구실안전관리사）：第1次',
+    '제1차 과목: 연구실 안전 관련 법령, 안전관리 이론 및 체계, 화학(가스), 기계·물리, 생물, 전기·소방, 보건·위생관리 및 인간공학적 안전관리':
+      '第1次科目：研究室安全関連法令、安全管理の理論と体系、化学（ガス）、機械・物理、生物、電気・消防、保健・衛生管理と人間工学的安全管理',
+    '제2차 시험(연구실 안전관리 실무)은 다루지 않습니다.': '第2次試験（研究室安全管理実務）は扱いません。',
+    '연구실안전관리사 제1차 시험 학습을 위한 비공식 학습 앱입니다.': '韓国の研究室安全管理士・第1次試験を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 과학기술정보통신부·한국생산성본부를 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 연구실 안전 지침이나 진료, 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国科学技術情報通信部・韓国生産性本部をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、研究室の安全指針や診療、法律相談でもありません。',
+    '학습 범위는 연구실 안전환경 조성에 관한 법률 시행령 별표 11의 제1차 시험 7과목을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国の「研究室安全環境造成に関する法律」施行令の別表11にある第1次試験の7科目をもとに整理した編集分類です。',
+    '국가연구안전정보시스템 자격 안내': '韓国国家研究安全情報システムの資格案内',
+    '한국생산성본부 시험 안내': '韓国生産性本部の試験案内',
+    '연구실안전관리사 제1차 시험의 7과목을 다룹니다.': '研究室安全管理士・第1次試験の7科目を扱います。',
+    '시험 일정과 출제기준, 법령은 바뀔 수 있으니 시험 전에 한국생산성본부와 국가법령정보센터를 확인하세요.':
+      '試験日程、出題基準、法令は変わることがあります。受験前に韓国生産性本部と国家法令情報センターを確認してください。',
+    '비공식 학습 앱이며 연구실 안전 지침이나 진료, 법률 자문을 대신하지 않습니다. 실험은 소속 기관의 안전 규정과 물질안전보건자료를 따르세요.':
+      '非公式の学習アプリであり、研究室の安全指針や診療、法律相談の代わりにはなりません。実験は所属機関の安全規定と安全データシートに従ってください。',
+    '무선설비기사·산업기사·기능사 학습': '韓国の無線設備技士・産業技士・技能士の学習',
+    '무선설비기사: 필기 · 실기(이론·설계 복습)': '無線設備技士（무선설비기사）：筆記・実技（理論・設計の復習）',
+    '무선설비산업기사: 필기': '無線設備産業技士（무선설비산업기사）：筆記',
+    '무선설비기능사: 필기': '無線設備技能士（무선설비기능사）：筆記',
+    '기사 필기 과목: 디지털전자회로, 무선통신기기, 안테나엔지니어링, 무선통신시스템 운용, 컴퓨터일반 및 무선설비기준':
+      '技士の筆記科目：ディジタル電子回路、無線通信機器、アンテナ工学、無線通信システム運用、コンピュータ一般と無線設備基準',
+    '실기는 기사의 이론·설계 복습만 다루며 조립·측정 실습을 대신하지 않습니다. 기능사의 직류·교류회로 등 일부 기초 항목은 다루지 않습니다.':
+      '実技は技士の理論・設計の復習だけを扱い、組立・測定の実習の代わりにはなりません。技能士の直流・交流回路など一部の基礎項目は扱いません。',
+    '무선설비기사·산업기사·기능사 학습을 위한 비공식 학습 앱입니다.': '韓国の無線設備技士・産業技士・技能士を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단·한국방송통신전파진흥원을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 무선국 운용이나 설비 시공 지침, 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国産業人力公団・韓国放送通信電波振興院をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、無線局の運用や設備施工の指針、法律相談でもありません。',
+    '학습 범위는 한국방송통신전파진흥원이 공개한 무선설비 분야 출제기준(2025.1.1~2028.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国放送通信電波振興院が公開している無線設備分野の出題基準（2025.1.1～2028.12.31）をもとに整理した編集分類です。',
+    '한국방송통신전파진흥원 무선설비기사 안내': '韓国放送通信電波振興院 無線設備技士（무선설비기사）の案内',
+    '한국방송통신전파진흥원 무선설비산업기사 안내': '韓国放送通信電波振興院 無線設備産業技士（무선설비산업기사）の案内',
+    '한국방송통신전파진흥원 무선설비기능사 안내': '韓国放送通信電波振興院 無線設備技能士（무선설비기능사）の案内',
+    '무선설비의 기사·산업기사·기능사를 다룹니다. 응시할 자격은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '無線設備の技士・産業技士・技能士を扱います。受験する資格は、設定の学習範囲で変更できます。',
+    '비공식 학습 앱이며 무선국 운용이나 설비 시공 지침, 법률 자문을 대신하지 않습니다. 실제 전파 발사와 설비 작업은 필요한 자격과 허가를 갖추고 현행 법령에 따르세요.':
+      '非公式の学習アプリであり、無線局の運用や設備施工の指針、法律相談の代わりにはなりません。実際の電波の発射と設備作業は、必要な資格と許可を得たうえで現行法令に従ってください。',
+    '방송통신기사·산업기사·기능사 학습': '韓国の放送通信技士・産業技士・技能士の学習',
+    '방송통신기사: 필기 · 실기(필답형 복습)': '放送通信技士（방송통신기사）：筆記・実技（筆答型の復習）',
+    '방송통신산업기사: 필기': '放送通信産業技士（방송통신산업기사）：筆記',
+    '방송통신기능사: 필기': '放送通信技能士（방송통신기능사）：筆記',
+    '기사 필기 과목: 방송통신일반, 방송통신기기, 방송미디어공학, 방송통신시스템, 컴퓨터일반 및 방송설비기준':
+      '技士の筆記科目：放送通信一般、放送通信機器、放送メディア工学、放送通信システム、コンピュータ一般と放送設備基準',
+    '실기는 기사 필답형의 서술·계산 복습만 다룹니다. 산업기사·기능사 실기와 기능사의 전기·전자·논리회로, 프로그래밍 언어 일부 기초 항목은 다루지 않습니다.':
+      '実技は技士の筆答型の記述・計算の復習だけを扱います。産業技士・技能士の実技と、技能士の電気・電子・論理回路、プログラミング言語の一部の基礎項目は扱いません。',
+    '방송통신기사·산업기사·기능사 학습을 위한 비공식 학습 앱입니다.': '韓国の放送通信技士・産業技士・技能士を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단·한국방송통신전파진흥원을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 방송통신설비 시공·운용 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国産業人力公団・韓国放送通信電波振興院をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、放送通信設備の施工・運用の指針や法律相談でもありません。',
+    '학습 범위는 한국방송통신전파진흥원이 공개한 방송통신 분야 출제기준(2027.1.1~2029.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国放送通信電波振興院が公開している放送通信分野の出題基準（2027.1.1～2029.12.31）をもとに整理した編集分類です。',
+    '한국방송통신전파진흥원 방송통신기사 안내': '韓国放送通信電波振興院 放送通信技士（방송통신기사）の案内',
+    '한국방송통신전파진흥원 방송통신산업기사 안내': '韓国放送通信電波振興院 放送通信産業技士（방송통신산업기사）の案内',
+    '한국방송통신전파진흥원 방송통신기능사 안내': '韓国放送通信電波振興院 放送通信技能士（방송통신기능사）の案内',
+    '방송통신의 기사·산업기사·기능사를 다룹니다. 응시할 자격은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '放送通信の技士・産業技士・技能士を扱います。受験する資格は、設定の学習範囲で変更できます。',
+    '비공식 학습 앱이며 방송통신설비 시공·운용 지침이나 법률 자문을 대신하지 않습니다. 현장 작업은 현행 기술기준과 사업장 절차를 따르세요.':
+      '非公式の学習アプリであり、放送通信設備の施工・運用の指針や法律相談の代わりにはなりません。現場作業は現行の技術基準と事業場の手順に従ってください。',
+    '전파전자통신기사·산업기사·기능사 학습': '韓国の電波電子通信技士・産業技士・技能士の学習',
+    '전파전자통신기사: 필기 · 실기(작업 순서 복습)': '電波電子通信技士（전파전자통신기사）：筆記・実技（作業手順の復習）',
+    '전파전자통신산업기사: 필기': '電波電子通信産業技士（전파전자통신산업기사）：筆記',
+    '전파전자통신기능사: 필기': '電波電子通信技能士（전파전자통신기능사）：筆記',
+    '기사 필기 과목: 디지털전자회로, 무선통신시스템, 안테나 시스템 운용, 해상통신운용, 전파관계법규':
+      '技士の筆記科目：ディジタル電子回路、無線通信システム、アンテナシステム運用、海上通信運用、電波関係法規',
+    '실기는 기사의 작업 순서를 선택형으로 복습하며, 장비 조작·타자·청취를 평가하는 작업형 시험을 대신하지 않습니다.':
+      '実技は技士の作業手順を選択式で復習するもので、機器操作・タイピング・聴取を評価する作業型試験の代わりにはなりません。',
+    '전파전자통신기사·산업기사·기능사 학습을 위한 비공식 학습 앱입니다.': '韓国の電波電子通信技士・産業技士・技能士を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국방송통신전파진흥원을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 무선국 운용이나 설비 시공 지침, 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国放送通信電波振興院をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、無線局の運用や設備施工の指針、法律相談でもありません。',
+    '학습 범위는 한국방송통신전파진흥원이 공개한 전파전자통신 분야 출제기준(2025.1.1~2028.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国放送通信電波振興院が公開している電波電子通信分野の出題基準（2025.1.1～2028.12.31）をもとに整理した編集分類です。',
+    '한국방송통신전파진흥원 전파전자통신기사 안내': '韓国放送通信電波振興院 電波電子通信技士（전파전자통신기사）の案内',
+    '한국방송통신전파진흥원 전파전자통신산업기사 안내': '韓国放送通信電波振興院 電波電子通信産業技士（전파전자통신산업기사）の案内',
+    '한국방송통신전파진흥원 전파전자통신기능사 안내': '韓国放送通信電波振興院 電波電子通信技能士（전파전자통신기능사）の案内',
+    '전파전자통신의 기사·산업기사·기능사를 다룹니다. 응시할 자격은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '電波電子通信の技士・産業技士・技能士を扱います。受験する資格は、設定の学習範囲で変更できます。',
+    '통신설비기능장 필기·실기 학습': '韓国の通信設備技能長の筆記・実技学習',
+    '통신설비기능장: 필기 · 실기(판단·계산 복습)': '通信設備技能長（통신설비기능장）：筆記・実技（判断・計算の復習）',
+    '학습 내용: 유선통신, 무선통신, 정보통신, 통신선로, 공업경영, 통신설비 실무': '学習内容：有線通信、無線通信、情報通信、通信線路、工業経営、通信設備実務',
+    '실기 시험은 작업형입니다. 이 앱은 작업 판단과 계산 복습만 다루며 손작업 숙련은 다루지 않습니다.':
+      '実技試験は作業型です。このアプリは作業の判断と計算の復習だけを扱い、手作業の技能は扱いません。',
+    '개념 카드와 해설 있는 연습문제, 필기 모의시험(60문항·60분)': '概念カードと解説付きの練習問題、筆記の模擬試験（60問・60分）',
+    '통신설비기능장 필기·실기 학습을 위한 비공식 학습 앱입니다.': '韓国の通信設備技能長の筆記・実技を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단·한국방송통신전파진흥원을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 통신설비 시공 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国産業人力公団・韓国放送通信電波振興院をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、通信設備の施工指針や法律相談でもありません。',
+    '학습 범위는 한국방송통신전파진흥원이 공개한 통신설비기능장 출제기준(2027.1.1~2029.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国放送通信電波振興院が公開している通信設備技能長の出題基準（2027.1.1～2029.12.31）をもとに整理した編集分類です。',
+    '한국방송통신전파진흥원 통신설비기능장 안내': '韓国放送通信電波振興院 通信設備技能長（통신설비기능장）の案内',
+    '통신설비기능장의 필기와 실기를 다룹니다. 필기와 실기는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '通信設備技能長の筆記と実技を扱います。筆記と実技は、設定の学習範囲で変更できます。',
+    '비공식 학습 앱이며 통신설비 시공 지침이나 법률 자문을 대신하지 않습니다. 현장 작업은 현행 기술기준과 사업장 절차를 따르세요.':
+      '非公式の学習アプリであり、通信設備の施工指針や法律相談の代わりにはなりません。現場作業は現行の技術基準と事業場の手順に従ってください。',
+    '육상·항공·해상무선통신사 필기 학습': '韓国の陸上・航空・海上無線通信士の筆記学習',
+    '육상무선통신사: 필기': '陸上無線通信士（육상무선통신사）：筆記',
+    '항공무선통신사: 필기': '航空無線通信士（항공무선통신사）：筆記',
+    '해상무선통신사: 필기': '海上無線通信士（해상무선통신사）：筆記',
+    '육상 과목: 전파법규, 기초전파공학, 통신보안': '陸上の科目：電波法規、基礎電波工学、通信保安',
+    '항공 과목: 전파법규, 기초전파공학, 통신보안, 영어. 무선통신술 실기는 다루지 않습니다.': '航空の科目：電波法規、基礎電波工学、通信保安、英語。無線通信術の実技は扱いません。',
+    '해상 과목: 전파법규, 통신보안, 해사통신영어, 해상통신설비의 운용': '海上の科目：電波法規、通信保安、海事通信英語、海上通信設備の運用',
+    '육상·항공·해상무선통신사 필기 학습을 위한 비공식 학습 앱입니다.': '韓国の陸上・航空・海上無線通信士の筆記を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 과학기술정보통신부·한국방송통신전파진흥원을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 무선국 운용이나 설비 시공 지침, 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国科学技術情報通信部・韓国放送通信電波振興院をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、無線局の運用や設備施工の指針、法律相談でもありません。',
+    '학습 범위는 한국방송통신전파진흥원이 공개한 종목별 필기 출제기준을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国放送通信電波振興院が公開している種目別の筆記出題基準をもとに整理した編集分類です。',
+    '한국방송통신전파진흥원 육상무선통신사 안내': '韓国放送通信電波振興院 陸上無線通信士（육상무선통신사）の案内',
+    '한국방송통신전파진흥원 항공무선통신사 안내': '韓国放送通信電波振興院 航空無線通信士（항공무선통신사）の案内',
+    '한국방송통신전파진흥원 해상무선통신사 안내': '韓国放送通信電波振興院 海上無線通信士（해상무선통신사）の案内',
+    '육상·항공·해상무선통신사의 필기를 다룹니다. 응시할 자격은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '陸上・航空・海上無線通信士の筆記を扱います。受験する資格は、設定の学習範囲で変更できます。',
+    '아마추어무선기사 필기 학습': '韓国のアマチュア無線技士の筆記学習',
+    '제1급아마추어무선기사: 필기': '第1級アマチュア無線技士（제1급아마추어무선기사）：筆記',
+    '제2급아마추어무선기사: 필기': '第2級アマチュア無線技士（제2급아마추어무선기사）：筆記',
+    '제3급아마추어무선기사(전신): 필기': '第3級アマチュア無線技士・電信（제3급아마추어무선기사 전신）：筆記',
+    '제3급아마추어무선기사(전화): 필기': '第3級アマチュア無線技士・電話（제3급아마추어무선기사 전화）：筆記',
+    '공통 과목: 전파법규, 전파공학·무선설비 취급방법, 통신보안': '共通科目：電波法規、電波工学・無線設備取扱方法、通信保安',
+    '급수별 과목: 영어(제1급·제2급), 무선통신술(제1급·제2급·제3급 전신)': '級別の科目：英語（第1級・第2級）、無線通信術（第1級・第2級・第3級電信）',
+    '무선통신술은 부호와 약어, 교신 절차를 선택형으로 익히며 실제 송수신 연습을 대신하지 않습니다.':
+      '無線通信術は符号と略語、交信の手順を選択式で学ぶもので、実際の送受信の練習の代わりにはなりません。',
+    '아마추어무선기사 필기 학습을 위한 비공식 학습 앱입니다.': '韓国のアマチュア無線技士の筆記を学ぶ非公式の学習アプリです。',
+    '학습 범위는 한국방송통신전파진흥원이 공개한 급수별 필기 출제기준을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国放送通信電波振興院が公開している級別の筆記出題基準をもとに整理した編集分類です。',
+    '한국방송통신전파진흥원 제1급아마추어무선기사 안내': '韓国放送通信電波振興院 第1級アマチュア無線技士（제1급아마추어무선기사）の案内',
+    '한국방송통신전파진흥원 제2급아마추어무선기사 안내': '韓国放送通信電波振興院 第2級アマチュア無線技士（제2급아마추어무선기사）の案内',
+    '한국방송통신전파진흥원 제3급아마추어무선기사(전신) 안내': '韓国放送通信電波振興院 第3級アマチュア無線技士・電信（제3급아마추어무선기사 전신）の案内',
+    '한국방송통신전파진흥원 제3급아마추어무선기사(전화) 안내': '韓国放送通信電波振興院 第3級アマチュア無線技士・電話（제3급아마추어무선기사 전화）の案内',
+    '제1급·제2급과 제3급(전신·전화)을 다룹니다. 응시할 급수는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '第1級・第2級と第3級（電信・電話）を扱います。受験する級は、設定の学習範囲で変更できます。',
+    '포켓 소방안전관리자 서비스 이용약관': 'ポケット消防安全管理者 サービス利用規約',
+    '포켓 소방안전관리자': 'ポケット消防安全管理者',
+    '포켓 소방안전관리자 · WhiteSheep Game Studio': 'ポケット消防安全管理者 · WhiteSheep Game Studio',
+    '포켓 소방안전관리자 · 지원 · WhiteSheep Game Studio': 'ポケット消防安全管理者 · サポート · WhiteSheep Game Studio',
+    '포켓 소방안전관리자 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット消防安全管理者 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 소방안전관리자 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット消防安全管理者 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 소방안전관리자 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット消防安全管理者 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 방재기사 서비스 이용약관': 'ポケット防災技士 サービス利用規約',
+    '포켓 방재기사': 'ポケット防災技士',
+    '포켓 방재기사 · WhiteSheep Game Studio': 'ポケット防災技士 · WhiteSheep Game Studio',
+    '포켓 방재기사 · 지원 · WhiteSheep Game Studio': 'ポケット防災技士 · サポート · WhiteSheep Game Studio',
+    '포켓 방재기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット防災技士 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 방재기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット防災技士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 방재기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット防災技士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 기업재난관리사 서비스 이용약관': 'ポケット企業災害管理士 サービス利用規約',
+    '포켓 기업재난관리사': 'ポケット企業災害管理士',
+    '포켓 기업재난관리사 · WhiteSheep Game Studio': 'ポケット企業災害管理士 · WhiteSheep Game Studio',
+    '포켓 기업재난관리사 · 지원 · WhiteSheep Game Studio': 'ポケット企業災害管理士 · サポート · WhiteSheep Game Studio',
+    '포켓 기업재난관리사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット企業災害管理士 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 기업재난관리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット企業災害管理士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 기업재난관리사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット企業災害管理士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 연구실안전관리사 서비스 이용약관': 'ポケット研究室安全管理士 サービス利用規約',
+    '포켓 연구실안전관리사': 'ポケット研究室安全管理士',
+    '포켓 연구실안전관리사 · WhiteSheep Game Studio': 'ポケット研究室安全管理士 · WhiteSheep Game Studio',
+    '포켓 연구실안전관리사 · 지원 · WhiteSheep Game Studio': 'ポケット研究室安全管理士 · サポート · WhiteSheep Game Studio',
+    '포켓 연구실안전관리사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット研究室安全管理士 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 연구실안전관리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット研究室安全管理士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 연구실안전관리사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット研究室安全管理士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 무선설비기사 서비스 이용약관': 'ポケット無線設備技士 サービス利用規約',
+    '포켓 무선설비기사': 'ポケット無線設備技士',
+    '포켓 무선설비기사 · WhiteSheep Game Studio': 'ポケット無線設備技士 · WhiteSheep Game Studio',
+    '포켓 무선설비기사 · 지원 · WhiteSheep Game Studio': 'ポケット無線設備技士 · サポート · WhiteSheep Game Studio',
+    '포켓 무선설비기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット無線設備技士 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 무선설비기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット無線設備技士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 무선설비기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット無線設備技士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 방송통신기사 서비스 이용약관': 'ポケット放送通信技士 サービス利用規約',
+    '포켓 방송통신기사': 'ポケット放送通信技士',
+    '포켓 방송통신기사 · WhiteSheep Game Studio': 'ポケット放送通信技士 · WhiteSheep Game Studio',
+    '포켓 방송통신기사 · 지원 · WhiteSheep Game Studio': 'ポケット放送通信技士 · サポート · WhiteSheep Game Studio',
+    '포켓 방송통신기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット放送通信技士 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 방송통신기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット放送通信技士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 방송통신기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット放送通信技士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 전파전자통신기사 서비스 이용약관': 'ポケット電波電子通信技士 サービス利用規約',
+    '포켓 전파전자통신기사': 'ポケット電波電子通信技士',
+    '포켓 전파전자통신기사 · WhiteSheep Game Studio': 'ポケット電波電子通信技士 · WhiteSheep Game Studio',
+    '포켓 전파전자통신기사 · 지원 · WhiteSheep Game Studio': 'ポケット電波電子通信技士 · サポート · WhiteSheep Game Studio',
+    '포켓 전파전자통신기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット電波電子通信技士 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 전파전자통신기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット電波電子通信技士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 전파전자통신기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット電波電子通信技士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 통신설비기능장 서비스 이용약관': 'ポケット通信設備技能長 サービス利用規約',
+    '포켓 통신설비기능장': 'ポケット通信設備技能長',
+    '포켓 통신설비기능장 · WhiteSheep Game Studio': 'ポケット通信設備技能長 · WhiteSheep Game Studio',
+    '포켓 통신설비기능장 · 지원 · WhiteSheep Game Studio': 'ポケット通信設備技能長 · サポート · WhiteSheep Game Studio',
+    '포켓 통신설비기능장 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット通信設備技能長 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 통신설비기능장 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット通信設備技能長 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 통신설비기능장 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット通信設備技能長 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 무선통신사 서비스 이용약관': 'ポケット無線通信士 サービス利用規約',
+    '포켓 무선통신사': 'ポケット無線通信士',
+    '포켓 무선통신사 · WhiteSheep Game Studio': 'ポケット無線通信士 · WhiteSheep Game Studio',
+    '포켓 무선통신사 · 지원 · WhiteSheep Game Studio': 'ポケット無線通信士 · サポート · WhiteSheep Game Studio',
+    '포켓 무선통신사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット無線通信士 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 무선통신사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット無線通信士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 무선통신사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット無線通信士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 아마추어무선기사 서비스 이용약관': 'ポケットアマチュア無線技士 サービス利用規約',
+    '포켓 아마추어무선기사': 'ポケットアマチュア無線技士',
+    '포켓 아마추어무선기사 · WhiteSheep Game Studio': 'ポケットアマチュア無線技士 · WhiteSheep Game Studio',
+    '포켓 아마추어무선기사 · 지원 · WhiteSheep Game Studio': 'ポケットアマチュア無線技士 · サポート · WhiteSheep Game Studio',
+    '포켓 아마추어무선기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケットアマチュア無線技士 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 아마추어무선기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケットアマチュア無線技士 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 아마추어무선기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケットアマチュア無線技士 · サービス利用規約 · WhiteSheep Game Studio',
+    '전체 79개': '全79件'
   },
   en: {
     '최종 갱신 2026년 12월 26일': 'Last updated 26 December 2026',
@@ -8751,7 +9003,271 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'Color Signal Terms of Service',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       'These terms describe the conditions for using Color Signal, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
-    '전체 69개': '69 total'
+    '개념 카드와 해설 있는 연습문제를 제공합니다. 모의시험은 없습니다.': 'Concept cards and practice questions with explanations. There is no mock exam.',
+    '개념 카드와 해설 있는 연습문제': 'Concept cards and practice questions with explanations',
+    '필기 모의시험: 기사 100문항·150분, 산업기사 80문항·120분, 기능사 60문항·60분':
+      'Written mock exams: Engineer 100 questions in 150 minutes, Industrial Engineer 80 in 120, Craftsman 60 in 60',
+    '시험 일정과 출제기준, 법령은 바뀔 수 있으니 시험 전에 한국방송통신전파진흥원과 국가법령정보센터를 확인하세요.':
+      'Exam schedules, exam standards and laws can change. Check the Korea Communications Agency and the Korean Law Information Center before your exam.',
+    '소방안전관리자 자격시험 학습': 'Study for the Korean Fire Safety Manager exams',
+    '특급 소방안전관리자: 선택형': 'Fire Safety Manager, special grade (특급 소방안전관리자): multiple choice',
+    '1급 소방안전관리자: 선택형': 'Fire Safety Manager, grade 1 (1급 소방안전관리자): multiple choice',
+    '2급 소방안전관리자: 선택형': 'Fire Safety Manager, grade 2 (2급 소방안전관리자): multiple choice',
+    '3급 소방안전관리자: 선택형': 'Fire Safety Manager, grade 3 (3급 소방안전관리자): multiple choice',
+    '학습 과목: 소방안전관리 제도·법령, 소방학·위험물·화기취급, 소방시설·방화시설, 소방계획·초기대응·응급처치':
+      'Study subjects: fire safety management system and laws; fire science, hazardous materials and use of fire; fire protection systems and fire-resistant facilities; fire planning, first response and first aid',
+    '특급 제2차 시험의 서술형·단답형 연습은 다루지 않습니다.': 'Essay and short-answer practice for the special-grade second exam is not covered.',
+    '소방안전관리자 자격시험 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean Fire Safety Manager exams.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국소방안전원·소방청을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 소방시설 점검·관리 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with the Korea Fire Safety Institute, the National Fire Agency or any other government agency or exam body. It does not guarantee a pass and is not guidance on inspecting or managing fire protection systems, or legal advice.',
+    '학습 범위는 화재의 예방 및 안전관리에 관한 법률 시행규칙 별표 4(2025.6.26. 개정)의 급수별 시험과목을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the exam subjects for each grade in Table 4 of the Enforcement Rule of the Korean Fire Prevention and Safety Management Act (amended 26 June 2025).',
+    '한국소방안전원 시험 안내': 'Korea Fire Safety Institute: exam information',
+    '특급·1급·2급·3급 소방안전관리자를 다룹니다. 응시할 급수는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers the special grade and grades 1, 2 and 3. You can change your grade under Learning scope in Settings.',
+    '시험 일정과 출제기준, 법령은 바뀔 수 있으니 시험 전에 한국소방안전원과 국가법령정보센터를 확인하세요.':
+      'Exam schedules, exam standards and laws can change. Check the Korea Fire Safety Institute and the Korean Law Information Center before your exam.',
+    '비공식 학습 앱이며 소방시설 점검·관리나 응급처치 실습 교육, 법률 자문을 대신하지 않습니다. 화재 등 응급 상황에서는 119에 신고하세요.':
+      'This is an unofficial study app and does not replace fire system inspection or management, hands-on first aid training, or legal advice. In a fire or other emergency in Korea, call 119.',
+    '방재기사 필기·실기 학습': 'Study for the Korean Disaster Prevention Engineer written and practical exams',
+    '방재기사: 필기 · 실기': 'Disaster Prevention Engineer (방재기사): written and practical',
+    '필기 과목: 재난관리, 방재시설, 재해분석, 재해대책': 'Written subjects: disaster management, disaster prevention facilities, disaster analysis, disaster countermeasures',
+    '실기 과목: 방재실무. 선택형과 계산형으로 복습하며 실제 필답형 시험과 다릅니다.':
+      'Practical subject: disaster prevention practice. Review is multiple choice and numeric, unlike the real written-answer exam.',
+    '방재전문인력은 자격 안내만 있고 학습 카드는 없습니다.': 'For Disaster Prevention Specialist (방재전문인력) there is only an overview, with no study cards.',
+    '방재기사 필기·실기 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean Disaster Prevention Engineer written and practical exams.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단·기업재해경감협회를 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 재난 대응·방재시설 설계 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with HRD Korea, the Business Disaster Mitigation Association or any other government agency or exam body. It does not guarantee a pass and is not guidance on disaster response or facility design, or legal advice.',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 방재기사 출제기준(2027.1.1~2029.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the Disaster Prevention Engineer exam standard (1 January 2027 to 31 December 2029) published on HRD Korea Q-Net.',
+    'Q-Net 방재기사 시험정보': 'Q-Net: Disaster Prevention Engineer exam information',
+    '방재기사의 필기와 실기를 다룹니다. 필기와 실기는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers the Disaster Prevention Engineer written and practical exams. You can switch between them under Learning scope in Settings.',
+    '비공식 학습 앱이며 재난 대응·방재시설 설계 지침이나 법률 자문을 대신하지 않습니다. 재난 대응과 대피는 관계기관의 현행 지침과 현장 지시를 따르세요.':
+      'This is an unofficial study app and does not replace guidance on disaster response or facility design, or legal advice. For disaster response and evacuation, follow current official guidance and on-site instructions.',
+    '기업재난관리사 학습': 'Study for the Korean Business Disaster Management qualification',
+    '기업재난관리사: 재해경감활동 계획관리 · 우수기업 인증평가':
+      'Business Disaster Manager (기업재난관리사): mitigation planning and management, and excellent company certification assessment',
+    '학습 분야: 재해경감활동 계획관리, 우수기업 인증평가': 'Study fields: mitigation planning and management, excellent company certification assessment',
+    '기업재난관리사 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean Business Disaster Manager qualification.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 행정안전부·기업재해경감협회를 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 기업 재난관리 컨설팅이나 인증 심사, 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with the Ministry of the Interior and Safety, the Business Disaster Mitigation Association or any other government agency or exam body. It does not guarantee a pass and is not business continuity consulting, certification assessment or legal advice.',
+    '2027년 시험과목과 세부 출제범위의 공식 공고는 확인되지 않았습니다(2026년 12월 25일 기준). 두 분야는 2027년 시행 전문인력 교육운영규정의 구분이며, 분야 안의 학습 순서는 편집 분류입니다.':
+      'No official announcement of the 2027 exam subjects or detailed scope had been confirmed as of 25 December 2026. The two fields follow the training rules in force from 2027, and the order of topics within each field is our own arrangement.',
+    '국가법령정보센터 전문인력 교육운영규정': 'Korean Law Information Center: training rules for specialists',
+    '기업재해경감협회 시험과목 안내': 'Business Disaster Mitigation Association: exam subjects',
+    '개념 설명과 연습문제, 해설은 법령과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 법령·고시와 시험 공고는 시험일 기준 현행 원문을 함께 확인하세요.':
+      'Explanations, practice questions and answers are newly written from laws and public material, and past exam questions are not reproduced. Also check the laws, public notices and exam announcements in force on your exam date.',
+    '기업재난관리사의 두 분야를 다룹니다. 응시할 분야는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers both fields of the qualification. You can change your field under Learning scope in Settings.',
+    '시험 일정과 출제기준, 법령은 바뀔 수 있으니 시험 전에 기업재해경감협회와 국가법령정보센터를 확인하세요.':
+      'Exam schedules, exam standards and laws can change. Check the Business Disaster Mitigation Association and the Korean Law Information Center before your exam.',
+    '비공식 학습 앱이며 기업 재난관리 컨설팅이나 인증 심사, 법률 자문을 대신하지 않습니다. 실제 계획 수립과 인증은 현행 법령과 고시를 따르세요.':
+      'This is an unofficial study app and does not replace business continuity consulting, certification assessment or legal advice. For real planning and certification, follow the laws and public notices in force.',
+    '연구실안전관리사 제1차 시험 학습': 'Study for the Korean Laboratory Safety Manager first exam',
+    '연구실안전관리사: 제1차': 'Laboratory Safety Manager (연구실안전관리사): first exam',
+    '제1차 과목: 연구실 안전 관련 법령, 안전관리 이론 및 체계, 화학(가스), 기계·물리, 생물, 전기·소방, 보건·위생관리 및 인간공학적 안전관리':
+      'First exam subjects: laboratory safety law; safety management theory and systems; chemical and gas safety; mechanical and physical safety; biological safety; electrical and fire safety; health, hygiene and ergonomic safety',
+    '제2차 시험(연구실 안전관리 실무)은 다루지 않습니다.': 'The second exam (laboratory safety management practice) is not covered.',
+    '연구실안전관리사 제1차 시험 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean Laboratory Safety Manager first exam.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 과학기술정보통신부·한국생산성본부를 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 연구실 안전 지침이나 진료, 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with the Ministry of Science and ICT, the Korea Productivity Center or any other government agency or exam body. It does not guarantee a pass and is not laboratory safety guidance, medical care or legal advice.',
+    '학습 범위는 연구실 안전환경 조성에 관한 법률 시행령 별표 11의 제1차 시험 7과목을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the seven first-exam subjects in Table 11 of the Enforcement Decree of the Korean Laboratory Safety Act.',
+    '국가연구안전정보시스템 자격 안내': 'National Research Safety Information System: qualification information',
+    '한국생산성본부 시험 안내': 'Korea Productivity Center: exam information',
+    '연구실안전관리사 제1차 시험의 7과목을 다룹니다.': 'The app covers the seven subjects of the Laboratory Safety Manager first exam.',
+    '시험 일정과 출제기준, 법령은 바뀔 수 있으니 시험 전에 한국생산성본부와 국가법령정보센터를 확인하세요.':
+      'Exam schedules, exam standards and laws can change. Check the Korea Productivity Center and the Korean Law Information Center before your exam.',
+    '비공식 학습 앱이며 연구실 안전 지침이나 진료, 법률 자문을 대신하지 않습니다. 실험은 소속 기관의 안전 규정과 물질안전보건자료를 따르세요.':
+      'This is an unofficial study app and does not replace laboratory safety guidance, medical care or legal advice. For experiments, follow your institution’s safety rules and the safety data sheets.',
+    '무선설비기사·산업기사·기능사 학습': 'Study for the Korean Radio Equipment Engineer, Industrial Engineer and Craftsman exams',
+    '무선설비기사: 필기 · 실기(이론·설계 복습)': 'Radio Equipment Engineer (무선설비기사): written, and practical (theory and design review)',
+    '무선설비산업기사: 필기': 'Radio Equipment Industrial Engineer (무선설비산업기사): written',
+    '무선설비기능사: 필기': 'Radio Equipment Craftsman (무선설비기능사): written',
+    '기사 필기 과목: 디지털전자회로, 무선통신기기, 안테나엔지니어링, 무선통신시스템 운용, 컴퓨터일반 및 무선설비기준':
+      'Engineer written subjects: digital electronic circuits, radio communication equipment, antenna engineering, radio communication system operation, computing and radio equipment standards',
+    '실기는 기사의 이론·설계 복습만 다루며 조립·측정 실습을 대신하지 않습니다. 기능사의 직류·교류회로 등 일부 기초 항목은 다루지 않습니다.':
+      'Practical study is theory and design review for the Engineer exam only and does not replace assembly and measurement practice. Some Craftsman basics, such as DC and AC circuits, are not covered.',
+    '무선설비기사·산업기사·기능사 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean Radio Equipment Engineer, Industrial Engineer and Craftsman exams.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단·한국방송통신전파진흥원을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 무선국 운용이나 설비 시공 지침, 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with HRD Korea, the Korea Communications Agency or any other government agency or exam body. It does not guarantee a pass and is not guidance on operating radio stations or installing equipment, or legal advice.',
+    '학습 범위는 한국방송통신전파진흥원이 공개한 무선설비 분야 출제기준(2025.1.1~2028.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the radio equipment exam standards (1 January 2025 to 31 December 2028) published by the Korea Communications Agency.',
+    '한국방송통신전파진흥원 무선설비기사 안내': 'Korea Communications Agency: Radio Equipment Engineer (무선설비기사)',
+    '한국방송통신전파진흥원 무선설비산업기사 안내': 'Korea Communications Agency: Radio Equipment Industrial Engineer (무선설비산업기사)',
+    '한국방송통신전파진흥원 무선설비기능사 안내': 'Korea Communications Agency: Radio Equipment Craftsman (무선설비기능사)',
+    '무선설비의 기사·산업기사·기능사를 다룹니다. 응시할 자격은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers the Radio Equipment exams at Engineer, Industrial Engineer and Craftsman level. You can change your qualification under Learning scope in Settings.',
+    '비공식 학습 앱이며 무선국 운용이나 설비 시공 지침, 법률 자문을 대신하지 않습니다. 실제 전파 발사와 설비 작업은 필요한 자격과 허가를 갖추고 현행 법령에 따르세요.':
+      'This is an unofficial study app and does not replace guidance on operating radio stations or installing equipment, or legal advice. Transmit or work on equipment only with the required licence and permission, and follow current law.',
+    '방송통신기사·산업기사·기능사 학습': 'Study for the Korean Broadcasting and Communication Engineer, Industrial Engineer and Craftsman exams',
+    '방송통신기사: 필기 · 실기(필답형 복습)': 'Broadcasting and Communication Engineer (방송통신기사): written, and practical (written-answer review)',
+    '방송통신산업기사: 필기': 'Broadcasting and Communication Industrial Engineer (방송통신산업기사): written',
+    '방송통신기능사: 필기': 'Broadcasting and Communication Craftsman (방송통신기능사): written',
+    '기사 필기 과목: 방송통신일반, 방송통신기기, 방송미디어공학, 방송통신시스템, 컴퓨터일반 및 방송설비기준':
+      'Engineer written subjects: general broadcasting and communication, broadcasting equipment, broadcast media engineering, broadcasting systems, computing and broadcasting facility standards',
+    '실기는 기사 필답형의 서술·계산 복습만 다룹니다. 산업기사·기능사 실기와 기능사의 전기·전자·논리회로, 프로그래밍 언어 일부 기초 항목은 다루지 않습니다.':
+      'Practical study is written and numeric review for the Engineer exam only. The Industrial Engineer and Craftsman practical exams, and some Craftsman basics in electric, electronic and logic circuits and programming languages, are not covered.',
+    '방송통신기사·산업기사·기능사 학습을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for the Korean Broadcasting and Communication Engineer, Industrial Engineer and Craftsman exams.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단·한국방송통신전파진흥원을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 방송통신설비 시공·운용 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with HRD Korea, the Korea Communications Agency or any other government agency or exam body. It does not guarantee a pass and is not guidance on installing or operating broadcasting equipment, or legal advice.',
+    '학습 범위는 한국방송통신전파진흥원이 공개한 방송통신 분야 출제기준(2027.1.1~2029.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the broadcasting and communication exam standards (1 January 2027 to 31 December 2029) published by the Korea Communications Agency.',
+    '한국방송통신전파진흥원 방송통신기사 안내': 'Korea Communications Agency: Broadcasting and Communication Engineer (방송통신기사)',
+    '한국방송통신전파진흥원 방송통신산업기사 안내': 'Korea Communications Agency: Broadcasting and Communication Industrial Engineer (방송통신산업기사)',
+    '한국방송통신전파진흥원 방송통신기능사 안내': 'Korea Communications Agency: Broadcasting and Communication Craftsman (방송통신기능사)',
+    '방송통신의 기사·산업기사·기능사를 다룹니다. 응시할 자격은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers the Broadcasting and Communication exams at Engineer, Industrial Engineer and Craftsman level. You can change your qualification under Learning scope in Settings.',
+    '비공식 학습 앱이며 방송통신설비 시공·운용 지침이나 법률 자문을 대신하지 않습니다. 현장 작업은 현행 기술기준과 사업장 절차를 따르세요.':
+      'This is an unofficial study app and does not replace guidance on installing or operating broadcasting equipment, or legal advice. For site work, follow the technical standards in force and your site procedures.',
+    '전파전자통신기사·산업기사·기능사 학습': 'Study for the Korean Radio and Electronic Communication Engineer, Industrial Engineer and Craftsman exams',
+    '전파전자통신기사: 필기 · 실기(작업 순서 복습)': 'Radio and Electronic Communication Engineer (전파전자통신기사): written, and practical (procedure review)',
+    '전파전자통신산업기사: 필기': 'Radio and Electronic Communication Industrial Engineer (전파전자통신산업기사): written',
+    '전파전자통신기능사: 필기': 'Radio and Electronic Communication Craftsman (전파전자통신기능사): written',
+    '기사 필기 과목: 디지털전자회로, 무선통신시스템, 안테나 시스템 운용, 해상통신운용, 전파관계법규':
+      'Engineer written subjects: digital and electronic circuits, radio communication systems, antenna system operation, maritime communication operation, radio-related laws',
+    '실기는 기사의 작업 순서를 선택형으로 복습하며, 장비 조작·타자·청취를 평가하는 작업형 시험을 대신하지 않습니다.':
+      'Practical study is multiple-choice review of Engineer procedures and does not replace the task-based exam of equipment operation, typing and listening.',
+    '전파전자통신기사·산업기사·기능사 학습을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for the Korean Radio and Electronic Communication Engineer, Industrial Engineer and Craftsman exams.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국방송통신전파진흥원을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 무선국 운용이나 설비 시공 지침, 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with the Korea Communications Agency or any other government agency or exam body. It does not guarantee a pass and is not guidance on operating radio stations or installing equipment, or legal advice.',
+    '학습 범위는 한국방송통신전파진흥원이 공개한 전파전자통신 분야 출제기준(2025.1.1~2028.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the radio and electronic communication exam standards (1 January 2025 to 31 December 2028) published by the Korea Communications Agency.',
+    '한국방송통신전파진흥원 전파전자통신기사 안내': 'Korea Communications Agency: Radio and Electronic Communication Engineer (전파전자통신기사)',
+    '한국방송통신전파진흥원 전파전자통신산업기사 안내': 'Korea Communications Agency: Radio and Electronic Communication Industrial Engineer (전파전자통신산업기사)',
+    '한국방송통신전파진흥원 전파전자통신기능사 안내': 'Korea Communications Agency: Radio and Electronic Communication Craftsman (전파전자통신기능사)',
+    '전파전자통신의 기사·산업기사·기능사를 다룹니다. 응시할 자격은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers the Radio and Electronic Communication exams at Engineer, Industrial Engineer and Craftsman level. You can change your qualification under Learning scope in Settings.',
+    '통신설비기능장 필기·실기 학습': 'Study for the Korean Master Craftsman Telecommunication Facilities written and practical exams',
+    '통신설비기능장: 필기 · 실기(판단·계산 복습)': 'Master Craftsman Telecommunication Facilities (통신설비기능장): written, and practical (judgement and calculation review)',
+    '학습 내용: 유선통신, 무선통신, 정보통신, 통신선로, 공업경영, 통신설비 실무':
+      'Study topics: wired communication, radio communication, information communication, communication lines, industrial management, telecom facility practice',
+    '실기 시험은 작업형입니다. 이 앱은 작업 판단과 계산 복습만 다루며 손작업 숙련은 다루지 않습니다.':
+      'The practical exam is hands-on. The app covers only review of judgements and calculations, not manual skills.',
+    '개념 카드와 해설 있는 연습문제, 필기 모의시험(60문항·60분)': 'Concept cards, practice questions with explanations, and a written mock exam (60 questions, 60 minutes)',
+    '통신설비기능장 필기·실기 학습을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for the Korean Master Craftsman Telecommunication Facilities written and practical exams.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단·한국방송통신전파진흥원을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 통신설비 시공 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with HRD Korea, the Korea Communications Agency or any other government agency or exam body. It does not guarantee a pass and is not guidance on installing telecom facilities, or legal advice.',
+    '학습 범위는 한국방송통신전파진흥원이 공개한 통신설비기능장 출제기준(2027.1.1~2029.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the Master Craftsman Telecommunication Facilities exam standards (1 January 2027 to 31 December 2029) published by the Korea Communications Agency.',
+    '한국방송통신전파진흥원 통신설비기능장 안내': 'Korea Communications Agency: Master Craftsman Telecommunication Facilities (통신설비기능장)',
+    '통신설비기능장의 필기와 실기를 다룹니다. 필기와 실기는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers the Master Craftsman Telecommunication Facilities written and practical exams. You can switch between them under Learning scope in Settings.',
+    '비공식 학습 앱이며 통신설비 시공 지침이나 법률 자문을 대신하지 않습니다. 현장 작업은 현행 기술기준과 사업장 절차를 따르세요.':
+      'This is an unofficial study app and does not replace guidance on installing telecom facilities, or legal advice. For site work, follow the technical standards in force and your site procedures.',
+    '육상·항공·해상무선통신사 필기 학습': 'Study for the Korean land, aeronautical and maritime Radio Operator written exams',
+    '육상무선통신사: 필기': 'Land Radio Operator (육상무선통신사): written',
+    '항공무선통신사: 필기': 'Aeronautical Radio Operator (항공무선통신사): written',
+    '해상무선통신사: 필기': 'Maritime Radio Operator (해상무선통신사): written',
+    '육상 과목: 전파법규, 기초전파공학, 통신보안': 'Land subjects: radio regulations, basic radio engineering, communication security',
+    '항공 과목: 전파법규, 기초전파공학, 통신보안, 영어. 무선통신술 실기는 다루지 않습니다.':
+      'Aeronautical subjects: radio regulations, basic radio engineering, communication security, English. The practical radio communication test is not covered.',
+    '해상 과목: 전파법규, 통신보안, 해사통신영어, 해상통신설비의 운용':
+      'Maritime subjects: radio regulations, communication security, maritime communication English, operating maritime communication equipment',
+    '육상·항공·해상무선통신사 필기 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean land, aeronautical and maritime Radio Operator written exams.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 과학기술정보통신부·한국방송통신전파진흥원을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 무선국 운용이나 설비 시공 지침, 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with the Ministry of Science and ICT, the Korea Communications Agency or any other government agency or exam body. It does not guarantee a pass and is not guidance on operating radio stations or installing equipment, or legal advice.',
+    '학습 범위는 한국방송통신전파진흥원이 공개한 종목별 필기 출제기준을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the written exam standards published by the Korea Communications Agency for each qualification.',
+    '한국방송통신전파진흥원 육상무선통신사 안내': 'Korea Communications Agency: Land Radio Operator (육상무선통신사)',
+    '한국방송통신전파진흥원 항공무선통신사 안내': 'Korea Communications Agency: Aeronautical Radio Operator (항공무선통신사)',
+    '한국방송통신전파진흥원 해상무선통신사 안내': 'Korea Communications Agency: Maritime Radio Operator (해상무선통신사)',
+    '육상·항공·해상무선통신사의 필기를 다룹니다. 응시할 자격은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers the land, aeronautical and maritime Radio Operator written exams. You can change your qualification under Learning scope in Settings.',
+    '아마추어무선기사 필기 학습': 'Study for the Korean Amateur Radio Operator written exams',
+    '제1급아마추어무선기사: 필기': 'Amateur Radio Operator, 1st class (제1급아마추어무선기사): written',
+    '제2급아마추어무선기사: 필기': 'Amateur Radio Operator, 2nd class (제2급아마추어무선기사): written',
+    '제3급아마추어무선기사(전신): 필기': 'Amateur Radio Operator, 3rd class, telegraphy (제3급아마추어무선기사 전신): written',
+    '제3급아마추어무선기사(전화): 필기': 'Amateur Radio Operator, 3rd class, telephony (제3급아마추어무선기사 전화): written',
+    '공통 과목: 전파법규, 전파공학·무선설비 취급방법, 통신보안': 'Subjects for every class: radio law, radio engineering and equipment handling, communication security',
+    '급수별 과목: 영어(제1급·제2급), 무선통신술(제1급·제2급·제3급 전신)':
+      'Subjects by class: English (1st and 2nd class), radio communication skills (1st, 2nd and 3rd class telegraphy)',
+    '무선통신술은 부호와 약어, 교신 절차를 선택형으로 익히며 실제 송수신 연습을 대신하지 않습니다.':
+      'Radio communication skills covers codes, abbreviations and contact procedures in multiple choice and does not replace real sending and receiving practice.',
+    '아마추어무선기사 필기 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean Amateur Radio Operator written exams.',
+    '학습 범위는 한국방송통신전파진흥원이 공개한 급수별 필기 출제기준을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the written exam standards published by the Korea Communications Agency for each class.',
+    '한국방송통신전파진흥원 제1급아마추어무선기사 안내': 'Korea Communications Agency: Amateur Radio Operator, 1st class (제1급아마추어무선기사)',
+    '한국방송통신전파진흥원 제2급아마추어무선기사 안내': 'Korea Communications Agency: Amateur Radio Operator, 2nd class (제2급아마추어무선기사)',
+    '한국방송통신전파진흥원 제3급아마추어무선기사(전신) 안내': 'Korea Communications Agency: Amateur Radio Operator, 3rd class, telegraphy (제3급아마추어무선기사 전신)',
+    '한국방송통신전파진흥원 제3급아마추어무선기사(전화) 안내': 'Korea Communications Agency: Amateur Radio Operator, 3rd class, telephony (제3급아마추어무선기사 전화)',
+    '제1급·제2급과 제3급(전신·전화)을 다룹니다. 응시할 급수는 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers 1st class, 2nd class and 3rd class (telegraphy and telephony). You can change your class under Learning scope in Settings.',
+    '포켓 소방안전관리자 서비스 이용약관': 'Pocket Fire Safety Manager Terms of Service',
+    '포켓 소방안전관리자': 'Pocket Fire Safety Manager',
+    '포켓 소방안전관리자 · WhiteSheep Game Studio': 'Pocket Fire Safety Manager · WhiteSheep Game Studio',
+    '포켓 소방안전관리자 · 지원 · WhiteSheep Game Studio': 'Pocket Fire Safety Manager · Support · WhiteSheep Game Studio',
+    '포켓 소방안전관리자 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Fire Safety Manager · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 소방안전관리자 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Fire Safety Manager · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 소방안전관리자 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Fire Safety Manager · Terms of Service · WhiteSheep Game Studio',
+    '포켓 방재기사 서비스 이용약관': 'Pocket Disaster Prevention Terms of Service',
+    '포켓 방재기사': 'Pocket Disaster Prevention',
+    '포켓 방재기사 · WhiteSheep Game Studio': 'Pocket Disaster Prevention · WhiteSheep Game Studio',
+    '포켓 방재기사 · 지원 · WhiteSheep Game Studio': 'Pocket Disaster Prevention · Support · WhiteSheep Game Studio',
+    '포켓 방재기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Disaster Prevention · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 방재기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Disaster Prevention · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 방재기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Disaster Prevention · Terms of Service · WhiteSheep Game Studio',
+    '포켓 기업재난관리사 서비스 이용약관': 'Pocket Business Continuity Terms of Service',
+    '포켓 기업재난관리사': 'Pocket Business Continuity',
+    '포켓 기업재난관리사 · WhiteSheep Game Studio': 'Pocket Business Continuity · WhiteSheep Game Studio',
+    '포켓 기업재난관리사 · 지원 · WhiteSheep Game Studio': 'Pocket Business Continuity · Support · WhiteSheep Game Studio',
+    '포켓 기업재난관리사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Business Continuity · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 기업재난관리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Business Continuity · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 기업재난관리사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Business Continuity · Terms of Service · WhiteSheep Game Studio',
+    '포켓 연구실안전관리사 서비스 이용약관': 'Pocket Laboratory Safety Terms of Service',
+    '포켓 연구실안전관리사': 'Pocket Laboratory Safety',
+    '포켓 연구실안전관리사 · WhiteSheep Game Studio': 'Pocket Laboratory Safety · WhiteSheep Game Studio',
+    '포켓 연구실안전관리사 · 지원 · WhiteSheep Game Studio': 'Pocket Laboratory Safety · Support · WhiteSheep Game Studio',
+    '포켓 연구실안전관리사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Laboratory Safety · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 연구실안전관리사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Laboratory Safety · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 연구실안전관리사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Laboratory Safety · Terms of Service · WhiteSheep Game Studio',
+    '포켓 무선설비기사 서비스 이용약관': 'Pocket Radio Equipment Terms of Service',
+    '포켓 무선설비기사': 'Pocket Radio Equipment',
+    '포켓 무선설비기사 · WhiteSheep Game Studio': 'Pocket Radio Equipment · WhiteSheep Game Studio',
+    '포켓 무선설비기사 · 지원 · WhiteSheep Game Studio': 'Pocket Radio Equipment · Support · WhiteSheep Game Studio',
+    '포켓 무선설비기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Radio Equipment · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 무선설비기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Radio Equipment · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 무선설비기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Radio Equipment · Terms of Service · WhiteSheep Game Studio',
+    '포켓 방송통신기사 서비스 이용약관': 'Pocket Broadcasting Engineer Terms of Service',
+    '포켓 방송통신기사': 'Pocket Broadcasting Engineer',
+    '포켓 방송통신기사 · WhiteSheep Game Studio': 'Pocket Broadcasting Engineer · WhiteSheep Game Studio',
+    '포켓 방송통신기사 · 지원 · WhiteSheep Game Studio': 'Pocket Broadcasting Engineer · Support · WhiteSheep Game Studio',
+    '포켓 방송통신기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Broadcasting Engineer · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 방송통신기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Broadcasting Engineer · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 방송통신기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Broadcasting Engineer · Terms of Service · WhiteSheep Game Studio',
+    '포켓 전파전자통신기사 서비스 이용약관': 'Pocket Radio Communication Terms of Service',
+    '포켓 전파전자통신기사': 'Pocket Radio Communication',
+    '포켓 전파전자통신기사 · WhiteSheep Game Studio': 'Pocket Radio Communication · WhiteSheep Game Studio',
+    '포켓 전파전자통신기사 · 지원 · WhiteSheep Game Studio': 'Pocket Radio Communication · Support · WhiteSheep Game Studio',
+    '포켓 전파전자통신기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Radio Communication · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 전파전자통신기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Radio Communication · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 전파전자통신기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Radio Communication · Terms of Service · WhiteSheep Game Studio',
+    '포켓 통신설비기능장 서비스 이용약관': 'Pocket Telecom Master Terms of Service',
+    '포켓 통신설비기능장': 'Pocket Telecom Master',
+    '포켓 통신설비기능장 · WhiteSheep Game Studio': 'Pocket Telecom Master · WhiteSheep Game Studio',
+    '포켓 통신설비기능장 · 지원 · WhiteSheep Game Studio': 'Pocket Telecom Master · Support · WhiteSheep Game Studio',
+    '포켓 통신설비기능장 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Telecom Master · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 통신설비기능장 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Telecom Master · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 통신설비기능장 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Telecom Master · Terms of Service · WhiteSheep Game Studio',
+    '포켓 무선통신사 서비스 이용약관': 'Pocket Radio Operator Terms of Service',
+    '포켓 무선통신사': 'Pocket Radio Operator',
+    '포켓 무선통신사 · WhiteSheep Game Studio': 'Pocket Radio Operator · WhiteSheep Game Studio',
+    '포켓 무선통신사 · 지원 · WhiteSheep Game Studio': 'Pocket Radio Operator · Support · WhiteSheep Game Studio',
+    '포켓 무선통신사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Radio Operator · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 무선통신사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Radio Operator · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 무선통신사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Radio Operator · Terms of Service · WhiteSheep Game Studio',
+    '포켓 아마추어무선기사 서비스 이용약관': 'Pocket Amateur Radio Terms of Service',
+    '포켓 아마추어무선기사': 'Pocket Amateur Radio',
+    '포켓 아마추어무선기사 · WhiteSheep Game Studio': 'Pocket Amateur Radio · WhiteSheep Game Studio',
+    '포켓 아마추어무선기사 · 지원 · WhiteSheep Game Studio': 'Pocket Amateur Radio · Support · WhiteSheep Game Studio',
+    '포켓 아마추어무선기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Amateur Radio · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 아마추어무선기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Amateur Radio · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 아마추어무선기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Amateur Radio · Terms of Service · WhiteSheep Game Studio',
+    '전체 79개': '79 total'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
