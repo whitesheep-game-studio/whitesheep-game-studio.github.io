@@ -4150,7 +4150,6 @@ window.WHITESHEEP_TRANSLATIONS = {
     '광고 제거 결제와 복원은 Apple이 처리합니다. 운영자는 결제 수단 정보를 받지 않으며, 구매 여부만 기기에 저장합니다.':
       '広告削除の決済と復元はAppleが処理します。運営者は支払い情報を受け取らず、購入の有無だけを端末に保存します。',
     '버전 1.1.0: 스테이지별 별, 무한 모드 최고 기록, 광고 제거 구매 여부': 'バージョン1.1.0: ステージごとの星、無限モードのベスト記録、広告削除の購入状況',
-    '광고 제거를 구매했는데 배너가 보여요': '広告削除を購入したのにバナーが表示されます',
     '같은 Apple 계정으로 로그인했는지 확인한 뒤, 설정의 광고 제거에서 구매 복원을 눌러 주세요. 버전 1.1.0부터 해당합니다.':
       '同じAppleアカウントでサインインしていることを確認し、設定の広告削除から購入の復元を押してください。バージョン1.1.0以降が対象です。',
     '앱 버전 1.0.0에는 광고와 앱 내 결제가 없습니다. 1.1.0부터 자체 앱 홍보 배너가 있고, 배너를 없애는 비소모성 광고 제거 상품을 App Store에서 살 수 있습니다. 가격과 환불은 App Store의 안내와 정책을 따릅니다.':
@@ -8903,7 +8902,6 @@ window.WHITESHEEP_TRANSLATIONS = {
     '광고 제거 결제와 복원은 Apple이 처리합니다. 운영자는 결제 수단 정보를 받지 않으며, 구매 여부만 기기에 저장합니다.':
       'Apple processes the Remove Ads purchase and restore. We receive no payment details and store only whether it was bought, on your device.',
     '버전 1.1.0: 스테이지별 별, 무한 모드 최고 기록, 광고 제거 구매 여부': 'Version 1.1.0: stars per stage, endless best, and whether Remove Ads was bought',
-    '광고 제거를 구매했는데 배너가 보여요': 'I bought Remove Ads but the banner still shows',
     '같은 Apple 계정으로 로그인했는지 확인한 뒤, 설정의 광고 제거에서 구매 복원을 눌러 주세요. 버전 1.1.0부터 해당합니다.':
       'Check that you are signed in with the same Apple account, then open Remove ads in Settings and tap Restore purchases. Applies from version 1.1.0.',
     '앱 버전 1.0.0에는 광고와 앱 내 결제가 없습니다. 1.1.0부터 자체 앱 홍보 배너가 있고, 배너를 없애는 비소모성 광고 제거 상품을 App Store에서 살 수 있습니다. 가격과 환불은 App Store의 안내와 정책을 따릅니다.':
