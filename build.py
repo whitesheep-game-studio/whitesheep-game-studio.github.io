@@ -368,7 +368,7 @@ def table_of_contents(content):
     return marked,f'<nav class="toc" aria-label="목차"><p>목차</p><ol>{items}</ol></nav>'
 
 
-def app_page(app,part,content,draft):
+def app_page(app,part,content,draft,parts=PARTS):
     slug=app['slug']
     released=bool(app.get('app_store_url') or app.get('play_store_url'))
     content=content.replace('<!-- app-store -->','')
@@ -387,7 +387,7 @@ def app_page(app,part,content,draft):
             tag='h1'
     icon=app_icon(app,88) if app.get('icon') else ''
     crumbs=f'<nav class="breadcrumb" aria-label="현재 위치"><a href="/apps/">게임과 앱</a><span aria-hidden="true">›</span><a href="/apps/{slug}/">{escape(app["name"])}</a></nav>'
-    tabs=''.join(f'<a href="/apps/{slug}/{path}"'+(' aria-current="page"' if key==part else '')+f'>{label}</a>' for key,path,label,_ in PARTS)
+    tabs=''.join(f'<a href="/apps/{slug}/{path}"'+(' aria-current="page"' if key==part else '')+f'>{label}</a>' for key,path,label,_ in parts)
     tiles=app_store_tiles(app,'app-title') if released and not draft else ''
     header=(f'<div class="app-head{" compact" if part!="index" else ""}">{icon}<div>{stage}<{tag} class="app-title" id="app-title">{escape(app["name"])}</{tag}>'
             f'<p>{escape(app.get("description",""))}</p></div>{tiles}</div>')
@@ -404,11 +404,14 @@ def help_body(content,legal):
     return f'<div class="wrap">{notice}{content}</div>'
 
 
-def app_help_pages(registered_slugs):
-    """Publish App Store support links for apps that are not in the catalog yet."""
+def app_help_pages(registry):
+    """Publish the support, privacy and source pages generated from content/app-help.json.
+
+    An app that is also in apps.json gets its introduction at /apps/<slug>/ and the shared app header.
+    """
     help_apps = json.loads((ROOT / 'content/app-help.json').read_text(encoding='utf-8'))
     slugs = [app['slug'] for app in help_apps]
-    if (len(set(slugs)) != len(slugs) or set(slugs) & set(registered_slugs)
+    if (len(set(slugs)) != len(slugs)
             or any(not re.fullmatch(r'[a-z][a-z0-9-]*', slug) for slug in slugs)):
         raise ValueError('App help slugs must be unique and separate from the app catalog')
 
@@ -419,6 +422,7 @@ def app_help_pages(registered_slugs):
         scope = escape(app['scope'])
         updated = escape(app.get('updated', '2026년 12월 5일'))
         root = f'apps/{slug}'
+        listed = registry.get(app['slug'])
         local_data = {
             'study': '학습 진도와 풀이 기록, 북마크, 마지막 학습 위치, 표시 언어와 화면 설정은 해당 기능을 사용할 때 기기에 저장됩니다. 이 앱은 스튜디오 계정 없이 이용하며 스튜디오는 기기의 학습 기록을 원격으로 조회하거나 복구할 수 없습니다.',
             'reading': '읽기 위치와 계획, 완료 기록, 북마크, 사용자가 작성한 묵상·기도 메모, 표시 설정은 기기에 저장됩니다. 이 앱은 스튜디오 계정 없이 이용하며 스튜디오는 기기의 독서 기록이나 메모를 원격으로 조회하거나 복구할 수 없습니다. 문의 메일에 개인 메모를 보내지 마세요.',
@@ -429,11 +433,13 @@ def app_help_pages(registered_slugs):
         store_purchases = '<p>앱은 시작하거나 다시 열 때 스토어 결제 상태를 확인할 수 있습니다. 스토어에 개발자 응원 상품이 제공되는 버전에서는 상품과 거래 상태를 스토어에서 받아 처리하고 응원 기록을 기기에 저장합니다. 결제수단과 스토어 계정은 Apple 또는 Google이 처리하며, 앱은 카드번호를 받지 않습니다.</p>' if app.get('tips') else ''
         # Live on the App Store but not in the catalog yet: released label and badge.
         stage = 'iOS 출시' if app.get('app_store_url') else '출시 예정'
+        # A listed app already shows the stage and the store buttons in its header.
+        eyebrow = '' if listed else f'<p class="eyebrow">{stage}</p>\n'
+        tiles = '' if listed else app_store_tiles(app,'help-title')
         support = f'''<article class="doc">
-<p class="eyebrow">{stage}</p>
-<h1 id="help-title"><span>{name}</span> <span>지원</span></h1>
+{eyebrow}<h1 id="help-title"><span>{name}</span> <span>지원</span></h1>
 <p class="lead">{scope}</p>
-{app_store_tiles(app,'help-title')}
+{tiles}
 <h2>문의·오류 제보·개인정보 관련 요청</h2>
 {contact}
 <h2>문의할 때 알려 주세요</h2>
@@ -456,16 +462,12 @@ def app_help_pages(registered_slugs):
 </article>'''
         source_link = f'<p><a href="/{root}/sources/">출처·이용 조건</a></p>'
         support = support.replace('</article>', source_link + '</article>')
-        route = f'{root}/sources'
-        write_page(route, f"{app['name']} · 출처·이용 조건", help_body(sources,True))
-        routes.append(route)
         privacy = f'''<article class="doc">
-<p class="eyebrow">{stage}</p>
-<h1><span>{name}</span> <span>개인정보처리방침</span></h1>
+{eyebrow}<h1><span>{name}</span> <span>개인정보처리방침</span></h1>
 <p class="lead">앱과 문의의 개인정보 처리 안내</p>
 <p class="meta">최종 갱신 {updated}</p>
 <h2>운영자와 적용 범위</h2>
-<p>초록지붕이층집(WhiteSheep Game Studio)이 운영합니다. 이 안내는 출시 예정인 앱과 문의에 적용됩니다. 출시판의 처리 방식이 달라지면 이 페이지를 갱신합니다.</p>
+<p>초록지붕이층집(WhiteSheep Game Studio)이 운영합니다. 이 안내는 앱과 문의에 적용됩니다. 앱의 처리 방식이 달라지면 이 페이지를 갱신합니다.</p>
 <h2>기기에 저장하는 정보</h2>
 <p>{local_data}</p>
 <p>이 기록은 기기의 앱 데이터에서 지울 수 있습니다. 기기 백업·복원 설정에 따라 앱을 다시 설치할 때 이전 기록이 복원될 수 있습니다.</p>
@@ -486,12 +488,22 @@ def app_help_pages(registered_slugs):
 {contact}
 <p><a href="/{root}/support/">지원</a></p>
 </article>'''
+        if listed:
+            intro = (ROOT / 'content' / slug / 'index.html').read_text(encoding='utf-8')
+            parts = tuple(part for part in PARTS if part[0] != 'terms')
+            pages = {'index': intro, 'support': support, 'privacy': privacy, 'sources': sources}
+            for part, path, _, suffix in parts:
+                route = f'{root}/{path}'.rstrip('/')
+                write_page(route, listed['name'] + suffix, app_page(listed, part, pages[part], False, parts))
+                routes.append(route)
+            continue
         # The app root (/apps/<slug>/) shows the support page so store links never 404.
         for part, label, content in (
-            ('', '지원', support), ('support', '지원', support), ('privacy', '개인정보 안내', privacy)
+            ('sources', '출처·이용 조건', sources), ('', '지원', support), ('support', '지원', support), ('privacy', '개인정보 안내', privacy)
         ):
             route = f'{root}/{part}' if part else root
-            write_page(route, f"{app['name']} · {label}", help_body(content,part=='privacy'))
+            title = f"{app['name']} · {label}"
+            write_page(route, title, help_body(content, part in ('privacy', 'sources')))
             routes.append(route)
     return routes
 
@@ -677,7 +689,7 @@ def main():
     write_page('about','스튜디오 소개',about)
     support='''<div class="wrap"><article class="doc"><p class="eyebrow">Studio support</p><h1>어떤 도움이<br>필요하신가요?</h1><p class="lead">게임·앱 이용 문의, 오류 제보, 개인정보 관련 요청을 이메일로 보내주세요.</p><p class="contact"><a href="mailto:whitesheep0601@gmail.com">whitesheep0601@gmail.com</a></p><h2>문의에 함께 적어 주세요</h2><ul><li>게임·앱 이름과 버전</li><li>사용 중인 기기와 운영체제</li><li>문제가 생기는 순서와 예상한 동작</li><li>필요한 경우 개인 정보를 가린 화면</li></ul><p>비밀번호·인증번호·결제 정보 등 민감한 정보는 보내지 마세요. 응답 시간을 확정해서 보장하지 않습니다.</p><h2>앱별 도움말과 개인정보</h2><p>기기 저장·삭제·광고 등은 앱마다 다를 수 있습니다. 해당 앱의 지원·개인정보 안내를 먼저 확인해 주세요.</p><p><a class="button" href="/apps/">게임과 앱 살펴보기 ↗</a></p><h2>문의 정보 보유 기준</h2><p>담당자: 초록지붕이층집 운영자. 문의 메일·첨부·관리 가능한 복사본과 휴지통은 처리 종료 후 90일 이내 삭제합니다. 법령상 보존이나 분쟁 대응 등 예외가 필요하면 근거와 기간을 별도로 확인합니다.</p></article></div>'''
     write_page('support','공통 문의·지원',support)
-    privacy='''<div class="wrap"><p class="legal-notice" data-i18n="legal.original" hidden></p><article class="doc"><p class="eyebrow">Website privacy</p><h1>웹사이트 개인정보 안내</h1><p class="meta">2026년 10월 30일 · 개발자 홈페이지 기준</p><h2>운영자와 문의</h2><p>운영자·문의 담당자: 초록지붕이층집 운영자<br>개발자 브랜드: WhiteSheep Game Studio<br>이메일: <a href="mailto:whitesheep0601@gmail.com">whitesheep0601@gmail.com</a></p><h2>이 웹사이트에서 처리하는 정보</h2><p>공개된 게임·앱 정보와 지원 안내를 제공하는 정적 홈페이지입니다. 자체 회원가입·문의 입력폼·분석 스크립트·광고·외부 웹폰트를 넣지 않았습니다. 검색·필터는 브라우저 안에서 동작하며 검색어를 별도로 운영자 서버에 보내거나 저장하지 않습니다.</p><p>GitHub Pages 호스팅은 사이트 제공·보안 등을 위해 IP 주소 등 접속 관련 기술 정보를 처리할 수 있습니다. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a>을 확인해 주세요. 호스팅 계약의 상세 처리·국외 이전 조건은 최종 정책 검토 대상입니다.</p><h2>직접 보내신 문의</h2><p>이메일을 보내면 발신 주소·본문·첨부와 직접 적어 주신 앱·기기 정보를 운영자의 Gmail 메일함으로 받아 답변·오류 확인에 사용합니다. 처리 종료 후 90일 이내에 메일·첨부·관리 가능한 복사본과 휴지통에서 삭제합니다. 법령상 보존 등 예외는 별도로 확인하며 메일 서비스의 별도 백업 보관 기간까지 임의로 보장하지 않습니다.</p><h2>게임·앱의 개인정보는 별도 안내합니다</h2><p>이 안내를 모든 앱의 단일 개인정보처리방침으로 사용하지 않습니다. 광고·저장·분석·계정 기능은 앱별로 다를 수 있으므로 <a href="/apps/">해당 앱의 개인정보 페이지</a>를 확인해 주세요.</p><h2>권리 행사와 변경</h2><p>열람·정정·삭제 등 요청은 위 이메일로 보내실 수 있습니다. 처리 내용을 바꾸면 이 페이지의 일자와 안내를 갱신합니다. 법적 처리 근거·계약상 역할·국외 처리 세부 조건은 정식 출시 정책 확정 전 추가 검토합니다.</p></article></div>'''
+    privacy='''<div class="wrap"><p class="legal-notice" data-i18n="legal.original" hidden></p><article class="doc"><p class="eyebrow">Website privacy</p><h1>웹사이트 개인정보 안내</h1><p class="meta">2026년 12월 26일 · 개발자 홈페이지 기준</p><h2>운영자와 문의</h2><p>운영자·문의 담당자: 초록지붕이층집 운영자<br>개발자 브랜드: WhiteSheep Game Studio<br>이메일: <a href="mailto:whitesheep0601@gmail.com">whitesheep0601@gmail.com</a></p><h2>이 웹사이트에서 처리하는 정보</h2><p>공개된 게임·앱 정보와 지원 안내를 제공하는 정적 홈페이지입니다. 자체 회원가입·문의 입력폼·분석 스크립트·광고·외부 웹폰트를 넣지 않았습니다. 검색·필터는 브라우저 안에서 동작하며 검색어를 별도로 운영자 서버에 보내거나 저장하지 않습니다.</p><p>GitHub Pages 호스팅은 사이트 제공·보안 등을 위해 IP 주소 등 접속 관련 기술 정보를 처리할 수 있습니다. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a>을 확인해 주세요. 호스팅 계약의 상세 처리·국외 이전 조건은 최종 정책 검토 대상입니다.</p><h2>브라우저에 저장하는 언어 설정</h2><p>언어를 선택하면 선택한 언어만 이 브라우저의 저장 공간(localStorage)에 저장해 다음 방문에 사용합니다. 이 값은 서버로 보내지 않으며, 브라우저에서 이 사이트의 데이터를 삭제하면 지워집니다.</p><h2>직접 보내신 문의</h2><p>이메일을 보내면 발신 주소·본문·첨부와 직접 적어 주신 앱·기기 정보를 운영자의 Gmail 메일함으로 받아 답변·오류 확인에 사용합니다. 처리 종료 후 90일 이내에 메일·첨부·관리 가능한 복사본과 휴지통에서 삭제합니다. 법령상 보존 등 예외는 별도로 확인하며 메일 서비스의 별도 백업 보관 기간까지 임의로 보장하지 않습니다.</p><h2>게임·앱의 개인정보는 별도 안내합니다</h2><p>이 안내를 모든 앱의 단일 개인정보처리방침으로 사용하지 않습니다. 광고·저장·분석·계정 기능은 앱별로 다를 수 있으므로 <a href="/apps/">해당 앱의 개인정보 페이지</a>를 확인해 주세요.</p><h2>권리 행사와 변경</h2><p>열람·정정·삭제 등 요청은 위 이메일로 보내실 수 있습니다. 처리 내용을 바꾸면 이 페이지의 일자와 안내를 갱신합니다. 법적 처리 근거·계약상 역할·국외 처리 세부 조건은 정식 출시 정책 확정 전 추가 검토합니다.</p></article></div>'''
     write_page('privacy','웹사이트 개인정보 안내',privacy)
     routes=['','apps','about','support','privacy']
     # Deliberately absent from navigation, the registry directory and sitemap.
@@ -686,8 +698,11 @@ def main():
     routes.append('fox')
     accounting_page(apps)
     draft_slugs={d['slug'] for d in drafts}
+    help_slugs={a['slug'] for a in json.loads((ROOT/'content/app-help.json').read_text(encoding='utf-8'))}
     for app in apps+drafts:
         slug=app['slug']
+        if slug in help_slugs:
+            continue
         draft=slug in draft_slugs
         for part,path,_,suffix in PARTS:
             content=ROOT/'content'/slug/(part+'.html')
@@ -703,7 +718,7 @@ def main():
     # Opened from an invitation message; kept out of navigation and the sitemap.
     write_page('apps/pawcradle/friend','멍멍요람 친구 초대','<div class="wrap">'+(ROOT/'content/pawcradle/friend.html').read_text(encoding='utf-8')+'</div>',noindex=True)
     write_page('apps/pawcradle/invite','멍멍요람 가족 초대','<div class="wrap">'+(ROOT/'content/pawcradle/invite.html').read_text(encoding='utf-8')+'</div>',noindex=True)
-    routes.extend(app_help_pages(slugs))
+    routes.extend(app_help_pages({a['slug']:a for a in apps}))
     routes.extend(go_pages())
     write_page('','페이지를 찾을 수 없습니다','<div class="wrap"><article class="doc"><h1>페이지를 찾을 수 없습니다</h1><p><a class="button" href="/apps/">게임과 앱 살펴보기 ↗</a></p></article></div>',filename='404.html')
     missing=write_dictionaries(locales)

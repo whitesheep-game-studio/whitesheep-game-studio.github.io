@@ -80,8 +80,11 @@ test('localized counts preserve filters and update in all three languages', asyn
 
 // Live on the App Store with ads from 1.1.0: these policies carry an update date instead of the pre-release notice.
 const livePolicies = new Set(['logis', 'house', 'food-study', 'gamedev-study']);
-const policyMeta = (slug, language) =>
-  (livePolicies.has(slug) ? { ko: '최종 갱신 2026년 12월 19일', en: 'Last updated December 19, 2026' } : { ko: '출시 전 안내', en: 'Pre-release notice' })[language];
+const policyMeta = (slug, language) => {
+  // Released since: its pre-release label was replaced with the date of that change.
+  if (slug === 'design-study') return { ko: '최종 갱신 2026년 12월 26일', en: 'Last updated December 26, 2026' }[language];
+  return (livePolicies.has(slug) ? { ko: '최종 갱신 2026년 12월 19일', en: 'Last updated December 19, 2026' } : { ko: '출시 전 안내', en: 'Pre-release notice' })[language];
+};
 
 test('release candidates publish only draft policy and support content, with app-specific purchase handling', async ({ page }) => {
   const candidates = [
@@ -273,18 +276,10 @@ test('released iOS study apps show iOS release status, App Store links, and tran
     ['safetyengineer', '포켓 안전자격증 공부', '安全衛生国家資格勉強', 'Safety Certification Study']
   ];
   await page.goto('/');
-  for (const [index, locale, status, bothStatus, storefront, privacy, draft] of [
-    [1, 'ko', 'iOS 출시 · Android 출시 예정', 'iOS · Android 출시', 'kr', '개인정보처리방침', '이 방침은 출시 전 안내이며 앱 출시와 함께 확정됩니다.'],
-    [2, 'ja', 'iOS 公開済み · Android 公開予定', 'iOS・Android 公開済み', 'jp', 'プライバシーポリシー', '本ポリシーは公開前のご案内であり、アプリの公開に合わせて確定します。'],
-    [
-      3,
-      'en',
-      'iOS released · Android coming soon',
-      'iOS and Android released',
-      'us',
-      'Privacy Policy',
-      'This policy is a pre-release notice and will be finalized with the app release.'
-    ]
+  for (const [index, locale, status, bothStatus, storefront, privacy] of [
+    [1, 'ko', 'iOS 출시 · Android 출시 예정', 'iOS · Android 출시', 'kr', '개인정보처리방침'],
+    [2, 'ja', 'iOS 公開済み · Android 公開予定', 'iOS・Android 公開済み', 'jp', 'プライバシーポリシー'],
+    [3, 'en', 'iOS released · Android coming soon', 'iOS and Android released', 'us', 'Privacy Policy']
   ]) {
     await page.locator('#language-trigger').click();
     await page.locator(`[data-language="${locale}"]`).click();
@@ -323,7 +318,8 @@ test('released iOS study apps show iOS release status, App Store links, and tran
           }[locale]
         );
       } else {
-        await expect(page.locator('article.doc .note')).toHaveText(draft);
+        // Released apps carry no pre-release wording.
+        await expect(page.locator('article.doc .note')).toHaveCount(0);
       }
       if (locale !== 'ko') expect((await page.locator('article.doc').innerText()).replaceAll('초록지붕이층집', '')).not.toMatch(/[가-힣]/u);
     }

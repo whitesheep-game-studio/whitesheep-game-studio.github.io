@@ -82,14 +82,21 @@ class BuildIntegrityTests(unittest.TestCase):
                     )
                     self.assertEqual(parsed.query, "v=" + digest.hex()[:16])
 
-    def test_app_help_routes_stay_out_of_catalog_and_disclose_relevant_data(self):
+    def test_app_help_routes_disclose_relevant_data_and_listed_apps_get_an_introduction(self):
         apps = json.loads((ROOT / "content/app-help.json").read_text(encoding="utf-8"))
         self.assertEqual(len(apps), 5)
         catalog = (self.output / "apps/index.html").read_text(encoding="utf-8")
+        registry = json.loads((ROOT / "apps.json").read_text(encoding="utf-8"))
+        listed_slugs = {app["slug"] for app in registry}
+        self.assertEqual(
+            {app["slug"] for app in apps} & listed_slugs,
+            {"bible", "khistory", "hanmun", "timegrain"},
+        )
         for app in apps:
             slug = app["slug"]
+            listed = slug in listed_slugs
             with self.subTest(slug=slug):
-                self.assertNotIn(f'data-slug="{slug}"', catalog)
+                self.assertEqual(f'data-slug="{slug}"' in catalog, listed)
                 pages = self.output / "apps" / slug
                 support = (pages / "support/index.html").read_text(encoding="utf-8")
                 self.assertIn(f'href="/apps/{slug}/sources/"', support)
@@ -98,10 +105,10 @@ class BuildIntegrityTests(unittest.TestCase):
                 self.assertEqual(sources.count("<h1>"), 1)
                 root = (pages / "index.html").read_text(encoding="utf-8")
                 self.assertIn(f'<link rel="canonical" href="{build.ORIGIN}/apps/{slug}/">', root)
-                self.assertEqual(
-                    root[root.index('<article'):root.index('</article>')],
-                    support[support.index('<article'):support.index('</article>')],
-                )
+                root_article = root[root.index('<article'):root.index('</article>')]
+                support_article = support[support.index('<article'):support.index('</article>')]
+                # A listed app introduces itself at the root; others show support there.
+                self.assertEqual(root_article == support_article, not listed)
                 privacy = (pages / "privacy/index.html").read_text(encoding="utf-8")
                 self.assertIn(app["name"], support)
                 self.assertIn(app["scope"], support)
@@ -113,15 +120,16 @@ class BuildIntegrityTests(unittest.TestCase):
                 self.assertEqual("묵상·기도 메모" in privacy, app["profile"] == "reading")
                 self.assertEqual("가계부와 근태 기록" in privacy, app["profile"] == "planner")
                 live = bool(app.get("app_store_url"))
-                self.assertEqual('<p class="eyebrow">iOS 출시</p>' in support, live)
-                self.assertEqual('<p class="eyebrow">iOS 출시</p>' in privacy, live)
+                stage = '<span class="status live">iOS 출시</span>' if listed else '<p class="eyebrow">iOS 출시</p>'
+                self.assertEqual(stage in support, live)
+                self.assertEqual(stage in privacy, live)
                 self.assertEqual("출시 예정" in support, not live)
                 self.assertEqual(f'class="store-tile" data-store="iOS" href="{app.get("app_store_url")}"' in support, live)
 
     def test_all_released_apps_render_valid_app_store_badges(self):
         apps = json.loads((ROOT / "apps.json").read_text(encoding="utf-8"))
         released = [app for app in apps if app["status"] == "출시"]
-        self.assertEqual(len(released), 51)
+        self.assertEqual(len(released), 68)
         catalog = (self.output / "apps/index.html").read_text(encoding="utf-8")
         for app in released:
             slug = app["slug"]

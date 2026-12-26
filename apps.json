@@ -405,7 +405,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-cpa-cta/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843312984",
     "localized_store_urls": {
@@ -424,7 +424,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-electric/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843314405",
     "localized_store_urls": {
@@ -443,7 +443,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-electronics/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-05",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843314482",
     "localized_store_urls": {
@@ -462,7 +462,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-architecture/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843314641",
     "localized_store_urls": {
@@ -481,7 +481,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-security-instructor/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843314531",
     "localized_store_urls": {
@@ -500,7 +500,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-sports-instructor/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843314809",
     "localized_store_urls": {
@@ -519,7 +519,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-insurance/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843314820",
     "localized_store_urls": {
@@ -538,7 +538,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-lawyer/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843314971",
     "localized_store_urls": {
@@ -557,7 +557,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-labor/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843315154",
     "localized_store_urls": {
@@ -576,7 +576,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-customs/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843315043",
     "localized_store_urls": {
@@ -595,7 +595,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-appraiser/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843315257",
     "localized_store_urls": {
@@ -614,7 +614,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-counselor/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-09",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843314918",
     "localized_store_urls": {
@@ -633,7 +633,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-patent/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-05",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6843315157",
     "localized_store_urls": {
@@ -652,7 +652,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-optics/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-13",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6845495134",
     "localized_store_urls": {
@@ -671,7 +671,7 @@
     "status": "출시",
     "platforms": ["Android", "iOS"],
     "icon": "/assets/pocket-gas/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-13",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "iOS 출시 · Android 출시 예정",
     "app_store_url": "https://apps.apple.com/kr/app/id6845506586",
     "localized_store_urls": {
@@ -1295,5 +1295,328 @@
     "icon": "/assets/pocket-amateur-radio/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-26",
     "status_label": "출시 예정"
+  },
+  {
+    "slug": "daily-math",
+    "name": "매일매일 수학",
+    "tagline": "다항식, 도형, 미분, 적분 학습 카드",
+    "description": "다항식, 도형, 미분, 적분 학습 카드",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-math/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-16",
+    "app_store_url": "https://apps.apple.com/kr/app/id6847639450",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6847639450",
+        "en": "https://apps.apple.com/us/app/id6847639450"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "daily-physics",
+    "name": "매일매일 물리",
+    "tagline": "힘, 열기관, 전기장, 빛 학습 카드",
+    "description": "힘, 열기관, 전기장, 빛 학습 카드",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-physics/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-16",
+    "app_store_url": "https://apps.apple.com/kr/app/id6847639908",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6847639908",
+        "en": "https://apps.apple.com/us/app/id6847639908"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "daily-chemistry",
+    "name": "매일매일 화학",
+    "tagline": "분자, 몰, 화학 평형, 중화 학습 카드",
+    "description": "분자, 몰, 화학 평형, 중화 학습 카드",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-chemistry/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-16",
+    "app_store_url": "https://apps.apple.com/kr/app/id6847639658",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6847639658",
+        "en": "https://apps.apple.com/us/app/id6847639658"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "daily-biology",
+    "name": "매일매일 생물",
+    "tagline": "세포, 신경계, 유전, 생태계 학습 카드",
+    "description": "세포, 신경계, 유전, 생태계 학습 카드",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-biology/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-16",
+    "app_store_url": "https://apps.apple.com/kr/app/id6847640123",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6847640123",
+        "en": "https://apps.apple.com/us/app/id6847640123"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "daily-earth-science",
+    "name": "매일매일 지구과학",
+    "tagline": "해양, 기후, 지층, 은하 학습 카드",
+    "description": "해양, 기후, 지층, 은하 학습 카드",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-earth-science/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-16",
+    "app_store_url": "https://apps.apple.com/kr/app/id6847640238",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6847640238",
+        "en": "https://apps.apple.com/us/app/id6847640238"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "daily-statistics",
+    "name": "매일매일 통계학",
+    "tagline": "경우의 수, 확률, 표본, 구간 추정 학습 카드",
+    "description": "경우의 수, 확률, 표본, 구간 추정 학습 카드",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-statistics/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-16",
+    "app_store_url": "https://apps.apple.com/kr/app/id6847640192",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6847640192",
+        "en": "https://apps.apple.com/us/app/id6847640192"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "daily-philosophy",
+    "name": "매일매일 철학",
+    "tagline": "논증, 지식, 정의, 미학 학습 카드",
+    "description": "논증, 지식, 정의, 미학 학습 카드",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-philosophy/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-16",
+    "app_store_url": "https://apps.apple.com/kr/app/id6847640196",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6847640196",
+        "en": "https://apps.apple.com/us/app/id6847640196"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "daily-world-history",
+    "name": "매일매일 세계사",
+    "tagline": "문명, 교역, 시민 혁명, 냉전 학습 카드",
+    "description": "문명, 교역, 시민 혁명, 냉전 학습 카드",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-world-history/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-16",
+    "app_store_url": "https://apps.apple.com/kr/app/id6847640484",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6847640484",
+        "en": "https://apps.apple.com/us/app/id6847640484"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "daily-literature",
+    "name": "매일매일 문학",
+    "tagline": "시, 소설, 비평, 창작 학습 카드",
+    "description": "시, 소설, 비평, 창작 학습 카드",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-literature/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-16",
+    "app_store_url": "https://apps.apple.com/kr/app/id6847640410",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6847640410",
+        "en": "https://apps.apple.com/us/app/id6847640410"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "daily-linguistics",
+    "name": "매일매일 언어학",
+    "tagline": "담화, 호칭, 매체, 공공 언어 학습 카드",
+    "description": "담화, 호칭, 매체, 공공 언어 학습 카드",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-linguistics/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-16",
+    "app_store_url": "https://apps.apple.com/kr/app/id6847640447",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6847640447",
+        "en": "https://apps.apple.com/us/app/id6847640447"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "daily-art-history",
+    "name": "매일매일 예술사",
+    "tagline": "전시, 구도, 원근법, 비평 학습 카드",
+    "description": "전시, 구도, 원근법, 비평 학습 카드",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-art-history/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-16",
+    "app_store_url": "https://apps.apple.com/kr/app/id6847640843",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6847640843",
+        "en": "https://apps.apple.com/us/app/id6847640843"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "daily-religious-studies",
+    "name": "매일매일 종교학",
+    "tagline": "의례, 전통, 문화유산, 공동체 학습 카드",
+    "description": "의례, 전통, 문화유산, 공동체 학습 카드",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-religious-studies/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-16",
+    "app_store_url": "https://apps.apple.com/kr/app/id6847640940",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6847640940",
+        "en": "https://apps.apple.com/us/app/id6847640940"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "daily-archaeology",
+    "name": "매일매일 고고학",
+    "tagline": "유물, 지층, 연대, 보존 학습 카드",
+    "description": "유물, 지층, 연대, 보존 학습 카드",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-archaeology/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-16",
+    "app_store_url": "https://apps.apple.com/kr/app/id6847641124",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6847641124",
+        "en": "https://apps.apple.com/us/app/id6847641124"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "bible",
+    "name": "매일매일 성경읽기",
+    "tagline": "성경 66권을 매일 조금씩 읽는 앱",
+    "description": "성경 66권을 매일 조금씩 읽는 앱",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/bible/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843315241",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843315241",
+        "en": "https://apps.apple.com/us/app/id6843315241"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "khistory",
+    "name": "매일매일 한국사 공부",
+    "tagline": "개념 카드와 연습문제로 한국사 공부",
+    "description": "개념 카드와 연습문제로 한국사 공부",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/khistory/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843315177",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843315177",
+        "en": "https://apps.apple.com/us/app/id6843315177"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "hanmun",
+    "name": "한문결",
+    "tagline": "한국 한자와 한자어, 고전 읽기",
+    "description": "한국 한자와 한자어, 고전 읽기",
+    "category": "학습",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/hanmun/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
+    "app_store_url": "https://apps.apple.com/kr/app/id6843560205",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6843560205",
+        "en": "https://apps.apple.com/us/app/id6843560205"
+      }
+    },
+    "status_label": "iOS 출시"
+  },
+  {
+    "slug": "timegrain",
+    "name": "시간결",
+    "tagline": "일정·할 일·가계부를 달력 하나로",
+    "description": "일정·할 일·가계부를 달력 하나로",
+    "category": "라이프스타일",
+    "status": "출시",
+    "platforms": ["iOS"],
+    "icon": "/assets/timegrain/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-26",
+    "app_store_url": "https://apps.apple.com/kr/app/id6845025705",
+    "localized_store_urls": {
+      "app_store_url": {
+        "ja": "https://apps.apple.com/jp/app/id6845025705",
+        "en": "https://apps.apple.com/us/app/id6845025705"
+      }
+    },
+    "status_label": "iOS 출시"
   }
 ]
