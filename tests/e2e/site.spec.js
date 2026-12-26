@@ -1,5 +1,11 @@
+import { readFileSync } from 'node:fs';
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
+
+const registry = JSON.parse(readFileSync(new URL('../../apps.json', import.meta.url), 'utf8'));
+const total = registry.length;
+const upcoming = registry.filter((app) => app.status === '출시 예정').length;
+const released = registry.filter((app) => app.status === '출시').length;
 test('language selection waits for initialization when the translation script loads slowly', async ({ page }) => {
   let releaseScript;
   const ready = new Promise((resolve) => {
@@ -37,7 +43,7 @@ test('language switching translates homepage and persists', async ({ page }) => 
 });
 test('app search and mobile layout', async ({ page }) => {
   await page.goto('/apps/');
-  await expect(page.locator('[data-app]')).toHaveCount(64);
+  await expect(page.locator('[data-app]')).toHaveCount(total);
   await page.locator('#app-search').fill('nothing-found-123');
   await expect(page.locator('[data-app]:visible')).toHaveCount(0);
   await page.locator('#app-search').fill('');
@@ -56,20 +62,20 @@ test('localized counts preserve filters and update in all three languages', asyn
   await page.locator('[data-language="en"]').click();
   await page.locator('#app-status').selectOption('출시 예정');
   await expect(page.locator('[data-app]:visible')).toHaveCount(12);
-  await expect(page.locator('#app-count')).toHaveText('37 / 64 total');
+  await expect(page.locator('#app-count')).toHaveText(`${upcoming} / ${total} total`);
   await page.locator('#app-search').fill('no-match-ci');
-  await expect(page.locator('#app-count')).toHaveText('0 / 64 total');
+  await expect(page.locator('#app-count')).toHaveText(`0 / ${total} total`);
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ja"]').click();
-  await expect(page.locator('#app-count')).toHaveText('全64件中0件');
+  await expect(page.locator('#app-count')).toHaveText(`全${total}件中0件`);
   await expect(page.locator('#app-search')).toHaveValue('no-match-ci');
   await page.locator('#app-search').fill('');
-  await expect(page.locator('#app-count')).toHaveText('全64件中37件');
+  await expect(page.locator('#app-count')).toHaveText(`全${total}件中${upcoming}件`);
   await page.locator('#app-status').selectOption('출시');
   await expect(page.locator('[data-app]:visible')).toHaveCount(12);
   await page.locator('#language-trigger').click();
   await page.locator('[data-language="ko"]').click();
-  await expect(page.locator('#app-count')).toHaveText('27개 / 전체 64개');
+  await expect(page.locator('#app-count')).toHaveText(`${released}개 / 전체 ${total}개`);
 });
 
 // Live on the App Store with ads from 1.1.0: these policies carry an update date instead of the pre-release notice.

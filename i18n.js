@@ -1,5 +1,133 @@
 window.WHITESHEEP_TRANSLATIONS = {
   ja: {
+    '최종 갱신 2026년 12월 26일': '最終更新 2026年12月26日',
+    '개념 설명과 연습문제, 해설은 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 서술형 모범답안은 공식 채점기준이 아닙니다. 법령과 설계기준, 표준은 시험일 기준 현행 원문을 함께 확인하세요.':
+      '概念の説明と練習問題、解説は、出題基準と公開資料をもとに新しく構成した学習資料で、過去問の本文は掲載していません。記述式の模範解答は公式の採点基準ではありません。法令と設計基準、規格は、試験日時点の現行原文もあわせて確認してください。',
+    '건설기계설비기사·산업기사·건설기계기술사 학습': '韓国の建設機械設備技師・産業技師・建設機械技術士の学習',
+    '건설기계설비산업기사: 필기 · 실기': '建設機械設備産業技師（건설기계설비산업기사）：筆記・実技',
+    '건설기계설비기사: 필기 · 실기': '建設機械設備技師（건설기계설비기사）：筆記・実技',
+    '건설기계기술사: 필기 · 면접': '建設機械技術士（건설기계기술사）：筆記・面接',
+    '공부하는 과목: 재료역학, 기계열역학, 기계유체역학, 유체기계·유압기기, 건설기계일반·플랜트배관, 기계제작법, 기계설계·기계재료, 건설기계설계 실무, 기술사 심화':
+      '学習科目：材料力学、機械熱力学、機械流体力学、流体機械・油圧機器、建設機械一般・プラント配管、機械製作法、機械設計・機械材料、建設機械設計実務、技術士の発展内容',
+    '실기와 면접은 선택형 문제와 모범답안으로 판단과 계산을 복습하며 실제 시험 형식과 다릅니다.':
+      '実技と面接は、選択式の問題と模範解答で判断と計算を復習するもので、実際の試験形式とは異なります。',
+    '필기 모의시험: 산업기사 80문항·120분, 기사 100문항·150분': '筆記の模擬試験：産業技師80問・120分、技師100問・150分',
+    '건설기계설비기사·산업기사와 건설기계기술사 학습을 위한 비공식 학습 앱입니다.': '韓国の建設機械設備技師・産業技師と建設機械技術士を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 건설기계 설계·정비·작업 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国産業人力公団をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、建設機械の設計・整備・作業の指針や法律相談でもありません。',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 출제기준(기사·산업기사 2024.1.1~2027.12.31, 기술사 2027.1.1~2030.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国産業人力公団Q-Netで公開されている出題基準（技師・産業技師 2024.1.1～2027.12.31、技術士 2027.1.1～2030.12.31）をもとに整理した編集分類です。',
+    'Q-Net 건설기계설비산업기사 시험정보': 'Q-Net 建設機械設備産業技師の試験情報',
+    'Q-Net 건설기계설비기사 시험정보': 'Q-Net 建設機械設備技師の試験情報',
+    'Q-Net 건설기계기술사 시험정보': 'Q-Net 建設機械技術士の試験情報',
+    '건설기계설비산업기사와 건설기계설비기사, 건설기계기술사를 다룹니다. 자격과 시험은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      '建設機械設備産業技師、建設機械設備技師、建設機械技術士を扱います。資格と試験は、設定の学習範囲で変更できます。',
+    '비공식 학습 앱이며 건설기계 설계·정비·작업 지침이나 법률 자문을 대신하지 않습니다. 현장 작업은 제조사 자료와 사업장 절차, 현행 법령을 따르세요.':
+      '非公式の学習アプリであり、建設機械の設計・整備・作業の指針や法律相談の代わりにはなりません。現場作業はメーカー資料と事業場の手順、現行法令に従ってください。',
+    '일반기계기사와 기계 분야 자격 필기 학습': '韓国の一般機械技師など機械系資格の筆記学習',
+    '전산응용기계제도기능사: 필기': 'CAD機械製図技能士（전산응용기계제도기능사）：筆記',
+    '기계설계산업기사: 필기': '機械設計産業技師（기계설계산업기사）：筆記',
+    '일반기계기사: 필기': '一般機械技師（일반기계기사）：筆記',
+    '기계기술사: 필기': '機械技術士（기계기술사）：筆記',
+    '산업기계설비기술사: 필기': '産業機械設備技術士（산업기계설비기술사）：筆記',
+    '공부하는 과목: 기계제도와 모델링, 기계요소 설계, 기계재료·제작과 측정, 구조 해석, 열·유체 해석, 기술사 서술형':
+      '学習科目：機械製図とモデリング、機械要素設計、機械材料・製作・測定、構造解析、熱・流体解析、技術士の記述式',
+    '기술사 필기는 개념 카드와 서술형·계산 문제로 공부합니다. 실기와 면접은 다루지 않습니다.': '技術士の筆記は、概念カードと記述・計算問題で学びます。実技と面接は扱いません。',
+    '필기 모의시험: 기능사 60문항·60분, 산업기사 60문항·90분, 기사 80문항·120분': '筆記の模擬試験：技能士60問・60分、産業技師60問・90分、技師80問・120分',
+    '일반기계기사를 비롯한 기계 분야 자격 5종의 필기 학습을 위한 비공식 학습 앱입니다.': '一般機械技師をはじめとする韓国の機械系資格5種の筆記を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 기계 설계·제작·정비 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国産業人力公団をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、機械の設計・製作・整備の指針や法律相談でもありません。',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 출제기준(전산응용기계제도기능사·기계설계산업기사 2026~2028년, 일반기계기사 2027~2029년, 기계기술사 2027~2030년, 산업기계설비기술사 2023~2027년)을 바탕으로 정리한 편집 분류입니다.':
+      '学習範囲は、韓国産業人力公団Q-Netで公開されている出題基準（CAD機械製図技能士・機械設計産業技師 2026～2028年、一般機械技師 2027～2029年、機械技術士 2027～2030年、産業機械設備技術士 2023～2027年）をもとに整理した編集分類です。',
+    'Q-Net 전산응용기계제도기능사 시험정보': 'Q-Net CAD機械製図技能士の試験情報',
+    'Q-Net 기계설계산업기사 시험정보': 'Q-Net 機械設計産業技師の試験情報',
+    'Q-Net 일반기계기사 시험정보': 'Q-Net 一般機械技師の試験情報',
+    'Q-Net 기계기술사 시험정보': 'Q-Net 機械技術士の試験情報',
+    'Q-Net 산업기계설비기술사 시험정보': 'Q-Net 産業機械設備技術士の試験情報',
+    '기계 분야 자격 5종의 필기를 다룹니다. 자격은 설정의 학습 범위에서 바꿀 수 있습니다.': '機械系資格5種の筆記を扱います。資格は、設定の学習範囲で変更できます。',
+    '비공식 학습 앱이며 기계 설계·제작·정비 지침이나 법률 자문을 대신하지 않습니다. 현장 작업은 제조사 자료와 사업장 절차, 현행 표준을 따르세요.':
+      '非公式の学習アプリであり、機械の設計・製作・整備の指針や法律相談の代わりにはなりません。現場作業はメーカー資料と事業場の手順、現行規格に従ってください。',
+    '토목기사와 토목 분야 자격 학습': '韓国の土木技師など土木系資格の学習',
+    '전산응용토목제도기능사: 필기 · 실기': 'CAD土木製図技能士（전산응용토목제도기능사）：筆記・実技',
+    '토목산업기사: 필기 · 실기': '土木産業技師（토목산업기사）：筆記・実技',
+    '토목기사: 필기 · 실기': '土木技師（토목기사）：筆記・実技',
+    '토목구조기술사: 필기': '土木構造技術士（토목구조기술사）：筆記',
+    '토목시공기술사: 필기': '土木施工技術士（토목시공기술사）：筆記',
+    '토목품질시험기술사: 필기': '土木品質試験技術士（토목품질시험기술사）：筆記',
+    '농어업토목기술사: 필기': '農漁業土木技術士（농어업토목기술사）：筆記',
+    '도로및공항기술사: 필기': '道路・空港技術士（도로및공항기술사）：筆記',
+    '수자원개발기술사: 필기': '水資源開発技術士（수자원개발기술사）：筆記',
+    '상하수도기술사: 필기': '上下水道技術士（상하수도기술사）：筆記',
+    '공부하는 과목: 응용역학, 측량학, 수리학·수문학, 철근콘크리트·강구조, 토질·기초, 상하수도공학, 토목제도와 토목일반, 설계·시공 실무':
+      '学習科目：応用力学、測量学、水理学・水文学、鉄筋コンクリート・鋼構造、土質・基礎、上下水道工学、土木製図と土木一般、設計・施工実務',
+    '실기는 선택형 문제와 모범답안으로 복습하며 작도와 도면 작업은 다루지 않습니다. 기술사 필기는 서술형 문제와 모범답안으로 공부합니다.':
+      '実技は選択式の問題と模範解答で復習し、作図や図面の作成は扱いません。技術士の筆記は記述式の問題と模範解答で学びます。',
+    '필기 모의시험: 기능사 60문항·60분, 산업기사 60문항·90분, 기사 120문항·180분': '筆記の模擬試験：技能士60問・60分、産業技師60問・90分、技師120問・180分',
+    '토목기사를 비롯한 토목 분야 자격 10종의 학습을 위한 비공식 학습 앱입니다.': '土木技師をはじめとする韓国の土木系資格10種を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 토목 설계·시공·품질시험 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国産業人力公団をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、土木の設計・施工・品質試験の指針や法律相談でもありません。',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 자격별 출제기준을 바탕으로 정리한 편집 분류입니다. 적용 기간은 자격마다 다르므로 아래 시험정보에서 확인하세요.':
+      '学習範囲は、韓国産業人力公団Q-Netで公開されている資格別の出題基準をもとに整理した編集分類です。適用期間は資格ごとに異なるため、次の試験情報で確認してください。',
+    'Q-Net 전산응용토목제도기능사 시험정보': 'Q-Net CAD土木製図技能士の試験情報',
+    'Q-Net 토목산업기사 시험정보': 'Q-Net 土木産業技師の試験情報',
+    'Q-Net 토목기사 시험정보': 'Q-Net 土木技師の試験情報',
+    'Q-Net 토목구조기술사 시험정보': 'Q-Net 土木構造技術士の試験情報',
+    'Q-Net 토목시공기술사 시험정보': 'Q-Net 土木施工技術士の試験情報',
+    'Q-Net 토목품질시험기술사 시험정보': 'Q-Net 土木品質試験技術士の試験情報',
+    'Q-Net 농어업토목기술사 시험정보': 'Q-Net 農漁業土木技術士の試験情報',
+    'Q-Net 도로및공항기술사 시험정보': 'Q-Net 道路・空港技術士の試験情報',
+    'Q-Net 수자원개발기술사 시험정보': 'Q-Net 水資源開発技術士の試験情報',
+    'Q-Net 상하수도기술사 시험정보': 'Q-Net 上下水道技術士の試験情報',
+    '토목 분야 자격 10종을 다룹니다. 자격과 시험은 설정의 학습 범위에서 바꿀 수 있습니다.': '土木系資格10種を扱います。資格と試験は、設定の学習範囲で変更できます。',
+    '비공식 학습 앱이며 토목 설계·시공·품질시험 지침이나 법률 자문을 대신하지 않습니다. 현장 작업은 설계도서와 현행 설계기준, 법령을 따르세요.':
+      '非公式の学習アプリであり、土木の設計・施工・品質試験の指針や法律相談の代わりにはなりません。現場作業は設計図書と現行の設計基準、法令に従ってください。',
+    '사회복지사 1급 필기 학습': '韓国の社会福祉士1級の筆記学習',
+    '사회복지사 1급: 필기': '社会福祉士1級（사회복지사 1급）：筆記',
+    '사회복지기초: 인간행동과 사회환경, 사회복지조사론': '社会福祉の基礎：人間行動と社会環境、社会福祉調査論',
+    '사회복지실천: 사회복지실천론, 사회복지실천기술론, 지역사회복지론': '社会福祉実践：社会福祉実践論、社会福祉実践技術論、地域社会福祉論',
+    '사회복지정책과 제도: 사회복지정책론, 사회복지행정론, 사회복지법제론': '社会福祉政策と制度：社会福祉政策論、社会福祉行政論、社会福祉法制論',
+    '개념 카드와 해설 있는 연습문제, 1~3교시 모의시험(200문항·200분)': '概念カードと解説付きの練習問題、1～3時限の模擬試験（200問・200分）',
+    '정신건강·의료·학교사회복지사는 목차만 있으며 학습 자료는 없습니다.': '精神健康・医療・学校社会福祉士は目次のみで、学習資料はありません。',
+    '사회복지사 1급 필기 학습을 위한 비공식 학습 앱입니다.': '韓国の社会福祉士1級の筆記を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 사회복지 상담이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国産業人力公団をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、社会福祉の相談や法律相談でもありません。',
+    '시험과목은 사회복지사업법 시행령 별표 2를, 문항 수와 시간은 한국산업인력공단 공고 제2026-163호(제25회)를 확인했습니다. 세부 출제기준은 공개되지 않아 목차는 자체 편성했습니다.':
+      '試験科目は韓国の社会福祉事業法施行令別表2、問題数と時間は韓国産業人力公団の公告第2026-163号（第25回）で確認しました。詳細な出題基準は公開されていないため、目次は独自に編成しています。',
+    'Q-Net 사회복지사 1급': 'Q-Net 社会福祉士1級',
+    '개념 설명과 연습문제, 해설은 법령과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 법령 문제는 시험일에 시행 중인 법령이 기준이며, 일부 카드는 제25회 시험일(2027년 1월 16일) 뒤에 시행되는 조문을 인용합니다. 현행 원문을 함께 확인하세요.':
+      '概念の説明と練習問題、解説は、法令と公開資料をもとに新しく構成した学習資料で、過去問の本文は掲載していません。法令問題は試験日に施行中の法令が基準で、一部のカードは第25回試験日（2027年1月16日）より後に施行される条文を引用しています。現行原文もあわせて確認してください。',
+    '사회복지사 1급 필기의 3과목 8영역을 다룹니다. 정신건강·의료·학교사회복지사는 목차만 볼 수 있습니다.':
+      '社会福祉士1級の筆記3科目8領域を扱います。精神健康・医療・学校社会福祉士は目次のみ閲覧できます。',
+    '비공식 학습 앱이며 사회복지 상담이나 법률 자문을 대신하지 않습니다. 급여와 서비스 신청은 관할 기관에서 확인하세요.':
+      '非公式の学習アプリであり、社会福祉の相談や法律相談の代わりにはなりません。給付やサービスの申請は担当機関で確認してください。',
+    '요양보호사 필기·실기 학습': '韓国の療養保護士の筆記・実技学習',
+    '요양보호사: 필기 · 실기': '療養保護士（요양보호사）：筆記・実技',
+    '필기: 요양보호론': '筆記：療養保護論',
+    '실기: 돌봄 상황의 판단을 묻는 선택형 문제이며 실제 돌봄 실습을 대신하지 않습니다.': '実技：介護場面の判断を問う選択式の問題で、実際の介護実習の代わりにはなりません。',
+    '개념 카드와 해설 있는 연습문제, 모의시험(필기 35문항과 실기 45문항·110분)': '概念カードと解説付きの練習問題、模擬試験（筆記35問と実技45問・110分）',
+    '요양보호사 자격시험 학습을 위한 비공식 학습 앱입니다.': '韓国の療養保護士資格試験を学ぶ非公式の学習アプリです。',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국보건의료인국가시험원을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 의료·간호 행위 지침이나 진료, 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studioが独自に制作しており、韓国保健医療人国家試験院をはじめとする政府機関や試験実施機関を代表するものではなく、提携もしていません。合格を保証するものではなく、医療・看護行為の指針や診療、法律相談でもありません。',
+    '시험 과목과 문항 수, 시간, 합격 기준은 한국보건의료인국가시험원의 2027년도 요양보호사 자격시험 시행계획 공고(제2026-127호)를 확인했습니다. 세부 목차는 자체 편성했습니다.':
+      '試験科目と問題数、時間、合格基準は、韓国保健医療人国家試験院の2027年度療養保護士資格試験の施行計画公告（第2026-127号）で確認しました。詳細な目次は独自に編成しています。',
+    '한국보건의료인국가시험원 2027년도 시행계획 공고': '韓国保健医療人国家試験院 2027年度施行計画公告',
+    '개념 설명과 연습문제, 해설은 공개 법령과 공공기관 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 법령과 제도는 시험일 기준 현행 원문을 함께 확인하세요.':
+      '概念の説明と練習問題、解説は、公開法令と公的機関の資料をもとに新しく構成した学習資料で、過去問の本文は掲載していません。法令と制度は、試験日時点の現行原文もあわせて確認してください。',
+    '요양보호사 자격시험의 필기와 실기를 함께 다룹니다. 두 부분은 실제 시험에서도 한 교시에 치릅니다.':
+      '療養保護士資格試験の筆記と実技をあわせて扱います。実際の試験でも、両方を1時限で受験します。',
+    '비공식 학습 앱이며 돌봄 실습 교육이나 진료, 법률 자문을 대신하지 않습니다. 돌봄 현장에서는 기관의 절차와 의료진의 지시를 따르고, 응급 상황에서는 119에 신고하세요.':
+      '非公式の学習アプリであり、介護の実習や診療、法律相談の代わりにはなりません。介護の現場では事業所の手順と医療スタッフの指示に従い、韓国での緊急時は119番に通報してください。',
+    '포켓 건설기계설비기사 서비스 이용약관': 'ポケット建設機械設備技師 サービス利用規約',
+    '포켓 건설기계설비기사': 'ポケット建設機械設備技師',
+    '포켓 건설기계설비기사 · WhiteSheep Game Studio': 'ポケット建設機械設備技師 · WhiteSheep Game Studio',
+    '포켓 건설기계설비기사 · 지원 · WhiteSheep Game Studio': 'ポケット建設機械設備技師 · サポート · WhiteSheep Game Studio',
+    '포켓 건설기계설비기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット建設機械設備技師 · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 건설기계설비기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット建設機械設備技師 · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 건설기계설비기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット建設機械設備技師 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 일반기계기사 서비스 이용약관': 'ポケット一般機械技師 サービス利用規約',
+    '포켓 토목기사 서비스 이용약관': 'ポケット土木技師 サービス利用規約',
+    '포켓 사회복지사 서비스 이용약관': 'ポケット社会福祉士(韓国) サービス利用規約',
+    '포켓 요양보호사 서비스 이용약관': 'ポケット療養保護士(韓国) サービス利用規約',
     '카메라·사진·마이크·생체 인증': 'カメラ・写真・マイク・生体認証',
     '아래 기능은 이용자가 직접 실행할 때만 동작하며, 운영자에게 보내는 정보는 없습니다. 권한을 허용하지 않아도 다른 학습 기능은 그대로 쓸 수 있습니다.':
       '次の機能は利用者が自分で実行したときだけ動作し、運営者に送信される情報はありません。権限を許可しなくても、ほかの学習機能はそのまま使えます。',
@@ -982,12 +1110,12 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 보건교육사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット保健教育士 · プライバシーポリシー · WhiteSheep Game Studio',
     '포켓 보건교육사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット保健教育士 · 出典・利用条件 · WhiteSheep Game Studio',
     '포켓 보건교육사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット保健教育士 · サービス利用規約 · WhiteSheep Game Studio',
-    '포켓 사회복지사': 'ポケット社会福祉士',
-    '포켓 사회복지사 · WhiteSheep Game Studio': 'ポケット社会福祉士 · WhiteSheep Game Studio',
-    '포켓 사회복지사 · 지원 · WhiteSheep Game Studio': 'ポケット社会福祉士 · サポート · WhiteSheep Game Studio',
-    '포켓 사회복지사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット社会福祉士 · プライバシーポリシー · WhiteSheep Game Studio',
-    '포켓 사회복지사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット社会福祉士 · 出典・利用条件 · WhiteSheep Game Studio',
-    '포켓 사회복지사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット社会福祉士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 사회복지사': 'ポケット社会福祉士(韓国)',
+    '포켓 사회복지사 · WhiteSheep Game Studio': 'ポケット社会福祉士(韓国) · WhiteSheep Game Studio',
+    '포켓 사회복지사 · 지원 · WhiteSheep Game Studio': 'ポケット社会福祉士(韓国) · サポート · WhiteSheep Game Studio',
+    '포켓 사회복지사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット社会福祉士(韓国) · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 사회복지사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット社会福祉士(韓国) · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 사회복지사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット社会福祉士(韓国) · サービス利用規約 · WhiteSheep Game Studio',
     '포켓 보육교사': 'ポケット保育教師',
     '포켓 보육교사 · WhiteSheep Game Studio': 'ポケット保育教師 · WhiteSheep Game Studio',
     '포켓 보육교사 · 지원 · WhiteSheep Game Studio': 'ポケット保育教師 · サポート · WhiteSheep Game Studio',
@@ -1126,12 +1254,12 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 바이오화학제품제조기사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケットバイオ化学製品製造技師 · プライバシーポリシー · WhiteSheep Game Studio',
     '포켓 바이오화학제품제조기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケットバイオ化学製品製造技師 · 出典・利用条件 · WhiteSheep Game Studio',
     '포켓 바이오화학제품제조기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケットバイオ化学製品製造技師 · サービス利用規約 · WhiteSheep Game Studio',
-    '포켓 요양보호사': 'ポケット療養保護士',
-    '포켓 요양보호사 · WhiteSheep Game Studio': 'ポケット療養保護士 · WhiteSheep Game Studio',
-    '포켓 요양보호사 · 지원 · WhiteSheep Game Studio': 'ポケット療養保護士 · サポート · WhiteSheep Game Studio',
-    '포켓 요양보호사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット療養保護士 · プライバシーポリシー · WhiteSheep Game Studio',
-    '포켓 요양보호사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット療養保護士 · 出典・利用条件 · WhiteSheep Game Studio',
-    '포켓 요양보호사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット療養保護士 · サービス利用規約 · WhiteSheep Game Studio',
+    '포켓 요양보호사': 'ポケット療養保護士(韓国)',
+    '포켓 요양보호사 · WhiteSheep Game Studio': 'ポケット療養保護士(韓国) · WhiteSheep Game Studio',
+    '포켓 요양보호사 · 지원 · WhiteSheep Game Studio': 'ポケット療養保護士(韓国) · サポート · WhiteSheep Game Studio',
+    '포켓 요양보호사 · 개인정보 안내 · WhiteSheep Game Studio': 'ポケット療養保護士(韓国) · プライバシーポリシー · WhiteSheep Game Studio',
+    '포켓 요양보호사 · 출처·이용 조건 · WhiteSheep Game Studio': 'ポケット療養保護士(韓国) · 出典・利用条件 · WhiteSheep Game Studio',
+    '포켓 요양보호사 · 서비스 이용약관 · WhiteSheep Game Studio': 'ポケット療養保護士(韓国) · サービス利用規約 · WhiteSheep Game Studio',
     '포켓 화물운송종사자격': 'ポケット貨物運送従事者資格',
     '포켓 화물운송종사자격 · WhiteSheep Game Studio': 'ポケット貨物運送従事者資格 · WhiteSheep Game Studio',
     '포켓 화물운송종사자격 · 지원 · WhiteSheep Game Studio': 'ポケット貨物運送従事者資格 · サポート · WhiteSheep Game Studio',
@@ -4208,9 +4336,146 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'カラー信号 利用規約',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       '本規約は、초록지붕이층집（開発者ブランド WhiteSheep Game Studio）が提供するゲーム「カラー信号」の利用条件を説明します。',
-    '전체 64개': '全64件'
+    '전체 69개': '全69件'
   },
   en: {
+    '최종 갱신 2026년 12월 26일': 'Last updated 26 December 2026',
+    '개념 설명과 연습문제, 해설은 출제기준과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 서술형 모범답안은 공식 채점기준이 아닙니다. 법령과 설계기준, 표준은 시험일 기준 현행 원문을 함께 확인하세요.':
+      'Explanations, practice questions and answers are newly written from the exam standards and public material, and past exam questions are not reproduced. Model answers for essays are not official marking criteria. Also check the texts of the laws, design standards and technical standards in force on your exam date.',
+    '건설기계설비기사·산업기사·건설기계기술사 학습': 'Study for the Korean construction machinery engineer exams',
+    '건설기계설비산업기사: 필기 · 실기': 'Industrial Engineer, Construction Machinery (건설기계설비산업기사): written and practical',
+    '건설기계설비기사: 필기 · 실기': 'Engineer, Construction Machinery (건설기계설비기사): written and practical',
+    '건설기계기술사: 필기 · 면접': 'Professional Engineer, Construction Machinery (건설기계기술사): written and interview',
+    '공부하는 과목: 재료역학, 기계열역학, 기계유체역학, 유체기계·유압기기, 건설기계일반·플랜트배관, 기계제작법, 기계설계·기계재료, 건설기계설계 실무, 기술사 심화':
+      'Subjects: mechanics of materials, engineering thermodynamics, fluid mechanics, fluid machinery and hydraulic equipment, construction machinery and plant piping, manufacturing processes, machine design and materials, design practice, and professional engineer topics',
+    '실기와 면접은 선택형 문제와 모범답안으로 판단과 계산을 복습하며 실제 시험 형식과 다릅니다.':
+      'Practical and interview review uses multiple-choice questions and model answers for judgement and calculation, unlike the real exam formats.',
+    '필기 모의시험: 산업기사 80문항·120분, 기사 100문항·150분': 'Written mock exams: Industrial Engineer 80 questions in 120 minutes, Engineer 100 questions in 150 minutes',
+    '건설기계설비기사·산업기사와 건설기계기술사 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean construction machinery engineer exams.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 건설기계 설계·정비·작업 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with HRD Korea or any other government agency or exam body. It does not guarantee a pass and is not guidance on construction machinery design, maintenance or operation, or legal advice.',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 출제기준(기사·산업기사 2024.1.1~2027.12.31, 기술사 2027.1.1~2030.12.31)을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the exam standards published on HRD Korea Q-Net (Engineer and Industrial Engineer: 1 January 2024 to 31 December 2027; Professional Engineer: 1 January 2027 to 31 December 2030).',
+    'Q-Net 건설기계설비산업기사 시험정보': 'Q-Net: Industrial Engineer, Construction Machinery exam information',
+    'Q-Net 건설기계설비기사 시험정보': 'Q-Net: Engineer, Construction Machinery exam information',
+    'Q-Net 건설기계기술사 시험정보': 'Q-Net: Professional Engineer, Construction Machinery exam information',
+    '건설기계설비산업기사와 건설기계설비기사, 건설기계기술사를 다룹니다. 자격과 시험은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers three construction machinery qualifications. You can change the qualification and exam under Learning scope in Settings.',
+    '비공식 학습 앱이며 건설기계 설계·정비·작업 지침이나 법률 자문을 대신하지 않습니다. 현장 작업은 제조사 자료와 사업장 절차, 현행 법령을 따르세요.':
+      'This is an unofficial study app and does not replace guidance on construction machinery design, maintenance or operation, or legal advice. For site work, follow manufacturer documents, site procedures and current law.',
+    '일반기계기사와 기계 분야 자격 필기 학습': 'Study for the Korean mechanical engineering written exams',
+    '전산응용기계제도기능사: 필기': 'CAD Mechanical Drafting Craftsman (전산응용기계제도기능사): written',
+    '기계설계산업기사: 필기': 'Industrial Engineer, Machine Design (기계설계산업기사): written',
+    '일반기계기사: 필기': 'Engineer, General Machinery (일반기계기사): written',
+    '기계기술사: 필기': 'Professional Engineer, Machinery (기계기술사): written',
+    '산업기계설비기술사: 필기': 'Professional Engineer, Industrial Machinery and Equipment (산업기계설비기술사): written',
+    '공부하는 과목: 기계제도와 모델링, 기계요소 설계, 기계재료·제작과 측정, 구조 해석, 열·유체 해석, 기술사 서술형':
+      'Subjects: mechanical drawing and modelling, machine element design, materials, manufacturing and measurement, structural analysis, thermal and fluid analysis, and professional engineer essays',
+    '기술사 필기는 개념 카드와 서술형·계산 문제로 공부합니다. 실기와 면접은 다루지 않습니다.':
+      'Professional Engineer written study uses concept cards with essay and calculation questions. Practical exams and interviews are not covered.',
+    '필기 모의시험: 기능사 60문항·60분, 산업기사 60문항·90분, 기사 80문항·120분':
+      'Written mock exams: Craftsman 60 questions in 60 minutes, Industrial Engineer 60 in 90 minutes, Engineer 80 in 120 minutes',
+    '일반기계기사를 비롯한 기계 분야 자격 5종의 필기 학습을 위한 비공식 학습 앱입니다.':
+      'An unofficial study app for the written exams of five Korean mechanical engineering qualifications.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 기계 설계·제작·정비 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with HRD Korea or any other government agency or exam body. It does not guarantee a pass and is not guidance on machine design, manufacturing or maintenance, or legal advice.',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 출제기준(전산응용기계제도기능사·기계설계산업기사 2026~2028년, 일반기계기사 2027~2029년, 기계기술사 2027~2030년, 산업기계설비기술사 2023~2027년)을 바탕으로 정리한 편집 분류입니다.':
+      'The study scope is our own arrangement based on the exam standards published on HRD Korea Q-Net (CAD Mechanical Drafting Craftsman and Industrial Engineer, Machine Design: 2026 to 2028; Engineer, General Machinery: 2027 to 2029; Professional Engineer, Machinery: 2027 to 2030; Professional Engineer, Industrial Machinery and Equipment: 2023 to 2027).',
+    'Q-Net 전산응용기계제도기능사 시험정보': 'Q-Net: CAD Mechanical Drafting Craftsman exam information',
+    'Q-Net 기계설계산업기사 시험정보': 'Q-Net: Industrial Engineer, Machine Design exam information',
+    'Q-Net 일반기계기사 시험정보': 'Q-Net: Engineer, General Machinery exam information',
+    'Q-Net 기계기술사 시험정보': 'Q-Net: Professional Engineer, Machinery exam information',
+    'Q-Net 산업기계설비기술사 시험정보': 'Q-Net: Professional Engineer, Industrial Machinery and Equipment exam information',
+    '기계 분야 자격 5종의 필기를 다룹니다. 자격은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers the written exams of five mechanical engineering qualifications. You can change the qualification under Learning scope in Settings.',
+    '비공식 학습 앱이며 기계 설계·제작·정비 지침이나 법률 자문을 대신하지 않습니다. 현장 작업은 제조사 자료와 사업장 절차, 현행 표준을 따르세요.':
+      'This is an unofficial study app and does not replace guidance on machine design, manufacturing or maintenance, or legal advice. For site work, follow manufacturer documents, site procedures and current standards.',
+    '토목기사와 토목 분야 자격 학습': 'Study for the Korean civil engineering exams',
+    '전산응용토목제도기능사: 필기 · 실기': 'CAD Civil Drafting Craftsman (전산응용토목제도기능사): written and practical',
+    '토목산업기사: 필기 · 실기': 'Industrial Engineer, Civil Engineering (토목산업기사): written and practical',
+    '토목기사: 필기 · 실기': 'Engineer, Civil Engineering (토목기사): written and practical',
+    '토목구조기술사: 필기': 'Professional Engineer, Civil Structures (토목구조기술사): written',
+    '토목시공기술사: 필기': 'Professional Engineer, Civil Construction (토목시공기술사): written',
+    '토목품질시험기술사: 필기': 'Professional Engineer, Civil Quality Testing (토목품질시험기술사): written',
+    '농어업토목기술사: 필기': 'Professional Engineer, Agricultural and Fisheries Civil Engineering (농어업토목기술사): written',
+    '도로및공항기술사: 필기': 'Professional Engineer, Roads and Airports (도로및공항기술사): written',
+    '수자원개발기술사: 필기': 'Professional Engineer, Water Resources Development (수자원개발기술사): written',
+    '상하수도기술사: 필기': 'Professional Engineer, Water Supply and Sewerage (상하수도기술사): written',
+    '공부하는 과목: 응용역학, 측량학, 수리학·수문학, 철근콘크리트·강구조, 토질·기초, 상하수도공학, 토목제도와 토목일반, 설계·시공 실무':
+      'Subjects: applied mechanics, surveying, hydraulics and hydrology, reinforced concrete and steel structures, soil mechanics and foundations, water supply and sewerage, civil drafting and basics, and design and construction practice',
+    '실기는 선택형 문제와 모범답안으로 복습하며 작도와 도면 작업은 다루지 않습니다. 기술사 필기는 서술형 문제와 모범답안으로 공부합니다.':
+      'Practical review uses multiple-choice questions and model answers, and does not include drafting work. Professional Engineer written study uses essay questions with model answers.',
+    '필기 모의시험: 기능사 60문항·60분, 산업기사 60문항·90분, 기사 120문항·180분':
+      'Written mock exams: Craftsman 60 questions in 60 minutes, Industrial Engineer 60 in 90 minutes, Engineer 120 in 180 minutes',
+    '토목기사를 비롯한 토목 분야 자격 10종의 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for ten Korean civil engineering qualifications.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 토목 설계·시공·품질시험 지침이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with HRD Korea or any other government agency or exam body. It does not guarantee a pass and is not guidance on civil design, construction or quality testing, or legal advice.',
+    '학습 범위는 한국산업인력공단 Q-Net에 공개된 자격별 출제기준을 바탕으로 정리한 편집 분류입니다. 적용 기간은 자격마다 다르므로 아래 시험정보에서 확인하세요.':
+      'The study scope is our own arrangement based on the exam standards published on HRD Korea Q-Net for each qualification. Effective dates differ by qualification, so check the exam information below.',
+    'Q-Net 전산응용토목제도기능사 시험정보': 'Q-Net: CAD Civil Drafting Craftsman exam information',
+    'Q-Net 토목산업기사 시험정보': 'Q-Net: Industrial Engineer, Civil Engineering exam information',
+    'Q-Net 토목기사 시험정보': 'Q-Net: Engineer, Civil Engineering exam information',
+    'Q-Net 토목구조기술사 시험정보': 'Q-Net: Professional Engineer, Civil Structures exam information',
+    'Q-Net 토목시공기술사 시험정보': 'Q-Net: Professional Engineer, Civil Construction exam information',
+    'Q-Net 토목품질시험기술사 시험정보': 'Q-Net: Professional Engineer, Civil Quality Testing exam information',
+    'Q-Net 농어업토목기술사 시험정보': 'Q-Net: Professional Engineer, Agricultural and Fisheries Civil Engineering exam information',
+    'Q-Net 도로및공항기술사 시험정보': 'Q-Net: Professional Engineer, Roads and Airports exam information',
+    'Q-Net 수자원개발기술사 시험정보': 'Q-Net: Professional Engineer, Water Resources Development exam information',
+    'Q-Net 상하수도기술사 시험정보': 'Q-Net: Professional Engineer, Water Supply and Sewerage exam information',
+    '토목 분야 자격 10종을 다룹니다. 자격과 시험은 설정의 학습 범위에서 바꿀 수 있습니다.':
+      'The app covers ten civil engineering qualifications. You can change the qualification and exam under Learning scope in Settings.',
+    '비공식 학습 앱이며 토목 설계·시공·품질시험 지침이나 법률 자문을 대신하지 않습니다. 현장 작업은 설계도서와 현행 설계기준, 법령을 따르세요.':
+      'This is an unofficial study app and does not replace guidance on civil design, construction or quality testing, or legal advice. For site work, follow the design documents and the design standards and laws in force.',
+    '사회복지사 1급 필기 학습': 'Study for the Korean Social Worker Level 1 written exam',
+    '사회복지사 1급: 필기': 'Social Worker Level 1 (사회복지사 1급): written',
+    '사회복지기초: 인간행동과 사회환경, 사회복지조사론': 'Foundations: human behavior and social environment, social welfare research',
+    '사회복지실천: 사회복지실천론, 사회복지실천기술론, 지역사회복지론': 'Practice: social work practice, practice skills, community welfare',
+    '사회복지정책과 제도: 사회복지정책론, 사회복지행정론, 사회복지법제론': 'Policy and systems: social welfare policy, administration and law',
+    '개념 카드와 해설 있는 연습문제, 1~3교시 모의시험(200문항·200분)':
+      'Concept cards, practice questions with explanations, and a mock exam for all three sessions (200 questions, 200 minutes)',
+    '정신건강·의료·학교사회복지사는 목차만 있으며 학습 자료는 없습니다.': 'Mental health, medical and school social worker appear as outlines only, without study material.',
+    '사회복지사 1급 필기 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean Social Worker Level 1 written exam.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국산업인력공단을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 사회복지 상담이나 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with HRD Korea or any other government agency or exam body. It does not guarantee a pass and is not social welfare counselling or legal advice.',
+    '시험과목은 사회복지사업법 시행령 별표 2를, 문항 수와 시간은 한국산업인력공단 공고 제2026-163호(제25회)를 확인했습니다. 세부 출제기준은 공개되지 않아 목차는 자체 편성했습니다.':
+      'Exam subjects were checked against Annex 2 of the Enforcement Decree of the Social Welfare Services Act, and question counts and times against HRD Korea notice no. 2026-163 (25th exam). No detailed exam standard is published, so the outline is our own arrangement.',
+    'Q-Net 사회복지사 1급': 'Q-Net: Social Worker Level 1',
+    '개념 설명과 연습문제, 해설은 법령과 공개 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 법령 문제는 시험일에 시행 중인 법령이 기준이며, 일부 카드는 제25회 시험일(2027년 1월 16일) 뒤에 시행되는 조문을 인용합니다. 현행 원문을 함께 확인하세요.':
+      'Explanations, practice questions and answers are newly written from laws and public material, and past exam questions are not reproduced. Law questions follow the law in force on the exam day, and some cards quote provisions that take effect after the 25th exam (16 January 2027). Also check the texts in force.',
+    '사회복지사 1급 필기의 3과목 8영역을 다룹니다. 정신건강·의료·학교사회복지사는 목차만 볼 수 있습니다.':
+      'The app covers the 3 subjects and 8 areas of the Social Worker Level 1 written exam. Mental health, medical and school social worker are outlines only.',
+    '비공식 학습 앱이며 사회복지 상담이나 법률 자문을 대신하지 않습니다. 급여와 서비스 신청은 관할 기관에서 확인하세요.':
+      'This is an unofficial study app and does not replace social welfare counselling or legal advice. Check benefits and service applications with the responsible office.',
+    '요양보호사 필기·실기 학습': 'Study for the Korean Care Worker written and practical exams',
+    '요양보호사: 필기 · 실기': 'Care Worker (요양보호사): written and practical',
+    '필기: 요양보호론': 'Written: care theory',
+    '실기: 돌봄 상황의 판단을 묻는 선택형 문제이며 실제 돌봄 실습을 대신하지 않습니다.':
+      'Practical: multiple-choice questions on judgement in care situations. They do not replace hands-on care training.',
+    '개념 카드와 해설 있는 연습문제, 모의시험(필기 35문항과 실기 45문항·110분)':
+      'Concept cards, practice questions with explanations, and a mock exam (35 written and 45 practical questions, 110 minutes)',
+    '요양보호사 자격시험 학습을 위한 비공식 학습 앱입니다.': 'An unofficial study app for the Korean Care Worker exam.',
+    'WhiteSheep Game Studio가 독립적으로 제작하며, 한국보건의료인국가시험원을 비롯한 정부 기관이나 시험 시행기관을 대표하거나 이들과 제휴하지 않습니다. 합격을 보장하지 않으며 의료·간호 행위 지침이나 진료, 법률 자문이 아닙니다.':
+      'WhiteSheep Game Studio produces this app independently. It does not represent and is not affiliated with the Korea Health Personnel Licensing Examination Institute or any other government agency or exam body. It does not guarantee a pass and is not guidance on medical or nursing procedures, medical care or legal advice.',
+    '시험 과목과 문항 수, 시간, 합격 기준은 한국보건의료인국가시험원의 2027년도 요양보호사 자격시험 시행계획 공고(제2026-127호)를 확인했습니다. 세부 목차는 자체 편성했습니다.':
+      'Exam subjects, question counts, time and pass marks were checked against Korea Health Personnel Licensing Examination Institute notice no. 2026-127 for the 2027 Care Worker exam. The detailed outline is our own arrangement.',
+    '한국보건의료인국가시험원 2027년도 시행계획 공고': 'Korea Health Personnel Licensing Examination Institute: 2027 exam notice',
+    '개념 설명과 연습문제, 해설은 공개 법령과 공공기관 자료를 바탕으로 새로 구성한 학습 자료이며 기출문제 본문은 싣지 않습니다. 법령과 제도는 시험일 기준 현행 원문을 함께 확인하세요.':
+      'Explanations, practice questions and answers are newly written from public laws and public-institution material, and past exam questions are not reproduced. Also check the texts of the laws and systems in force on your exam date.',
+    '요양보호사 자격시험의 필기와 실기를 함께 다룹니다. 두 부분은 실제 시험에서도 한 교시에 치릅니다.':
+      'The app covers both the written and practical parts of the Care Worker exam, which are taken in one session in the real exam.',
+    '비공식 학습 앱이며 돌봄 실습 교육이나 진료, 법률 자문을 대신하지 않습니다. 돌봄 현장에서는 기관의 절차와 의료진의 지시를 따르고, 응급 상황에서는 119에 신고하세요.':
+      "This is an unofficial study app and does not replace hands-on care training, medical care or legal advice. In care work, follow your organisation's procedures and instructions from medical staff, and call 119 in an emergency in Korea.",
+    '포켓 건설기계설비기사 서비스 이용약관': 'Pocket Construction Machinery Terms of Service',
+    '포켓 건설기계설비기사': 'Pocket Construction Machinery',
+    '포켓 건설기계설비기사 · WhiteSheep Game Studio': 'Pocket Construction Machinery · WhiteSheep Game Studio',
+    '포켓 건설기계설비기사 · 지원 · WhiteSheep Game Studio': 'Pocket Construction Machinery · Support · WhiteSheep Game Studio',
+    '포켓 건설기계설비기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Construction Machinery · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 건설기계설비기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Construction Machinery · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 건설기계설비기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Construction Machinery · Terms of Service · WhiteSheep Game Studio',
+    '포켓 일반기계기사 서비스 이용약관': 'Pocket Mechanical Engineer Terms of Service',
+    '포켓 토목기사 서비스 이용약관': 'Pocket Civil Engineer Terms of Service',
+    '포켓 사회복지사 서비스 이용약관': 'Pocket Social Worker (Korea) Terms of Service',
+    '포켓 요양보호사 서비스 이용약관': 'Pocket Care Worker (Korea) Terms of Service',
     '카메라·사진·마이크·생체 인증': 'Camera, photos, microphone and biometrics',
     '아래 기능은 이용자가 직접 실행할 때만 동작하며, 운영자에게 보내는 정보는 없습니다. 권한을 허용하지 않아도 다른 학습 기능은 그대로 쓸 수 있습니다.':
       'These features run only when you start them, and nothing is sent to the studio. If you decline a permission, the other study features still work.',
@@ -4978,12 +5243,12 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 화약류관리기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Explosives Management Engineer · Privacy Policy · WhiteSheep Game Studio',
     '포켓 화약류관리기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Explosives Management Engineer · Sources and Terms of Use · WhiteSheep Game Studio',
     '포켓 화약류관리기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Explosives Management Engineer · Terms of Service · WhiteSheep Game Studio',
-    '포켓 일반기계기사': 'Pocket General Mechanical Engineer',
-    '포켓 일반기계기사 · WhiteSheep Game Studio': 'Pocket General Mechanical Engineer · WhiteSheep Game Studio',
-    '포켓 일반기계기사 · 지원 · WhiteSheep Game Studio': 'Pocket General Mechanical Engineer · Support · WhiteSheep Game Studio',
-    '포켓 일반기계기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket General Mechanical Engineer · Privacy Policy · WhiteSheep Game Studio',
-    '포켓 일반기계기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket General Mechanical Engineer · Sources and Terms of Use · WhiteSheep Game Studio',
-    '포켓 일반기계기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket General Mechanical Engineer · Terms of Service · WhiteSheep Game Studio',
+    '포켓 일반기계기사': 'Pocket Mechanical Engineer',
+    '포켓 일반기계기사 · WhiteSheep Game Studio': 'Pocket Mechanical Engineer · WhiteSheep Game Studio',
+    '포켓 일반기계기사 · 지원 · WhiteSheep Game Studio': 'Pocket Mechanical Engineer · Support · WhiteSheep Game Studio',
+    '포켓 일반기계기사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Mechanical Engineer · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 일반기계기사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Mechanical Engineer · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 일반기계기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Mechanical Engineer · Terms of Service · WhiteSheep Game Studio',
     '포켓 공조냉동기계기사': 'Pocket HVAC and Refrigeration Engineer',
     '포켓 공조냉동기계기사 · WhiteSheep Game Studio': 'Pocket HVAC and Refrigeration Engineer · WhiteSheep Game Studio',
     '포켓 공조냉동기계기사 · 지원 · WhiteSheep Game Studio': 'Pocket HVAC and Refrigeration Engineer · Support · WhiteSheep Game Studio',
@@ -5224,12 +5489,12 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 보건교육사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Health Educator · Privacy Policy · WhiteSheep Game Studio',
     '포켓 보건교육사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Health Educator · Sources and Terms of Use · WhiteSheep Game Studio',
     '포켓 보건교육사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Health Educator · Terms of Service · WhiteSheep Game Studio',
-    '포켓 사회복지사': 'Pocket Social Worker',
-    '포켓 사회복지사 · WhiteSheep Game Studio': 'Pocket Social Worker · WhiteSheep Game Studio',
-    '포켓 사회복지사 · 지원 · WhiteSheep Game Studio': 'Pocket Social Worker · Support · WhiteSheep Game Studio',
-    '포켓 사회복지사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Social Worker · Privacy Policy · WhiteSheep Game Studio',
-    '포켓 사회복지사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Social Worker · Sources and Terms of Use · WhiteSheep Game Studio',
-    '포켓 사회복지사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Social Worker · Terms of Service · WhiteSheep Game Studio',
+    '포켓 사회복지사': 'Pocket Social Worker (Korea)',
+    '포켓 사회복지사 · WhiteSheep Game Studio': 'Pocket Social Worker (Korea) · WhiteSheep Game Studio',
+    '포켓 사회복지사 · 지원 · WhiteSheep Game Studio': 'Pocket Social Worker (Korea) · Support · WhiteSheep Game Studio',
+    '포켓 사회복지사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Social Worker (Korea) · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 사회복지사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Social Worker (Korea) · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 사회복지사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Social Worker (Korea) · Terms of Service · WhiteSheep Game Studio',
     '포켓 보육교사': 'Pocket Childcare Teacher',
     '포켓 보육교사 · WhiteSheep Game Studio': 'Pocket Childcare Teacher · WhiteSheep Game Studio',
     '포켓 보육교사 · 지원 · WhiteSheep Game Studio': 'Pocket Childcare Teacher · Support · WhiteSheep Game Studio',
@@ -5369,12 +5634,12 @@ window.WHITESHEEP_TRANSLATIONS = {
     '포켓 바이오화학제품제조기사 · 출처·이용 조건 · WhiteSheep Game Studio':
       'Pocket Biochemical Product Manufacturing Engineer · Sources and Terms of Use · WhiteSheep Game Studio',
     '포켓 바이오화학제품제조기사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Biochemical Product Manufacturing Engineer · Terms of Service · WhiteSheep Game Studio',
-    '포켓 요양보호사': 'Pocket Care Worker',
-    '포켓 요양보호사 · WhiteSheep Game Studio': 'Pocket Care Worker · WhiteSheep Game Studio',
-    '포켓 요양보호사 · 지원 · WhiteSheep Game Studio': 'Pocket Care Worker · Support · WhiteSheep Game Studio',
-    '포켓 요양보호사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Care Worker · Privacy Policy · WhiteSheep Game Studio',
-    '포켓 요양보호사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Care Worker · Sources and Terms of Use · WhiteSheep Game Studio',
-    '포켓 요양보호사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Care Worker · Terms of Service · WhiteSheep Game Studio',
+    '포켓 요양보호사': 'Pocket Care Worker (Korea)',
+    '포켓 요양보호사 · WhiteSheep Game Studio': 'Pocket Care Worker (Korea) · WhiteSheep Game Studio',
+    '포켓 요양보호사 · 지원 · WhiteSheep Game Studio': 'Pocket Care Worker (Korea) · Support · WhiteSheep Game Studio',
+    '포켓 요양보호사 · 개인정보 안내 · WhiteSheep Game Studio': 'Pocket Care Worker (Korea) · Privacy Policy · WhiteSheep Game Studio',
+    '포켓 요양보호사 · 출처·이용 조건 · WhiteSheep Game Studio': 'Pocket Care Worker (Korea) · Sources and Terms of Use · WhiteSheep Game Studio',
+    '포켓 요양보호사 · 서비스 이용약관 · WhiteSheep Game Studio': 'Pocket Care Worker (Korea) · Terms of Service · WhiteSheep Game Studio',
     '포켓 화물운송종사자격': 'Pocket Freight Transport Driver Qualification',
     '포켓 화물운송종사자격 · WhiteSheep Game Studio': 'Pocket Freight Transport Driver Qualification · WhiteSheep Game Studio',
     '포켓 화물운송종사자격 · 지원 · WhiteSheep Game Studio': 'Pocket Freight Transport Driver Qualification · Support · WhiteSheep Game Studio',
@@ -8486,7 +8751,7 @@ window.WHITESHEEP_TRANSLATIONS = {
     '컬러 신호등 서비스 이용약관': 'Color Signal Terms of Service',
     '이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘컬러 신호등’의 이용 조건을 안내합니다.':
       'These terms describe the conditions for using Color Signal, a game provided by 초록지붕이층집 (developer brand WhiteSheep Game Studio).',
-    '전체 64개': '64 total'
+    '전체 69개': '69 total'
   }
 };
 /* WhiteSheep Game Studio: client-side i18n without external dependencies. */
