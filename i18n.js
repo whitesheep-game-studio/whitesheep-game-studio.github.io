@@ -4068,6 +4068,30 @@ window.WHITESHEEP_TRANSLATIONS = {
     '기억의 숲 · 서비스 이용약관 · WhiteSheep Game Studio': '記憶の森 · 利用規約 · WhiteSheep Game Studio',
     '반딧불이가 밝히는 순서를 기억해 따라 누르는 픽셀 기억력 게임.': 'ホタルが光らせる順番を覚えてタップする、ドット絵の記憶ゲーム。',
     '빛나는 순서를 기억해요': '光る順番を覚えよう',
+    '여러 가지 모드': 'いろいろなモード',
+    '1.2.0 업데이트부터 스테이지 30개와 무한 모드를 즐길 수 있습니다. 클래식 모드는 세 번에서 시작해 최대 여덟 번까지 늘어납니다.':
+      'バージョン1.2.0から全30ステージとエンドレスモードで遊べます。クラシックモードは3回から始まり、最大8回まで増えます。',
+    '인터넷 연결 없이 즐길 수 있고 회원가입이 필요 없습니다. 1.2.0 업데이트부터 화면 아래에 저희의 다른 앱을 소개하는 배너가 있으며, 한 번 구매하면 없앨 수 있습니다. 외부 광고·분석 도구는 쓰지 않습니다.':
+      'インターネット接続も会員登録も不要で遊べます。バージョン1.2.0から画面の下に当スタジオのほかのアプリを紹介するバナーがあり、一度の購入で消せます。外部の広告・解析ツールは使いません。',
+    '1.2.0 업데이트부터 한국어·일본어·영어·스페인어·힌디어·중국어(간체·번체)·포르투갈어를 지원하며 게임 안에서 언어와 소리를 바꿀 수 있습니다.':
+      'バージョン1.2.0から韓国語・日本語・英語・スペイン語・ヒンディー語・中国語（簡体字・繁体字）・ポルトガル語に対応し、ゲーム内で言語と音を切り替えられます。',
+    '운영자는 이 게임으로 개인정보를 수집하지 않습니다. 아래 안내처럼 Game Center를 선택하거나 앱 내 구매를 확인할 때 Apple과 통신합니다.':
+      '運営者はこのゲームで個人情報を収集しません。以下の案内のとおり、Game Centerを選んだときやアプリ内課金を確認するときにAppleと通信します。',
+    '외부 광고 SDK와 분석·추적 도구가 없습니다. 버전 1.1.0까지는 광고와 앱 내 결제가 없습니다.':
+      '外部の広告SDKや解析・追跡ツールはありません。バージョン1.1.0までは広告とアプリ内課金はありません。',
+    '게임 진행에는 네트워크가 필요 없습니다. 1.2.0부터는 광고 제거 상품의 가격과 구매 내역을 확인할 때 Apple과 통신합니다.':
+      'ゲームを遊ぶのにネットワークは必要ありません。1.2.0からは広告削除の価格と購入履歴を確認するときにAppleと通信します。',
+    '자사 홍보 배너와 광고 제거(버전 1.2.0 이상)': '自社アプリの紹介バナーと広告削除（バージョン1.2.0以降）',
+    '화면 아래 배너는 앱에 넣어 둔 이미지와 문구로 저희의 다른 앱을 소개합니다. 배너를 보여 주기 위해 통신하거나 정보를 수집하지 않으며, 누르면 브라우저에서 이 웹사이트가 열립니다.':
+      '画面の下のバナーは、アプリに入っている画像と文章で当スタジオのほかのアプリを紹介します。表示のために通信したり情報を集めたりせず、タップするとブラウザーでこのサイトが開きます。',
+    '광고 제거는 Apple이 처리하는 1회 구매입니다. 운영자는 결제 수단 정보를 받지 않습니다. 구매 여부는 Apple에서 확인해 기기에 저장하며, 앱에서 구매를 복원할 수 있습니다.':
+      '広告削除はAppleが処理する買い切りの商品です。運営者は支払い方法の情報を受け取りません。購入の有無はAppleに確認して端末に保存し、アプリで購入を復元できます。',
+    '스테이지별 별 개수, 무한 모드 최고 기록, 광고 제거 구매 여부': 'ステージごとの星の数、エンドレスモードの最高記録、広告削除の購入の有無',
+    '광고 제거를 구매했는데 배너가 보여요': '広告削除を購入したのにバナーが表示されます',
+    '설정의 광고 제거에서 구매 복원을 눌러 주세요. 구매한 Apple 계정으로 로그인되어 있어야 합니다. 환불은 Apple에 요청해 주세요.':
+      '設定の「広告を削除」で購入の復元を押してください。購入したAppleアカウントでサインインしている必要があります。返金はAppleにご依頼ください。',
+    '앱 버전 1.1.0까지는 광고와 앱 내 결제가 없습니다. 1.2.0부터는 저희 앱을 소개하는 배너와, 배너를 없애는 1회 구매 상품이 있습니다. 결제와 환불은 Apple App Store의 규정과 관련 법령을 따릅니다.':
+      'アプリのバージョン1.1.0までは広告とアプリ内課金はありません。1.2.0からは当スタジオのアプリを紹介するバナーと、バナーを消す買い切りの商品があります。支払いと返金はApple App Storeの規定と関連法令に従います。',
     '게임 살펴보기 ↓': 'ゲームを見る ↓',
     '기억의 숲 아이콘': '記憶の森のアイコン',
     '놀이 방법': '遊び方',
@@ -8770,6 +8794,30 @@ window.WHITESHEEP_TRANSLATIONS = {
     '기억의 숲 · 서비스 이용약관 · WhiteSheep Game Studio': 'Memory Forest · Terms of service · WhiteSheep Game Studio',
     '반딧불이가 밝히는 순서를 기억해 따라 누르는 픽셀 기억력 게임.': 'A pixel memory game: remember the order the fireflies light up and tap it back.',
     '빛나는 순서를 기억해요': 'Remember the glowing path',
+    '여러 가지 모드': 'Several ways to play',
+    '1.2.0 업데이트부터 스테이지 30개와 무한 모드를 즐길 수 있습니다. 클래식 모드는 세 번에서 시작해 최대 여덟 번까지 늘어납니다.':
+      'From version 1.2.0 you can play 30 stages and an endless mode. Classic mode starts at three lights and grows to eight.',
+    '인터넷 연결 없이 즐길 수 있고 회원가입이 필요 없습니다. 1.2.0 업데이트부터 화면 아래에 저희의 다른 앱을 소개하는 배너가 있으며, 한 번 구매하면 없앨 수 있습니다. 외부 광고·분석 도구는 쓰지 않습니다.':
+      'Play offline with no sign-up. From version 1.2.0 a banner at the bottom introduces our other apps, and one purchase removes it. No third-party ad or analytics tools are used.',
+    '1.2.0 업데이트부터 한국어·일본어·영어·스페인어·힌디어·중국어(간체·번체)·포르투갈어를 지원하며 게임 안에서 언어와 소리를 바꿀 수 있습니다.':
+      'From version 1.2.0 the game supports Korean, Japanese, English, Spanish, Hindi, Simplified and Traditional Chinese and Portuguese, and you can change the language and sound in the game.',
+    '운영자는 이 게임으로 개인정보를 수집하지 않습니다. 아래 안내처럼 Game Center를 선택하거나 앱 내 구매를 확인할 때 Apple과 통신합니다.':
+      'The operator collects no personal information through this game. As described below, it communicates with Apple when you choose Game Center or when in-app purchases are checked.',
+    '외부 광고 SDK와 분석·추적 도구가 없습니다. 버전 1.1.0까지는 광고와 앱 내 결제가 없습니다.':
+      'There is no third-party ad SDK and no analytics or tracking tool. Versions up to 1.1.0 have no ads and no in-app purchases.',
+    '게임 진행에는 네트워크가 필요 없습니다. 1.2.0부터는 광고 제거 상품의 가격과 구매 내역을 확인할 때 Apple과 통신합니다.':
+      'Playing needs no network. From 1.2.0 the game contacts Apple to check the price and purchase record of the remove-ads item.',
+    '자사 홍보 배너와 광고 제거(버전 1.2.0 이상)': 'Our own banner and removing ads (version 1.2.0 and later)',
+    '화면 아래 배너는 앱에 넣어 둔 이미지와 문구로 저희의 다른 앱을 소개합니다. 배너를 보여 주기 위해 통신하거나 정보를 수집하지 않으며, 누르면 브라우저에서 이 웹사이트가 열립니다.':
+      'The banner at the bottom introduces our other apps with images and text built into the app. Showing it sends and collects nothing; tapping it opens this website in your browser.',
+    '광고 제거는 Apple이 처리하는 1회 구매입니다. 운영자는 결제 수단 정보를 받지 않습니다. 구매 여부는 Apple에서 확인해 기기에 저장하며, 앱에서 구매를 복원할 수 있습니다.':
+      'Removing ads is a one-time purchase processed by Apple. The operator receives no payment details. Whether you bought it is checked with Apple and stored on your device, and you can restore it in the app.',
+    '스테이지별 별 개수, 무한 모드 최고 기록, 광고 제거 구매 여부': 'Stars for each stage, the endless mode record and whether ads were removed',
+    '광고 제거를 구매했는데 배너가 보여요': 'I bought remove ads but the banner is still there',
+    '설정의 광고 제거에서 구매 복원을 눌러 주세요. 구매한 Apple 계정으로 로그인되어 있어야 합니다. 환불은 Apple에 요청해 주세요.':
+      'Open Remove ads in Settings and tap Restore purchases. You need to be signed in with the Apple account that bought it. Ask Apple for refunds.',
+    '앱 버전 1.1.0까지는 광고와 앱 내 결제가 없습니다. 1.2.0부터는 저희 앱을 소개하는 배너와, 배너를 없애는 1회 구매 상품이 있습니다. 결제와 환불은 Apple App Store의 규정과 관련 법령을 따릅니다.':
+      'Versions up to 1.1.0 have no ads or in-app purchases. From 1.2.0 there is a banner for our own apps and a one-time purchase that removes it. Payment and refunds follow Apple App Store rules and applicable law.',
     '게임 살펴보기 ↓': 'See how it plays ↓',
     '기억의 숲 아이콘': 'Memory Forest icon',
     '놀이 방법': 'How to play',
