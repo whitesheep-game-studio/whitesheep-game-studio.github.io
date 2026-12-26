@@ -906,5 +906,41 @@
     "icon": "/assets/pocket-hazardous-materials/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-25",
     "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-food-safety",
+    "name": "포켓 식품안전기사",
+    "tagline": "식품안전기사 필기·실기 학습",
+    "description": "식품안전기사 필기·실기 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/pocket-food-safety/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-25",
+    "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-agricultural-safety",
+    "name": "포켓 농작업안전보건기사",
+    "tagline": "농작업안전보건기사 필기·실기 학습",
+    "description": "농작업안전보건기사 필기·실기 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/pocket-agricultural-safety/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-25",
+    "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-heritage",
+    "name": "포켓 국가유산수리기술자",
+    "tagline": "국가유산수리기술자·수리기능자 학습",
+    "description": "국가유산수리기술자·수리기능자 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/pocket-heritage/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-25",
+    "status_label": "출시 예정"
   }
 ]

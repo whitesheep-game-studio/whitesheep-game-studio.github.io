@@ -240,14 +240,6 @@
     "status": "draft"
   },
   {
-    "slug": "pocket-heritage",
-    "app_id": "app-077",
-    "name": "포켓 국가유산수리기술자",
-    "application_id": "com.whitesheep0601.pocketheritage",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
     "slug": "pocket-museum",
     "app_id": "app-078",
     "name": "포켓 박물관및미술관준학예사",
@@ -1062,14 +1054,6 @@
       "ja": "ポケット宅地建物取引士",
       "en": "Pocket Real Estate Transaction Specialist"
     }
-  },
-  {
-    "slug": "pocket-food-safety",
-    "app_id": "app-178",
-    "name": "포켓 식품안전기사",
-    "application_id": "com.whitesheep0601.pocketfoodsafety",
-    "lane": "new_release",
-    "status": "draft"
   },
   {
     "slug": "pocket-seafood-processing",
