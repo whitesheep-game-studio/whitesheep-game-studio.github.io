@@ -10,7 +10,8 @@ const games = {
   'number-vault': { ko: '숫자 금고', ja: '数字の金庫', en: 'Number Vault' },
   'sock-pairs': { ko: '양말 짝꿍', ja: 'くつしたペア', en: 'Sock Pairs' },
   'color-signal': { ko: '컬러 신호등', ja: 'カラー信号', en: 'Color Signal' },
-  'perfect-landing': { ko: '완벽한 착지', ja: 'ぴったり着陸', en: 'Perfect Landing' }
+  'perfect-landing': { ko: '완벽한 착지', ja: 'ぴったり着陸', en: 'Perfect Landing' },
+  'raindrop-guardians': { ko: '빗방울 수호대', ja: '雨粒ガード隊', en: 'Raindrop Guardians' }
 };
 
 for (const [slug, names] of Object.entries(games)) {

@@ -1008,6 +1008,17 @@
     "policy_status": "개인정보처리방침 · 2026-12-25"
   },
   {
+    "slug": "raindrop-guardians",
+    "name": "빗방울 수호대",
+    "tagline": "우산을 옮겨 새싹을 지켜요!",
+    "description": "우산을 옮겨 빗방울로부터 화분의 새싹을 지키는 픽셀 아케이드 게임.",
+    "category": "게임",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/raindrop-guardians/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-26"
+  },
+  {
     "slug": "moonlight-fishing",
     "name": "달빛 낚시",
     "tagline": "찌가 잠기면 당겨요!",
