@@ -1631,5 +1631,27 @@
       }
     },
     "status_label": "iOS 출시"
+  },
+  {
+    "slug": "daily-chinese-history",
+    "name": "매일매일 중국사",
+    "tagline": "문명의 시작부터 신해혁명까지 중국사 학습 카드",
+    "description": "문명의 시작부터 신해혁명까지 중국사 학습 카드",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-chinese-history/icon.png",
+    "status_label": "출시 예정"
+  },
+  {
+    "slug": "daily-japanese-history",
+    "name": "매일매일 일본사",
+    "tagline": "열도의 생활 변화부터 전후까지 일본사 학습 카드",
+    "description": "열도의 생활 변화부터 전후까지 일본사 학습 카드",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/daily-japanese-history/icon.png",
+    "status_label": "출시 예정"
   }
 ]

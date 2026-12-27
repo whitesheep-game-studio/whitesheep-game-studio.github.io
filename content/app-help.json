@@ -71,5 +71,21 @@
       }
     },
     "ads": "planner"
+  },
+  {
+    "slug": "daily-chinese-history",
+    "name": "매일매일 중국사",
+    "profile": "study",
+    "tips": true,
+    "scope": "시대별 중국사 학습 카드 읽기",
+    "updated": "2026년 12월 27일"
+  },
+  {
+    "slug": "daily-japanese-history",
+    "name": "매일매일 일본사",
+    "profile": "study",
+    "tips": true,
+    "scope": "시대별 일본사 학습 카드 읽기",
+    "updated": "2026년 12월 27일"
   }
 ]
