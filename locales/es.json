@@ -3827,5 +3827,16 @@
  "다섯 구역 30개 스테이지": "30 fases en cinco zonas",
  "운석, 바람, 위성, 움직이는 착륙장을 지나며 착륙·연료 절반·별 줍기의 별 3개를 모읍니다. 일반 모드는 연속으로 착륙할수록 방해 요소가 늘어납니다.": "Supera meteoritos, viento, satélites y pistas móviles y gana tres estrellas: aterrizar, guardar medio combustible y recoger la estrella. El modo clásico añade obstáculos con cada racha.",
  "스테이지 진행 상태": "Progreso de las fases",
- "‘기록 제출’을 선택할 때만 일반 모드 최고 기록이 로그인한 Game Center 계정으로 Apple에 전송됩니다. 자동으로 보내지 않으며 스테이지와 오늘의 도전 기록은 보내지 않습니다.": "Solo cuando eliges “Enviar puntuación” se envía a Apple tu mejor puntuación del modo normal con la cuenta de Game Center que tenga la sesión iniciada. No se envía automáticamente y los resultados de las fases y del reto diario no se envían."
+ "‘기록 제출’을 선택할 때만 일반 모드 최고 기록이 로그인한 Game Center 계정으로 Apple에 전송됩니다. 자동으로 보내지 않으며 스테이지와 오늘의 도전 기록은 보내지 않습니다.": "Solo cuando eliges “Enviar puntuación” se envía a Apple tu mejor puntuación del modo normal con la cuenta de Game Center que tenga la sesión iniciada. No se envía automáticamente y los resultados de las fases y del reto diario no se envían.",
+ "인터넷 연결 없이 즐길 수 있고 회원가입이 필요 없습니다. 1.1.0부터 자체 게임·앱 홍보 배너가 있고, 한 번 구매해 없앨 수 있습니다. 광고 SDK는 사용하지 않습니다. iOS의 Game Center 순위표는 선택 사항이며 인터넷 연결이 필요합니다.": "Juega sin conexión y sin registrarte. Desde la 1.1.0 hay un banner de nuestros juegos y apps que se quita con una compra única. No se usa ningún SDK de publicidad. La clasificación de Game Center en iOS es opcional y necesita internet.",
+ "홍보 배너와 광고 제거(iOS 1.1.0)": "Banner promocional y Quitar anuncios (iOS 1.1.0)",
+ "앱 버전 1.0.0과 1.1.0 (패키지 ID: com.whitesheep0601.moonlightfishing)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.": "Se aplica a las versiones 1.0.0 y 1.1.0 de la app (ID de paquete: com.whitesheep0601.moonlightfishing). El operador es 초록지붕이층집 (WhiteSheep Game Studio).",
+ "아래 배너는 앱에 들어 있는 그림으로 자체 게임·앱을 소개합니다. 배너를 누르면 브라우저에서 이 사이트의 안내 페이지가 열리며, 게임이 개인정보를 붙여 보내지 않습니다. 광고 제거를 구매하면 결제와 구매 복원은 Apple이 처리하고, 게임은 구매 여부만 기기에 저장합니다.": "El banner inferior presenta nuestros juegos y apps con imágenes incluidas en la app. Al pulsarlo se abre en el navegador una página de este sitio; el juego no añade datos personales. Si compras Quitar anuncios, Apple gestiona el pago y la restauración, y el juego solo guarda en el dispositivo si se ha comprado.",
+ "광고 제거를 다시 적용하려면": "Para volver a quitar los anuncios",
+ "광고 제거 구매는 같은 Apple 계정으로 설정 → 광고 제거 → 구매 복원을 눌러 되살릴 수 있습니다.": "Puedes recuperar la compra con la misma cuenta de Apple: Ajustes → Quitar anuncios → Restaurar compras.",
+ "칸에 붙잡아 낚기": "Mantenlo en la franja",
+ "1.1.0부터는 누르고 있으면 올라가는 칸 안에 물고기를 붙잡아 게이지를 채웁니다. 한 번 놓치면 판이 끝나고, 미션 6개는 차례로 열립니다.": "Desde la 1.1.0, mantén pulsado para subir la franja y retén al pez dentro hasta llenar el medidor. Perder un pez termina la partida y las 6 misiones se abren una tras otra.",
+ "물고기 80종과 도감": "80 peces y un bestiario",
+ "1.1.0부터 낚시터 8곳에서 물고기 80종을 낚아 도감을 채웁니다. 시간·날씨·계절에 따라 나오는 물고기가 달라지며, 물고기를 팔아 모은 조개로 낚싯대·찌·미끼를 마련합니다.": "Desde la 1.1.0, completa el bestiario con 80 peces de 8 lugares. La hora, el clima y la estación cambian lo que pica, y con las conchas de vender peces compras cañas, boyas y cebos.",
+ "도감 기록(종류별 마릿수·최대 크기·처음 잡은 날), 조개·낚시 장비·의뢰 등 1.1.0의 진행 상태와 광고 제거 구매 여부": "Registros del bestiario (cantidad, tamaño máximo y primera captura de cada especie), el progreso de la 1.1.0 como conchas, aparejos y encargos, y si se compró Quitar anuncios"
 }
