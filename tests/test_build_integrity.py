@@ -129,7 +129,7 @@ class BuildIntegrityTests(unittest.TestCase):
     def test_all_released_apps_render_valid_app_store_badges(self):
         apps = json.loads((ROOT / "apps.json").read_text(encoding="utf-8"))
         released = [app for app in apps if app["status"] == "출시"]
-        self.assertEqual(len(released), 68)
+        self.assertEqual(len(released), 69)
         catalog = (self.output / "apps/index.html").read_text(encoding="utf-8")
         for app in released:
             slug = app["slug"]
