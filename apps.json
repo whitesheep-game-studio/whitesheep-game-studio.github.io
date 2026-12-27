@@ -1002,10 +1002,12 @@
     "tagline": "띠에 닿는 순간 역추진!",
     "description": "착륙선의 발이 띠에 닿을 때 눌러 화성에 살며시 내려앉는 픽셀 타이밍 게임.",
     "category": "게임",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["iOS"],
     "icon": "/assets/perfect-landing/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-25"
+    "policy_status": "개인정보처리방침 · 2026-12-27",
+    "app_store_url": "https://apps.apple.com/kr/app/id6852051146",
+    "localized_store_urls": { "app_store_url": { "ja": "https://apps.apple.com/jp/app/id6852051146", "en": "https://apps.apple.com/us/app/id6852051146" } }
   },
   {
     "slug": "raindrop-guardians",

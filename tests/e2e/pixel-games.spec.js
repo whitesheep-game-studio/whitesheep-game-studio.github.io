@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { test, expect } from '@playwright/test';
 
 const registry = JSON.parse(readFileSync(new URL('../../apps.json', import.meta.url), 'utf8'));
-const released = ['memory-forest', 'tiny-train-station', 'number-vault', 'sock-pairs'];
+const released = ['memory-forest', 'tiny-train-station', 'number-vault', 'sock-pairs', 'perfect-landing'];
 
 const games = {
   'memory-forest': { ko: '기억의 숲', ja: '記憶の森', en: 'Memory Forest' },
