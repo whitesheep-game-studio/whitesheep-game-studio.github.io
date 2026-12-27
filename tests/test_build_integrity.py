@@ -84,13 +84,13 @@ class BuildIntegrityTests(unittest.TestCase):
 
     def test_app_help_routes_disclose_relevant_data_and_listed_apps_get_an_introduction(self):
         apps = json.loads((ROOT / "content/app-help.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(apps), 5)
+        self.assertEqual(len(apps), 7)
         catalog = (self.output / "apps/index.html").read_text(encoding="utf-8")
         registry = json.loads((ROOT / "apps.json").read_text(encoding="utf-8"))
         listed_slugs = {app["slug"] for app in registry}
         self.assertEqual(
             {app["slug"] for app in apps} & listed_slugs,
-            {"bible", "khistory", "hanmun", "timegrain"},
+            {"bible", "khistory", "hanmun", "timegrain", "daily-chinese-history", "daily-japanese-history"},
         )
         for app in apps:
             slug = app["slug"]
