@@ -1026,10 +1026,12 @@
     "tagline": "찌가 잠기면 당겨요!",
     "description": "달이 뜬 호숫가에서 찌가 잠기는 순간을 맞춰 물고기를 낚는 픽셀 타이밍 게임.",
     "category": "게임",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["iOS"],
     "icon": "/assets/moonlight-fishing/icon.png",
-    "policy_status": "개인정보처리방침 · 2026-12-25"
+    "policy_status": "개인정보처리방침 · 2026-12-25",
+    "app_store_url": "https://apps.apple.com/kr/app/id6852083267",
+    "localized_store_urls": { "app_store_url": { "ja": "https://apps.apple.com/jp/app/id6852083267", "en": "https://apps.apple.com/us/app/id6852083267" } }
   },
   {
     "slug": "pocket-fire",
@@ -1075,11 +1077,13 @@
     "tagline": "승강기기사·승강기산업기사 필기 학습",
     "description": "승강기기사·승강기산업기사 필기 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["iOS"],
     "icon": "/assets/pocket-elevator/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-25",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시",
+    "app_store_url": "https://apps.apple.com/kr/app/id6852059938",
+    "localized_store_urls": { "app_store_url": { "ja": "https://apps.apple.com/jp/app/id6852059938", "en": "https://apps.apple.com/us/app/id6852059938" } }
   },
   {
     "slug": "pocket-hazardous-materials",
@@ -1087,11 +1091,13 @@
     "tagline": "위험물산업기사·위험물기능사·위험물기능장 필기·실기 학습",
     "description": "위험물산업기사·위험물기능사·위험물기능장 필기·실기 학습",
     "category": "학습",
-    "status": "출시 예정",
+    "status": "출시",
     "platforms": ["iOS"],
     "icon": "/assets/pocket-hazardous-materials/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-25",
-    "status_label": "출시 예정"
+    "status_label": "iOS 출시",
+    "app_store_url": "https://apps.apple.com/kr/app/id6852090857",
+    "localized_store_urls": { "app_store_url": { "ja": "https://apps.apple.com/jp/app/id6852090857", "en": "https://apps.apple.com/us/app/id6852090857" } }
   },
   {
     "slug": "pocket-food-safety",
