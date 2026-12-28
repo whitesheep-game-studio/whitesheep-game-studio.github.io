@@ -10,7 +10,19 @@ const apps = [
   ['pocket-radio-electronic-communication', 'Pocket Radio Communication', 'ポケット電波電子通信技士', 'Korea Communications Agency'],
   ['pocket-telecommunication-master', 'Pocket Telecom Master', 'ポケット通信設備技能長', 'Korea Communications Agency'],
   ['pocket-radio-operator', 'Pocket Radio Operator', 'ポケット無線通信士', 'Korea Communications Agency'],
-  ['pocket-amateur-radio', 'Pocket Amateur Radio', 'ポケットアマチュア無線技士', 'Korea Communications Agency']
+  ['pocket-amateur-radio', 'Pocket Amateur Radio', 'ポケットアマチュア無線技士', 'Korea Communications Agency'],
+  ['pocket-hvac', 'Pocket HVAC Engineer', 'ポケット空調冷凍機械技士', 'HRD Korea'],
+  ['pocket-beauty', 'Pocket Beauty License', 'ポケット美容師', 'HRD Korea'],
+  ['pocket-interior-architecture', 'Pocket Interior Architecture', 'ポケット室内建築技士', 'HRD Korea'],
+  ['pocket-building-services', 'Pocket Building Services', 'ポケット建築設備技士', 'HRD Korea'],
+  ['pocket-automotive', 'Pocket Automotive Service', 'ポケット自動車整備技士', 'HRD Korea'],
+  ['pocket-welding', 'Pocket Welding Engineer', 'ポケット溶接技士', 'HRD Korea'],
+  ['pocket-facility-maintenance', 'Pocket Facility Maintenance', 'ポケット設備保全技士', 'HRD Korea'],
+  ['pocket-environment', 'Pocket Air & Environment', 'ポケット大気環境技士', 'HRD Korea'],
+  ['pocket-fire-investigation', 'Pocket Fire Investigation', 'ポケット火災鑑識評価技士', 'HRD Korea'],
+  ['pocket-information-systems-auditor', 'Pocket IT Systems Auditor (KR)', 'ポケット情報システム監理士', 'exam body'],
+  ['pocket-sql-data-architecture', 'Pocket SQL & Data Architecture', 'ポケットSQL・データアーキテクチャ', 'Korea Data Agency'],
+  ['pocket-big-data-analysis', 'Pocket Big Data Analysis', 'ポケットビッグデータ分析技士', 'Korea Data Agency']
 ];
 const pages = ['', 'support/', 'privacy/', 'sources/', 'terms/'];
 
