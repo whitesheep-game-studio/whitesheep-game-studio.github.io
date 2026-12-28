@@ -57,7 +57,8 @@ const apps = [
   ['pocket-procurement', 'Pocket Public Procurement', 'ポケット公共調達管理士', 'HRD Korea'],
   ['pocket-elearning-manager', 'Pocket E-Learning Manager', 'ポケットeラーニング運営管理士', 'HRD Korea'],
   ['pocket-convention-planner', 'Pocket Convention Planner', 'ポケットコンベンション企画士', 'HRD Korea'],
-  ['pocket-printing', 'Pocket Print Design Engineer', 'ポケット印刷設計技士', 'HRD Korea']
+  ['pocket-printing', 'Pocket Print Design Engineer', 'ポケット印刷設計技士', 'HRD Korea'],
+  ['pocket-robot-development', 'Pocket Robot Engineer', 'ポケットロボット開発技士', 'HRD Korea']
 ];
 const pages = ['', 'support/', 'privacy/', 'sources/', 'terms/'];
 
