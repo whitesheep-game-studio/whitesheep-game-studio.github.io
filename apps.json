@@ -2247,5 +2247,19 @@
     "icon": "/assets/pocket-robot-development/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-28",
     "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-daily-study",
+    "name": "포켓 매일매일 공부",
+    "tagline": "과목 팩을 받아 하는 매일 공부",
+    "description": "원하는 과목의 공부팩을 받아 Mac에서 공부하는 앱입니다.",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": [
+      "macOS"
+    ],
+    "icon": "/assets/pocket-daily-study/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-28",
+    "status_label": "출시 예정"
   }
 ]
