@@ -2235,5 +2235,17 @@
     "icon": "/assets/pocket-printing/icon.png",
     "policy_status": "개인정보처리방침 · 2026-12-28",
     "status_label": "출시 예정"
+  },
+  {
+    "slug": "pocket-robot-development",
+    "name": "포켓 로봇소프트웨어개발기사",
+    "tagline": "로봇소프트웨어·로봇기구·로봇하드웨어개발기사 필기 학습",
+    "description": "로봇소프트웨어·로봇기구·로봇하드웨어개발기사 필기 학습",
+    "category": "학습",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/pocket-robot-development/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-28",
+    "status_label": "출시 예정"
   }
 ]
