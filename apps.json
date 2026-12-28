@@ -1021,6 +1021,17 @@
     "policy_status": "개인정보처리방침 · 2026-12-26"
   },
   {
+    "slug": "mori-sudoku",
+    "name": "모리 스도쿠",
+    "tagline": "폴짝 길과 짝 편지가 있는 스도쿠",
+    "description": "두 가지 규칙을 더한 스도쿠를 여우 모리와 친구들과 함께 푸는 픽셀 퍼즐 게임.",
+    "category": "게임",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/mori-sudoku/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-28"
+  },
+  {
     "slug": "moonlight-fishing",
     "name": "달빛 낚시",
     "tagline": "찌가 잠기면 당겨요!",

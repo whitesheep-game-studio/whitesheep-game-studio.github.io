@@ -11,7 +11,8 @@ const games = {
   'sock-pairs': { ko: '양말 짝꿍', ja: 'くつしたペア', en: 'Sock Pairs' },
   'color-signal': { ko: '컬러 신호등', ja: 'カラー信号', en: 'Color Signal' },
   'perfect-landing': { ko: '완벽한 착지', ja: 'ぴったり着陸', en: 'Perfect Landing' },
-  'raindrop-guardians': { ko: '빗방울 수호대', ja: '雨粒ガード隊', en: 'Raindrop Guardians' }
+  'raindrop-guardians': { ko: '빗방울 수호대', ja: '雨粒ガード隊', en: 'Raindrop Guardians' },
+  'mori-sudoku': { ko: '모리 스도쿠', ja: 'モリのナンプレ', en: 'Mori Sudoku' }
 };
 
 for (const [slug, names] of Object.entries(games)) {
