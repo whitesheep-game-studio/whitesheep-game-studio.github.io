@@ -37,7 +37,27 @@ const apps = [
   ['pocket-cadastral', 'Pocket Cadastral Engineer', 'ポケット地籍技士', 'HRD Korea'],
   ['pocket-agricultural-machinery', 'Pocket Farm Machinery', 'ポケット農業機械技士', 'HRD Korea'],
   ['pocket-railway-operations', 'Pocket Railway Operations', 'ポケット鉄道運送産業技士', 'HRD Korea'],
-  ['pocket-geology', 'Pocket Applied Geology', 'ポケット応用地質技士', 'HRD Korea']
+  ['pocket-geology', 'Pocket Applied Geology', 'ポケット応用地質技士', 'HRD Korea'],
+  ['pocket-shipbuilding', 'Pocket Shipbuilding', 'ポケット造船技士', 'HRD Korea'],
+  ['pocket-ecology-biodiversity', 'Pocket Ecological Restoration', 'ポケット自然生態復元技士', 'HRD Korea'],
+  ['pocket-nuclear', 'Pocket Nuclear Engineer', 'ポケット原子力技士', 'exam body'],
+  ['pocket-nursing-assistant', 'Pocket Nursing Assistant', 'ポケット看護助務士', 'exam body'],
+  ['pocket-research', 'Pocket Social Survey Analyst', 'ポケット社会調査分析士', 'HRD Korea'],
+  ['pocket-consumer-counseling', 'Pocket Consumer Counselor', 'ポケット消費者専門相談士', 'HRD Korea'],
+  ['pocket-piping', 'Pocket Piping Engineer', 'ポケット配管産業技士', 'HRD Korea'],
+  ['pocket-additive-manufacturing', 'Pocket 3D Printer Technician', 'ポケット3Dプリンター運用技能士', 'HRD Korea'],
+  ['pocket-agriculture', 'Pocket Organic Farming', 'ポケット有機農業技士', 'HRD Korea'],
+  ['pocket-biomedical-engineering', 'Pocket Biomedical Engineering', 'ポケット医用工学技士', 'HRD Korea'],
+  ['pocket-medical-tourism', 'Pocket Medical Tourism', 'ポケット国際医療観光', 'HRD Korea'],
+  ['pocket-textile', 'Pocket Textile Engineer', 'ポケット繊維技士', 'HRD Korea'],
+  ['pocket-construction-materials', 'Pocket Construction Materials', 'ポケット建設材料試験技士', 'HRD Korea'],
+  ['pocket-jewelry', 'Pocket Gem & Jewelry', 'ポケット宝石鑑定士', 'HRD Korea'],
+  ['pocket-apparel-fashion', 'Pocket Apparel Engineer', 'ポケット衣類技士', 'HRD Korea'],
+  ['pocket-publishing', 'Pocket Digital Publishing', 'ポケット電子出版技能士', 'HRD Korea'],
+  ['pocket-procurement', 'Pocket Public Procurement', 'ポケット公共調達管理士', 'HRD Korea'],
+  ['pocket-elearning-manager', 'Pocket E-Learning Manager', 'ポケットeラーニング運営管理士', 'HRD Korea'],
+  ['pocket-convention-planner', 'Pocket Convention Planner', 'ポケットコンベンション企画士', 'HRD Korea'],
+  ['pocket-printing', 'Pocket Print Design Engineer', 'ポケット印刷設計技士', 'HRD Korea']
 ];
 const pages = ['', 'support/', 'privacy/', 'sources/', 'terms/'];
 
