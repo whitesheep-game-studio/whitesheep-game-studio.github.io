@@ -1,13 +1,5 @@
 [
   {
-    "slug": "pocket-survey",
-    "app_id": "app-047",
-    "name": "포켓 측량및지형공간정보기사",
-    "application_id": "com.whitesheep0601.pocketsurvey",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
     "slug": "pocket-diving",
     "app_id": "app-048",
     "name": "포켓 잠수기능장",
@@ -44,14 +36,6 @@
     "app_id": "app-054",
     "name": "포켓 항공기사",
     "application_id": "com.whitesheep0601.pocketaviation",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
-    "slug": "pocket-metallurgy",
-    "app_id": "app-056",
-    "name": "포켓 금속재료기사",
-    "application_id": "com.whitesheep0601.pocketmetallurgy",
     "lane": "new_release",
     "status": "draft"
   },
@@ -100,14 +84,6 @@
     "app_id": "app-064",
     "name": "포켓 유기농업기사",
     "application_id": "com.whitesheep0601.pocketagriculture",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
-    "slug": "pocket-livestock",
-    "app_id": "app-065",
-    "name": "포켓 축산기사",
-    "application_id": "com.whitesheep0601.pocketlivestock",
     "lane": "new_release",
     "status": "draft"
   },
@@ -392,22 +368,6 @@
     "status": "draft"
   },
   {
-    "slug": "pocket-traffic",
-    "app_id": "app-105",
-    "name": "포켓 교통기사",
-    "application_id": "com.whitesheep0601.pockettraffic",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
-    "slug": "pocket-concrete",
-    "app_id": "app-107",
-    "name": "포켓 콘크리트기사",
-    "application_id": "com.whitesheep0601.pocketconcrete",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
     "slug": "pocket-additive-manufacturing",
     "app_id": "app-108",
     "name": "포켓 3D프린터운용기능사",
@@ -420,14 +380,6 @@
     "app_id": "app-109",
     "name": "포켓 농산물품질관리사",
     "application_id": "com.whitesheep0601.pocketagrifisheryauctionquality",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
-    "slug": "pocket-agricultural-machinery",
-    "app_id": "app-110",
-    "name": "포켓 농업기계기사",
-    "application_id": "com.whitesheep0601.pocketagriculturalmachinery",
     "lane": "new_release",
     "status": "draft"
   },
@@ -476,14 +428,6 @@
     "app_id": "app-117",
     "name": "포켓 화물운송종사자격",
     "application_id": "com.whitesheep0601.pocketcommercialtransportdriving",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
-    "slug": "pocket-construction-machinery-repair",
-    "app_id": "app-118",
-    "name": "포켓 건설기계정비기사",
-    "application_id": "com.whitesheep0601.pocketconstructionmachineryrepair",
     "lane": "new_release",
     "status": "draft"
   },
@@ -568,14 +512,6 @@
     "status": "draft"
   },
   {
-    "slug": "pocket-geology",
-    "app_id": "app-131",
-    "name": "포켓 응용지질기사",
-    "application_id": "com.whitesheep0601.pocketgeology",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
     "slug": "pocket-health-information-manager",
     "app_id": "app-132",
     "name": "포켓 보건의료정보관리사",
@@ -608,14 +544,6 @@
     "status": "draft"
   },
   {
-    "slug": "pocket-machining-metrology",
-    "app_id": "app-136",
-    "name": "포켓 기계가공기능장",
-    "application_id": "com.whitesheep0601.pocketmachiningmetrology",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
     "slug": "pocket-marine-engineering",
     "app_id": "app-137",
     "name": "포켓 기관사",
@@ -644,14 +572,6 @@
     "app_id": "app-140",
     "name": "포켓 광산보안기사",
     "application_id": "com.whitesheep0601.pocketminesafetyreclamation",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
-    "slug": "pocket-mold-engineering",
-    "app_id": "app-141",
-    "name": "포켓 사출금형기사",
-    "application_id": "com.whitesheep0601.pocketmoldengineering",
     "lane": "new_release",
     "status": "draft"
   },
@@ -712,14 +632,6 @@
     "status": "draft"
   },
   {
-    "slug": "pocket-railway-operations",
-    "app_id": "app-149",
-    "name": "포켓 철도차량운전면허",
-    "application_id": "com.whitesheep0601.pocketrailwayoperations",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
     "slug": "pocket-shipbuilding",
     "app_id": "app-150",
     "name": "포켓 조선선체기사",
@@ -764,14 +676,6 @@
     "app_id": "app-155",
     "name": "포켓 동력수상레저기구조종면허",
     "application_id": "com.whitesheep0601.pocketwaterleisureboat",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
-    "slug": "pocket-floristry",
-    "app_id": "app-156",
-    "name": "포켓 화훼장식기사",
-    "application_id": "com.whitesheep0601.pocketfloristry",
     "lane": "new_release",
     "status": "draft"
   },
@@ -1048,26 +952,10 @@
     "status": "draft"
   },
   {
-    "slug": "pocket-semiconductor-maintenance",
-    "app_id": "app-190",
-    "name": "포켓 반도체설비보전기능사",
-    "application_id": "com.whitesheep0601.pocketsemiconductormaintenance",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
     "slug": "pocket-semiconductor-layout",
     "app_id": "app-191",
     "name": "포켓 반도체커스텀레이아웃산업기사",
     "application_id": "com.whitesheep0601.pocketsemiconductorlayout",
-    "lane": "new_release",
-    "status": "draft"
-  },
-  {
-    "slug": "pocket-embedded-systems",
-    "app_id": "app-192",
-    "name": "포켓 임베디드기사",
-    "application_id": "com.whitesheep0601.pocketembeddedsystems",
     "lane": "new_release",
     "status": "draft"
   },
@@ -1157,14 +1045,6 @@
     "name": "포켓 잉글리시 (가제)",
     "application_id": "com.whitesheep0601.pocketenglish",
     "lane": "additional_learning_product",
-    "status": "draft"
-  },
-  {
-    "slug": "pocket-cadastral",
-    "app_id": "app-207",
-    "name": "포켓 지적기사",
-    "application_id": "com.whitesheep0601.pocketcadastral",
-    "lane": "new_release",
     "status": "draft"
   },
   {

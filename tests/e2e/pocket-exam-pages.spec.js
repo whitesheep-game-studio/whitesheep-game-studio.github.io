@@ -22,7 +22,22 @@ const apps = [
   ['pocket-fire-investigation', 'Pocket Fire Investigation', 'ポケット火災鑑識評価技士', 'HRD Korea'],
   ['pocket-information-systems-auditor', 'Pocket IT Systems Auditor (KR)', 'ポケット情報システム監理士', 'exam body'],
   ['pocket-sql-data-architecture', 'Pocket SQL & Data Architecture', 'ポケットSQL・データアーキテクチャ', 'Korea Data Agency'],
-  ['pocket-big-data-analysis', 'Pocket Big Data Analysis', 'ポケットビッグデータ分析技士', 'Korea Data Agency']
+  ['pocket-big-data-analysis', 'Pocket Big Data Analysis', 'ポケットビッグデータ分析技士', 'Korea Data Agency'],
+  ['pocket-machining-metrology', 'Pocket Machining Master', 'ポケット機械加工技能長', 'HRD Korea'],
+  ['pocket-livestock', 'Pocket Livestock Engineer', 'ポケット畜産技士', 'HRD Korea'],
+  ['pocket-floristry', 'Pocket Floral Design', 'ポケット花き装飾技士', 'HRD Korea'],
+  ['pocket-metallurgy', 'Pocket Metallic Materials', 'ポケット金属材料技士', 'HRD Korea'],
+  ['pocket-construction-machinery-repair', 'Pocket Heavy Equipment Repair', 'ポケット建設機械整備技士', 'HRD Korea'],
+  ['pocket-mold-engineering', 'Pocket Mold & Die Design', 'ポケット射出金型技士', 'HRD Korea'],
+  ['pocket-embedded-systems', 'Pocket Embedded Systems', 'ポケット組込み技士', 'HRD Korea'],
+  ['pocket-concrete', 'Pocket Concrete Engineer', 'ポケットコンクリート技士', 'HRD Korea'],
+  ['pocket-semiconductor-maintenance', 'Pocket Semiconductor Equipment', 'ポケット半導体設備保全技能士', 'HRD Korea'],
+  ['pocket-traffic', 'Pocket Traffic Engineer', 'ポケット交通技士', 'HRD Korea'],
+  ['pocket-survey', 'Pocket Surveying Engineer', 'ポケット測量技士', 'HRD Korea'],
+  ['pocket-cadastral', 'Pocket Cadastral Engineer', 'ポケット地籍技士', 'HRD Korea'],
+  ['pocket-agricultural-machinery', 'Pocket Farm Machinery', 'ポケット農業機械技士', 'HRD Korea'],
+  ['pocket-railway-operations', 'Pocket Railway Operations', 'ポケット鉄道運送産業技士', 'HRD Korea'],
+  ['pocket-geology', 'Pocket Applied Geology', 'ポケット応用地質技士', 'HRD Korea']
 ];
 const pages = ['', 'support/', 'privacy/', 'sources/', 'terms/'];
 
