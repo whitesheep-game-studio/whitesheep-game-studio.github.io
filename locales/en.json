@@ -4883,5 +4883,15 @@
   "포켓 매일매일 공부 · 출처·이용 조건 · WhiteSheep Game Studio": "Pocket Daily Study · Sources and terms · WhiteSheep Game Studio",
   "포켓 매일매일 공부 · 지원 · WhiteSheep Game Studio": "Pocket Daily Study · Support · WhiteSheep Game Studio",
   "포켓 매일매일 공부 · 서비스 이용약관 · WhiteSheep Game Studio": "Pocket Daily Study · Terms of service · WhiteSheep Game Studio",
-  "전체 149개": "149 total"
+  "전체 149개": "149 total",
+ "로그인하지 않아도 모든 학습 기능을 사용할 수 있습니다. 앱 1.2.0부터 Google(iOS·Android) 또는 Apple(iOS 전용)로 로그인하면 같은 계정으로 이용하는 스튜디오 학습 앱의 과정과 진도를 프로필에서 함께 볼 수 있습니다.": "All study features work without signing in. From app version 1.2.0, sign in with Google (iOS and Android) or Apple (iOS only) to see courses and progress across the studio’s study apps that use the same account in your profile.",
+ "로그인하지 않아도 모든 학습 기능을 사용할 수 있습니다. 앱 1.4.0부터 Google(iOS·Android) 또는 Apple(iOS 전용)로 로그인하면 같은 계정으로 이용하는 스튜디오 학습 앱의 과정과 진도를 프로필에서 함께 볼 수 있습니다.": "All study features work without signing in. From app version 1.4.0, sign in with Google (iOS and Android) or Apple (iOS only) to see courses and progress across the studio’s study apps that use the same account in your profile.",
+ "로그인하지 않아도 모든 학습 기능을 사용할 수 있습니다. 앱 1.5.0부터 Google(iOS·Android) 또는 Apple(iOS 전용)로 로그인하면 같은 계정으로 이용하는 스튜디오 학습 앱의 과정과 진도를 프로필에서 함께 볼 수 있습니다.": "All study features work without signing in. From app version 1.5.0, sign in with Google (iOS and Android) or Apple (iOS only) to see courses and progress across the studio’s study apps that use the same account in your profile.",
+ "2026년 12월 29일 갱신 · 광고 및 영구 광고 제거는 iOS 1.1.1부터 적용": "Updated December 29, 2026 · Ads and lifetime ad removal apply from iOS 1.1.1",
+ "2026년 12월 29일 갱신 · Android 광고, 보상형 광고, 광고 제거 구매, 학습 백업은 앱 1.3.0부터 적용": "Updated December 29, 2026 · Android ads, rewarded ads, the ad removal purchase and progress backup apply from app 1.3.0",
+ "최종 갱신 2026년 12월 29일": "Last updated December 29, 2026",
+ "학습 기록은 기기에 저장됩니다. 로그인한 경우에만 과정별 요약을 서버에 저장합니다. iOS 1.1.1부터 설정에서 선택적으로 영구 광고 제거를 구매하거나 복원할 수 있습니다.": "Study records stay on your device. Only when you sign in is a per-course summary stored on the server. From iOS 1.1.1, you can optionally purchase or restore lifetime ad removal in Settings.",
+ "앱 1.4.0부터 선택 로그인을 제공합니다. 별도 분석 SDK는 없습니다. 학습 기록은 기기에 저장됩니다. 선택적 인앱 결제(개발자 응원), 광고, 동의, 이메일 서비스와 웹 호스팅에 관한 정보 처리는 아래에서 설명합니다.": "Optional sign-in is available from app version 1.4.0. There is no separate analytics SDK. Learning history stays on the device. The sections below explain how optional in-app purchases (developer tips), advertising, consent, email and web hosting services process information.",
+ "학습 진도와 풀이 기록, 북마크, 마지막 학습 위치, 표시 언어와 화면 설정은 해당 기능을 사용할 때 기기에 저장됩니다. 로그인하지 않아도 모든 기능을 이용할 수 있으며 스튜디오는 기기의 학습 기록을 원격으로 조회하거나 복구할 수 없습니다.": "Progress, answer history, bookmarks, your last position, display language and screen settings are stored on your device when you use those features. All features work without signing in, and the studio cannot view or restore the records on your device remotely.",
+ "계정 정보의 열람·정정·삭제·처리 정지와 동의 철회도 아래 문의 이메일로 요청할 수 있습니다.": "You can also use the contact email below to request access to, correction or deletion of your account data, suspension of processing or withdrawal of consent."
 }
