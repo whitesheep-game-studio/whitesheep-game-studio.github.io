@@ -1021,6 +1021,28 @@
     "policy_status": "개인정보처리방침 · 2026-12-26"
   },
   {
+    "slug": "mini-golf-island",
+    "name": "미니 골프섬",
+    "tagline": "당겼다 놓아 홀인을 노려요",
+    "description": "미니 골프섬은 여우 모리와 함께 섬마다 다른 지형을 읽으며 공을 굴려 컵에 넣는 픽셀 아트 미니 골프 게임입니다.",
+    "category": "게임",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/mini-golf-island/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-31"
+  },
+  {
+    "slug": "little-forest-keeper",
+    "name": "작은 숲의 관리자",
+    "tagline": "물길을 파고 나무를 심는 퍼즐",
+    "description": "작은 숲의 관리자는 여우 모리와 함께 샘에서 물길을 내고 나무를 심어 마른 숲을 되살리는 픽셀 아트 턴제 퍼즐 게임입니다.",
+    "category": "게임",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/little-forest-keeper/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-31"
+  },
+  {
     "slug": "space-docking",
     "name": "우주 도킹",
     "tagline": "가로와 세로를 차례로 맞춰요!",
