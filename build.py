@@ -428,6 +428,11 @@ def app_help_pages(registry):
             'reading': '읽기 위치와 계획, 완료 기록, 북마크, 사용자가 작성한 묵상·기도 메모, 표시 설정은 기기에 저장됩니다. 이 앱은 스튜디오 계정 없이 이용하며 스튜디오는 기기의 독서 기록이나 메모를 원격으로 조회하거나 복구할 수 없습니다. 문의 메일에 개인 메모를 보내지 마세요.',
             'planner': '일정, 할 일, 프로젝트, 가계부와 근태 기록, 알림 설정, 표시 언어와 화면 설정은 기기에 저장됩니다. iPhone의 미리 알림과 연동하면 사용자가 허용한 범위에서 기기의 미리 알림을 읽고 씁니다. 장소를 지도 앱으로 열면 입력한 장소 이름이나 주소가 해당 지도 앱으로 전달됩니다. 이 앱은 스튜디오 계정 없이 이용하며 스튜디오는 기기의 기록을 원격으로 조회하거나 복구할 수 없습니다. 문의 메일에 개인 일정이나 금액 기록을 보내지 마세요.',
         }[app['profile']]
+        # Apps with an optional sign-in name the first version that offers it.
+        login_notice = ''
+        if app.get('login'):
+            login_notice = (ROOT / 'content/login-notice.html').read_text(encoding='utf-8').replace('{version}', escape(app['login']))
+            local_data = local_data.replace('이 앱은 스튜디오 계정 없이 이용하며', '로그인하지 않아도 모든 기능을 이용할 수 있으며')
         # Paragraphs shown from 1.1.0, when the apps started to carry ads.
         ads_note = '</p>\n<p>'.join(AD_NOTES[app['ads']]) if app.get('ads') else ('현재 출시 준비 구성에서는 앱 광고를 표시하지 않습니다. 유료 기능은 없으며, 앱 안의 개발자 응원은 선택 사항입니다.' if app.get('tips') else '현재 출시 준비 구성에서는 앱 광고를 표시하지 않습니다. 초기 설정에서는 유료 기능과 개발자 응원 상품이 활성화되어 있지 않습니다.')
         store_purchases = '<p>앱은 시작하거나 다시 열 때 스토어 결제 상태를 확인할 수 있습니다. 스토어에 개발자 응원 상품이 제공되는 버전에서는 상품과 거래 상태를 스토어에서 받아 처리하고 응원 기록을 기기에 저장합니다. 결제수단과 스토어 계정은 Apple 또는 Google이 처리하며, 앱은 카드번호를 받지 않습니다.</p>' if app.get('tips') else ''
@@ -471,7 +476,7 @@ def app_help_pages(registry):
 <h2>기기에 저장하는 정보</h2>
 <p>{local_data}</p>
 <p>이 기록은 기기의 앱 데이터에서 지울 수 있습니다. 기기 백업·복원 설정에 따라 앱을 다시 설치할 때 이전 기록이 복원될 수 있습니다.</p>
-<h2>광고와 스토어 결제</h2>
+{login_notice}<h2>광고와 스토어 결제</h2>
 <p>{ads_note}</p>
 {store_purchases}
 <h2>문의 정보와 보유 기간</h2>
