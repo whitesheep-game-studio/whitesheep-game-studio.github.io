@@ -13,7 +13,9 @@ const games = {
   'perfect-landing': { ko: '완벽한 착지', ja: 'ぴったり着陸', en: 'Perfect Landing' },
   'raindrop-guardians': { ko: '빗방울 수호대', ja: '雨粒ガード隊', en: 'Raindrop Guardians' },
   'mori-sudoku': { ko: '모리 스도쿠', ja: 'モリのナンプレ', en: 'Mori Sudoku' },
-  'space-docking': { ko: '우주 도킹', ja: '宇宙ドッキング', en: 'Space Docking' }
+  'space-docking': { ko: '우주 도킹', ja: '宇宙ドッキング', en: 'Space Docking' },
+  'little-forest-keeper': { ko: '작은 숲의 관리자', ja: '小さな森の番人', en: 'Little Forest Keeper' },
+  'mini-golf-island': { ko: '미니 골프섬', ja: 'ミニゴルフ島', en: 'Mini Golf Island' }
 };
 
 for (const [slug, names] of Object.entries(games)) {
