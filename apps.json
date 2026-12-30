@@ -1021,6 +1021,17 @@
     "policy_status": "개인정보처리방침 · 2026-12-26"
   },
   {
+    "slug": "space-docking",
+    "name": "우주 도킹",
+    "tagline": "가로와 세로를 차례로 맞춰요!",
+    "description": "흔들리는 우주선의 가로와 세로를 맞춰 정거장에 붙이는 픽셀 타이밍 게임.",
+    "category": "게임",
+    "status": "출시 예정",
+    "platforms": ["iOS"],
+    "icon": "/assets/space-docking/icon.png",
+    "policy_status": "개인정보처리방침 · 2026-12-28"
+  },
+  {
     "slug": "moonlight-fishing",
     "name": "달빛 낚시",
     "tagline": "찌가 잠기면 당겨요!",
