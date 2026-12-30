@@ -1021,7 +1021,6 @@
     "policy_status": "개인정보처리방침 · 2026-12-26"
   },
   {
-<<<<<<< HEAD
     "slug": "space-docking",
     "name": "우주 도킹",
     "tagline": "가로와 세로를 차례로 맞춰요!",
@@ -1030,7 +1029,9 @@
     "status": "출시 예정",
     "platforms": ["iOS"],
     "icon": "/assets/space-docking/icon.png",
-=======
+    "policy_status": "개인정보처리방침 · 2026-12-28"
+  },
+  {
     "slug": "mori-sudoku",
     "name": "모리 스도쿠",
     "tagline": "폴짝 길과 짝 편지가 있는 스도쿠",
@@ -1039,7 +1040,6 @@
     "status": "출시 예정",
     "platforms": ["iOS"],
     "icon": "/assets/mori-sudoku/icon.png",
->>>>>>> origin/site/mori-sudoku
     "policy_status": "개인정보처리방침 · 2026-12-28"
   },
   {
