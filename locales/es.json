@@ -6345,5 +6345,10 @@
  "풍선 구조대 · 서비스 이용약관 · WhiteSheep Game Studio": "Rescate de globos · Términos del servicio · WhiteSheep Game Studio",
  "풍선 구조대 서비스 이용약관": "Términos del servicio de Rescate de globos",
  "이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘풍선 구조대’의 이용 조건을 안내합니다.": "Estos términos describen las condiciones de uso del juego “Rescate de globos”, ofrecido por 초록지붕이층집 (marca de desarrollo WhiteSheep Game Studio).",
- "앱 버전 1.0.0 (패키지 ID: com.whitesheep0601.balloonrescue)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.": "Se aplica a la versión 1.0.0 de la app (ID de paquete: com.whitesheep0601.balloonrescue). El operador es 초록지붕이층집 (WhiteSheep Game Studio)."
+ "앱 버전 1.0.0 (패키지 ID: com.whitesheep0601.balloonrescue)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.": "Se aplica a la versión 1.0.0 de la app (ID de paquete: com.whitesheep0601.balloonrescue). El operador es 초록지붕이층집 (WhiteSheep Game Studio).",
+ "음성 검색과 백업 파일 (1.2.0부터)": "Búsqueda por voz y archivos de copia de seguridad (desde la versión 1.2.0)",
+ "음성 검색의 마이크를 누르면 말한 내용을 기기에서 글자로 바꿔 성경 본문을 검색합니다. 마이크 권한은 이때만 요청합니다. 앱은 음성을 저장하거나 기기 밖으로 보내지 않습니다. 권한을 허용하지 않아도 글자를 입력해 검색할 수 있습니다.": "Al tocar el micrófono en la búsqueda por voz, lo que dices se convierte en texto en tu dispositivo para buscar en el texto bíblico. El permiso del micrófono se solicita solo en ese momento. La app no guarda tu voz ni la envía fuera del dispositivo. Si no das permiso, puedes seguir buscando por escrito.",
+ "백업을 내보내면 북마크, 묵상·기도 메모, 통독 기록, 읽은 장, 읽던 위치와 학습 기록을 담은 파일이 사용자가 고른 위치에 저장됩니다. 스튜디오는 이 파일을 받지 않습니다. 클라우드 저장소를 고르면 해당 서비스가 파일을 보관합니다.": "Al exportar una copia de seguridad, se guarda un archivo en la ubicación que elijas. Contiene tus marcadores, notas de reflexión y oración, registros del plan de lectura, capítulos leídos, posición de lectura y registros de estudio. El estudio no recibe este archivo. Si eliges una ubicación en la nube, ese servicio guarda el archivo.",
+ "백업 비밀번호는 원할 때만 설정합니다. 설정하지 않으면 파일을 가진 사람이 내용을 볼 수 있으니 안전한 곳에 보관하세요. 비밀번호를 잊으면 파일을 열 수 없으며 스튜디오도 복구할 수 없습니다.": "La contraseña de la copia es opcional. Sin ella, cualquiera que tenga el archivo puede leerlo, así que guárdalo en un lugar seguro. Si olvidas la contraseña, el archivo no se podrá abrir y el estudio no podrá recuperarlo.",
+ "최종 갱신 2027년 1월 2일": "Última actualización: 2 de enero de 2027"
 }

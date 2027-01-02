@@ -6345,5 +6345,10 @@
  "풍선 구조대 · 서비스 이용약관 · WhiteSheep Game Studio": "Resgate de balões · Termos de Serviço · WhiteSheep Game Studio",
  "풍선 구조대 서비스 이용약관": "Termos de Serviço do Resgate de balões",
  "이 약관은 초록지붕이층집(개발자 브랜드 WhiteSheep Game Studio)이 제공하는 게임 ‘풍선 구조대’의 이용 조건을 안내합니다.": "Estes termos apresentam as condições de uso do jogo “Resgate de balões”, fornecido pela 초록지붕이층집 (marca do desenvolvedor WhiteSheep Game Studio).",
- "앱 버전 1.0.0 (패키지 ID: com.whitesheep0601.balloonrescue)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.": "Aplica-se à versão 1.0.0 do app (ID do pacote: com.whitesheep0601.balloonrescue). O operador é 초록지붕이층집 (WhiteSheep Game Studio)."
+ "앱 버전 1.0.0 (패키지 ID: com.whitesheep0601.balloonrescue)에 적용합니다. 운영자는 초록지붕이층집(WhiteSheep Game Studio)입니다.": "Aplica-se à versão 1.0.0 do app (ID do pacote: com.whitesheep0601.balloonrescue). O operador é 초록지붕이층집 (WhiteSheep Game Studio).",
+ "음성 검색과 백업 파일 (1.2.0부터)": "Pesquisa por voz e arquivos de backup (a partir da versão 1.2.0)",
+ "음성 검색의 마이크를 누르면 말한 내용을 기기에서 글자로 바꿔 성경 본문을 검색합니다. 마이크 권한은 이때만 요청합니다. 앱은 음성을 저장하거나 기기 밖으로 보내지 않습니다. 권한을 허용하지 않아도 글자를 입력해 검색할 수 있습니다.": "Ao tocar no microfone da pesquisa por voz, o que você diz é convertido em texto no seu dispositivo para pesquisar no texto bíblico. A permissão do microfone é solicitada somente nesse momento. O app não armazena sua voz nem a envia para fora do dispositivo. Se você não permitir o acesso, ainda poderá pesquisar digitando.",
+ "백업을 내보내면 북마크, 묵상·기도 메모, 통독 기록, 읽은 장, 읽던 위치와 학습 기록을 담은 파일이 사용자가 고른 위치에 저장됩니다. 스튜디오는 이 파일을 받지 않습니다. 클라우드 저장소를 고르면 해당 서비스가 파일을 보관합니다.": "Ao exportar um backup, um arquivo é salvo no local que você escolher. Ele contém seus marcadores, notas de reflexão e oração, registros do plano de leitura, capítulos lidos, posição de leitura e registros de estudo. O estúdio não recebe esse arquivo. Se você escolher um local na nuvem, esse serviço armazenará o arquivo.",
+ "백업 비밀번호는 원할 때만 설정합니다. 설정하지 않으면 파일을 가진 사람이 내용을 볼 수 있으니 안전한 곳에 보관하세요. 비밀번호를 잊으면 파일을 열 수 없으며 스튜디오도 복구할 수 없습니다.": "A senha do backup é opcional. Sem ela, qualquer pessoa que tenha o arquivo poderá lê-lo, portanto guarde-o em um lugar seguro. Se você esquecer a senha, o arquivo não poderá ser aberto e o estúdio não poderá recuperá-lo.",
+ "최종 갱신 2027년 1월 2일": "Última atualização em 2 de janeiro de 2027"
 }
