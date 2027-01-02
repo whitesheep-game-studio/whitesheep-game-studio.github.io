@@ -462,6 +462,9 @@ def app_help_pages(registry):
 </article>'''
         source_link = f'<p><a href="/{root}/sources/">출처·이용 조건</a></p>'
         support = support.replace('</article>', source_link + '</article>')
+        extra_sections = ''.join(
+            f"<h2>{escape(section['title'])}</h2>\n" + ''.join(f'<p>{escape(text)}</p>\n' for text in section['paragraphs'])
+            for section in app.get('privacy_sections', []))
         privacy = f'''<article class="doc">
 {eyebrow}<h1><span>{name}</span> <span>개인정보처리방침</span></h1>
 <p class="lead">앱과 문의의 개인정보 처리 안내</p>
@@ -471,7 +474,7 @@ def app_help_pages(registry):
 <h2>기기에 저장하는 정보</h2>
 <p>{local_data}</p>
 <p>이 기록은 기기의 앱 데이터에서 지울 수 있습니다. 기기 백업·복원 설정에 따라 앱을 다시 설치할 때 이전 기록이 복원될 수 있습니다.</p>
-<h2>광고와 스토어 결제</h2>
+{extra_sections}<h2>광고와 스토어 결제</h2>
 <p>{ads_note}</p>
 {store_purchases}
 <h2>문의 정보와 보유 기간</h2>
